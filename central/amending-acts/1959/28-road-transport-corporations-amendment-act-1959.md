@@ -86,32 +86,10 @@ BE it enacted by Parliament in the Tenth Year of the Republic of Indie as follow
 
 (b) clause (k) shall be omitted.
 
-# Section 13. Amendment of section 45, Short liLle and exrtnr. Definition. Extension of period of limita- tion in cer- tain cases for Suits to recover possession of immov- able pro- perty form- ing part of public wakf*, 22i Repeal and Diving. 2 Of 1959,
+# Section 13. Amendment of section 45
 
 13. In sub-section (2) of section 45 of the principal Act, irfter clause (c), the following clauses shall be inserted, namely: —
 
 "(d) the issue of passes to the employees of the Corporatioa and other persons under section 19;
 
 (e) the grant of refund in respect of unused tickets and concessional passes under section 19.".
-
-THE PUBLIC WAKKS (EXTENSION OF LIMITATION) ACT, T959 No. 29 OK 1959
-
-[1st September, 1959] An Act to extend the period of limitation in certain cases for suits to recover possession of immovable property forming part of public wakfs.
-
-BE it enacted by Parliament in the Tenth Year of the Republic of India as follows: —
-
-1. (1) This Act may be called the Public Wakfs (Extension of Limitation) Act, 1959.
-
-(2) It extends to the whole of India except the State of Jammu and Kashmir.
-
-2. In this Act, "public wakf" means the permanent dedication by a person professing Islam of any immovable property for any purpose recognised by Muslim Law as a public purpose of a pious, religious or charitable nature.
-
-3. Where a person entitled to institute a suit of the description referred to in article 142 or article 144 of the First Schedule to the Indian Limitation Act, 1908, for possession of any immovable property forming part of a public wakf or any interest therein has been dispossessed, or has discontinued the possession, at any time after the 14th day of August, 1947, and before the 7th day of May, 1954, or, as the case may be, the possession of the defendant in such a suit has become adverse to such person at any time during the said period, then, notwithstanding anything contained in the said Act, the period of limitation in respect of such a suit shall extend up to the 15th day of August, 1967.
-
-4. (1) The Public Wakfs (Extension of Limitation) Ordinance, 1959, is hereby repealed.
-
-(2) Notwithstanding :>uch repeal, anything done or any action taken under the said Ordinance shall be deemed to have been done or taken under this Act as if this Act had commenced on the 20th day of July, 1959.
-
-G. R. RAJAGOPAUL, Secy.
-
-I'HINTED 117 INDIA. DY TH"J G]'.NE1<AL MANAGERj GOVERNMENT OF INDIA PRESS, NEW DELHI AND PUBLISHED IIY THE MANAGER OP PUBLICATIONS, DELHI, 1959.
