@@ -504,3 +504,17 @@ COI · 1 versions, from 2024-05-01 (latest in force: 2024-05-01) · <https://leg
 | Art. 394A | [art-394-a.md](art-394-a.md) | 0 |  |
 | Art. 395 | [art-395.md](art-395.md) | 0 |  |
 | Preamble | [preamble.md](preamble.md) | 0 |  |
+| First Schedule | [sch-01.md](sch-01.md) | 0 |  |
+| Second Schedule | [sch-02.md](sch-02.md) | 0 |  |
+| Third Schedule | [sch-03.md](sch-03.md) | 0 |  |
+| Fourth Schedule | [sch-04.md](sch-04.md) | 0 |  |
+| Fifth Schedule | [sch-05.md](sch-05.md) | 0 |  |
+| Sixth Schedule | [sch-06.md](sch-06.md) | 0 |  |
+| Seventh Schedule | [sch-07.md](sch-07.md) | 0 |  |
+| Eighth Schedule | [sch-08.md](sch-08.md) | 0 |  |
+| Ninth Schedule | [sch-09.md](sch-09.md) | 0 |  |
+| Tenth Schedule | [sch-10.md](sch-10.md) | 0 |  |
+| Eleventh Schedule | [sch-11.md](sch-11.md) | 0 |  |
+| Twelfth Schedule | [sch-12.md](sch-12.md) | 0 |  |
+
+The Schedules (sch-01.md to sch-12.md) were added on 2026-12-10 from the same official text, pp. 253-350 of the print, footnotes omitted (sha256 819ba7adc5e5ae4063f26c82472283ba682ddb662e5a7f864cf26984d99b26ed). tools/constitution/append.py recreates them.
