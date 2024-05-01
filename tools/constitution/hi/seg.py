@@ -76,9 +76,11 @@ def strip_markers(s):
     out=[];stack=[]
     i=0
     while i<len(s):
-        m=re.match(r'(?<!\d)\d{1,2}[*∗]?\[|\d{1,2}[*∗]\[',s[i:]) if (i==0 or not s[i-1].isdigit()) else None
+        m=re.match(r'(?<!\d)\d{1,4}[*∗]?\[|\d{1,2}[*∗]\[',s[i:]) if (i==0 or not s[i-1].isdigit()) else None
         if m and m.start()==0:
-            stack.append('m'); i+=m.end(); continue
+            stack.append('m'); i+=m.end()
+            if out and out[-1] in ';,।:—–' : out.append(' ')
+            continue
         c=s[i]
         if c=='[': stack.append('r'); out.append(c)
         elif c==']':
