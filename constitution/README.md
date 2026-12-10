@@ -2,6 +2,13 @@
 
 COI · 1 versions, from 2024-05-01 (latest in force: 2024-05-01) · <https://legislative.gov.in/constitution-of-india/>
 
+Checked on 10 December 2026 against the Constitution of India as on 1 May 2026 (Legislative
+Department, sha256 4c8e93689ec245e26db08e22b5ff3ad645c98736f0e5b7c8b6638acd7861f85b): its Preamble
+and articles read as the 2024 text does, apart from footnote marks, the heading "Saving of Certain
+Laws" before article 31, and one slip of the print (article 320(3) loses the words "Commission, as
+the case may be, shall be consulted--" at a page break). No amendment came into force between the
+two editions, so the version in force from 2024-05-01 is also the text of 1 May 2026.
+
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | Art. 1 | [art-001.md](art-001.md) | 0 |  |
@@ -281,11 +288,13 @@ COI · 1 versions, from 2024-05-01 (latest in force: 2024-05-01) · <https://leg
 | Art. 243F | [art-243-f.md](art-243-f.md) | 0 |  |
 | Art. 243G | [art-243-g.md](art-243-g.md) | 0 |  |
 | Art. 243H | [art-243-h.md](art-243-h.md) | 0 |  |
+| Art. 243I | [art-243-i.md](art-243-i.md) | 0 |  |
 | Art. 243J | [art-243-j.md](art-243-j.md) | 0 |  |
 | Art. 243K | [art-243-k.md](art-243-k.md) | 0 |  |
 | Art. 243L | [art-243-l.md](art-243-l.md) | 0 |  |
 | Art. 243M | [art-243-m.md](art-243-m.md) | 0 |  |
 | Art. 243N | [art-243-n.md](art-243-n.md) | 0 |  |
+| Art. 243O | [art-243-o.md](art-243-o.md) | 0 |  |
 | Art. 243P | [art-243-p.md](art-243-p.md) | 0 |  |
 | Art. 243Q | [art-243-q.md](art-243-q.md) | 0 |  |
 | Art. 243R | [art-243-r.md](art-243-r.md) | 0 |  |
@@ -305,11 +314,13 @@ COI · 1 versions, from 2024-05-01 (latest in force: 2024-05-01) · <https://leg
 | Art. 243ZF | [art-243-zf.md](art-243-zf.md) | 0 |  |
 | Art. 243ZG | [art-243-zg.md](art-243-zg.md) | 0 |  |
 | Art. 243ZH | [art-243-zh.md](art-243-zh.md) | 0 |  |
+| Art. 243ZI | [art-243-zi.md](art-243-zi.md) | 0 |  |
 | Art. 243ZJ | [art-243-zj.md](art-243-zj.md) | 0 |  |
 | Art. 243ZK | [art-243-zk.md](art-243-zk.md) | 0 |  |
 | Art. 243ZL | [art-243-zl.md](art-243-zl.md) | 0 |  |
 | Art. 243ZM | [art-243-zm.md](art-243-zm.md) | 0 |  |
 | Art. 243ZN | [art-243-zn.md](art-243-zn.md) | 0 |  |
+| Art. 243ZO | [art-243-zo.md](art-243-zo.md) | 0 |  |
 | Art. 243ZP | [art-243-zp.md](art-243-zp.md) | 0 |  |
 | Art. 243ZQ | [art-243-zq.md](art-243-zq.md) | 0 |  |
 | Art. 243ZR | [art-243-zr.md](art-243-zr.md) | 0 |  |
@@ -469,12 +480,14 @@ COI · 1 versions, from 2024-05-01 (latest in force: 2024-05-01) · <https://leg
 | Art. 370 | [art-370.md](art-370.md) | 0 |  |
 | Art. 371 | [art-371.md](art-371.md) | 0 |  |
 | Art. 371A | [art-371-a.md](art-371-a.md) | 0 |  |
+| Art. 371B | [art-371-b.md](art-371-b.md) | 0 |  |
 | Art. 371C | [art-371-c.md](art-371-c.md) | 0 |  |
 | Art. 371D | [art-371-d.md](art-371-d.md) | 0 |  |
 | Art. 371E | [art-371-e.md](art-371-e.md) | 0 |  |
 | Art. 371F | [art-371-f.md](art-371-f.md) | 0 |  |
 | Art. 371G | [art-371-g.md](art-371-g.md) | 0 |  |
 | Art. 371H | [art-371-h.md](art-371-h.md) | 0 |  |
+| Art. 371-I | [art-371-i.md](art-371-i.md) | 0 |  |
 | Art. 371J | [art-371-j.md](art-371-j.md) | 0 |  |
 | Art. 372 | [art-372.md](art-372.md) | 0 |  |
 | Art. 372A | [art-372-a.md](art-372-a.md) | 0 |  |
