@@ -1,0 +1,46 @@
+finding,document,pdf_page,label,presence
+E01,environment-act-1986-cpcb.pdf,2,Act number and year,present
+E01,environment-cec-2023-september.pdf,4,English Act year in constitution recital,present
+E01,environment-cec-2023-december.pdf,2,English Act year in appointments recital,present
+E02,environment-cec-2023-september.pdf,4,Constitution supersedes the 2002 notice,present
+E02,environment-cec-2023-december.pdf,2,Appointment repeats the 2002 supersession,present
+E02,environment-cec-2023-december.pdf,2,Appointment identifies current constitution,present
+E03,environment-cec-2023-december.pdf,2,Gazette heading date,present
+E03,environment-cec-2023-december.pdf,2,Gazette roster,present
+E03,environment-cec-2023-december.pdf,3,Gazette appointment file,present
+E03,environment-cec-sc-2024.pdf,16,Court appointment date,present
+E03,environment-cec-sc-2024.pdf,16,Court roster,present
+E03,environment-cec-sc-2024.pdf,16,Court appointment file,present
+E04,environment-cec-2023-september.pdf,4,Permanent institution,present
+E04,environment-cec-2023-december.pdf,2,"Appointment capped by tenure, age or earlier order",present
+E05,environment-cec-2023-september.pdf,5,Quarterly government reporting,present
+E05,environment-cec-sc-2024.pdf,17,Court order requires website posting,present
+E05,environment-cec-sc-2024.pdf,17,Advance agendas and minutes,present
+E06,environment-act-1986-cpcb.pdf,14,Reservation addresses in section 23,present
+B01,bis-act-2016.pdf,16,Section 39 actor and prior approval,present
+B01,bis-act-2016.pdf,3,Regulations defined with reference to Bureau,present
+B01,bis-scientific-recruitment-2026.pdf,28,Scientific regulations named maker,present
+B01,bis-lab-recruitment-2026.pdf,11,Laboratory regulations named maker,present
+B02,bis-scientific-recruitment-2026.pdf,33,Scientific relaxer and Government approval,present
+B02,bis-lab-recruitment-2026.pdf,14,Laboratory relaxer and Government approval,present
+B03,bis-scientific-recruitment-2026.pdf,28,Scientific appointing authority,present
+B03,bis-lab-recruitment-2026.pdf,11,Laboratory appointing authority,present
+B04,bis-act-2016.pdf,12,Section 25(3) cites section 16(1),present
+B04,bis-act-2016.pdf,9,Section 16 compulsory standard,present
+B04,bis-act-2016.pdf,9,Section 17 prohibition,present
+FT01,foreign-trade-policy-amendment-2008.pdf,3,Ampersand appears with Act 22 of 1992,present
+FT02,foreign-trade-rcmc-2026.pdf,2,Government expressly makes policy amendment under section 5,present
+FT02,foreign-trade-rcmc-2026.pdf,2,Signature title and ministerial approval,present
+FT03,foreign-trade-amendment-2010.pdf,3,Order power expanded in section 3(2),present
+FT03,foreign-trade-amendment-2010.pdf,3,Service and technology proviso,present
+FT03,foreign-trade-amendment-2010.pdf,3,Subsection 4 inserted after subsection 3,present
+FT04,foreign-trade-rcmc-2026.pdf,2,Inclusive FOB threshold,present
+FT04,foreign-trade-rcmc-2026.pdf,2,Above-threshold requirement remains conditional,present
+FT05,foreign-trade-policy-amendment-2008.pdf,3,Prior notification is the operative target,present
+EC01,essential-commodities-act-goa.pdf,5,Schedule addition and consultation,present
+EC01,essential-commodities-order-2020.pdf,2,Schedule order under section 2A(2),present
+EC01,essential-commodities-order-2020.pdf,2,Publication starts the order,present
+EC01,essential-commodities-order-2020.pdf,2,Order's stated endpoint,present
+EC02,farm-laws-repeal-act-2021.pdf,2,Single subsection omitted,present
+EC03,sugar-control-order-2025.pdf,7,English savings wording,present
+EC04,essential-commodities-act-goa.pdf,2,Principal Act identifier,present

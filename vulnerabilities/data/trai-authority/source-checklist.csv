@@ -1,0 +1,83 @@
+finding,document,pdf_page,label,pattern,expect
+TR01,interconnection-1999.pdf,1,Original terms cited in 1999,clauses \(c\) and \(d\) of sub,present
+TR01,bsnl-v-trai.pdf,12,Original interconnection and sharing labels,effective inter-connection between different service providers; d\. regulate arrangement,present
+TR01,bsnl-v-trai.pdf,18,Amended interconnection and sharing labels,effective inter-connection between different service providers; \(iv\) regulate arrangement,present
+TR02,trai-amendment-2000.pdf,5,Section 11 replaces Chapter IV,11\. For Chapter IV of the principal Act,present
+TR02,trai-amendment-2000.pdf,3,Section 9 amends parent section 11,9\. In section 11 of the principal Act,present
+TR02,tariff-amendment-15.pdf,1,Tariff recital names section 11 of amendment,"Section 11 of the Telecom Regulatory Authority of India \(Amendment\) Act, 2000",present
+TR02,qos-regulation-2000.pdf,1,2000 regulation names the amendment,section 11 of TRAI \(Amendment\) Act 2000,present
+TR02,qos-regulation-2001.pdf,1,2001 regulation names the amendment,section 11 of TRAI \(Amendment\) Act 2000,present
+TR02,bharti-direction-2004.pdf,5,2004 migration directive names the amendment,section 11\(1\)\(b\) of the TRAI \(Amendment\) Act 2000,present
+TR02,migration-fee-direction-2005.pdf,2,2005 operative directive names the amendment,section 11\(1\)\(b\) of the TRAI \(Amendment\) Act 2000,present
+TR03,quadrant-direction-2017.pdf,1,Opening recital gives correct number,1997 \(24 of 1997\),present
+TR03,quadrant-direction-2017.pdf,4,Operative recital gives wrong year,1997 \(24 of 1994\),present
+TR04,broadcast-interconnection-2004.pdf,1,2004 printing omits Regulatory,"Telecommunication Authority of India Act, 1997",present
+TR04,broadcast-interconnection-2005.pdf,1,2005 printing gives a different title,"Telecommunication Regulatory Authority of India Act, 1997",present
+TR05,tariff-amendment-13.pdf,1,Truncated Act title in the thirteenth tariff PDF,"Telecom Regu\s+India Act, 1997",present
+TR05,tariff-amendment-14.pdf,1,Truncated Act title in the fourteenth tariff PDF,"Telecom Regu\s+India Act, 1997",present
+TR06,den-direction-2019.pdf,1,Section 2 citation comes from the broadcasting notification,"of section 2 of the TRAI Act, 1997 and \(b\) published under notification",present
+TR06,den-direction-2019.pdf,4,Direction invokes section 13 and section 11(1)(b),in exercise of its power under section 13,present
+TR06,intelligent-network-direction-june.pdf,1,Section 37 describes laying the earlier regulations,laid before both Houses of Parliament under section 37,present
+TR06,intelligent-network-direction-june.pdf,1,Operative recital invokes section 13 and section 11,"under section 13, read with sub-clauses",present
+TR07,trai-act-regulator.pdf,8,Section 13 proviso limits section 12(4) and section 13,under sub-section \(4\) of section 12 or under this section shall be issued except on the matters specified in clause \(b\),present
+TR07,trai-act-regulator.pdf,8,Information order is in a separate subsection,"Where the Authority considers it expedient so to do, it may, by order in writing",present
+TR07,trai-act-regulator.pdf,7,Tariff-order words in section 11(2),"by order, notify in the Official Gazette the rates",present
+TR07,bsnl-v-trai.pdf,40,Section 36 grant extends beyond listed topics,section 36\(1\)|sub-section \(1\) of Section 36,present
+TR08,trai-act-regulator.pdf,9,"Statutory appeal from direction, decision or order","dispose of appeal against any direction, decision or order",present
+TR08,bsnl-v-trai.pdf,50,High Court route for regulation validity,challenge the validity of the regulations framed under Section 36.*?before the High Court,present
+TR09,trai-act-regulator.pdf,16,Section 35 still gives former section 15(1),period within which an application is to be made under sub-section \(1\) of section 15,present
+TR09,trai-act-regulator.pdf,12,Replacement section 15 is a civil-court bar,15\. Civil court not to have jurisdiction,present
+TR09,trai-act-regulator.pdf,9,Section 14A's appeal period,period of thirty days from the date on which a copy of the direction,present
+TR09,procedure-filing-1999.pdf,1,Legacy six-month filing rule,section 15 of the Act to the Authority within a period of six months,present
+TR10,trai-act-regulator.pdf,15,Section 35 still mentions an inquiry,procedure for conducting an inquiry made under sub-section \(2\) of section 7,present
+TR10,trai-act-regulator.pdf,5,Substituted section 7(2) requires hearing,reasonable opportunity of being heard,present
+TR10,procedure-removal-1999.pdf,1,Legacy rule invokes an inquiry under section 7(2),inquiry against a member under sub-section \(2\) of section 7,present
+TR11,trai-act-regulator.pdf,15,Section 33 still reserves old dispute function,power to settle dispute under Chapter IV and to make regulation under section 36,present
+TR11,trai-act-regulator.pdf,8,Section 14 gives adjudication to the tribunal,14\. The Central Government shall.*?Appellate Tribunal|establish an Appellate Tribunal to,present
+TR11,repealer-2016.pdf,1,Savings preserve incorporated enactments,shall not affect any other enactment in which the repealed enactment has been applied,present
+TR11,repealer-2016.pdf,9,2016 schedule includes the 2000 amendment,2000\s+2\s+The Telecom Regulatory Authority of India,present
+TR12,trai-act-regulator.pdf,9,Proviso still names former MRTP Commission,jurisdiction of the Monopolies and Restrictive Trade Practices Commission,present
+TR12,trai-act-regulator.pdf,9,Proviso gives the 1986 consumer statute,"section 9 of the Consumer Protection Act, 1986",present
+TR12,competition-act.pdf,60,Competition Act repeals predecessor,"Monopolies and Restrictive Trade Practices Act, 1969.*?is hereby repealed",present
+TR12,consumer-act-2019.pdf,39,2019 consumer Act repeals predecessor,"107\. \(1\) The Consumer Protection Act, 1986 is hereby repealed",present
+TR12,consumer-act-first-commencement.pdf,2,July 2020 appointment covers section 107,"appoints the 20th day of July, 2020.*?Sections 102, 103, 105, 106, 107",present
+TR12,vodafone-consumer-judgment.pdf,11,Consumer remedy remains available with arbitration,would not oust the jurisdiction|does not oust the jurisdiction|would not oust the jurisdiction of the consumer forum,present
+TR13,trai-act-regulator.pdf,7,Existing reconsideration is discretionary and fifteen days,"may, within fifteen days from the date of receipt",present
+TR13,telecom-act-2023.pdf,21,Enacted reconsideration is mandatory and thirty days,"shall, within thirty days from the date of receipt.*?communicate to the Central Government",present
+TR13,commencement-july-2024.pdf,1,Gazette appoints section 59(b),"sections 6 to 8, 48 and 59\(b\) of the said Act shall come into force",present
+TR13,commencement-2026.pdf,2,June 2026 appointment lists two parts of section 3,sub-section \(1\) and sub-section \(6\) of section 3 of the said Act shall come into force,present
+TR13,commencement-august-2026.pdf,2,August 2026 appointment is confined to section 3(7),sub-section \(7\) of section 3 of the said Act shall come into force,present
+TR14,telecom-act-2023.pdf,22,Amendment opens inside section 14(a),"in section 14, in clause \(a\)",present
+TR14,telecom-act-2023.pdf,22,Item iii directs insertion after clause c,"after clause \(c\), the following clause shall be inserted",present
+TR14,dpdp-act-2023.pdf,19,Existing clause c belongs to section 14,"in section 14 of the Telecom Regulatory Authority of India Act, 1997, in clause \(c\)",present
+TR15,trai-act-regulator.pdf,12,Tribunal still cites three IPC sections,"sections 193 and 228, and for the purposes of section 196",present
+TR15,trai-act-regulator.pdf,12,Tribunal has two legacy procedure anchors,section 195 and Chapter XXVI of the Code of Criminal Procedure,present
+TR15,trai-act-regulator.pdf,12,Public-record procedure cites the former Evidence Act,sections 123 and 124 of the Indian Evidence Act,present
+TR15,bns-2023.pdf,64,Successor false evidence section,229\. \(1\) Whoever intentionally gives false evidence,present
+TR15,bns-2023.pdf,66,Successor false evidence use section,233\. Whoever corruptly uses,present
+TR15,bns-2023.pdf,73,Successor insult and interruption section,"267\. Whoever, intentionally offers any insult",present
+TR15,bnss-2023.pdf,68,Successor cognizance section,215\. \(1\) No Court shall take cognizance,present
+TR15,bnss-2023.pdf,118,Successor procedure chapter,CHAPTER XXVIII PROVISIONS AS TO OFFENCES AFFECTING THE ADMINISTRATION OF JUSTICE,present
+TR15,bsa-act-2023.pdf,37,Successor public-record disclosures,129\..*?affairs of State.*?130\..*?public officer,present
+TR16,gazette-256808.pdf,5,Both recitals print the wrong year,"Telecommunications Act, 2024 \(44 of 2023\).*?Telecommunications Act, 2024 \(44 of 2023\)",present
+TR16,gazette-256808.pdf,5,The definition identifies the 2023 Act,"Act.*?means the Telecommunications Act, 2023 \(44 of 2023\)",present
+TR16,telecom-act-2023.pdf,19,The stated rulemaking subject is in clause x,\(x\) the manner for administration of Digital Bharat Nidhi under section 26,present
+TR17,telecom-act-2023.pdf,11,Section 24 uses two groups,paid pursuant to an authorisation under section 3.*?All amounts payable under licences granted prior to the appointed day,present
+TR17,dbn-difficulties-2024.pdf,3,The original order supplies the temporary route,"till the expiry of 10 months.*?licen[cs]es granted on or after the 26th June, 2024",present
+TR17,dbn-difficulties-2025.pdf,1,Electronic Gazette date of amendment,CG-DL-E-03072025-264326,present
+TR17,dbn-difficulties-2025.pdf,3,Successor order records the April sunset,"expired on the 25th April, 2025",present
+TR17,dbn-difficulties-2025.pdf,3,Successor preserves the intervening acts and omissions,"except as respects things done or omitted to be done on and from the 26th April, 2025",present
+TR17,dbn-difficulties-2025.pdf,3,Operative replacement uses publication,for sub-\s*paragraph \(2\).*?force on the date of its publication,present
+TR18,telecom-act-2023.pdf,9,Section 19 relates to standards and conformity,19\. The Central Government may notify standards and conformity assessment,present
+TR19,gazette-257198.pdf,3,September rule names the Wireless Telegraphy Act,"section 10 of the Indian Wireless Telegraphy Act, 1933 \(17 of 1933\)",present
+TR19,gazette-258427.pdf,2,November rule names Telegraph Act,"section 7 of the Indian Telegraph Act, 1885 \(13 of 1885\)",present
+TR19,telecom-act-2023.pdf,22,Section 60 carries both repeals,"Indian Telegraph Act, 1885,? and the Indian Wireless Telegraphy Act, 1933.*?repealed",present
+TR19,commencement-june-2024.pdf,1,First appointment omits section 60,"sections 1, 2, 10 to 30, 42 to 44, 46, 47, 50 to 58, 61 and 62",present
+TR19,trai-section60-letter.pdf,1,TRAI links the repeal to appointment of section 60,"On notification of Section 60 of the Telecommunications Act, 2023",present
+TR18,gazette-269577.pdf,2,English recital uses singular short title,"section 19 of the Telecommunication Act, 2023\s*\(44 of 2023\)",present
+TR18,gazette-269578.pdf,2,English recital uses singular short title,"section 19 of the Telecommunication Act, 2023\s*\(44 of 2023\)",present
+TR18,gazette-271859.pdf,2,English recital uses singular short title,"section 19 of the Telecommunication Act, 2023\s*\(44 of 2023\)",present
+TR18,gazette-272167.pdf,2,English recital uses singular short title,"section 19 of the Telecommunication Act, 2023\s*\(44 of 2023\)",present
+TR18,gazette-272324.pdf,2,English recital uses singular short title,"section 19 of the Telecommunication Act, 2023\s*\(44 of 2023\)",present
+TR18,gazette-272738.pdf,2,English recital uses singular short title,"section 19 of the Telecommunication Act, 2023\s*\(44 of 2023\)",present
+TR18,gazette-272739.pdf,2,English recital uses singular short title,"section 19 of the Telecommunication Act, 2023\s*\(44 of 2023\)",present

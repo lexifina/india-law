@@ -1,0 +1,126 @@
+finding,document,pdf_page,label,pattern,expect
+1,up-municipal-english.pdf,100,Municipal fund award clause,"award made\s+under the Arbitration\s+Act,?\s+1940",present
+1,arbitration-act-june2026.pdf,39,Arbitration repeal,"Arbitration\s+Act,?\s+1940.{0,172}are hereby repealed",present
+2,up-municipal-english.pdf,243,India Code appeal prerequisite,alteration made in the assessment book,present
+2,up-municipal-english.pdf,131,Section 213(1) amendment power,may at any time alter or amend the assessment,present
+2,up-municipal-english.pdf,244,Starting event uses assessment list,alteration made in the assessment list,present
+2,up-municipal-gorakhpur.pdf,268,Gorakhpur appeal prerequisite,alteration made in the assessment list,present
+3,up-municipal-english.pdf,243,Fifteen days and first two start events,fifteen days after the accrual of the cause of complaint,present
+3,up-municipal-english.pdf,243,Disposal of annual value and tax objections,"the objection made.{0,130}209.{0,280}objection against the tax is disposed of",present
+3,up-municipal-english.pdf,244,Alteration objection and demand or bill,"sub\s*-section is disposed of.{0,220}when payment thereof is demanded or when a bill therefor is served",present
+4,up-municipal-english.pdf,243,Deposit condition,"case of an appeal against a tax.{0,210}a bill for any property tax.{0,210}has been deposited",present
+5,up-municipal-english.pdf,244,Arbitration during appeal,"all the parties interested agree.{0,215}before a decision is given.{0,70}apply in writing to the Judge",present
+6,up-municipal-english.pdf,244,Section 474 former in-suit reference,"Arbitration\s+Act,?\s+1940.{0,130}arbitration.{0,25}in suits",present
+6,afcons-sc-2010.pdf,23,CPC referral with consent and the 1996 Act,"Once there is such an agreement in writing signed by parties.{0,190}AC Act will apply",present
+7,up-municipal-english.pdf,244,Evidence stage and application,before evidence as to value has been adduced,present
+7,up-municipal-english.pdf,244,Security exception,"except when the application is made by the.{0,95}Municipal Commissioner.{0,155}gives such security",present
+8,up-municipal-english.pdf,245,Value and alternative legal grounds,"annual value in excess of twelve thousand rupees.{0,170}question of law or usage",present
+8,up-municipal-english.pdf,245,Further appeal deadline,within one month from the date of the decision of the Judge,present
+9,up-municipal-english.pdf,245,Costs and decree-like recovery,"arbitration under section 474.{0,110}valuation under section 475.{0,280}Provincial Small Cause Courts Act, 1887",present
+10,up-municipal-english.pdf,246,India Code text-layer gap,Municipal Commissioner\]\s+this Act,present
+11,up-municipal-english.pdf,246,Demolition second appeal thresholds,"within one month.{0,390}exceeds two thousand rupees",present
+12,up-municipal-english.pdf,222,Municipal exhumation exception,"section 176 of the Code\s+of\s+Criminal\s+Procedure,?\s+1898",present
+12,bnss-act.pdf,65,BNSS disinterment provision,Magistrate may cause the body to be disinterred and examined,present
+13,up-municipal-english.pdf,249,Distribution of business under the old section 17,"section 17 of the Code\s+of\s+Criminal\s+Procedure,?\s+1898",present
+13,up-municipal-english.pdf,253,General inquiry reference,"Code\s+of\s+Criminal\s+Procedure,?\s+1898",present
+13,bnss-act.pdf,156,BNSS repeal and savings,"531\.\s*\(1\) The Code of Criminal Procedure, 1973 is hereby repealed",present
+14,up-municipal-english.pdf,206,Municipal Tribunal evidence reference,"Indian\s+Evidence\s+Act,?\s+1872",present
+14,bsa-act-2023.pdf,45,BSA repeal,"170\.\s*\(1\) The Indian\s+Evidence\s+Act,?\s+1872 is hereby repealed",present
+15,up-public-moneys-english.pdf,4,Applications named in the bar,"including any application under the Arbitration\s+Act,?\s+1940",present
+15,arbitration-act-june2026.pdf,39,Repeal and earlier Act identity,"Arbitration\s+Act,?\s+1940.{0,172}are hereby repealed",present
+16,up-public-moneys-english.pdf,4,Two cross-references in the protest and finality provisions,"section 183 of the U\.?P\.? Land Revenue Act, 1901.{0,110}287\s*-\s*A",present
+16,up-revenue-code.pdf,95,Both predecessor Acts in the First Schedule,"Land Revenue Act, 1901.{0,1200}Zamindari Abolition and Land Reforms Act, 1950",present
+17,up-public-moneys-english.pdf,3,Banking and government company certificate roles,"Government company.{0,780}local agent thereof",present
+17,up-public-moneys-english.pdf,3,Creditor classes of section 3(4),"and the State Government or the Corporation, no arbitration proceedings shall lie",present
+18,up-public-moneys-english.pdf,4,Payment under protest and agreement route,"amount claimed under protest.{0,250}enforce an arbitration agreement",present
+19,up-public-moneys-english.pdf,4,Exception and finality clause,"Save as otherwise expressly provided.{0,340}every certificate sent to the collector under sub-section \(1\) shall be final",present
+20,up-public-moneys-english.pdf,4,Third-person remedies and agreements,"other than a person referred to in that section.{0,80}contract of indemnity or guarantee",present
+21,up-public-moneys-english.pdf,4,First sale of pledged goods,proceedings shall first be taken for sale of the thing pledged,present
+21,up-public-moneys-english.pdf,5,Recorded direction and sequence,"may for reasons to be recorded.{0,230}before or at the same time",present
+22,up-public-moneys-english.pdf,5,Immovable security and further proceedings,any other proceeding may be taken thereafter only if the Collector certifies,present
+23,up-revenue-code.pdf,90,Enactment reference savings,any other enactment in which such enactment has been applied incorporated or referred to,present
+23,up-revenue-code.pdf,91,Separate pending-case provision,231\.\s*\(1\) Save as otherwise expressly provided,present
+24,up-revenue-code.pdf,80,Revenue Code payment and stay,"pay the amount claimed to the recovery officer.{0,110}proceedings shall be stayed",present
+24,up-revenue-code.pdf,81,Civil suit following payment,sue the State Government in the civil court for the recovery of amount so paid,present
+24,up-public-moneys-english.pdf,4,Public moneys protest and agreement,"under protest.{0,295}arbitration agreement",present
+25,up-revenue-code.pdf,91,Both pending case savings,"State Government or any revenue court.{0,800}exclusively triable by a revenue court",present
+26,unique-butyle-sci.pdf,6,State recovery route outside section 34(2) savings,The U\.P\. Act is not mentioned therein,present
+26,unique-butyle-sci.pdf,8,Operative relief,proceedings under the U\.P\. Act are quashed,present
+26,rdb-act-2026.pdf,22,Section 34(2) saved laws,"the State Financial Corporations Act, 1951",present
+27,up-agriculture-credit-english.pdf,10,Parties and excluded employee discipline,"giving financial assistance.{0,320}disci\s*plinary action",present
+27,up-agriculture-credit-english.pdf,10,Deemed recovery dispute,"claim by a bank for the recovery of its dues.{0,150}shall be deemed to be a dispute",present
+28,up-agriculture-credit-english.pdf,10,Timing of the civil-suit route,no suit is instituted within two months of such order,present
+29,up-agriculture-credit-english.pdf,11,State section 17(2),"Arbitration\s+Act,?\s+1940.{0,58}such reference or appeal",present
+30,up-agriculture-credit-english.pdf,11,Receipt-based appeal clock,within thirty days after the date on which the award is communicated,present
+30,up-agriculture-credit-english.pdf,11,Tribunal locator,Co-operative Tribunal constituted under section 96,present
+30,up-cooperative-societies.pdf,59,Constitution of Tribunal,may constitute a tribunal or Tribunal tribunals,present
+31,up-agriculture-credit-english.pdf,11,Late award proviso,shall not be invalid merely on the ground that it was made after the expiry,present
+32,up-agriculture-credit-english.pdf,11,Decree and execution,Co-operative Tribunal under section 17 shall be deemed to be a decree,present
+32,up-agriculture-credit-english.pdf,12,Limitation Act provisions,"4, 5 and 12 of the Limitation Act",present
+33,up-agriculture-credit-english.pdf,11,Committee response period and fallback,"period of ninety days from.{0,80}receipt of such direction from the bank.{0,65}bank itself may proceed",present
+34,up-agriculture-credit-english.pdf,11,Asset order and debt cap,"firstly from the assets of the Co-operative Society and secondly from the members.{0,98}extent of their debts",present
+35,up-motor-requisition-english.pdf,3,Statutory requisition purposes,"defence of India.{0,185}services and supplies essential",present
+35,up-motor-requisition-english.pdf,3,Written order and prescribed service,"order in writing addressed.{0,245}order shall be served in the prescribed manner",present
+36,up-motor-requisition-english.pdf,3,Initial assessment and local rate,District Magistrate on the basis of the rate prevailing in the locality,present
+36,up-motor-requisition-english.pdf,4,Owner’s application and arbitrator qualification,"aggrieved by the amount of compensation.{0,100}prescribed time to the District Magistrate",present
+36,up-motor-requisition-english.pdf,4,High Court judge qualification,qualified for appointment as a Judge of a High Court,present
+37,up-motor-requisition-english.pdf,4,Hire-purchase timing and fallback,"immediately before the requisitioning.{0,340}default of agreement",present
+38,up-motor-requisition-english.pdf,4,Section 4(4) exception,"except as provided in such rules, nothing in the Arbitration\s+Act,?\s+1940",present
+39,up-motor-requisition-english.pdf,4,State accident repair and insurance condition,"accident during the period of requisition.{0,120}comprehensive insurance policy",present
+40,up-motor-requisition-english.pdf,6,English section 11(1),shall be called in question in any rules,present
+41,up-motor-requisition-english.pdf,6,Order presumption,"Indian\s+Evidence\s+Act,?\s+1872.{0,90}presumed that such order",present
+41,bsa-act-2023.pdf,45,BSA repeal,"170\.\s*\(1\) The Indian\s+Evidence\s+Act,?\s+1872 is hereby repealed",present
+42,up-motor-requisition-english.pdf,6,Consolidated Schedule omission,Schedule omitted by sec\. 4 of (?:of )?U\. P\. Act No\. 26 of 1970,present
+43,up-industrial-disputes-english.pdf,14,Section 5-B(1) conditions,"5-[BВ]\.\s*\(1\) Where any industrial dispute exists or is apprehended.{0,195}referred under section 4-K",present
+44,up-industrial-disputes-english.pdf,15,State recipients and clock,"the Conciliation Officer and Labour Commissioner.{0,95}within fourteen days from the date of receipt",present
+44,industrial-relations-code.pdf,21,Code forwarding recipients,forwarded to the appropriate Government and the conciliation officer,present
+45,up-industrial-disputes-english.pdf,15,State section 5-B(5),"Arbitration\s+Act,?\s+1940 shall apply to arbitrations",present
+45,industrial-relations-code.pdf,22,Code section 42(8),"Arbitration\s+and\s+Conciliation\s+Act,?\s+1996.{0,12}shall apply to arbitrations",present
+46,up-industrial-disputes-english.pdf,31,State section 13 order-based exclusion,"13\. Nothing in the Arbitration\s+Act,?\s+1940.{0,35}apply to any proceeding under any order made under this Act",present
+47,up-industrial-disputes-english.pdf,1,Uttar Pradesh Act XXVIII,"XXVIII.{0,15}1947",present
+47,industrial-relations-code-amendment-2026.pdf,2,Central Act 14 of 1947 in repeal list,"Industrial\s+Disputes\s+Act,\s*1947\..{0,25}14\s+of\s+1947",present
+48,up-industrial-disputes-english.pdf,16,Publication clock from receipt,period of thirty days from the date of its receipt by the State Government,present
+48,up-industrial-disputes-english.pdf,17,Enforcement clock from publication,enforceable on the expiry of thirty days from the date of its publication,present
+49,up-industrial-disputes-english.pdf,17,Public grounds and arbitration proviso,national or State economy or social justice,present
+49,up-industrial-disputes-english.pdf,18,Inquiry finding about the award,"given or obtained through collusion, fraud or misrepresentation",present
+50,industrial-relations-code-amendment-2026.pdf,2,Central Act 20 of 1946 in repeal list,"Industrial Employment\s*\(Standing Orders\)\s*Act,\s*1946",present
+51,up-industrial-disputes-english.pdf,30,State civil court deeming provision,"section 480 and 482 of the Code\s+of\s+Criminal\s+Procedure,?\s+1898",present
+51,bnss-act.pdf,119,BNSS contempt procedure,384\.\s*\(1\) When any such offence,present
+51,bnss-act.pdf,120,BNSS referral procedure,385\.\s*\(1\) If the Court in any case considers,present
+52,up-industrial-disputes-english.pdf,32,State arrest exception locator,"Second Schedule to the Code\s+of\s+Criminal\s+Procedure,?\s+1898",present
+52,bnss-act.pdf,158,First Schedule of the BNSS,"THE FIRST SCHEDULE.{0,110}CLASSIFICATION OF OFFENCES",present
+53,industrial-relations-removal-of-difficulties.pdf,2,Earlier commencement and notice issue,"21st day of November, 2025 and the said notification did not expressly repeal",present
+54,industrial-relations-code-amendment-2026.pdf,2,Functionality condition,"shall\s+continue\s+to\s+function\s+till.{0,120}becomes\s+functional",present
+54,industrial-relations-removal-of-difficulties.pdf,3,Earlier order’s adjudication condition,until the\s+constitution of Industrial Tribunals,present
+55,industrial-relations-final-october.pdf,84,Rule 40 agreement and consent,"provided in Form-XX.{0,175}signed by the parties.{0,160}electronically",present
+55,industrial-relations-final-october.pdf,66,Prior acts and omissions in the supersession clause,things done or omitted to be done before such supersession,present
+56,industrial-relations-code.pdf,21,Section 42(5) permission,"majority of each party, the appropriate Government may issue",present
+56,industrial-relations-final-october.pdf,84,Rule 41 direction to publish,"majority of each party, it shall publish a notification",present
+57,industrial-relations-final-october.pdf,112,Form XXI heading,FORM- XXI\s+\[Section 42\(5\)\(C\)\],present
+57,industrial-relations-final-october.pdf,112,Form XXI body,sub-clause \(c\) of proviso clause \(i\) of sub-section \(5\),present
+57,industrial-relations-code.pdf,21,No-union clause within the first limb of the proviso,"\(c\) where there is no Trade Union, by such representatives of the workers",present
+58,rajasthan-improvement-act.pdf,90,Section 62(1) sanction,with the sanction of ihe State Government,present
+58,delhi-development-act.pdf,23,Delhi inside-area fraction,equal to one-third,present
+59,rajasthan-improvement-act.pdf,90,Receipt clock,three months from the date of receipt of the notice in writing,present
+59,rajasthan-improvement-act.pdf,90,Dissent and no timely response,"dissents from the assessment or fails to give the Trust.{0,200}determined by arbitrators",present
+60,rajasthan-improvement-act.pdf,91,Panel and land expertise,appoint three arbitrators of whom one at least shall have special knowledge of the valuation of land,present
+61,rajasthan-improvement-compilation.pdf,90,Matching old Act exclusion,"Arbitration\s+Act,?\s+1940\s*\(Central Act 10 of 1940\)",present
+62,rajasthan-improvement-act.pdf,92,Rajasthan arrears recovery,recovery of municipal claims,present
+62,delhi-development-act.pdf,24,Delhi arrears recovery,arrear of betterment charge shall be recoverable as an arrear of land revenue,present
+63,ajmer-development-authority-act.pdf,73,Ajmer transfer of jurisdiction,Trust shall cease to exercise jurisdiction,present
+63,jodhpur-development-authority-act.pdf,79,Jodhpur transfer of jurisdiction,Trust shall cease\s+to exercise jurisdiction,present
+64,ajmer-development-authority-act.pdf,74,Ajmer prior assessments,"all assessments, valuations, measurements or divisions.{0,480}superseded",present
+64,jodhpur-development-authority-act.pdf,79,Jodhpur prior assessments,"all assessments, valuations, measurements or divisions.{0,480}superseded",present
+65,ajmer-development-authority-act.pdf,62,Ajmer order deadline,thirty\s+days\s+of\s+the\s+communication,present
+65,ajmer-development-authority-act.pdf,63,Ajmer threatened-act trigger,communication\s+or\s+knowledge,present
+65,jodhpur-development-authority-act.pdf,67,Jodhpur order and threatened-act trigger,communication or knowledge of such\s+threatened act or injury,present
+67,up-general-clauses.pdf,9,General Clauses Act construction rule,"repeals and re-enacts.{0,260}unless a different intention appears",present
+68,industrial-relations-final-october.pdf,112,Form XX publication-based clock,from the date of publication of this agreement in the Official Gazette,present
+68,industrial-relations-final-october.pdf,112,Automatic cancellation language,shall stand automatically cancelled,present
+68,industrial-relations-code.pdf,21,Forwarding and majority-related notice,forwarded to the appropriate Government and the conciliation officer,present
+68,industrial-relations-final-october.pdf,84,Majority-based publication,"majority of each party, it shall publish a notification",present
+69,industrial-relations-final-october.pdf,112,Form XX local recipients,"Concerned Conciliation Officer.{0,160}Additional/Deputy Labour Commissioner.{0,130}Secretary to the Government",present
+69,industrial-relations-code.pdf,21,Code forwarding recipients,forwarded to the appropriate Government and the conciliation officer,present
+70,industrial-relations-final-october.pdf,84,Initial signature or five representatives,or by five representatives of the workers duly authorized,present
+70,industrial-relations-final-october.pdf,84,Majority resolution for representation,resolution passed by the majority of concerned workers in Form-XXI,present
+70,industrial-relations-final-october.pdf,112,Form XXI authorization language,"sign an agreement.{0,246}to represent ourselves",present

@@ -1,0 +1,15 @@
+finding,document,pdf_page,label,pattern,expect
+AR02,delhi-development-1958-gazette.pdf,26,Searchable text gives 66 while primary image gives 56,66 of the Delhi Development Act 1957,present
+AR02,delhi-development-act.pdf,28,Parent section 56 provides the rulemaking power,56\. Power to make rules,present
+AR03,coal-mines-principal-2015.pdf,6,Coal Mines Act section 6(6) terms and conditions,\(6\) The salaries and allowances and other terms and conditions of service,present
+AR03,coal-nominated-staff-2020.pdf,2,Staff recruitment notification cites the same authority,sub-section \(6\) of section 6 of the Coal Mines,present
+AR03,national-highways-current.pdf,6,Section 8A is printed in government compilation,8A\. Power of Central Government to enter into agreements,present
+AR03,public-examination-act-2024.pdf,6,As-enacted Act contains section 16 rulemaking,"16\. \(1\) The Central Government may, by notification in the Official Gazette, make rules",present
+AR04,gst-july-2023-issue.pdf,3,Section 158A data sharing notice starts in October,"section 158A.*?1st day of October, 2023",present
+AR04,gst-july-2023-issue.pdf,6,July notification invokes IGST section 16(4),sub-section \(4\) of section 16 of the Integrated,present
+AR04,gst-july-2023-issue.pdf,7,IGST zero-rating notification starts in October,"1st day of October, 2023",present
+AR05,tamil-nadu-1971-32-dec11.pdf,3,December 11 Dindigul recital visibly prints 74,sub-section\s*\(74\) of Section 32,present
+AR05,tamil-nadu-1971-32-dec18.pdf,6,December 18 Dindigul recital visibly prints 74,sub-section\s*\(74\) of Section 32,present
+AR05,planning-act-original.pdf,48,Section 32(4) gives the relevant Gazette variation power,"\(4\) The Government may, at any time by notification",present
+AR01,land-revenue-445-2023.pdf,2,Third notice cites section 98 alongside section 258,Section 258 read with Section 98 of the Chhattisgarh Land Revenue Code,present
+AR01,land-revenue-prs.pdf,234,Act 8 of 2023 omits section 98,"98,? 101,? 102(?: and|,) 103",present

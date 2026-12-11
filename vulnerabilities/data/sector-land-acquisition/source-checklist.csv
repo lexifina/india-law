@@ -1,0 +1,116 @@
+finding,document,pdf_page,label,pattern,expect
+1,maharashtra-fragmentation-english.pdf,15,May 2026 printing of the wrong year,"Land\s+Acquisition\s+Act,?\s+1894\s*\(I of 1984\)",present
+1,maharashtra-fragmentation-english.pdf,12,Correct parallel citation,"Land\s+Acquisition\s+Act,?\s+1894\s*\(I of 1894\)",present
+2,maharashtra-fragmentation-english.pdf,10,Contiguous owner and cultivator tests,"owner of.{0,65}contiguous survey number.{0,650}person cultivating any land",present
+3,maharashtra-fragmentation-english.pdf,10,Loan-security exception,land mortgage bank or any other co-operative society as security for any loan advanced,present
+4,maharashtra-fragmentation-english.pdf,10,Partition and money compensation,"without creating a fragment, he shall be compensated in money",present
+4,maharashtra-fragmentation-english.pdf,10,Partition’s legacy reference,"section 23 of the Land\s+Acquisition\s+Act,?\s+1894",present
+5,maharashtra-fragmentation-english.pdf,10,Insufficient land and agreement,"is not enough land.{0,220}co-sharers may agree",present
+5,maharashtra-fragmentation-english.pdf,10,Selection by lots,chosen by lot in the manner prescribed,present
+6,maharashtra-fragmentation-english.pdf,11,Auction condition,"none of the co-sharers.{0,160}sold in auction to the highest bidder",present
+7,maharashtra-fragmentation-english.pdf,11,Section 8A body,"Nothing in sections 7, 2?\[8 and 8AA\].{0,210}Official Gazette",present
+8,mh-fragments-older-reprint.pdf,28,Original approved-layout proviso,approved by the Planning Authority or the Collector,present
+8,mh-fragments-act-54-2025.pdf,2,Enacted deletion,"In section 8B.{0,180}the proviso shall be deleted",present
+8,maharashtra-fragmentation-english.pdf,11,Consolidated deletion note,This proviso was deleted by Mah\. 54 of 2025,present
+9,mh-fragments-act-5-2025.pdf,2,Premium substitution,"not exceeding 25 per cent.{0,280}five per cent",present
+10,mh-fragments-act-54-2025.pdf,1,Act number and publication,54 OF 2025|LIV OF 2025,present
+10,mh-fragments-act-54-2025.pdf,2,Deemed commencement,3rd November 2025,present
+10,mh-fragments-ord-10-2025.pdf,1,Ordinance publication,3rd\s+November\s+2025,present
+11,mh-fragments-act-54-2025.pdf,2,Inclusive date and use tests,"on or after the 15th November 1965 and on or before the 15th October 2024.{0,105}bona fide",present
+11,maharashtra-fragmentation-english.pdf,12,Listed peripheral and planning categories,"Peripheral Area.{0,255}Unified Development Control",present
+12,mh-fragments-act-54-2025.pdf,2,Zero-premium language,without charging any premium therefor,present
+12,mh-fragments-act-5-2025.pdf,2,Earlier five-per-cent wording,five per cent\. of the market value,present
+13,maharashtra-fragmentation-english.pdf,12,State transfer and prior refusal,"first offered.{0,205}has refused to purchase",present
+14,maharashtra-fragmentation-english.pdf,10,Partition section 23,"provisions of section 23 of the Land\s+Acquisition\s+Act,?\s+1894",present
+14,maharashtra-fragmentation-english.pdf,12,Section 12 confines the locator,"sub-section \(1\) of section 23 of the Land\s+Acquisition\s+Act,?\s+1894",present
+14,maharashtra-fragmentation-english.pdf,14,Section 16(2) confines the locator,"sub-section \(1\) of section 23 of the Land\s+Acquisition\s+Act,?\s+1894",present
+15,maharashtra-fragmentation-english.pdf,14,Objections and compensation proviso,"within thirty days.{0,650}right of public highway",present
+16,maharashtra-fragmentation-english.pdf,14,Public-purpose cut and market-value date,"pay to every person affected.{0,240}notification under section 15",present
+16,maharashtra-fragmentation-english.pdf,15,Other valuation route,"Save as provided in sub-section \(2\).{0,190}sub-section \(1\) of section 23",present
+17,maharashtra-fragmentation-english.pdf,15,Original and amended draft objections,"within thirty days of the date of such publication.{0,720}within thirty days of the date of such publication",present
+18,maharashtra-fragmentation-english.pdf,20,District Court and specified sections,"District Court and deposit.{0,215}sections 33, 53 and 54",present
+19,maharashtra-industrial-development-english.pdf,16,The inconsistent year in the reprint,before the 8th day of June 1976,present
+20,maharashtra-industrial-development-english.pdf,16,Section 31 application,shall apply to such areas from such dates,present
+20,mh-midc-gazette-2026.pdf,12,Actual Chapter VI application date,"21st August 2024.{0,380}Chapter VI",present
+21,mh-midc-gazette-2026.pdf,12,Area and officer dates,"22nd August 2024.{0,200}specially appointed",present
+22,maharashtra-industrial-development-english.pdf,16,Show-cause step,"call upon the owner of the land.{0,210}to show cause",present
+22,maharashtra-industrial-development-english.pdf,16,Additional public publication,public notice to be given in the manner laid down in section 53,present
+23,maharashtra-industrial-development-english.pdf,17,Three Scheduled Area consultation levels,"more than one Panchayats.{0,280}more than one Block",present
+24,maharashtra-industrial-development-english.pdf,17,Vesting and withdrawal,"vest absolutely in the State Government.{0,400}land is no more required",present
+25,maharashtra-industrial-development-english.pdf,17,Thirty-day delivery demand,within thirty days of the service of the notice,present
+25,maharashtra-industrial-development-english.pdf,18,"After possession, a transfer notification","after it has taken possession thereof, by notification published in the Official Gazette",present
+26,maharashtra-industrial-development-english.pdf,18,Agreement and referral,"Where no such agreement can be reached, the State Government shall refer the case to Collector",present
+27,maharashtra-industrial-development-english.pdf,19,Service-to-Gazette cutover,"before the 8th day of June 1967.{0,350}on and after the 8th day of June 1967",present
+28,maharashtra-industrial-development-english.pdf,18,Sections 23 and 24,"sections 23 and 24.{0,100}Land\s+Acquisition\s+Act,?\s+1894",present
+29,maharashtra-industrial-development-english.pdf,19,Written sixty-day filing,"within sixty days from the date of such.{0,85}written application to the Collector",present
+30,maharashtra-industrial-development-english.pdf,20,"Refusal, incapacity and title dispute","do not consent to receive it.{0,310}title to receive the compensation",present
+31,maharashtra-amendment-2018.pdf,4,Fifth Schedule entry 2,"2\. The Maharashtra Industrial Development Act, 1961",present
+31,maharashtra-amendment-2018.pdf,4,Resolution condition,no such notification shall be issued except on a resolution passed by both Houses,present
+32,maharashtra-amendment-2022.pdf,2,Substitution of the one-year source,"within one year from the date of commencement.{0,460}within one year from the date.{0,38}commencement",present
+32,maharashtra-amendment-2022.pdf,1,Short title and 2022 numbering,III OF 2022|III of 2022,present
+33,up-industrial-area-english.pdf,1,Opening amendment list through 2022,05 of 2022,present
+33,up-industrial-area-english.pdf,1,No 2026 entry in the list,10 of 2026,absent
+33,up-facilitative-trade-2026.pdf,10,Act number in January 2026 publication,Act no\. 10 of 2026,present
+34,up-facilitative-trade-2026.pdf,10,Different appointed dates,"different dates may be appointed.{0,100}different enactments",present
+35,up-industrial-area-english.pdf,6,Acquisition by agreement or old Act,"by agreement or through proceedings under the Land\s+Acquisition\s+Act,?\s+1894",present
+36,up-industrial-area-english.pdf,3,Three possible positions,within or outside the industrial development area or partly within and partly outside,present
+37,up-industrial-area-english.pdf,15,Prior plans and timed exclusion,with effect from the date of such declaration be deemed to be excluded,present
+38,up-industrial-area-english.pdf,14,Hearing before assessment,User Charges payable by the person concerned after giving such person an opportunity of being heard,present
+39,up-industrial-area-english.pdf,14,Notice-date response,ninety days from the date of the notice in writing,present
+39,up-industrial-area-english.pdf,14,Receipt-date appeal,ninety days from the date of receipt of the assessment order,present
+40,up-industrial-area-english.pdf,14,Earlier offence and fine,fine which may extend to five thousand rupees,present
+40,up-facilitative-trade-2026.pdf,13,New penalty amount,twenty\s*-\s*five thousand rupees,present
+41,up-facilitative-trade-2026.pdf,13,Inquiry and penalty officer,Chief Executive Officer or any officer authorised by him shall have the power to hold inquiry,present
+42,up-revenue-2026-act19.pdf,3,Deemed declaration and fifteen-day entry,"deemed to constitute.{0,340}period of fifteen days",present
+43,up-revenue-2026-act19.pdf,3,The two dates,"August\s+13,\s+2026.{0,1060}April,\s+2026",present
+44,cag-upsida.pdf,31,The earlier conflicting figures and later missing plans,"2017-18, 2018-19 and 2019-20.{0,1000}2020-21, 2021-22 and 2022-23",present
+45,cag-upsida.pdf,32,Zero-acquisition years,"no land being acquired in two years.{0,60}2019-20 and 2022-23",present
+46,maharashtra-aerial-ropeways-english.pdf,9,Maharashtra survey sanction,"section 4 of the Land\s+Acquisition\s+Act,?\s+1894",present
+46,up-aerial-ropeways-english.pdf,3,Uttar Pradesh survey sanction,"section 4 of the Land\s+Acquisition\s+Act,?\s+1894",present
+47,maharashtra-aerial-ropeways-english.pdf,9,Maharashtra preliminary expense,"shall not be entitled to claim any compensation.{0,170}application being refused",present
+47,up-aerial-ropeways-english.pdf,3,Uttar Pradesh preliminary expense,"not be entitled to claim any compensation.{0,170}application being ultimately refused",present
+48,maharashtra-aerial-ropeways-english.pdf,11,State or empowered Inspector,"the State Government or an Inspector empowered by the State Government.{0,80}sanctioned",present
+48,up-aerial-ropeways-english.pdf,5,State opening order,the State Government has by order sanctioned,present
+49,maharashtra-aerial-ropeways-english.pdf,11,Current law language,enactment for the time being in force for the acquisition of land,present
+49,maharashtra-aerial-ropeways-english.pdf,11,Older Part VII locator,"Part VII of the Land\s+Acquisition\s+Act,?\s+1894",present
+50,maharashtra-aerial-ropeways-english.pdf,11,Old company definition,"Indian Companies Act, 1913 \(VII of 1913\)",present
+50,companies-act-2013-current.pdf,1,Current Companies Act number,18 OF 2013,present
+51,maharashtra-aerial-ropeways-english.pdf,11,Hearing and written order,"by notice in writing an opportunity of being heard, by an order in writing",present
+51,maharashtra-aerial-ropeways-english.pdf,11,Fix compensation or annual rent,amount of compensation or of annual rent or of both,present
+52,maharashtra-aerial-ropeways-english.pdf,12,Amount or person entitled,"dispute as to the amount of such compensation, or the person",present
+53,maharashtra-aerial-ropeways-english.pdf,15,Award category and court location,"action taken under clause \(b\) or \(c\).{0,230}elsewhere by the District Judge",present
+54,maharashtra-aerial-ropeways-english.pdf,15,Public utility and commodities,"useful to the public.{0,160}commodities",present
+54,maharashtra-aerial-ropeways-english.pdf,15,Temporary occupation under Part VI,"Part VI of the Land\s+Acquisition\s+Act,?\s+1894",present
+55,maharashtra-aerial-ropeways-english.pdf,15,Prior inquiry and agreement,"until an inquiry has been held.{0,240}intending promoter has",present
+55,maharashtra-aerial-ropeways-english.pdf,16,Agreement followed by publication,"after its execution, be published in the Official Gazette",present
+56,maharashtra-aerial-ropeways-english.pdf,16,Sector ten-year cap,not exceeding ten years,present
+56,land-acquisition-2013-current.pdf,40,General three-year cap,not exceeding three years from the commencement,present
+57,up-aerial-ropeways-english.pdf,10,Part VII and company-neutral scope,"part VII of the Land\s+Acquisition\s+Act,?\s+1894.{0,100}whether the said promoter is or is not a company",present
+58,maharashtra-aerial-ropeways-english.pdf,18,Direction to promoter to acquire,"direct that he may.{0,85}acquire such land",present
+58,up-aerial-ropeways-english.pdf,10,Acquisition on behalf of promoter,acquire on his behalf such land,present
+59,up-aerial-ropeways-english.pdf,7,Revision versus award challenge,"other than an award.{0,200}court of the District Judge",present
+60,up-roadside-land-control-english.pdf,2,Distance and national highway proviso,"four hundred and.{0,18}forty yards.{0,190}highway.{0,95}shall not be deemed to be a controlled area",present
+61,up-roadside-land-control-english.pdf,2,Advance publication,"Not less than three months before.{0,200}at least two newspapers",present
+61,up-roadside-land-control-english.pdf,2,Objection period,expiration of thirty days,present
+62,up-roadside-land-control-english.pdf,3,Existing declaration survives highway classification,"subsequently becomes a national highway.{0,235}continue to be valid and to be in force",present
+63,up-roadside-land-control-english.pdf,4,Separate building and access clauses,"erect or re-erect any building.{0,220}previous permission of the Collector in writing",present
+64,up-roadside-land-control-english.pdf,4,Three months then written notice and thirty days,"period of three months.{0,330}thirty days from the date of receipt",present
+65,up-roadside-land-control-english.pdf,5,Two appeal categories,granting permission subject to conditions or refusing permission may within thirty days,present
+66,up-roadside-land-control-english.pdf,5,Conditional grant in the bar,granting such permission but imposing conditions,present
+66,up-roadside-land-control-english.pdf,5,Narrower compensation exception,"an order refusing permission.{0,220}right of appeal under section 7 has been exercised",present
+66,up-roadside-amendments.pdf,5,Published amending text,imposing conditions on the grant,present
+67,up-roadside-land-control-english.pdf,5,Declaration and appeal clocks,"within one year.{0,240}within three months from the date of the order",present
+67,up-roadside-land-control-english.pdf,5,Acquisition or Collector disposal after claim,"either proceed to acquire the land concerned under the Land\s+Acquisition\s+Act,?\s+1894.{0,100}transfer the claim",present
+68,up-roadside-land-control-english.pdf,6,Claim filing to declaration and fallback,"within six months from the date of institution of the claim, failing which",present
+69,up-roadside-land-control-english.pdf,6,Acquisition and restricted-value ceilings,"shall in no case exceed.{0,135}acquired under section 9.{0,75}difference between the market value",present
+70,up-roadside-land-control-english.pdf,6,Injury and earlier restriction,"injuriously affected.{0,210}substantially similar restrictions",present
+70,up-roadside-land-control-english.pdf,7,Payment to claimant or predecessor,already been paid in respect of the land to the claimant or to any predecessor,present
+71,up-roadside-land-control-english.pdf,9,Legacy valuation addresses and local reference,"notification under section 4.{0,210}sub-section \(2\) of section 1945 3",present
+71,up-roadside-land-control-english.pdf,7,Imported award parts,"Parts IV, V and VIII of the Land\s+Acquisition\s+Act,?\s+1894",present
+72,up-roadside-land-control-english.pdf,7,Incorrect footnote year,Act no\. 15 of 2010,present
+72,up-roadside-amendments.pdf,4,Act 15 of 2000 publication,15 OF 2000,present
+72,up-roadside-amendments.pdf,5,Actual continuing-fine substitution,maximum of fifty thousand rupees,present
+73,up-roadside-amendments.pdf,6,Pending application and appeal safeguards,"application made under sect\w+ 6.{0,130}appeal pref\w+ under s\w+ 7",present
+73,up-roadside-amendments.pdf,6,Earlier and saved permissions,valid and effec\s*-?\s*tive as if this Act had never been enacted,present
+74,maharashtra-industrial-development-english.pdf,6,MIDC person-interested definition,"person interested.{0,145}section 3 of the Land.{0,35}Acquisition Act, 1894",present
+74,up-roadside-land-control-english.pdf,3,Roadside legacy definition and additional faith category,"clause \(b\) of section 3 of the Land\s+Acquisition\s+Act,?\s+1894.{0,300}member of the faith",present

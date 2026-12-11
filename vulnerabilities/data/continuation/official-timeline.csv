@@ -1,0 +1,23 @@
+series,date,event_kind,instrument_or_judgment,effect,authority
+Kumho duty,2009-01-02,extension,Customs 1/2009,Five-year definitive duty on the named product from Korea,https://dgtr.gov.in/sites/default/files/2024-08/Final_Findings-SSR-3rd-Dt.30-06-2015.pdf#page=2
+Kumho duty,2013-12-31,review initiated,15/29/2013-DGAD,Sunset review initiated before the duty expired,https://www.dgtr.gov.in/en/anti-dumping-cases/acrylonitrile-butadiene-rubber-nbr-germany-and-korea-rp
+Kumho duty,2014-01-01,expiry,Customs 1/2009,Original notification expired,https://api.sci.gov.in/supremecourt/2014/32132/32132_2014_Order_09-Jun-2017.pdf#page=43
+Kumho duty,2014-01-23,attempted extension,Customs 6/2014-ADD,Attempted extension to 2015-01-01 issued after original expiry,https://api.sci.gov.in/supremecourt/2014/32132/32132_2014_Order_09-Jun-2017.pdf#page=13
+Kumho duty,2017-06-09,judgment,Kumho Petrochemicals,Review initiation sustained and purported late extension invalid,https://api.sci.gov.in/supremecourt/2014/32132/32132_2014_Order_09-Jun-2017.pdf#page=43
+Arbitration transition,2015-10-23,effective date,Act 3 of 2016,2015 amendment legal cut-off date,https://api.sci.gov.in/supremecourt/2019/29540/29540_2019_4_1501_18556_Judgement_27-Nov-2019.pdf#page=2
+Arbitration transition,2019-08-30,commencement,Act 33 of 2019 sections 13 and 15,Section 87 inserted and 2015 section 26 deemed omitted from 2015-10-23,https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=192992
+Arbitration transition,2019-11-27,judgment,Hindustan Construction,Insertion of section 87 and deletion of section 26 struck down,https://api.sci.gov.in/supremecourt/2019/29540/29540_2019_4_1501_18556_Judgement_27-Nov-2019.pdf#page=62
+Securities laws,2013-07-18,promulgation,First 2013 ordinance,Initial multi-Act ordinance promulgated,https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=107974
+Securities laws,2013-09-16,promulgation,Second 2013 ordinance,Prior ordinance succeeded,https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=107974
+Securities laws,2014-01-16,cessation,Second 2013 ordinance,Second ordinance ceased to operate,https://www.legislative.gov.in/static/uploads/2025/06/5ad7ecd6f05b2d3232d423122d8d8bcf.pdf#page=20
+Securities laws,2014-03-28,promulgation,2014 ordinance,New ordinance after cessation with staged deemed operation,https://www.sebi.gov.in/legal/acts/mar-2014/the-securities-laws-amendment-ordinance-2014_26609.html
+Securities laws,2014-07-18,cessation,2014 ordinance,2014 ordinance lapsed,https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=107974
+Securities laws,2014-08-22,assent,Act 27 of 2014,Presidential assent,https://www.sebi.gov.in/sebi_data/attachdocs/1409135096979.pdf#page=1
+Securities laws,2014-08-25,publication,Act 27 of 2014,Section 57 saves prior actions and section 1 allocates staged commencement,https://www.sebi.gov.in/sebi_data/attachdocs/1409135096979.pdf#page=1
+Securities laws,2014-09-08,notified commencement,S.O. 2287(E),Sections 6–15 and 25–32 and 41–47 commenced,https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Floor/236/F11.08.2015.pdf#page=7
+Land acquisition benefits,2014-12-31,promulgation,Ordinance 9 of 2014,Specified benefits applied to acquisition under Fourth Schedule enactments,https://api.sci.gov.in/supremecourt/2019/8773/8773_2019_5_1501_16981_Judgement_19-Sep-2019.pdf#page=60
+Land acquisition benefits,2015-04-03,promulgation,Ordinance 4 of 2015,2014 ordinance succeeded,https://api.sci.gov.in/supremecourt/2019/8773/8773_2019_5_1501_16981_Judgement_19-Sep-2019.pdf#page=60
+Land acquisition benefits,2015-05-30,promulgation,Ordinance 5 of 2015,First 2015 ordinance succeeded,https://api.sci.gov.in/supremecourt/2019/8773/8773_2019_5_1501_16981_Judgement_19-Sep-2019.pdf#page=60
+Land acquisition benefits,2015-08-28,publication,S.O. 2368(E),Removal of Difficulties Order issued before the impending lapse,https://api.sci.gov.in/supremecourt/2019/8773/8773_2019_5_1501_16981_Judgement_19-Sep-2019.pdf#page=60
+Land acquisition benefits,2015-08-31,cessation,Ordinance 5 of 2015,Second ordinance lapsed,https://api.sci.gov.in/supremecourt/2019/8773/8773_2019_5_1501_16981_Judgement_19-Sep-2019.pdf#page=61
+Land acquisition benefits,2015-09-01,commencement,S.O. 2368(E),First through Third Schedule benefits continue for Fourth Schedule acquisitions,https://api.sci.gov.in/supremecourt/2019/8773/8773_2019_5_1501_16981_Judgement_19-Sep-2019.pdf#page=61

@@ -1,0 +1,27 @@
+finding,document,pdf_page,label,pattern,expect
+RA01,haryana-short-titles-enacted.pdf,2,Deemed Haryana short title with the existing number,"deemed to have been substituted with effect from the 1st November, 1966.{0,440}shall stand unmodified",present
+RA01,haryana-short-titles-enacted.pdf,3,Punjab Courts Act in the enacted schedule,"The Punjab Courts Act, 1918 Punjab Act 6 of 1918",present
+RA01,haryana-courts-amendment-september.pdf,2,2026 Haryana title and earlier Punjab Act number,"Haryana Courts Act, 1918.{0,430}Punjab Act 6 of 1918",present
+RA02,haryana-courts-earlier.pdf,15,Earlier Haryana provision naming the 1865 and 1881 Acts,"Proceedings under the Tndian Succession Act, I 865.{0,88}and Administration Act, 188 1",present
+RA02,haryana-courts-amendment-september.pdf,2,Enacted substitution of the 1925 Act,"Proceedings under the Indian Succession Act, 1925 \(Central Act 39 of 1925\)",present
+RA02,delhi-courts-appendix.pdf,5,Earlier references in the Delhi High Court appendix,"Indian Succession Act, 1865 \(X of 1865\) and the Probate and Administration Act, 1881",present
+RA03,haryana-courts-amendment-september.pdf,2,District Judge wording in the replacement,cannot be disposed of by the District Judge,present
+RA03,succession-act-june2026.pdf,75,District Judge probate jurisdiction,The District Judge shall have jurisdiction in granting and revoking probates and letters of administration,present
+RA03,succession-act-june2026.pdf,79,District Delegate restriction on contested grants,A District Delegate shall not grant probate or letters of administration in any case in which there is contention,present
+RA04,haryana-courts-amendment-september.pdf,2,English Gazette and assent,"SEPT\. 21, 2026.{0,400}assent of the Governor of Haryana on the 17th September, 2026",present
+RA04,haryana-courts-amendment-october.pdf,1,Hindi translation publication and approval,"OCT\. 8, 2026.{0,480}30 flrEcj\] 2026",present
+RA05,railways-amendment-2008.pdf,1,2008 insertion of clause 37A,"37A\) .special railway project.{0,13}means a project, notified as such by the Central Government",present
+RA05,repealing-amending-act-2016.pdf,14,Repeal of Act 11 of 2008,"2008 11 The Railways \(Amendment\) Act, 2008 The whole",present
+RA05,repealing-amending-act-2016.pdf,3,Repeal's saving for other enactments,repeal by this Act of any enactment shall not affect any other enactment in which,present
+RA05,railways-act-current.pdf,14,Current clause in the parent Act,\(37A\) .special railway project. means a project notified as such by the Central Government,present
+RA06,railways-may-2026-project.pdf,2,May Gazette cites Act 11 of 2008,"clause 37\(A\) of Section 2 of the Railways \(Amendment\) Act, 2008 \(11 of 2008\)",present
+RA06,railways-june-2026-project.pdf,2,June Gazette names the principal Act with an amendment parenthetical,"clause \(37A\) of section 2 of the Railway Act, 1989 \(Railway Amendment Act, 2008\)",present
+RA06,railways-october-2026-project.pdf,2,October Gazette cites Act 24 of 1989,"clause \(37A\) of Section 2 of The Railways Act, 1989 \(24 of 1989\)",present
+RA07,bihar-magistrate-december-2025.pdf,8,Bihar recital uses both magistrate provisions,"Sub-Section \(3\) of Section 11 of the Code of Criminal Procedure, 1973 \(Act 2 of 1974\) / Sub-Section \(3\) of Section 9 of Bhartiya Nagarik Suraksha Sanhita, 2023",present
+RA07,bihar-magistrate-december-2025.pdf,13,Same paired recital on page 13,"Sub-Section \(3\) of Section 11 of the Code of Criminal Procedure, 1973 \(Act 2 of 1974\) / Sub-Section \(3\) of Section 9 of Bhartiya Nagarik Suraksha Sanhita, 2023",present
+RA07,bihar-magistrate-december-2025.pdf,17,Same paired recital on page 17,"Sub-Section \(3\) of Section 11 of the Code of Criminal Procedure, 1973 \(Act 2 of 1974\) / Sub-Section \(3\) of Section 9 of Bhartiya Nagarik Suraksha Sanhita, 2023",present
+RA07,bnss-act.pdf,156,Pendency at commencement condition,"if, immediately before the date on which this Sanhita comes into force, there is any appeal, application, trial, inquiry or investigation pending",present
+RA07,bnss-commencement-2024.pdf,2,July 2024 commencement,"appoints the 1st day of July, 2024 as the date on which",present
+RA08,tamil-tolls-amendments.pdf,4,State amendment to section 2,"63 OF 1997.{0,850}in section 2",present
+RA08,tamil-tolls-amendments.pdf,5,Original printed subsection 2 heading,\(2\) in sub-section \(2\),present
+RA08,tamil-tolls-2025-notice.pdf,1,Recent Tamil Nadu toll citation,sub section \(2\) of section 2 of the Indian Tolls Act 1851 \(Central Act VIII of 1851\),present

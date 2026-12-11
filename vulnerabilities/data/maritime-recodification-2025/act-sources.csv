@@ -1,0 +1,6 @@
+act,first_act_page,image_first,pdf,sha256
+bills-of-lading,4,no,"https://shipmin.gov.in/sites/default/files/Bills%20of%20Lading%20Act,%202025.pdf",3e1c5c7ce8f3ca139a0f94c591bffe1842965fdf0d6c6377d2eda908832c1c3c
+carriage-of-goods,4,no,https://shipmin.gov.in/sites/default/files/CoGS%20Act%202025_merged.pdf,f9df579ece676c36f4ca78fcc637e73be73ab4e0767976716bcfa4b014760c21
+coastal-shipping,2,yes,https://shipmin.gov.in/sites/default/files/Coastal%20Shipping%20Act%202025.pdf,c3c10a84cf8866a00756e65b2c131c4f3d25b6f51a94bc1fce6e2fa396e5f9dc
+merchant-shipping,2,yes,https://shipmin.gov.in/sites/default/files/MS%20Act%202025_merged.pdf,b5c096dc141ef63e4789663fa3308f6668b44dc7646cfbea3f31bfb797cec7a4
+indian-ports,1,yes,"https://shipmin.gov.in/sites/default/files/indian%20Ports%20Act,%202025.pdf",818d48a4bf4ac08f47adb21515d5987c8e0e1f47b841e7229ed80f30f8727315

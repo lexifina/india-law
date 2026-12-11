@@ -1,0 +1,97 @@
+finding,document,pdf_page,label,pattern,expect
+0,groundwater-cgwa-guidelines-2020.pdf,1,Original gazetted date and identifier,CG-DL-E-24092020-221952,present
+0,groundwater-cgwa-amendment-2023.pdf,1,Amendment Gazette identifier,CG-DL-E-29032023-244758,present
+1,groundwater-scheme-2026.pdf,1,Issue date in Gazette masthead,"NOVEMBER 12, 2026",present
+1,groundwater-scheme-2026.pdf,1,Electronic Gazette identifier,CG-DL-E-17112026-277990,present
+1,groundwater-scheme-2026.pdf,11,Entry into force from publication,shall come into force on the date of its publication in the Official Gazette,present
+1,groundwater-scheme-gazette-index.html,,Independent listing of publication,Published:\s*17 November 2026,present
+2,groundwater-scheme-2026.pdf,11,Scheme commencement and one-year duration,remain in force for a period of one year from such date,present
+2,groundwater-scheme-2026.pdf,13,Preserved eligibility for receipt by last date,received under the scheme upto the last date will be eligible,present
+3,groundwater-scheme-2026.pdf,12,Scheme covers 19 listed jurisdictions,applicable to projects located across 19 States/\s*UTs,present
+3,groundwater-scheme-2026.pdf,17,Annex includes Rajasthan,14\. Rajasthan State,present
+3,groundwater-scheme-2026.pdf,18,Annex includes remaining two union territories,"Andaman and Nicobar Islands UT.{0,100}Daman and Diu UT",present
+3,groundwater-enforcement-parliament-2026.pdf,2,Remaining jurisdictions are regulated by State authorities,"In the rest of the states and UTs, State Ground Water Authorities",present
+4,groundwater-scheme-2026.pdf,13,Exclusion of finally adjudicated compensation,"already been finally adjudicated by any Court, Tribunal",present
+4,groundwater-scheme-2026.pdf,13,Express inclusion of NGT matter under Supreme Court challenge,National Green Tribunal in matters presently under challenge before the Hon.ble Supreme Court,present
+5,groundwater-scheme-2026.pdf,13,Litigation limited to the amount for the prospective settlement period,relating to the quantum of Environmental Compensation for the period proposed to be settled,present
+5,groundwater-scheme-2026.pdf,13,Undertaking required along with application,"along with the application, an irrevocable undertaking",present
+6,groundwater-scheme-2026.pdf,13,Provisional order issued after payment,"After receipt of the payment, the Scheme Implementation Committee shall issue a provisional settlement order",present
+6,groundwater-scheme-2026.pdf,13,Proof required within committee period,documentary proof of withdrawal or disposal of the pending proceedings,present
+6,groundwater-scheme-2026.pdf,13,Final order after satisfactory proof,"Upon submission of satisfactory proof.{0,180}final settlement order",present
+7,groundwater-scheme-2026.pdf,13,Provisional order automatically rescinded,provisional settlement shall automatically stand rescinded without any further order,present
+7,groundwater-scheme-2026.pdf,13,Original liability revives and payment credited,"liability shall revive in full, and all amounts paid under the Scheme shall stand appropriated",present
+8,groundwater-scheme-2026.pdf,13,Withdrawal tied to particular period and category,particular period and category of violation settled under the Scheme,present
+8,groundwater-scheme-2026.pdf,13,Preservation of other remedies,any unrelated or future grievance,present
+9,groundwater-scheme-2026.pdf,14,Earlier rejected applications can use scheme,whose applications were rejected earlier,present
+9,groundwater-scheme-2026.pdf,14,Pending applications can use scheme if compensation applies,pending with CGWA at the time of announcement of scheme and where EC is applicable,present
+9,groundwater-scheme-2026.pdf,14,Basic guideline eligibility remains,subject to fulfilment of all basic eligibility criteria,present
+10,groundwater-scheme-2026.pdf,16,Committee disposition of covered pending claims,pending with CGWA in respect of a project covered under the Scheme is also considered and disposed,present
+10,groundwater-scheme-2026.pdf,17,Prior pending representation deemed annulled or withdrawn,pending with CGWA shall be deemed annulled/ withdrawn,present
+10,groundwater-scheme-2026.pdf,17,Supersession relates to same project,supersede any other earlier representation for EC pending with CGWA with respect to the same project,present
+11,groundwater-scheme-2026.pdf,14,Actual or guideline minimum compensation before relief,"actual Environmental Compensation or minimum EC as per guidelines, whichever is higher",present
+11,groundwater-scheme-2026.pdf,16,Relieved compensation or actual groundwater charges payable,"payable EC under relief or actual ground water charges, whichever is higher",present
+12,groundwater-scheme-2026.pdf,14,Three violation groups named,"Group 1: For existing projects operating without NOC.{0,110}Group 2: Late application for renewal",present
+12,groundwater-scheme-2026.pdf,14,Over-exploited Group 1 row,exploited 4 60% 50% 40% 30%,present
+12,groundwater-scheme-2026.pdf,15,Over-exploited Group 2 row,exploited 4 70% 60% 50% 40%,present
+12,groundwater-scheme-2026.pdf,16,Over-exploited Group 3 row,exploited 4 75% 65% 55% 45%,present
+13,groundwater-scheme-2026.pdf,14,Column labels at 200 1000 and 5000,"200 to <1000.{0,80}<200 1000 to <5000 5000 & above",present
+14,groundwater-scheme-2026.pdf,15,Group 3 is for excess extraction and headings say water consumption,applicable to Excess quantum extracted over and above that Water Consumption,present
+14,groundwater-scheme-2026.pdf,16,Group 3 example states groundwater withdrawn,A Project withdrawing 100 KLD Ground water,present
+15,groundwater-scheme-2026.pdf,16,Payment period anchored to communication,within sixty \(60\) days of communication of charges,present
+15,groundwater-scheme-2026.pdf,17,Deficiency period anchored to issuance,within sixty \(60\) days from the date of issuance of such Memo,present
+16,groundwater-scheme-2026.pdf,16,Late payment representation restriction,no representation will be entertained in this regard,present
+16,groundwater-scheme-2026.pdf,16,Scheme grievance and speaking order,"grievance redressal, shall be issued as reasoned speaking orders",present
+16,groundwater-scheme-2026.pdf,17,Hearing in portal grievance route,only after providing an opportunity to be heard to the PP,present
+17,groundwater-scheme-2026.pdf,14,Later of regulation date and project start after closure,"24\.09\.2020 or the date of commencement of the project, whichever is later",present
+18,groundwater-cgwa-guidelines-2020.pdf,34,Continued central role where not regulated by states,shall continue to be regulated by Central Ground Water Authority,present
+18,groundwater-cgwa-guidelines-2020.pdf,34,More stringent State provisions can be additional,"more stringent provisions than CGWA guidelines.{0,170}States/ Uts Authorities",present
+19,groundwater-cgwa-amendment-2023.pdf,9,Five units for exclusively drinking and domestic project use,only for drinking/ domestic purposes up to 5 Cum /day,present
+19,groundwater-cgwa-amendment-2023.pdf,9,Twenty-unit housing exemption,"For drinking water and domestic uses, drawing ground water upto 20 m3/day",present
+19,groundwater-cgwa-amendment-2023.pdf,9,Pool requires permit,swimming pools drawing ground water shall be mandatorily required to seek No Objection,present
+20,groundwater-cgwa-amendment-2023.pdf,12,Table 5.1 no-charge band,0-25 No Charge,present
+20,groundwater-cgwa-amendment-2023.pdf,12,Different government infrastructure and supply charge,Government infrastructure projects shall pay ground water abstraction charges @ Rs\. 0\.50,present
+21,groundwater-cgwa-guidelines-2020.pdf,36,Annual industrial audit,in excess of 100 m3/d shall be required to undertake annual water audit,present
+21,groundwater-cgwa-guidelines-2020.pdf,36,Original three-month submission period,audit reports within three months of completion,present
+21,groundwater-cgwa-amendment-2023.pdf,10,Biennial industrial audit,in excess of 100 m3/day shall be required to undertake biennial,present
+21,groundwater-cgwa-amendment-2023.pdf,10,Same three-month submission period,submit audit reports within three months of completion,present
+22,groundwater-cgwa-amendment-2023.pdf,10,Hard-rock threshold and alluvium threshold,more than 100 m3 /day of ground water for Hard rock aquifer type and more than 500,present
+22,groundwater-cgwa-amendment-2023.pdf,13,Designated industrial area CGWB monitoring role,"industrial areas.{0,190}CGWB\) shall construct need-based piezometers",present
+23,groundwater-cgwa-amendment-2023.pdf,11,Impact study thresholds printed separately,"in excess of 100 m3 /day.{0,240}2000 m3/day",present
+23,groundwater-cgwa-amendment-2023.pdf,11,Study required around site within five kilometres,covering 5 KM radius area around the project site,present
+24,groundwater-cgwa-amendment-2023.pdf,12,500 metre wetland screen,Projects falling within 500 m from the periphery of demarcated wetland areas,present
+24,groundwater-cgwa-amendment-2023.pdf,12,Prior approval before central application,"before seeking permission from CGWA, the projects shall take consent/approval",present
+25,groundwater-cgwa-guidelines-2020.pdf,43,Earlier ownership text refers to industry,new owner of the industry will have to apply,present
+25,groundwater-cgwa-amendment-2023.pdf,13,Amended ownership text refers to premises,new owner of the premises will have to apply,present
+25,groundwater-cgwa-amendment-2023.pdf,13,Possession starts sixty-day clock,within 60 days of taking over possession of the premises,present
+26,groundwater-cgwa-guidelines-2020.pdf,43,Original charge clause points to section 6,rates given in Section 6,present
+26,groundwater-cgwa-guidelines-2020.pdf,42,Original section 6 is private tanker supply,6\.0 Bulk Water Supply All private tankers,present
+26,groundwater-cgwa-guidelines-2020.pdf,43,Original observation well clause points to section 15,mandatory as per Section 15,present
+26,groundwater-cgwa-guidelines-2020.pdf,45,Original section 15 is compensation,15\.0 Environmental Compensation,present
+26,groundwater-cgwa-amendment-2023.pdf,12,Substituted charge clause points to section 5,rates given in Section 5,present
+26,groundwater-cgwa-amendment-2023.pdf,13,Substituted monitoring clause points to section 14,Piezometers\) for ground water level monitoring shall be installed as per Section 14,present
+27,groundwater-cgwa-guidelines-2020.pdf,44,Renewal due at least ninety days prior,at least ninety days prior to expiry,present
+27,groundwater-cgwa-guidelines-2020.pdf,44,Deemed extension requires timely filing and delayed processing,"submitted in time and the CGWA/.{0,145}shall be deemed to be extended",present
+27,groundwater-cgwa-guidelines-2020.pdf,44,Separate late-renewal compensation rule,fails to apply for renewal within 3 months from the date of expiry,present
+28,groundwater-cgwa-guidelines-2020.pdf,44,Renewal applies conditions of new category,renewals would be granted with conditions as laid down for new category,present
+28,groundwater-cgwa-guidelines-2020.pdf,44,Three years for industrial renewal in specified ordinary categories,Industries 3 years,present
+28,groundwater-cgwa-guidelines-2020.pdf,44,Over-exploited table gives two years,All users in .Over-exploited areas. 2 years,present
+29,groundwater-cgwa-guidelines-2020.pdf,44,Separate fresh-equivalent unbuilt-well extension,Other conditions for grant of extension of No Objection Certificate will be the same as that for fresh,present
+29,groundwater-cgwa-guidelines-2020.pdf,44,Two-year cap and no further extension,maximum period of two years\. No further extension,present
+30,groundwater-cgwa-guidelines-2020.pdf,36,Packaged-water exception to MSME carve-out,"not be granted to new packaged water industries in Overexploited areas, even if they belong to MSME",present
+30,groundwater-enforcement-parliament-2026.pdf,3,Parliamentary summary of general MSME exception,no new industries are permitted to extract groundwater in over-exploited areas other than MSMEs,present
+32,groundwater-up-rules-2020.pdf,8,Rule 15(1) refers to fresh Rule 13 application,"On receipt of the application under rule, 13",present
+32,groundwater-up-rules-2020.pdf,8,Rule 15(2) deeming as received above,"Application as received above.{0,135}otherwise it shall deemed to be issued",present
+32,groundwater-up-rules-2020.pdf,9,Rule 15(4) separate renewal route,"application under rule, 14, District Ground Water Management Council shall forward the application",present
+35,groundwater-haryana-amendment-2022.pdf,1,Tariff appeal explicitly points to 18(1),"18B\. Appeal\.- \(1\) An appeal.{0,120}under sub-section \(1\) of section 18",present
+35,groundwater-haryana-second-amendment-2022.pdf,2,Complete August replacement is unnumbered,18\. Tariff for bulk and treated waste water\.- The Authority shall decide tariff,present
+35,groundwater-haryana-act.pdf,8,Consolidated copy retains prior numbered tariff text,18\. \(1\) The Authority shall decide tariff,present
+36,groundwater-rajasthan-act-2025.pdf,15,Act commencement requires appointed date,"shall come into force on such date as the State Government may, by notification",present
+36,groundwater-rajasthan-act-2025.pdf,16,Appointment provision for Authority date,"Government shall, by notification in the Official Gazette and with effect from such date",present
+36,groundwater-scheme-2026.pdf,17,Rajasthan remaining on November scheme list,14\. Rajasthan State,present
+37,groundwater-rajasthan-act-2025.pdf,26,Inconsistency clause limited to State law,inconsistent therewith contained in any other State law,present
+37,groundwater-rajasthan-act-2025.pdf,26,Other laws provision is cumulative,in addition to and not in derogation of the provisions of any other law,present
+38,groundwater-bihar-dec2026.pdf,1,Bill notification under Assembly rule 116,fu;ekoyh ds fu;e&116,present
+38,groundwater-bihar-assembly-dec2026.pdf,74,Assembly record shows motion accepted,"fo/ks;d\] 2026 Lohd.r.{0,28}izLrko Lohd.r gqvk",present
+38,groundwater-scheme-2026.pdf,17,Bihar is listed in November scheme annex,3\. Bihar State,present
+39,groundwater-haryana-act.pdf,8,Canal and Drainage Act excluded from general permission route,other than the permissions granted under the Haryana Canal and Drainage Act,present
+39,groundwater-haryana-act.pdf,8,Secretary's transitional window,sub-section \(1\) of section 3 and till the Authority is constituted,present

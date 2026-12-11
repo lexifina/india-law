@@ -1,0 +1,44 @@
+finding,document,pdf_page,label,presence
+TC01,assam-cooperative-2012-original.pdf,2,Principal Act number,present
+TC01,assam-cooperative-amendment-2012.pdf,2,Amendment Act number,present
+TC01,assam-liquidation-gazette-2025.pdf,7,Printed inspection and cancellation recitals,present
+TC02,assam-liquidation-gazette-2025.pdf,7,Printed registration date,present
+TC03,assam-liquidation-gazette-2025.pdf,7,Co-operative liquidation notice,present
+TC03,assam-coop-acts-2007-to-2021.pdf,48,Liquidator appointment provision,present
+TC03,assam-coop-acts-2007-to-2021.pdf,47,Cancellation provision,present
+TC04,assam-liquidation-gazette-2025.pdf,7,Gazette masthead and claims period,present
+TC04,assam-coop-acts-2007-to-2021.pdf,47,Statutory claims period,present
+TC04,assam-coop-acts-2007-to-2021.pdf,48,Statutory appeal period,present
+TC05,tn-magistrates-july-2024.pdf,4,Appointment and stated powers,present
+TC05,tn-magistrates-july-2024.pdf,5,Date on the appointment notice,present
+TC05,bnss-commencement-2024.pdf,2,Commencement notification,present
+TC05,bnss-act.pdf,157,Special Magistrate exclusion,present
+TC05,bnss-act.pdf,6,Successor appointment provision,present
+TC06,epf-act-1952-court.pdf,79,Former investment power for exempt establishments,present
+TC06,social-security-code-ministry.pdf,98,Repeal provision,present
+TC06,social-security-commission-2025.pdf,2,November commencement,present
+TC06,epf-scheme-2026.pdf,1,July publication identifier,present
+TC06,epf-scheme-2026.pdf,66,Scheme supersession and commencement,present
+TC06,epf-investment-september-2026.pdf,2,September investment notification,present
+TC07,social-security-2060-2023.pdf,2,May 2023 partial repeal,present
+TC07,social-security-start-corrigendum.pdf,2,December commencement correction,present
+TC08,indian-ports-2025-gazette.pdf,1,Replacement Act as published,present
+TC08,tn-ports-rule-february-2026.pdf,1,February Gazette date,present
+TC08,tn-ports-rule-february-2026.pdf,2,Original harbour-craft enabling recital,present
+TC08,ports-act-2025-commencement.pdf,1,April commencement,present
+TC09,indian-ports-2025-gazette.pdf,25,Port Act savings clause,present
+TC10,insurance-act-pre2025.pdf,58,Earlier registration provision,present
+TC10,insurance-act-april2026.pdf,58,Current registration provision,present
+TC10,insurance-july-2026-regulations.pdf,11,Individual certificate,present
+TC10,insurance-july-2026-regulations.pdf,12,Entity certificate,present
+TC11,stamp-rebate-1958.pdf,7,1958 stamp rebate image,present
+TC11,ec-1958-order.pdf,1,1958 commodities order image,present
+TC11,ec-1959-order.pdf,2,1959 commodities order image,present
+TC11,ec-1961-order.pdf,1,1961 commodities order image,present
+TC12,banking-moratorium-1961.pdf,1,1961 banking notice,present
+TC12,banking-regulation-act-1949.pdf,9,Short-title amendment and effective date,present
+TC13,pmla-act.pdf,15,Banking-company authentication provision,present
+TC13,pmla-act.pdf,16,Conditions for other reporting entities,present
+TC14,greater-bengaluru-principal-act.pdf,20,Ward order and reservation subsections,present
+TC14,greater-bengaluru-principal-act.pdf,20,Rotation of reserved seats,present
+TC14,greater-bengaluru-ward-notice-2026.pdf,3,March reservation notice,present

@@ -1,0 +1,46 @@
+finding,document,pdf_page,label,pattern,expect
+E01,environment-act-1986-cpcb.pdf,2,Act number and year,No\.\s*29 OF 1986,present
+E01,environment-cec-2023-september.pdf,4,English Act year in constitution recital,1986 \(29 of 1988\),present
+E01,environment-cec-2023-december.pdf,2,English Act year in appointments recital,1986 \(29 of 1988\),present
+E02,environment-cec-2023-september.pdf,4,Constitution supersedes the 2002 notice,super-session of earlier notification S\.O\.\s*1008,present
+E02,environment-cec-2023-december.pdf,2,Appointment repeats the 2002 supersession,supersession of the Notification S\.O\.\s*1008,present
+E02,environment-cec-2023-december.pdf,2,Appointment identifies current constitution,S\.O\.\s*3946\s*\(E\).*?constituted a permanent authority,present
+E03,environment-cec-2023-december.pdf,2,Gazette heading date,"8th December, 2023",present
+E03,environment-cec-2023-december.pdf,2,Gazette roster,Siddhant Das.*?Chandra Prakash Goyal.*?Sunil Limaye.*?J\.R\. Bhatt.*?Banumathi G,present
+E03,environment-cec-2023-december.pdf,3,Gazette appointment file,13-12/2022-SU,present
+E03,environment-cec-sc-2024.pdf,16,Court appointment date,another notification dated 08\.09\.2023,present
+E03,environment-cec-sc-2024.pdf,16,Court roster,Siddhant Das.*?Chandra Prakash Goyal.*?Sunil Limaye.*?J\.R\. Bhatt.*?Banumathi G,present
+E03,environment-cec-sc-2024.pdf,16,Court appointment file,29 F. No. 13­12/2022­SU,present
+E04,environment-cec-2023-september.pdf,4,Permanent institution,constitutes a permanent Authority,present
+E04,environment-cec-2023-december.pdf,2,"Appointment capped by tenure, age or earlier order",three years or till they attain the age of Sixty-Six years or till any other order.*?whichever is earlier,present
+E05,environment-cec-2023-september.pdf,5,Quarterly government reporting,shall submit quarterly reports to the Central Government,present
+E05,environment-cec-sc-2024.pdf,17,Court order requires website posting,shall be posted on the official website of the CEC,present
+E05,environment-cec-sc-2024.pdf,17,Advance agendas and minutes,"publication of meeting agenda in advance on its website, maintain minutes",present
+E06,environment-act-1986-cpcb.pdf,14,Reservation addresses in section 23,section \(3\) of section 3 and to make rules under section 25,present
+B01,bis-act-2016.pdf,16,Section 39 actor and prior approval,"39\. The Executive Committee may, with the previous approval of the Central Government",present
+B01,bis-act-2016.pdf,3,Regulations defined with reference to Bureau,"regulations[”\""] means regulations made by the Bureau",present
+B01,bis-scientific-recruitment-2026.pdf,28,Scientific regulations named maker,"the Bureau, with the previous approval of the Central Government, hereby makes",present
+B01,bis-lab-recruitment-2026.pdf,11,Laboratory regulations named maker,"the Bureau, with the previous approval of the Central Government hereby makes",present
+B02,bis-scientific-recruitment-2026.pdf,33,Scientific relaxer and Government approval,18\. Power to relax.*?Executive Committee.*?with the approval of the Central Government.*?recorded in writing,present
+B02,bis-lab-recruitment-2026.pdf,14,Laboratory relaxer and Government approval,11\. Power to relax.*?the Bureau.*?recorded in writing.*?with the approval of the Central Government,present
+B03,bis-scientific-recruitment-2026.pdf,28,Scientific appointing authority,"appointing authority.{0,8}means the Director General;",present
+B03,bis-lab-recruitment-2026.pdf,11,Laboratory appointing authority,"appointing authority.{0,8}means the Deputy Director General \(Administration\);",present
+B04,bis-act-2016.pdf,12,Section 25(3) cites section 16(1),\(3\) The Central Government.*?sub-section \(1\) of section 16,present
+B04,bis-act-2016.pdf,9,Section 16 compulsory standard,16\.\s*\(1\).*?compulsory use of Standard Mark,present
+B04,bis-act-2016.pdf,9,Section 17 prohibition,"17\.\s*\(1\) No person shall manufacture, import",present
+FT01,foreign-trade-policy-amendment-2008.pdf,3,Ampersand appears with Act 22 of 1992,"Foreign Trade \(Development & Regulation\) Act,\s*1992 \(No\. 22 of 1992\)",present
+FT02,foreign-trade-rcmc-2026.pdf,2,Government expressly makes policy amendment under section 5,Section 5 of Foreign Trade.*?the Central Government hereby makes,present
+FT02,foreign-trade-rcmc-2026.pdf,2,Signature title and ministerial approval,"approval of Minister of Commerce & Industry.*?LAV AGARWAL, Director General of Foreign Trade",present
+FT03,foreign-trade-amendment-2010.pdf,3,Order power expanded in section 3(2),in sub-section \(2\).*?import or export of goods or services or technology,present
+FT03,foreign-trade-amendment-2010.pdf,3,Service and technology proviso,availing benefits under the foreign trade policy or is dealing with specified services or specified technologies,present
+FT03,foreign-trade-amendment-2010.pdf,3,Subsection 4 inserted after subsection 3,"after sub-section \(3\), the following sub-section shall be inserted",present
+FT04,foreign-trade-rcmc-2026.pdf,2,Inclusive FOB threshold,"value of the consignment does not exceed ₹\s*3,00,000",present
+FT04,foreign-trade-rcmc-2026.pdf,2,Above-threshold requirement remains conditional,"value exceeding ₹\s*3,00,000.*?wherever such requirement is otherwise applicable",present
+FT05,foreign-trade-policy-amendment-2008.pdf,3,Prior notification is the operative target,following amendments to Notification No\.?\s*38 \(RE-2007\)/2004-2009,present
+EC01,essential-commodities-act-goa.pdf,5,Schedule addition and consultation,add a commodity to the said Schedule.*?in consultation with the State Governments,present
+EC01,essential-commodities-order-2020.pdf,2,Schedule order under section 2A(2),sub-section \(2\) of section 2A,present
+EC01,essential-commodities-order-2020.pdf,2,Publication starts the order,come into force from the date of its publication in the Official Gazette,present
+EC01,essential-commodities-order-2020.pdf,2,Order's stated endpoint,"up to 30th June, 2020",present
+EC02,farm-laws-repeal-act-2021.pdf,2,Single subsection omitted,"In section 3 of the Essential Commodities Act, 1955, sub-section \(1A\) shall be omitted",present
+EC03,sugar-control-order-2025.pdf,7,English savings wording,expect as respects things done or omitted,present
+EC04,essential-commodities-act-goa.pdf,2,Principal Act identifier,ACT 10 OF 1955,present

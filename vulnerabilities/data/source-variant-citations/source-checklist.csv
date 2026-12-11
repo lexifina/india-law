@@ -1,0 +1,20 @@
+finding,document,pdf_page,label,pattern,expect
+SV01,planning-act-cag.pdf,1,Act title and number,"THE TAMIL NADU TOWN AND COUNTRY PLANNING ACT, 1971 \(Tamil Nadu Act 35 of 1972\)",present
+SV01,tn-planning-october-09.pdf,1,9 October recital,"section 32 and section 122 of the Tamil Nadu Town and Country Panning Act, 1971 \(Tamil Nadu Act 35 of 1972\)",present
+SV01,tn-planning-october-28.pdf,2,28 October recital,"section 32 and section 122 of the Tamil Nadu Town and Country Panning Act, 1971 \(Tamil Nadu Act 35 of 1972\)",present
+SV01,planning-act-cag.pdf,77,General rulemaking power,"122\. Power to make rules.{0,10}\(1\) The Government may make rules",present
+SV02,tn-planning-october-09.pdf,1,Extraordinary issue and its SRO,"G\.O\.\s*Ms\.?No\.?\s*179.{0,115}7th October 2026.{0,160}SRO A-18\(a\)/2026",present
+SV02,tn-planning-october-28.pdf,1,Ordinary issue date,"OCTOBER 28, 2026",present
+SV02,tn-planning-october-28.pdf,2,Ordinary issue and its SRO,"G\.O\.\s*Ms\.?\s*No\.?\s*179.{0,115}7th October 2026.{0,160}SRO A-\s*20/2026",present
+SV03,tn-planning-october-09.pdf,5,9 October liability provision,An applicant and the Third Party shall be jointly and severally liable for prosecution and punishment under section 236,present
+SV03,tn-planning-october-28.pdf,5,28 October liability provision,An applicant and the Third Party shall be jointly and severally liable for prosecution and punishment under section 236,present
+SV03,bns-full.pdf,66,Section 236 offence elements,"236\. Whoever, in any declaration made or subscribed by him,.{0,180}receive as evidence of any fact,.{0,180}does not believe to be true, touching any point material",present
+SV04,mmdr-original-title-1958.pdf,2,Earlier title in the 1958 Gazette,"conferred by section 18 of the Mines and Minerals \(Regulation and Development\) Act, 1957 \(67 of 1957\)",present
+SV04,mmdr-act-2026-base.pdf,6,Short-title amendment and effective date,"Subs\. by s\. 3, ibid\., for .\(Regulation and Development\). \(w\.e\.f\. 18-12-1999\)",present
+SV04,mmdr-act-2026-base.pdf,6,Current short title and Act number,"THE MINES AND MINERALS \(DEVELOPMENT AND REGULATION\) ACT, 1957 ACT NO\. 67 OF 1957",present
+SV04,mmdr-karnataka-september-2026.pdf,16,Karnataka section 15 recital,"section 15 of the Mines and Minerals \(Regulation and Development\) Act, 1957 \(Central Act 67 of 1957\)",present
+SV05,boilers-act-2025.pdf,1,2025 Act and assent date,"THE BOILERS ACT, 2025 NO\. 12 OF 2025.{0,14}4th April, 2025",present
+SV05,boilers-act-2025-commencement.pdf,2,Commencement of the Act,"appoints the 1st May, 2025 as the date on which the provisions of the said Act shall come into force",present
+SV05,boilers-act-2025.pdf,18,Repeal and saving of existing instruments,"45\.\s*\(1\) The Boilers Act, 1923 is hereby repealed.{0,310}provisions of this Act, till new notification, rule, regulation, bye-law, order or exemption",present
+SV06,rural-guarantee-2026-commencement.pdf,2,Replacement commencement under section 1(2),"S\.O\. 2382 \(E\).{0,105}of section 1.{0,370}1st day of July, 2026",present
+SV06,rural-guarantee-2026-repeal.pdf,2,Separate repeal under section 37(1),"S\.O\. 2383 \(E\).{0,105}of section 37.{0,370}1st day of July, 2026.{0,250}2005 \(42 of 2005\)",present

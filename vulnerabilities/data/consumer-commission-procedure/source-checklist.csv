@@ -1,0 +1,57 @@
+finding,document,pdf_page,label,pattern,expect
+1,consumer-act-2019.pdf,18,admission period refers to filing,twenty-one days from the date on which the complaint was filed,present
+1,consumer-act-2019.pdf,18,deemed admission when no decision,deemed to have been admitted,present
+1,consumer-commission-procedure-2020.pdf,10,scrutiny period instead starts at cure,shall commence from the date on which such defect was removed,present
+2,consumer-commission-procedure-2020.pdf,11,less than 30-day notice,even for less than thirty days,present
+2,consumer-act-2019.pdf,19,30-day response in the Act,version of the case within a period of thirty days,present
+3,consumer-act-2019.pdf,20,merits direction when complainant absent,decide the complaint on merits if the complainant fails to appear,present
+3,consumer-commission-rules-2020.pdf,13,rules permit default dismissal of complaint,either dismiss the complaint for default or decide it on merits,present
+3,consumer-commission-rules-2020.pdf,13,procedure applies with modifications to other commissions,The State Commission and the District Commission shall follow the procedure specified,present
+4,consumer-commission-procedure-2020.pdf,12,30-day final order provision,pass final order invariably within thirty days,present
+4,consumer-act-2019.pdf,20,distinct overall disposal clock,three months from the date of receipt,present
+5,consumer-commission-procedure-2020.pdf,13,complaint retention term,sheet shall be preserved for a period five years,present
+5,consumer-commission-procedure-2020.pdf,13,disposal anchor for appeals and revisions,three years from the date of disposal,present
+6,consumer-act-2019.pdf,20,original statutory cross-reference,laid down in sub-sections \(1\) and \(2\),present
+6,consumer-act-first-commencement.pdf,2,July commencement of section 38,"20th day of July, 2020[\s\S]{0,560}28 to 73",present
+7,jagriti-main.js,,stated refund exclusivity,"fee once paid, is not refundable/transferable under any circumstances",present
+7,jagriti-main.js,,duplicated payment exception,paying fee more than once due to any technical issue,present
+7,consumer-mediation-rules-2020.pdf,4,mediation refund,entitled to receive full amount of application fee paid,present
+8,goa-faq.html,,general national threshold,National Commission: above Rs\. 2cr,present
+8,consumer-act-2019.pdf,23,special state jurisdiction,"complaints against unfair contracts[\s\S]{0,110}does not exceed ten crore rupees",present
+8,consumer-jurisdiction-2021.pdf,2,revised ordinary state threshold,does not exceed two crore rupees,present
+8,consumer-commission-rules-2020.pdf,10,fee rule includes special jurisdiction,sub-clauses \(i\) and \(ii\) of clause \(a\) of sub-section \(1\) of section 47,present
+9,consumer-commission-rules-2020.pdf,11,original District Commission upper fee band,Above rupees fifty lakh and upto rupees one crore,present
+9,consumer-commission-amendment-2022.pdf,1,publication identifier,CG-DL-E-23122022-241325,present
+9,consumer-commission-amendment-2022.pdf,2,revised state fee band,Above Rupees Fifty Lakh and upto Rupees One Crore,present
+9,consumer-commission-fees-2023.pdf,2,replacement same fee amount,Above Rupees Fifty Lakh and upto Rupees One Crore Rs\. 2000,present
+10,delhi-faq.html,,former Delhi FAQ District threshold,does not exceed one crore rupees,present
+10,consumer-jurisdiction-2021.pdf,2,current ordinary District threshold,does not exceed (?:rupees )?fifty lakh,present
+11,consumer-commission-rules-2020.pdf,13,draft payment cites wrong rule,Demand Draft as specified in rule 16,present
+11,consumer-commission-rules-2020.pdf,13,rule 13 provides deposit,13\. Appeals before National Commission,present
+11,consumer-commission-rules-2020.pdf,14,rule 16 provides benches,16\. Sitting of National Commission,present
+12,jagriti-main.js,,public guide's basis for deposit,Statutory Deposit of 50% of the amount awarded by the State Commission,present
+12,consumer-act-2019.pdf,24,statute ties deposit to appellant liability,"person, who is required to pay any amount",present
+13,jagriti-main.js,,portal CCPA appeal clock,receipt of the free certified copy of the order passed by the Central Authority,present
+13,consumer-act-2019.pdf,16,statutory CCPA appeal clock,days from the date of receipt of such order,present
+14,jagriti-main.js,,portal second appeal provision,As per Section 51\(2\),present
+14,jagriti-main.js,,portal second appeal certified-copy clock,"involved in the appeal.{0,170}within a period of thirty days from the date of receipt",present
+14,consumer-act-2019.pdf,24,first appeal express statutory period,days from the date of the order,present
+14,consumer-act-2019.pdf,24,second appeal's substantial law requirement,case involves a substantial question of law,present
+15,jagriti-main.js,,execution appeal guide,As per Section 73 of the Consumer Protection Act,present
+15,jagriti-main.js,,execution appeal receipt trigger,"State Commission.{0,150}thirty days from the date of receipt of free certified copy",present
+15,consumer-act-2019.pdf,29,execution appeal statutory trigger,Every appeal under this section shall be preferred within a period of thirty days from the date of order,present
+16,goa-faq.html,,generic Goa appeal clock,higher commission within a period of thirty days,present
+16,goa-faq.html,,separate correct district appeal line,District Commission before the State Commission Court within 45 days,present
+16,consumer-act-2019.pdf,22,district appeal period in Act,forty-five days from the date of the order,present
+17,goa-faq.html,,general recommendation of Supreme Court appeal,order of the National Commission before the Supreme Court,present
+17,consumer-act-2019.pdf,28,Supreme Court statutory appeal limited to two original heads,sub-clause \(i\) or \(ii\) of clause \(a\) of sub-section \(1\) of section 58,present
+18,delhi-faq.html,,former enforcement addresses,under section 25 and/or under section 27,present
+18,consumer-act-2019.pdf,16,new subject for old grants section,25\. The Central Government may,present
+18,consumer-act-2019.pdf,16,new subject for old reporting section,27\. \(1\) The Central Authority shall prepare once in every year,present
+18,consumer-act-2019.pdf,29,current enforcement provision,71\. Every order made,present
+18,consumer-act-2019.pdf,29,current penalty provision,72\. \(1\) Whoever fails to comply,present
+19,registry-index-annual-report-link.pdf,2,wrong jurisdiction Gazette at annual-report link,Consumer Protection \(Jurisdiction of the,present
+19,registry-index-direct-selling-amendment-link.pdf,8,wrong recruitment Gazette at direct selling link,"Group ‘A’ posts\) Recruitment Rules, 2023",present
+19,registry-index-search-and-seizure-link.pdf,5,wrong annual report Gazette at search rules link,"Protection Authority \(Annual Report\) Rules, 2021",present
+19,actual-direct-selling-amendment-2023.pdf,2,intended direct selling Gazette,"Protection \(Direct Selling\) \(Amendment\) Rules, 2023",present
+20,palm-groves-judgment-2025.pdf,67,court reads former interim-order language as any order,should be read as where .any order.,present

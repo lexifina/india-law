@@ -1,0 +1,60 @@
+finding,document,pdf_page,label,pattern,expect
+0,doe-procurement-catalogue.html,,November 2026 bidding amendment listed,"2/22/2026-PPD.{0,130}Abnormally Low Bids",present
+0,doe-procurement-catalogue.html,,June 2026 Works Manual amendment listed,"F\.3/9/2026-PPD.{0,130}Amendment to the Manual for Procurement of Works",present
+0,gte-guidelines.pdf,1,Instructions use inclusive amount in title,2017 upto Rs 200 crore,present
+0,gte-guidelines.pdf,2,Research equipment has a named exemption route,such equipments upto Rs\. 200 crore,present
+1,gfr-january-2026.pdf,38,GFR includes the exact amount in the ban,invited for tenders up to Rs 200 crore,present
+1,gfr-january-2026.pdf,38,GFR case-specific exception uses below,provided that for tenders below such limit,present
+1,mii-order-july-2024.pdf,3,Make in India uses less than the GFR amount,less than Rs\. 200 Crore,present
+2,mii-order-july-2024.pdf,6,Tender self-certification,provide self-certification that the item offered meets,present
+2,mii-order-july-2024.pdf,6,Audit certificate threshold is strict,in excess of Rs\. 10 crores,present
+2,mii-order-july-2024.pdf,6,Execution threshold is strict,all contracts above INR 10 Crore,present
+3,mii-order-july-2024.pdf,6,Certificate may follow completion,"after completion of the contract, within time limit",present
+3,mii-order-july-2024.pdf,6,Penalty ceiling and termination restriction,"penalty upto 10% of the contract value may be imposed\. However, contract once awarded shall not be terminated",present
+4,mii-order-july-2024.pdf,6,Other buyer loses preference during debarment,not be eligible for preference under this Order for procurement by any other procuring entity,present
+4,mii-order-july-2024.pdf,7,Effects from publication of the list,takes effect prospectively from the date of uploading,present
+5,goods-manual-2024.pdf,341,Goods illustration uses 37.5 per cent,"50% of the tendered quantity minus quantity allotted to MSEs above.{0,18}37\.5%",present
+5,ncs-manual-2025.pdf,265,Non-consultancy formula,50% of the tendered quantity minus quantity allotted to MSEs above,present
+5,consultancy-manual-2025.pdf,267,Consultancy formula,50% of the tendered quantity minus quantity allotted to MSEs above,present
+6,goods-manual-2024.pdf,341,Goods fallback uses first place,L-1 is .Non-MSE non-Class-l local supplier. - First purchase,present
+6,ncs-manual-2025.pdf,265,Non-consultancy fallback tests second place,L-2 is .Non-MSE non-Class-l local supplier,present
+6,consultancy-manual-2025.pdf,267,Consultancy fallback tests second place,L-2 is .Non-MSE non-Class-l local supplier,present
+7,goods-manual-2024.pdf,340,Goods branch uses eligible MSEs,"Purchase preference \(25% quantity\) is to be given to .MSEs, if eligible",present
+7,ncs-manual-2025.pdf,265,Non-consultancy names an MSE outside Class I,given to .MSE Non-ClassI Local Supplier,present
+7,consultancy-manual-2025.pdf,267,Consultancy names an MSE outside Class I,given to .MSE Non-ClassI Local Supplier,present
+8,goods-manual-2024.pdf,41,Overview names 2018 and 2021,2012 \[amended 2018 and 2021\],present
+8,goods-manual-2024.pdf,340,Reserved list default in the annex,non-MSEs are not eligible to bid for these items,present
+8,mse-order-december-2022.pdf,2,Case-specific exception for the reserved list,"on a case to case basis, from procuring certain items from the reserved list for MSEs through open tendering",present
+9,mse-supreme-court-2025.pdf,32,Court ties annual procurement and reserved items,"reservation of specific items for procurement.{0,160}within a period of 60 days",present
+9,mse-supreme-court-2025.pdf,33,Court directs limits on minimum turnover,minimum turnover clauses with respect to MSEs and issue appropriate policy guidelines within a period of 60 days,present
+9,mse-recent-delhi-high-court.pdf,23,High Court directs a further period,within a further period of 60 days,present
+9,mse-recent-delhi-high-court.pdf,23,High Court records the original expiry month,"expired way back in April, 2025",present
+10,goods-manual-2024.pdf,84,Goods model requires participation,Only a bidder who has participated in the concerned procurement process,present
+10,works-manual-2025.pdf,223,Works model requires participation,Only a bidder who has participated in the concerned procurement process,present
+11,consultancy-manual-2025.pdf,69,Consultancy tender can specify a different period,"Five \(5\) days.{0,55}any other time period",present
+11,ncs-manual-2025.pdf,70,Non-consultancy tender can specify a different period,"Five \(5\) days.{0,55}any other time period",present
+11,works-manual-2025.pdf,223,Works model five days from decision,Five \(5\) days from its date,present
+12,goods-manual-2024.pdf,84,Goods reply waits until award,final response shall be given only after the declaration of the award,present
+12,consultancy-manual-2025.pdf,70,Consultancy reply waits until award,final response shall be given only after the declaration of the award,present
+12,ncs-manual-2025.pdf,71,Post-award grievance clock,post award grievance must be redressed and closed within 30 days,present
+13,works-manual-2025.pdf,231,Works note points to the two-year track,Now two years is applicable as mentioned below in para 8\.7\.2-3-a,present
+13,works-manual-2025.pdf,232,Works target heading is a single Ministry,Debarment by a Single Ministry/ Department,present
+13,ncs-manual-2025.pdf,76,Non-consultancy repeats the Works numbering,Now two years is applicable as mentioned below in para 8\.7\.2-3-a,present
+13,consultancy-manual-2025.pdf,75,Consultancy repeats the Works numbering,Now two years is applicable as mentioned below in para 8\.7\.2-3-a,present
+13,gfr-january-2026.pdf,35,Consolidated national cap is three years,period not exceeding three years commencing,present
+13,gfr-january-2026.pdf,36,Local cap is two years,period not exceeding two years,present
+16,osh-code.pdf,44,Statutory missed payment or short payment triggers principal liability,"within the prescribed period or makes short payment.{0,85}principal employer shall be liable",present
+17,works-manual-2025.pdf,232,Works points to the measures subrule,code of integrity as per Rule 175 \(2\),present
+17,ncs-manual-2025.pdf,76,Non-consultancy points to the measures subrule,code of integrity as per Rule 175 \(2\),present
+17,consultancy-manual-2025.pdf,76,Consultancy points to the measures subrule,code of integrity as per Rule 175 \(2\),present
+17,gfr-january-2026.pdf,46,Integrity obligations are in subrule 1,Rule 175 \(1\) Code of Integrity,present
+17,gfr-january-2026.pdf,47,Measures after opportunity in subrule 2,"Rule 175 \(2\) The procuring entity, after giving a reasonable opportunity",present
+19,low-bid-november-2026.pdf,1,Threshold explanatory summary,threshold of 30 per cent below the estimated cost,present
+19,low-bid-november-2026.pdf,3,Amendment names all four manuals,"also be applicable to para 8\.5\.7.{0,310}Procurement of Works",present
+20,mse-order-2018-amendment.pdf,2,Substitute 25 for 20 throughout original order,"for the figures and word .20 per cent.{0,78}25 per cent",present
+20,goods-manual-2024.pdf,42,Manual describes up to 25 per cent of value,up to 25 \(twenty-five\) per cent of the total tendered value,present
+20,goods-manual-2024.pdf,342,Example assigns 26 units across the two firms,a total of 26 nos\. of computers placed on MSE bidders,present
+20,goods-manual-2024.pdf,342,Remaining quantity is 74,remaining quantity of 74 nos\. of computers,present
+21,mii-order-july-2024.pdf,6,Nodal ministries may prescribe complaint fees,Nodal Ministries and procuring entities may prescribe fees for such complaints,present
+21,mii-order-gazette-2024.pdf,14,Advance telecom fee floor and rate,complaint fee of Rs\. 2 Lakh or 1%,present
+21,mii-order-gazette-2024.pdf,14,Capped fee and forfeiture,"maximum of Rs\. 5 Lakh.{0,245}complaint fee shall be forfeited",present

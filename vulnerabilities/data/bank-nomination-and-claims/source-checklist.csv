@@ -1,0 +1,69 @@
+finding,document,pdf_page,label,pattern,expect
+0,nomination-commencement.pdf,2,November 1 commencement for sections 10 to 13,"appoints the 1st day of November, 2025.{0,55}sections 10, 11, 12 and 13",present
+0,nomination-rules-2025.pdf,6,New nomination rules effective November 1,"come into force on the 1st day of November, 2025",present
+0,nomination-rules-2025.pdf,6,Prior nomination rules superseded subject to accrued acts and omissions,"in supersession of the Banking Companies.{0,190}except as respect things done or omitted",present
+0,rbi-original-deceased-directions.html,,Original direction implementation deadline,"not later than March 31, 2026",present
+0,rbi-commercial-current.html,,Current claims section effective April 1,"282\. The Directions in this section shall be applicable from April 1, 2026",present
+0,rbi-commercial-current.html,,Government-administered savings schemes excluded,shall not be applicable in case of Government savings schemes administered by banks,present
+0,rbi-second-2026.html,,Second amendment concerns marketing,"advertising, marketing and sale",present
+0,rbi-third-2026.html,,Third amendment concerns fraudulent transactions,customer protection in fraudulent electronic banking transactions,present
+0,rbi-fourth-2026.html,,Fourth amendment concerns loan recovery,engagement of recovery agencies,present
+0,rbi-fifth-draft-2026.html,,Fifth amendment publication is a draft,"Draft Reserve Bank of India.{0,140}Fifth Amendment Directions",present
+1,banking-laws-amendment-2025.pdf,4,Simultaneous nominee maximum,nomination shall not be made in favour of more than four persons,present
+1,banking-laws-amendment-2025.pdf,4,Complete allocation,be made in respect of the whole amount of deposit,present
+1,banking-laws-amendment-2025.pdf,4,Result of breaching the conditions,"conditions specified in clauses \(a\) to \(c\), shall be invalid",present
+1,nomination-rules-2025.pdf,7,Rule recognizes first four names,"names of the first four individuals appearing in the order, shall be recognised",present
+1,nomination-rules-2025.pdf,9,Prescribed form requires 100 percent,Total percentage across all nominees in column \(H\) must equal 100%,present
+2,banking-laws-amendment-2025.pdf,4,Locker amendment substitutes subsection (1) alone,"in section 45ZE, for sub-section \(1\)",present
+2,banking-laws-amendment-2025.pdf,4,New priority rule names subsection (1) of section 45ZE,"sub-section \(1\) of section 45ZE, the nomination shall",present
+2,sec-045-ze.md,,Separate joint-signature route preserves survivors,"nominate one or more persons.{0,150}with the surviving joint hirer or joint hirers",present
+2,nomination-rules-2025.pdf,7,Prescribed joint locker nomination successive,"all the individuals together, who hire a locker.{0,180}four, successively",present
+2,nomination-rules-2025.pdf,9,Common form speaks of my or our death,in the event of my/our death,present
+2,rbi-commercial-current.html,,RBI states joint access after a joint-signature hirer dies,"death of any of the locker hirers.{0,160}jointly to the nominee\(s\) and the survivor\(s\)",present
+3,banking-laws-amendment-2025.pdf,4,First nominee effective if they survive customer,first nominee shall be effective if that nominee survives,present
+3,banking-laws-amendment-2025.pdf,4,Second nominee can take effect only after first death,nomination of the second nominee shall become effective only after the death of the first nominee,present
+3,sec-045-za.md,,General entitlement arises on last depositor death,become entitled to all the rights of the sole depositor,present
+3,rbi-commercial-current.html,,Payment to nominee is as trustee for heirs,receiving the payment from the bank as a trustee,present
+4,nomination-rules-2025.pdf,7,Filing acknowledgment is separately stated,"the filing of the Nomination Form, or e-nomination",present
+4,nomination-rules-2025.pdf,10,Receipt form allows not yet recorded,Recorded on CBS / Core Banking System: Yes / No,present
+4,rbi-commercial-current.html,,Verification before acknowledgement,"274\. A bank shall verify and ensure.{0,150}before providing acknowledgement",present
+4,rbi-commercial-current.html,,Rejection in writing,"consequently rejected.{0,150}reasons for such rejection, within three working days",present
+5,banking-laws-amendment-2025.pdf,4,Only the lapsed proportion deemed to have no nomination,as if nomination had not been made in respect of that portion of deposit,present
+5,rbi-nomination-circular.html,,Original RBI routes lapsed amount through un-nominated procedure,shall settle the claims of the amount of deposit made in favour of such nominee in accordance,present
+5,rbi-commercial-current.html,,Current RBI sends lapsed amount to general procedure,"270\..{0,410}as contained in paragraphs 287 to 294",present
+5,rbi-commercial-current.html,,Claim procedure uses an aggregate including interest,"aggregate amount payable, including accrued interest",present
+5,rbi-commercial-current.html,,General procedure premises concern account-wide nomination,a deceased depositor\(s\) had not made any nomination,present
+6,rbi-commercial-current.html,,Opening threshold is strict,"is less than the threshold limit, provided",present
+6,rbi-commercial-current.html,,Document route is inclusive,shall settle the claim up to the threshold limit,present
+6,rbi-commercial-current.html,,Higher route is strict,claim amount is above the threshold limit,present
+6,rbi-commercial-current.html,,No third-party surety up to limit,No bond of surety from a third-party shall be obtained in case of claims up to,present
+7,rbi-commercial-current.html,,Locker gate joins non-nomination and missing mandate with OR,"deceased locker hirer\(s\) had not made any nomination, or.{0,180}clear survivorship clause, or",present
+7,rbi-commercial-current.html,,Will case called out under separate rule,310\. A bank shall settle claims involving .Will. left behind by a deceased safe deposit locker hirer,present
+7,rbi-commercial-current.html,,Bank may forgo probate conditionally,"311\. However, the bank may exercise discretion and act as per .Will.",present
+8,rbi-rcb-current.html,,Two disclaimer clauses both cite IX,"\(5\) Letter of disclaimer/ no objection, as given in Annex IX.{0,28000}\(4\) Letter of disclaimer/ no objection, as given in Annex IX",present
+8,rbi-rcb-current.html,,The contents table assigns separate disclaimer and affidavit forms,Annex VIII\s*[–-]\s*Letter of disclaimer\s*/\s*No objection\s+Annex IX\s*[–-]\s*Declaration / Affidavit,present
+9,rbi-ucb-current.html,,Above-limit UCB surety cites VIII,"may also call for a bond of surety, as given in Annex VIII",present
+9,rbi-ucb-current.html,,UCB contents lists deposit bond at VII and disclaimer at VIII,Annex VII\s*[–-]\s*Bond of Indemnity / Surety for Deposit Accounts\s+Annex VIII\s*[–-]\s*Letter of Disclaimer,present
+10,rbi-ucb-current.html,,Document list is paragraph 233,233\. The following documents shall be obtained,present
+10,rbi-ucb-current.html,,Paragraph 234 gives release safeguards,"234\. A UCB shall, however, ensure the following before giving access",present
+10,rbi-ucb-current.html,,Paragraph 235 points to 234,235\. After receipt of the documents mentioned at paragraph 234 above,present
+11,rbi-ucb-current.html,,Both UCB safe-custody instructions cite X,"237\..{0,330}inventory form given in Annex X.{0,13000}244\..{0,330}inventory form given in Annex X",present
+11,rbi-ucb-current.html,,UCB inventories X and XI have distinct official titles,Annex X\s*[–-]\s*Form for Inventory of Contents of Safe Deposit Locker\s+Annex XI\s*[–-]\s*Form for Inventory of Articles kept in Safe Custody,present
+12,rbi-ucb-current.html,,UCB requires locker valuation recorded in deposit bond form,"Valuation of the contents of the safe deposit locker.{0,160}Bond of Indemnity as given in Annex VII",present
+12,rbi-ucb-current.html,,UCB contents has specific locker indemnity at XII,Annex XII\s*[–-]\s*Bond of Indemnity with respect to delivery of contents,present
+13,rbi-13089-current.html,,PB paragraph 224 contains the document list,224\. A PB shall settle the claim up to the threshold limit,present
+13,rbi-13089-current.html,,Above-limit PB document range ends at nonexistent 288(5),paragraphs 224 \(1\) to 288\(5\) above,present
+13,rbi-13089-current.html,,Final provision is paragraph 263,263\. For the purpose of giving effect,present
+13,rbi-13089-current.html,,No standalone paragraph 288,(?<!\d)288\.\s,absent
+14,rbi-commercial-current.html,,Deposit timeline requires settlement,"319\. A bank shall settle a claim.{0,130}15 calendar days",present
+14,rbi-commercial-current.html,,Locker timeline stops at processing and communication,"320\. In case of safe deposit locker.{0,260}communicate with the claimant\(s\) for fixing the date",present
+14,rbi-commercial-current.html,,Daily compensation references paragraph 320,"322\..{0,275}₹5,000 for each day of delay.{0,145}paragraph 320 above",present
+15,rbi-commercial-current.html,,Online originals may be verified at any branch,"original documents for submission / verification, the same shall be allowed to be done at any of its branches",present
+15,central-bank-current-policy.pdf,17,Bank repeats any-branch verification in its policy body,"original documents for submission/ verification, the same shall be allowed to be done at any of its branches",present
+15,central-bank-current-policy.pdf,17,Public portal instructions direct claimant to concerned branch,must visit the concerned branch with all the original documents,present
+16,rbi-commercial-current.html,,Regulator missing-person exception uses strictly less,is less than ₹1 lakh or such higher amount as may be fixed by the bank,present
+16,central-bank-current-policy.pdf,12,Bank missing-person route covers exact limit,claim amount involved is up to ₹1 lakh,present
+16,central-bank-current-policy.pdf,12,Policy substitutes police report in certain cases,"Non-traceability report.{0,165}in lieu of death certificate",present
+17,central-bank-current-policy.pdf,14,Bank offers affidavit alternative for locker heirs,"Legal Heir Certificate issued by a competent authority or Affidavit, as given in Annex I-E",present
+17,central-bank-current-policy.pdf,15,Undisputed-will discretion imports the affidavit branch,additionally call for the documents mentioned at clauses 4\.2\.1 \(b\)\(iv\) and \(v\),present
+17,central-bank-current-policy.pdf,40,Affidavit represents death as intestate,referred to as .the deceased. died intestate on,present

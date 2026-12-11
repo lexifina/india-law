@@ -1,0 +1,44 @@
+finding,document,pdf_page,label,pattern,expect
+TC01,assam-cooperative-2012-original.pdf,2,Principal Act number,ASSAM ACT NO\. IV OF 2012,present
+TC01,assam-cooperative-amendment-2012.pdf,2,Amendment Act number,"ASSAM ACT.{0,15}IV OF 2013.{0,120}CO.OPERATIVE SOCIETIES \(AMENDMENT\)",present
+TC01,assam-liquidation-gazette-2025.pdf,7,Printed inspection and cancellation recitals,"Act IV of 2013.{0,725}Sub.Section \(2\) of Section 94",present
+TC02,assam-liquidation-gazette-2025.pdf,7,Printed registration date,"D-32 of 2013-2014 dated 32rd May, 2013",present
+TC03,assam-liquidation-gazette-2025.pdf,7,Co-operative liquidation notice,"Section 95 of the Act 2007, I hereby appoint the Liquidator",present
+TC03,assam-coop-acts-2007-to-2021.pdf,48,Liquidator appointment provision,95\. \(1\) When an order of cancellation of the registration of a society is made,present
+TC03,assam-coop-acts-2007-to-2021.pdf,47,Cancellation provision,94\. \(1\) If the Registrar,present
+TC04,assam-liquidation-gazette-2025.pdf,7,Gazette masthead and claims period,"APRIL 2, 2025.{0,2200}within two months of the publication of this notice",present
+TC04,assam-coop-acts-2007-to-2021.pdf,47,Statutory claims period,claims against the said society to be made to the liquidator within two months,present
+TC04,assam-coop-acts-2007-to-2021.pdf,48,Statutory appeal period,"Any member of the society may, within two months from the date of publication of the order of cancellation",present
+TC05,tn-magistrates-july-2024.pdf,4,Appointment and stated powers,"No\. 234/2024.{0,480}as Special Judicial Magistrates",present
+TC05,tn-magistrates-july-2024.pdf,5,Date on the appointment notice,"25th June 2024.{0,9}Registrar General",present
+TC05,bnss-commencement-2024.pdf,2,Commencement notification,"1st day of July, 2024 as the date",present
+TC05,bnss-act.pdf,157,Special Magistrate exclusion,"appointments, not being appointments as Special Magistrates",present
+TC05,bnss-act.pdf,6,Successor appointment provision,"11\. \(1\) The High Court may, if requested by the Central or State Government",present
+TC06,epf-act-1952-court.pdf,79,Former investment power for exempt establishments,"make such investment.{0,115}Central Government may direct",present
+TC06,social-security-code-ministry.pdf,98,Repeal provision,"164\. \(1\) The following enactments are hereby repealed.{0,140}Employees. Provident Funds and Miscellaneous Provisions Act",present
+TC06,social-security-commission-2025.pdf,2,November commencement,"21st day of November, 2025",present
+TC06,epf-scheme-2026.pdf,1,July publication identifier,CG-DL-E-01072026-273957,present
+TC06,epf-scheme-2026.pdf,66,Scheme supersession and commencement,"in supersession of the Employees. Provident Funds Scheme, 1952",present
+TC06,epf-investment-september-2026.pdf,2,September investment notification,"S\.O\. 5009\(E\).{0,97}Sub-section \(3\) of Section 17",present
+TC07,social-security-2060-2023.pdf,2,May 2023 partial repeal,\(vi\) sub-section \(1\) of section 164 to repeal the corresponding provisions,present
+TC07,social-security-start-corrigendum.pdf,2,December commencement correction,sub-section \(1\) of section 164 except the provisions of the Code specified at serial number \(vi\),present
+TC08,indian-ports-2025-gazette.pdf,1,Replacement Act as published,"21st August, 2025",present
+TC08,tn-ports-rule-february-2026.pdf,1,February Gazette date,"FEBRUARY 11, 2026",present
+TC08,tn-ports-rule-february-2026.pdf,2,Original harbour-craft enabling recital,"Section 6 of the Indian Ports Act, 1908",present
+TC08,ports-act-2025-commencement.pdf,1,April commencement,"appoints the 1st day of April, 2026",present
+TC09,indian-ports-2025-gazette.pdf,25,Port Act savings clause,"any notification, rule, regulation, bye-law, order or exemption made, issued or granted under the Act so repealed shall have effect",present
+TC10,insurance-act-pre2025.pdf,58,Earlier registration provision,"42D\. Issue of.{0,100}\(1\) The Authority or an",present
+TC10,insurance-act-april2026.pdf,58,Current registration provision,"42D\. Issue of.{0,100}\(1\) The Authority or an",present
+TC10,insurance-july-2026-regulations.pdf,11,Individual certificate,"Sub-section \(1\) of Section 42D of the Insurance Act, 1938",present
+TC10,insurance-july-2026-regulations.pdf,12,Entity certificate,"Sub-section \(1\) of Section 42D of the Insurance Act, 1938",present
+TC11,stamp-rebate-1958.pdf,7,1958 stamp rebate image,Visual reading of S\.O\. 1519: 2 of 1899,present
+TC11,ec-1958-order.pdf,1,1958 commodities order image,Visual reading of G\.S\.R\. 1048: 10 of 1955,present
+TC11,ec-1959-order.pdf,2,1959 commodities order image,Visual reading of G\.S\.R\. 1378: 10 of 1955,present
+TC11,ec-1961-order.pdf,1,1961 commodities order image,Visual reading of G\.S\.R\. 760: 10 of 1955,present
+TC12,banking-moratorium-1961.pdf,1,1961 banking notice,"section 45 of the Banking Companies Act, 1949",present
+TC12,banking-regulation-act-1949.pdf,9,Short-title amendment and effective date,"Subs\. by s\. 11, ibid\., for “Companies”.{0,48}1 -3-1966",present
+TC13,pmla-act.pdf,15,Banking-company authentication provision,if the reporting entity is a banking company,present
+TC13,pmla-act.pdf,16,Conditions for other reporting entities,"reporting entity other than banking company, complies with such the standards of privacy and security.{0,550}by notification",present
+TC14,greater-bengaluru-principal-act.pdf,20,Ward order and reservation subsections,\(3\) The Government shall by order determine,present
+TC14,greater-bengaluru-principal-act.pdf,20,Rotation of reserved seats,seats reserved in sub-sections \(3\) and \(4\) shall be allotted by rotations,present
+TC14,greater-bengaluru-ward-notice-2026.pdf,3,March reservation notice,sub-sections \(3\) and \(4\) of Section 29,present

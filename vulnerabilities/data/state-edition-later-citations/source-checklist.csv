@@ -1,0 +1,37 @@
+finding,document,pdf_page,label,pattern,expect
+SE01,haryana-esma-delhi-1993.pdf,4,1993 extension to Delhi,"extends to the National Capital Territory of.Delhi.{0,145}as in force in the State of Haryana",present
+SE01,haryana-esma-delhi-1993.pdf,5,Section 4A in the extension,4A\. Power to prohibit strike,present
+SE01,delhi-esma-before-2024.pdf,2,January 2023 Delhi order,under section 3 read with section 4A of the Haryana Essential Services Maintenance Act,present
+SE02,haryana-esma-delhi-2024.pdf,7,2024 extension to Chandigarh,"S\.O\. 5475\(E\).{0,215}extends to the Union territory of Chandigarh",present
+SE02,delhi-esma-september-2026.pdf,2,Delhi order's 1993 reference,G\.S\.R\. 526\(E\) dated 30\.07\.1993,present
+SE03,delhi-esma-september-2026.pdf,2,Earlier end and renewal interval,"valid up to 23\.09\.2026.{0,1500}24\.09\.2026 to 23\.03\.2027",present
+SE03,haryana-esma-delhi-1993.pdf,5,Extension limit in the 1993 text,extend it for any peried not exceeding six months,present
+SE04,karnataka-planning-june-2026-judgment.pdf,19,Section 13-E as reproduced by the court,draft for not less than one month by notification make amendments to regulations,present
+SE04,karnataka-planning-june-2026-judgment.pdf,20,Separate general rulemaking section,"74\. Rules .{0,11}\(1\) The State Government may",present
+SE05,karnataka-planning-june-2026-judgment.pdf,1,June decision date,"15\s*TH DAY OF JUNE, 2026",present
+SE05,karnataka-planning-june-2026-judgment.pdf,138,High Court dismissal,the appeal and the writ petitions are dismissed,present
+SE05,karnataka-planning-september-2026-order.pdf,1,September interim order date,22-09-2026,present
+SE05,karnataka-planning-september-2026-order.pdf,2,Supreme Court operative conditions,"regularisation.{0,10}of.{0,10}unauthorised.{0,15}construction.{0,85}subject to the final outcome",present
+SE06,misdated-1951-gazette.pdf,1,Printed 1951 date and order,"Visual reading of the masthead and notification: New Delhi, Saturday, September 22, 1951\. S\.R\.O\. 1470",present
+SE07,haryana-urban-areas-act.pdf,14,Earlier transfer wording,to transfer by way of sale or lease any vacant land,present
+SE07,haryana-urban-areas-act.pdf,64,Exchange deed added,"after the word “lease”, the words “or exchange deed” shall be inserted",present
+SE08,haryana-urban-exchange-ordinance-2026.pdf,1,Ordinance issued in January,HARYANA ORDINANCE NO\. 1 OF 2026,present
+SE08,haryana-urban-areas-act.pdf,64,July Act and savings,"deemed to have come into force with effect from the 30th January, 2026.{0,1300}shall be deemed to have been done or taken under this Act",present
+SE09,maharashtra-irrigation-july-2026.pdf,4,Canal Officer appointment recital,"under Section 2 \(4\) of Maharashtra Irrigation Act, 1976 the Governor",present
+SE09,maharashtra-irrigation-act.pdf,8,Definition of Canal Officer,\(4\) “Canal Officer” means any officer duly appointed,present
+SE09,maharashtra-irrigation-act.pdf,11,Express appointment provision,"8\. \(1\) The Appropriate Authority may, by notification in the Official Gazette",present
+SE10,goa-land-revenue-code.pdf,55,Rulemaking cross-reference,"under sub-section \(3\), of section 32 the conditions subject to which the permission for change of user shall be deemed",present
+SE10,goa-land-revenue-code.pdf,14,Appeal on failure to decide,the person shall have the right to make an appeal,present
+SE10,goa-land-revenue-code.pdf,15,Separate penalty for failure to inform,"\(5\).{0,12}If the person fails to inform the Mamlatdar",present
+SE11,goa-land-revenue-code.pdf,60,Compilation footnote naming Act 2,"35\. Substituted vide the Goa Jan Vishwas.{0,46}Goa Act 2 of 2026",present
+SE11,goa-land-conversion-act-2026.pdf,2,Act 9 replaces sixty days with forty five,"Goa Act 9 of 2026.{0,1000}“sixty days”.{0,60}“forty five days”",present
+SE12,goa-land-revenue-code.pdf,14,Two introductory clauses in the compilation,"If an occupant of land or a tenant of land.{0,310}If an occupant of land or a tenant of such land",present
+SE12,goa-land-conversion-act-2024.pdf,1,Enacted substitution instruction,"for the words “If an occupant of land or a tenant of such land”, the expression",present
+SE13,karnataka-municipalities-act.pdf,200,Commissioner's unnumbered fire provision,"325\. Precautions against fire.{0,10}The Commissioner may by notice",present
+SE13,karnataka-model-bylaws-2025.pdf,10,February 2025 bye-law recitals,"Sub-section \(1\) of Section 325 of the Karnataka Municipalities Act, 1964",present
+SE13,karnataka-model-bylaws-2026.pdf,1,February 2026 bye-law recitals,"sub-section \(1\) of section 325 of the Karnataka Municipalities Act, 1964",present
+SE14,karnataka-building-bylaws-draft-2026.pdf,1,May draft and its parenthetical,"Karnataka Municipalities Act, 1966 \(Karnataka Act 22 of 1964\)",present
+SE15,imports-and-exports-control-act.pdf,2,Original import and export control power,3\. Powers to prohibit or restrict imports and exports,present
+SE15,ftdr-current-act.pdf,16,1992 repeal and saving,"Imports and Exports \(Control\) Act, 1947 \(18 of 1947\).{0,140}hereby repealed",present
+SE16,tiruchirappalli-corporation-act.pdf,2,Meaning of the 1981 Act,"Visual reading of the definition: the 1981 Act means the Coimbatore City Municipal Corporation Act, 1981",present
+SE16,tiruchirappalli-corporation-act.pdf,4,Conditional application of the earlier Act,"8\. \(1\) Save as otherwise expressly provided herein,.{0,57}provisions of the 1981",present

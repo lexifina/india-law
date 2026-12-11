@@ -1,0 +1,46 @@
+finding,document,pdf_page,label,pattern,expect
+0,central-act-2026.pdf,1,Date of central statutory text,"As on the 1st July, 2026",present
+0,tn-revival-act-2019.pdf,1,Tamil Nadu Act 38 received Presidential assent,assent of the President on the 2nd December 2019,present
+0,tn-revival-act-2019.pdf,1,"Revival deemed effective on September 26, 2013",deemed to have come into force on the 26th day of,present
+0,tn-court-mohan-rao-2021.pdf,60,Supreme Court upholds validation,we hold the 2019 Act to be a legitimate legislative exercise,present
+0,tn-highways-original-gazette.pdf,25,Highways collected copy includes enacted 2024 amendment,ACT No\. 11 OF 2024,present
+0,tn-highways-original-gazette.pdf,26,Highways collected copy includes enacted 2025 amendment,ACT No\. 48 OF 2025,present
+0,ap-land-rules-2018-amendment.pdf,2,Negotiated awards still have an all-interested notice step,issue notice to all the persons interested,present
+1,ap-rule-584-2026.pdf,1,"Published September 15, 2026","SEPTEMBER 15, 2026",present
+2,central-act-2026.pdf,48,First Schedule links rural factor to distance from urban area,based on the distance of project from urban area,present
+3,ap-land-rules-2014.pdf,15,Original non-scheduled rural factor,for rural areas shall be 1\.25 other than scheduled areas,present
+3,central-act-2026.pdf,25,Act names preliminary notification date for market value,date for determination of market value shall be the date on which the notification has been issued under section 11,present
+4,ap-land-rules-2014.pdf,18,Rule 34 fixes five years after possession,remains unutilized for a period of five years from the date of taking over,present
+4,central-act-2026.pdf,44,Central section 101 measures from takeover of possession,period of five years from the date of taking over the possession,present
+5,central-act-2026.pdf,18,Section 11 meeting is after issue,Immediately after issuance of the notification under sub-section \(1\),present
+5,central-act-2026.pdf,31,Section 41 requires prior consent before issue in Scheduled Areas,"including acquisition in case of urgency, before issue of a notification",present
+6,ap-land-rules-2018-amendment.pdf,2,Rule 9 concerns the agreement record,settlement reached in the negotjation shalt be recorded as an Agreement|settlement reached in the negotjation shall be recorded as an Agreement,present
+7,ap-land-rules-2018-amendment.pdf,3,Rule 15 requires Gazette notification of the order,agreement entered i;fo which shatt be notified in the oistrict Gazette,present
+8,ap-land-rules-2018-amendment.pdf,3,Exemption procedure requires published project notice,notification in the Andhra Pradesh State Gazette,present
+8,gujarat-amendment-2016.pdf,1,Gujarat Act separates listed-category clause and notified chapter exemption,"listed in section l0A.{0,640}by notification in the Official Gazette",present
+9,gujarat-amendment-2016.pdf,1,Gujarat corridor distance ceiling,one kilometer on both sides of designated railway,present
+11,central-act-2026.pdf,30,General urgency grounds end in other Parliament approved emergency,any other emergency with the approval of Parliament,present
+11,gujarat-amendment-2016.pdf,2,Gujarat adds compliance with Central directions,or to comply with the directions given by the Central Government to the State Government,present
+12,tn-welfare-act-1978.pdf,5,Old subsection 7(2) separately specifies solatium,on such market value as solatium,present
+12,tn-welfare-act-1978.pdf,5,Inquiry determination and communication is subsection 7(3),"\(3\) The prescribed authority shall, after holding a n inquiry in the prescribed manner, determine by order",present
+13,tn-ananthi-ammal-1994.pdf,12,Supreme Court declares instalments unconstitutional,compensation by instalments it is ultra vires Article 14,present
+13,tn-ananthi-ammal-1994.pdf,13,Court leaves lump-sum structure only,"in a lump-sum.{0,30}The rest of Section 11 \( 1\) is ultra vires",present
+14,tn-industrial-act-1997.pdf,5,Industrial reference mentions old Act and Part III,"1894 an3 when any such application is made, the provisions of Part IJI",present
+14,tn-highways-original-gazette.pdf,12,Highways reference mentions old Act,"determination of the Court as defined.{0,10}the Land Acquisition Act, 1894",present
+14,tn-revival-act-2019.pdf,3,Compensation and rehabilitation import is stated as schedules,"as specifi ed in the First Schedule, rehabilitation and resettlement as specifi ed in the Second Schedule",present
+15,tn-court-2023-42522.pdf,25,Supreme Court describes the central twelve-month rule,stipulated period of 12 months for publishing the Declaration,present
+15,tn-court-2023-42522.pdf,25,Supreme Court identifies absence of matching restrictions in Highway Act,absence of such restrictions in the Highways Act,present
+15,tn-court-2023-42522.pdf,26,Court allows challenges to actual delay on own merits,A particular instance or a stray case,present
+16,tn-industrial-act-1997.pdf,10,2005 reserved issue of the final acquisition notice,to issue notice under sub-section \(1\) of section 3,present
+16,tn-industrial-act-1997.pdf,10,2005 also reserved withdrawal,to withdraw the land from acquisition,present
+16,tn-industrial-act-1997.pdf,11,2021 omits clause 1 of the non-delegation list,"Industrial Purposes Act, 1997, clause \(1\) shall be omitted",present
+17,tn-welfare-act-1978.pdf,4,Vesting occurs on publication,notice is so pudished vest absolutely in the Government,present
+17,tn-welfare-act-1978.pdf,6,Tender is written after amount determination,"After the amount has been determined, the amount. prescribed authority shall tender",present
+18,tn-highways-original-gazette.pdf,13,Highway interest clause states annual nine per cent,with interest thereon at the rate of nine per cent per annum,present
+18,central-act-2026.pdf,40,Central year-two clause escalates unpaid amounts to fifteen per cent,"one year from the date on which possession is taken, interest at the r.{0,5} of fifteen",present
+19,tn-industrial-act-1997.pdf,5,Industrial provision still prints the two old sections,section 175 and section 176 of the Indian Penal Code,present
+19,tn-highways-original-gazette.pdf,26,Enacted 2025 revision supplies the replacement sections,section 210 and section 211 of the Bharatiya Nyaya Sanhita,present
+19,tn-highways-original-gazette.pdf,26,2025 highways amendment requires appointed date,"come into force on such date as the State Government may, by notification, appoint",present
+19,bns-full.pdf,60,Two replacement provisions printed in successive order,"210\. Whoever.{0,1600}211\. Whoever",present
+19,bns-full.pdf,102,Replacement code repeals IPC,358\.\s*\(1\) The Indian Penal Code is hereby repealed,present
+19,bns-commencement.pdf,2,BNS general commencement in July 2024,"appoints the 1st day of July, 2024",present

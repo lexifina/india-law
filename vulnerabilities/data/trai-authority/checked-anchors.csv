@@ -1,0 +1,83 @@
+finding,document,pdf_page,label,presence
+TR01,interconnection-1999.pdf,1,Original terms cited in 1999,present
+TR01,bsnl-v-trai.pdf,12,Original interconnection and sharing labels,present
+TR01,bsnl-v-trai.pdf,18,Amended interconnection and sharing labels,present
+TR02,trai-amendment-2000.pdf,5,Section 11 replaces Chapter IV,present
+TR02,trai-amendment-2000.pdf,3,Section 9 amends parent section 11,present
+TR02,tariff-amendment-15.pdf,1,Tariff recital names section 11 of amendment,present
+TR02,qos-regulation-2000.pdf,1,2000 regulation names the amendment,present
+TR02,qos-regulation-2001.pdf,1,2001 regulation names the amendment,present
+TR02,bharti-direction-2004.pdf,5,2004 migration directive names the amendment,present
+TR02,migration-fee-direction-2005.pdf,2,2005 operative directive names the amendment,present
+TR03,quadrant-direction-2017.pdf,1,Opening recital gives correct number,present
+TR03,quadrant-direction-2017.pdf,4,Operative recital gives wrong year,present
+TR04,broadcast-interconnection-2004.pdf,1,2004 printing omits Regulatory,present
+TR04,broadcast-interconnection-2005.pdf,1,2005 printing gives a different title,present
+TR05,tariff-amendment-13.pdf,1,Truncated Act title in the thirteenth tariff PDF,present
+TR05,tariff-amendment-14.pdf,1,Truncated Act title in the fourteenth tariff PDF,present
+TR06,den-direction-2019.pdf,1,Section 2 citation comes from the broadcasting notification,present
+TR06,den-direction-2019.pdf,4,Direction invokes section 13 and section 11(1)(b),present
+TR06,intelligent-network-direction-june.pdf,1,Section 37 describes laying the earlier regulations,present
+TR06,intelligent-network-direction-june.pdf,1,Operative recital invokes section 13 and section 11,present
+TR07,trai-act-regulator.pdf,8,Section 13 proviso limits section 12(4) and section 13,present
+TR07,trai-act-regulator.pdf,8,Information order is in a separate subsection,present
+TR07,trai-act-regulator.pdf,7,Tariff-order words in section 11(2),present
+TR07,bsnl-v-trai.pdf,40,Section 36 grant extends beyond listed topics,present
+TR08,trai-act-regulator.pdf,9,"Statutory appeal from direction, decision or order",present
+TR08,bsnl-v-trai.pdf,50,High Court route for regulation validity,present
+TR09,trai-act-regulator.pdf,16,Section 35 still gives former section 15(1),present
+TR09,trai-act-regulator.pdf,12,Replacement section 15 is a civil-court bar,present
+TR09,trai-act-regulator.pdf,9,Section 14A's appeal period,present
+TR09,procedure-filing-1999.pdf,1,Legacy six-month filing rule,present
+TR10,trai-act-regulator.pdf,15,Section 35 still mentions an inquiry,present
+TR10,trai-act-regulator.pdf,5,Substituted section 7(2) requires hearing,present
+TR10,procedure-removal-1999.pdf,1,Legacy rule invokes an inquiry under section 7(2),present
+TR11,trai-act-regulator.pdf,15,Section 33 still reserves old dispute function,present
+TR11,trai-act-regulator.pdf,8,Section 14 gives adjudication to the tribunal,present
+TR11,repealer-2016.pdf,1,Savings preserve incorporated enactments,present
+TR11,repealer-2016.pdf,9,2016 schedule includes the 2000 amendment,present
+TR12,trai-act-regulator.pdf,9,Proviso still names former MRTP Commission,present
+TR12,trai-act-regulator.pdf,9,Proviso gives the 1986 consumer statute,present
+TR12,competition-act.pdf,60,Competition Act repeals predecessor,present
+TR12,consumer-act-2019.pdf,39,2019 consumer Act repeals predecessor,present
+TR12,consumer-act-first-commencement.pdf,2,July 2020 appointment covers section 107,present
+TR12,vodafone-consumer-judgment.pdf,11,Consumer remedy remains available with arbitration,present
+TR13,trai-act-regulator.pdf,7,Existing reconsideration is discretionary and fifteen days,present
+TR13,telecom-act-2023.pdf,21,Enacted reconsideration is mandatory and thirty days,present
+TR13,commencement-july-2024.pdf,1,Gazette appoints section 59(b),present
+TR13,commencement-2026.pdf,2,June 2026 appointment lists two parts of section 3,present
+TR13,commencement-august-2026.pdf,2,August 2026 appointment is confined to section 3(7),present
+TR14,telecom-act-2023.pdf,22,Amendment opens inside section 14(a),present
+TR14,telecom-act-2023.pdf,22,Item iii directs insertion after clause c,present
+TR14,dpdp-act-2023.pdf,19,Existing clause c belongs to section 14,present
+TR15,trai-act-regulator.pdf,12,Tribunal still cites three IPC sections,present
+TR15,trai-act-regulator.pdf,12,Tribunal has two legacy procedure anchors,present
+TR15,trai-act-regulator.pdf,12,Public-record procedure cites the former Evidence Act,present
+TR15,bns-2023.pdf,64,Successor false evidence section,present
+TR15,bns-2023.pdf,66,Successor false evidence use section,present
+TR15,bns-2023.pdf,73,Successor insult and interruption section,present
+TR15,bnss-2023.pdf,68,Successor cognizance section,present
+TR15,bnss-2023.pdf,118,Successor procedure chapter,present
+TR15,bsa-act-2023.pdf,37,Successor public-record disclosures,present
+TR16,gazette-256808.pdf,5,Both recitals print the wrong year,present
+TR16,gazette-256808.pdf,5,The definition identifies the 2023 Act,present
+TR16,telecom-act-2023.pdf,19,The stated rulemaking subject is in clause x,present
+TR17,telecom-act-2023.pdf,11,Section 24 uses two groups,present
+TR17,dbn-difficulties-2024.pdf,3,The original order supplies the temporary route,present
+TR17,dbn-difficulties-2025.pdf,1,Electronic Gazette date of amendment,present
+TR17,dbn-difficulties-2025.pdf,3,Successor order records the April sunset,present
+TR17,dbn-difficulties-2025.pdf,3,Successor preserves the intervening acts and omissions,present
+TR17,dbn-difficulties-2025.pdf,3,Operative replacement uses publication,present
+TR18,telecom-act-2023.pdf,9,Section 19 relates to standards and conformity,present
+TR19,gazette-257198.pdf,3,September rule names the Wireless Telegraphy Act,present
+TR19,gazette-258427.pdf,2,November rule names Telegraph Act,present
+TR19,telecom-act-2023.pdf,22,Section 60 carries both repeals,present
+TR19,commencement-june-2024.pdf,1,First appointment omits section 60,present
+TR19,trai-section60-letter.pdf,1,TRAI links the repeal to appointment of section 60,present
+TR18,gazette-269577.pdf,2,English recital uses singular short title,present
+TR18,gazette-269578.pdf,2,English recital uses singular short title,present
+TR18,gazette-271859.pdf,2,English recital uses singular short title,present
+TR18,gazette-272167.pdf,2,English recital uses singular short title,present
+TR18,gazette-272324.pdf,2,English recital uses singular short title,present
+TR18,gazette-272738.pdf,2,English recital uses singular short title,present
+TR18,gazette-272739.pdf,2,English recital uses singular short title,present

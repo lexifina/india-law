@@ -1,0 +1,89 @@
+finding,document,pdf_page,label,pattern,expect
+1,maritime-labour-rules-2026.pdf,59,Old section 5 in the set-aside clock,"section 5 of the Indian Limitation Act,\s*1908",present
+1,maritime-labour-rules-2026.pdf,59,New Act in the time-exclusion rule,"34\. Modification.{0,220}Limitation Act,\s*1963",present
+2,maritime-labour-rules-2026.pdf,59,Proviso labels and express notice paths,"refrain from suspending.{0,780}receipt of a notice under sub-rules \(1\) or \(2\)",present
+2,maritime-labour-rules-2026.pdf,59,Timeout names clauses a and b,two months from the date of the receipt of the notice under clause \(a\) or \(b\),present
+3,maritime-labour-rules-2026.pdf,59,Rule 35’s printed reference level,purposes of sub\s*-\s*rule 32 or sub-rule 33,present
+3,maritime-labour-rules-2026.pdf,59,Distinct rule 32 and rule 33 headings,"32\. Notice to be given.{0,2450}33\. Power to set aside",present
+4,merchant-shipping.pdf,38,Serving status begins with the agreement and extends after discharge,"commencing on the date of the agreement.{0,300}ending thirty days after",present
+5,maritime-labour-rules-2026.pdf,58,Statement based on reason to believe,"has reason to believe that any adverse party is a Serving Seafarer.{0,120}make a statement",present
+6,maritime-labour-rules-2026.pdf,59,Mandatory party route,Court shall suspend the proceeding and shall give notice,present
+6,maritime-labour-rules-2026.pdf,59,Materially concerned non-party route,"materially concerned in the outcome.{0,230}may suspend the proceeding",present
+7,maritime-labour-rules-2026.pdf,59,Negative certificate and two-month condition,"either certifies that the seafarer is not.{0,200}within two months",present
+8,maritime-labour-rules-2026.pdf,59,Sixty days and the later start,"sixty days from the date on which.{0,700}whichever is later",present
+9,maritime-labour-rules-2026.pdf,59,"Hearing, justice and rule 31 damages trigger","opportunity to the opposite party of being heard.{0,480}sub-rule \(1\) of rule 31",present
+10,maritime-labour-rules-2026.pdf,59,Indivisible decree and appointment of a new day,"cannot be set aside as against the seafarer only.{0,480}appoint a day for proceeding",present
+11,maritime-labour-rules-2026.pdf,59,Service and first death intimation,"period or periods during which the.{0,490}next-of-kin was first informed",present
+12,maritime-labour-rules-2026.pdf,59,Pre-emption and covering notification,"enforcing a right of pre-emption except in such areas.{0,320}notification",present
+13,maritime-labour-rules-2026.pdf,60,Certificate conclusive on the referred question,certificate of the shipping master shall be conclusive evidence on the question,present
+13,maritime-labour-rules-2026.pdf,58,Three years from the grievance incident,grievances of a seafarer shall be brought within a period of three years,present
+14,merchant-shipping.pdf,38,Protection to the extent prescribed,Every seafarer who is a party to a litigation shall be protected,present
+14,merchant-shipping.pdf,43,Litigation-specific rule-making,"113\..{0,1750}special provisions for the protection of seafarers in respect of litigation",present
+15,gazette-karnataka-eo-21.pdf,12,Enacted measure and assent,KARNATAKA ACT NO\.\s*09 OF 2025,present
+15,gazette-karnataka-eo-21.pdf,15,Enacted 13 of 1891,"Act,\s*1891\s*\(Central Act 13 of 1891\)",present
+15,bankers-books-act-1891.pdf,2,1891 Act title and number,ACT NO\.\s*18 OF 1891,present
+16,gazette-karnataka-eo-21.pdf,15,Explanation names electronic record and clause r,"electronic record within the meaning.{0,66}clause \(r\)",present
+16,information-technology-act-2000.pdf,9,Distinct defined terms,"\(r\).{0,24}electronic form.{0,1420}\(t\).{0,24}electronic record",present
+16,information-technology-act-2000.pdf,11,Section 4 recognition heading,4\. Legal recognition of electronic records,present
+17,gazette-karnataka-eo-21.pdf,15,Original scope of the state deeming proviso,"special cause in the application of sections 5,\s*6 and 7",present
+17,bankers-books-act-2026-official-gazette.pdf,5,Current sections 8 to 10,"8\.\(\s*1\).{0,3600}10\.\(",present
+17,bankers-books-act-2026-official-gazette.pdf,6,Specified officer in section 11,"11\.\(\s*1\).{0,820}Superintendent of Police",present
+17,bankers-books-act-2026-official-gazette.pdf,7,Compatibility for older references,"any reference to the repealed enactment.{0,270}corresponding provisions",present
+18,gazette-karnataka-eo-21.pdf,15,Actor and necessity predicates,"Special Court or any Competent Authority considers.{0,260}necessary or desirable",present
+19,gazette-karnataka-eo-21.pdf,15,BSA section pair and custody types,"sections 129 and 130.{0,500}postal or telegraph authority",present
+20,gazette-karnataka-eo-21.pdf,15,Defined publicity and submission options,"Effective media publication.{0,370}both online and offline submission",present
+21,gazette-karnataka-eo-21.pdf,16,Assessment and contingent reduction,"after due assessment.{0,320}expire or no longer payable",present
+22,gazette-karnataka-eo-21.pdf,16,Periodic claim cutoff,period of one month from the date of provisional attachment,present
+23,gazette-karnataka-eo-21.pdf,15,Former officeholders and time limit,"Former Directors.{0,300}liability is limited to the period of office",present
+23,gazette-karnataka-eo-21.pdf,16,Section 9 former officeholder limit,"former directors.{0,260}liability is limited to the period of office",present
+24,gazette-karnataka-eo-21.pdf,16,Old and new police report references,"section 173 of the Code of Criminal Procedure.{0,170}section 193 of the Bharatiya",present
+25,bankers-books-start-2026.pdf,2,October commencement,"1st day of October,\s*2026",present
+25,cirp-2026-10-30.pdf,1,October consolidation date,AMENDED UPTO 30-10-2026,present
+25,cirp-2026-10-30.pdf,3,Retained old definition in the post-commencement edition,"clause \(3\) of.{0,180}Bankers[’'] Books Evidence Act,\s*1891",present
+25,bankers-books-act-2026-official-gazette.pdf,6,Enacted repeal clause,"Bankers[’'] Books Evidence Act,\s*1891.{0,105}hereby repealed",present
+25,bankers-books-act-2026-official-gazette.pdf,7,Compatibility for older references,"any reference to the repealed enactment.{0,270}corresponding provisions",present
+26,cirp-2026-10-30.pdf,3,Certified copy alternative,certified copy of entries in the relevant account,present
+26,cirp-2026-10-30.pdf,4,Adjudicated order and appeal period,"court or tribunal.{0,175}period of appeal against such order has expired",present
+27,cirp-2026-10-30.pdf,3,Old clause 3 definition reference,bankers[’'] book as defined in clause \(3\) of,present
+27,bankers-books-act-2026-official-gazette.pdf,2,New bankers’ books definition,"\(b\).{0,30}bankers[’'] books.{0,385}records",present
+28,amendment-2026.pdf,3,Information utility record sufficient in the stated case,"owed to a financial institution recorded with the information utility.{0,450}sufficient",present
+29,cirp-2026-10-30.pdf,3,Provision for a section 7 record or evidence,2A\. Record or evidence of default by financial creditor,present
+29,cirp-2026-10-30.pdf,17,Financial creditor claim to the interim resolution professional,"8\. Claims by financial creditors.{0,550}interim resolution professional",present
+30,cirp-2026-10-30.pdf,17,Class carve-out from regulation 8,other than a financial creditor belonging to\s*a class of creditors,present
+30,cirp-2026-10-30.pdf,18,Regulation 8A class route,8A\. Claims by creditors in a class,present
+31,gazette-CG-DL-E-17112020-223110.pdf,2,Original insertion and evidence statute,"relevant account.{0,300}Bankers[’'] Books Evidence Act,\s*1891",present
+31,cirp-2026-10-30.pdf,3,Original insertion date in the consolidation note,"13\s*th November,\s*2020",present
+32,securities-markets-code-bill-2025.pdf,35,Proposed clause 63,"63\. The Bankers[’'] Books Evidence Act,\s*1891.{0,145}depository",present
+32,depositories-act-1996.pdf,7,Existing section 15,"15\. Act 18 of 1891.{0,240}as if it were a bank",present
+33,securities-code-committee-report-2026.pdf,13,December introduction and referral,"18 December 2025.{0,180}Standing Committee",present
+33,securities-code-committee-report-2026.pdf,2,July 2026 committee report,"July,\s*2026",present
+34,gazette-e.1958.363.pdf,113,Old Bill timeout refers to the two notice subsections,"receipt of the notice under sub-section.{0,80}section\s*\(\s*2",present
+34,maritime-labour-rules-2026.pdf,59,Current clause labels,notice under clause \(a\) or \(b\),present
+35,gazette-e.1953.600.pdf,10,Ordinance section 45M header,"45M[,.].{0,130}arrangement at the commencement",present
+35,gazette-e.1953.600.pdf,11,Ordinance section 153 reference and commencement,"section 153 of the Indian Companies Act,\s*1913.{0,150}Ordinance,\s*1953",present
+35,gazette-e.1953.473.pdf,10,Act 45M and the 1953 commencement,"section 153.{0,270}Banking Companies \(Amendment\) Act,\s*1953",present
+36,gazette-e.1959.663.pdf,1,Road Transport Act 28,No\.\s*28 OF 1959,present
+36,gazette-e.1959.663.pdf,4,Public Wakfs Act 29,No\.\s*29 OF 1959,present
+37,gazette-e.1959.663.pdf,4,Original possession interval and visually transcribed endpoint,"14th day of August,\s*1947.{0,90}7th day of May,\s*1954.{0,730}15th day of August,\s*19[68]7",present
+38,repealing-amending-act-2016.pdf,7,Whole-act repeal entry,"1959\s+29.{0,140}Public Wakfs.{0,140}The whole",present
+39,gazette-e.1956.704.pdf,17,Omit section 30 and amend article 162,"Omit section 30.{0,100}article 162",present
+39,gazette-e.1956.724.pdf,17,Parallel reproduction of the two changes,"Omit section 30.{0,100}article 162",present
+40,gazette-e.1956.474.pdf,16,Third replaced by Second,"1908.{0,60}Third.{0,45}Second",present
+41,gazette-e.1956.664.pdf,9,Earlier ordinance provision,"payable to the Custodian.{0,190}recovery.{0,36}barred",present
+41,gazette-e.1956.681.pdf,20,Subsequent enactment confirmation,"barred by the Indian Limitation Act,\s*1908",present
+42,gazette-e.1954.573.pdf,21,Exception to exclusion of the general statutes,"Limitation Act,\s*1908.{0,280}except as provided in this Act",present
+43,gazette-e.1953.670.pdf,9,Earlier section 12 reference,"section 12 of the Indian Limitation Act,\s*1908",present
+43,gazette-e.1955.709.pdf,10,1955 Act’s parallel reference,"section 12 of the Indian Limitation Act,\s*1908",present
+44,gazette-e.1957.1094.pdf,18,Deposit or security for review,"deposit in the court.{0,470}security for the performance",present
+44,gazette-e.1957.1094.pdf,20,Time computed in reference to review,application for review of judgment,present
+45,gazette-e.1957.273.pdf,65,Section 5 for the High Court application,"Section 5 of the Indian Limitation Act,\s*1908",present
+46,gazette-e.1958.338.pdf,10,Arms Bill computation reference,"Indian Limitation Act,\s*1908",present
+46,arms-act-1959.pdf,12,Enacted computation reference,"computed in accordance with the provisions of the Indian Limitation Act,\s*1908",present
+47,gazette-CG-DL-E-26032021-226133.pdf,18,Introduced section 41,"41\. The Bankers[’'] Books Evidence Act,\s*1891",present
+47,nabfid-act-2021.pdf,21,Enacted banking evidence provision,"41\..{0,215}Bankers[’'] Books Evidence Act,\s*1891",present
+48,gazette-CG-DL-E-26082023-248354.pdf,155,First Bill margin,13 of 1891,present
+48,gazette-CG-DL-E-03012024-251103.pdf,173,Second Bill margin,13 of 1891,present
+49,gazette-CG-DL-E-03082026-275132.pdf,38,Evidence Bill repeal,"Bankers[’'] Books Evidence Act,\s*1891.{0,155}hereby repealed",present
+49,bankers-books-act-2026-official-gazette.pdf,6,Enacted repeal,"Bankers[’'] Books Evidence Act,\s*1891.{0,155}hereby repealed",present
+49,gazette-karnataka-d-11045.pdf,16,Karnataka reprint of the enacted repeal,"Bankers[’'] Books Evidence Act,\s*1891.{0,155}hereby repealed",present
+50,gazette-e.1962.389.pdf,13,Older definition amendment,"Bankers[’'] Books Evidence Act,\s*1891.{0,75}in section 2",present

@@ -1,0 +1,170 @@
+finding,document,pdf_page,label,pattern,expect
+0,arbitration-act-june2026.pdf,1,Pinned statute consolidation date,"As on the 1st June, 2026",present
+0,pib-draft-2024.html,,2024 proposal published for consultation,public consultation exercise on the draft amendments,present
+0,parliament-2026.pdf,1,2026 parliamentary update,"AUGUST, 2026",present
+0,parliament-2026.pdf,2,Part IA institutional framework,inclusion of Part IA in the Act,present
+1,jk-adaptation-ibbi.pdf,36,Jammu and Kashmir early conciliation,"reference of a dispute to conciliation, the provisions of Part II of this Act",present
+1,ladakh-adaptation-2020.pdf,49,Ladakh early conciliation,"reference of a dispute to conciliation, the provisions of Part II of this Act",present
+1,jk-adaptation-ibbi.pdf,37,Jammu and Kashmir later conciliation,provisions of Part III of the Act,present
+1,ladakh-adaptation-2020.pdf,50,Ladakh later conciliation,provisions of Part III of this Act,present
+1,arbitration-act-june2026.pdf,31,Part II heading,PART II ENFORCEMENT OF CERTAIN FOREIGN AWARDS,present
+1,arbitration-act-june2026.pdf,5,Part III heading,PART III CONCILIATION,present
+2,jk-adaptation-ibbi.pdf,35,Early settlement alphabetic steps,"\(c\) on receipt.{0,40}mediated settlement",present
+2,jk-adaptation-ibbi.pdf,36,Jammu and Kashmir early settlement targets,"clauses \(iii\), \(iv\) and \(v\)",present
+3,jk-adaptation-ibbi.pdf,36,Jammu and Kashmir later mediation subsection,"8B\. Power of the court.{0,120}sections 34 or 37",present
+3,jk-adaptation-ibbi.pdf,36,Later settlement uses alphabetic steps,"\(e\) if satisfied, the court shall pass an order",present
+3,jk-adaptation-ibbi.pdf,36,Later settlement repeats the roman locators,"clauses \(iii\), \(iv\) and \(v\)",present
+4,ladakh-adaptation-2020.pdf,49,Early Ladakh letter targets,"accordance with clauses \(c\), \(d\) and \(e\)",present
+4,ladakh-adaptation-2020.pdf,50,Later Ladakh letter targets,"accordance with clauses \(c\), \(d\) and \(e\)",present
+4,arbitration-act-june2026.pdf,10,Joint territorial label,Jammu and Kashmir and Ladakh \(UTs\),present
+4,arbitration-act-june2026.pdf,11,Consolidated roman locators,"accordance with clauses \(iii\), \(iv\) and \(v\)",present
+5,arbitration-act-june2026.pdf,24,Central patent-illegality scope,\(2A\) An arbitral award arising out of arbitrations other than international commercial arbitrations,present
+5,arbitration-act-june2026.pdf,24,Central insertion effective date,23-10-2015,present
+5,jk-adaptation-ibbi.pdf,37,Jammu and Kashmir insertion at subsection 2A,"after sub-section \(2\), insert.{0,65}\(2A\) An arbitral award may also be set aside",present
+5,ladakh-adaptation-2020.pdf,50,Ladakh insertion instruction,"after sub-section \(2\), insert.{0,35}\(2A\)",present
+6,arbitration-act-june2026.pdf,19,General domestic award trigger,date of completion of pleadings under sub-section,present
+6,jk-adaptation-ibbi.pdf,37,Jammu and Kashmir award trigger,"received notice, in writing, of their appointment",present
+6,ladakh-adaptation-2020.pdf,50,Ladakh award trigger,"received notice, in writing, of their appointment",present
+7,arbitration-act-june2026.pdf,19,General international commercial arbitration endeavour,international commercial arbitration may be made as expeditiously as possible,present
+7,jk-adaptation-ibbi.pdf,37,Substituted required twelve-month period,The award shall be made within a period of twelve months,present
+7,ladakh-adaptation-2020.pdf,50,Ladakh required twelve-month period,The award shall be made within a period of twelve months,present
+8,arbitration-act-june2026.pdf,20,Mandate continues while application is pending,the mandate of the arbitrator shall continue till the disposal,present
+8,jk-adaptation-ibbi.pdf,37,Jammu and Kashmir proviso omissions,omit second and third provisos,present
+8,ladakh-adaptation-2020.pdf,50,Ladakh proviso omissions,omit second and third provisos,present
+9,arbitration-act-june2026.pdf,20,General fee-hearing safeguard,given an opportunity of being heard before the fees is reduced,present
+9,jk-adaptation-ibbi.pdf,37,Both numbered omissions,omit second and third provisos,present
+9,ladakh-adaptation-2020.pdf,50,Same omissions in Ladakh,omit second and third provisos,present
+10,arbitration-act-june2026.pdf,24,General section 34 time limit,after three months have elapsed,present
+10,arbitration-act-june2026.pdf,24,General section 34 further period,"further period of thirty days, but not thereafter",present
+10,jk-adaptation-ibbi.pdf,37,Jammu and Kashmir months and days,"six months.{0,25}and.{0,15}sixty days",present
+10,ladakh-adaptation-2020.pdf,51,Ladakh months and days,"six months.{0,25}and.{0,15}sixty days",present
+11,arbitration-act-june2026.pdf,10,Section 8A proceeding gate and consent,"pendency of petitions under sections 9 or 11.{0,150}with the consent of parties",present
+11,arbitration-act-june2026.pdf,11,Section 8B proceeding gate and consent,"pendency of a petition under section 34 or an appeal under section 37.{0,175}with the consent of parties",present
+12,arbitration-act-june2026.pdf,11,Early settlement status,same status and effect as an arbitral award,present
+12,arbitration-act-june2026.pdf,11,Later settlement status,status of a modified arbitral award,present
+12,ladakh-adaptation-2020.pdf,49,Ladakh early settlement description,same status and effect as an arbitral award,present
+12,ladakh-adaptation-2020.pdf,50,Ladakh later settlement description,status of a modified arbitral award,present
+13,arbitration-act-june2026.pdf,28,General contractual hardship gate,undue hardship would otherwise be caused,present
+13,arbitration-act-june2026.pdf,28,Bihar omission,Omission of sub-section \(3\) of Section-43,present
+13,arbitration-act-june2026.pdf,28,Bihar amending source,Bihar Act 20 of 2002,present
+14,assam-university-publisher.pdf,28,Assam university Act number,"Arbitration Act, 1940\.\( Act 2 of 1940\)",present
+14,arbitration-act-june2026.pdf,39,Repealed Arbitration Act identity,"Arbitration Act, 1940 \(10 of 1940\)",present
+15,nagaland-university-publisher.pdf,22,Nagaland university marginal number,deemed 2 of 1940,present
+15,nagaland-university-publisher.pdf,22,Nagaland university named statute,"meaning of the Arbitration Act, 1940",present
+15,arbitration-act-june2026.pdf,39,Repealed Arbitration Act identity,"Arbitration Act, 1940 \(10 of 1940\)",present
+16,arbitration-act-june2026.pdf,39,Commencement savings,commenced before this Act came into force unless otherwise agreed by the parties,present
+16,civil-limitation-official.pdf,24,Article 119 named Act,"119\. Under the Arbitration Act, 1940",present
+16,civil-general-clauses-1897.pdf,10,General construction condition,unless a different intention appears,present
+17,civil-limitation-official.pdf,24,Filing starts from notice of making,"Thirty days.{0,80}The date of service of the notice of the.{0,30}award;.{0,20}making of the award",present
+17,civil-limitation-official.pdf,24,Challenge starts from notice of filing,"Thirty days.{0,80}The date of service of the notice of the.{0,70}filing of the award",present
+17,arbitration-act-june2026.pdf,24,Different general 1996 Act trigger,received the arbitral award,present
+18,maharashtra-court-fees.pdf,9,Declaration fee exception,"award other than under the Arbitration Act, 1940 \(X of 1940\)",present
+18,arbitration-act-june2026.pdf,39,Repeal of old Act,"Arbitration Act, 1940 \(10 of 1940\)",present
+19,maharashtra-court-fees.pdf,41,Fixed fee for section 20 of the named earlier Act,"under section 20 of the.{0,95}Fifty rupees.{0,95}Arbitration Act, 1940",present
+19,arbitration-act-june2026.pdf,17,Modern section 20 heading,20\.\s*Place of arbitration,present
+20,maharashtra-court-fees.pdf,25,General award fee scale,"any award.{0,180}prescribed under Article 1|award sought to be set aside or modified, according to the scale",present
+20,maharashtra-court-fees.pdf,25,Specific fee fraction,A fee of one-half of the ad valorem,present
+20,maharashtra-court-fees.pdf,25,2010 insertion of item 3A,Article 3A was inserted by Mah. 9 of 2010,present
+21,maharashtra-industrial.pdf,39,Historical industrial arbitration reference,"Arbitration Act, 1940",present
+21,maharashtra-industrial-repeal.pdf,1,Enacted repeal,Maharashtra Industrial Relations Act is hereby repealed,present
+21,maharashtra-industrial-repeal.pdf,2,Saved pending proceedings,pending proceedings thereunder on the date of commencement,present
+21,maharashtra-industrial-repeal.pdf,2,"Saved settlements, orders and awards","implementation of existing settlements, court orders and awards",present
+22,special-court-publisher.pdf,15,Exclusion of appeals,proceeding \(other than an appeal\),present
+22,special-court-publisher.pdf,15,Matter and legacy pendency,"pending before any Court and governed by the Arbitration Act, 1940",present
+22,special-court-publisher.pdf,15,Transfer date,immediately before the date of commencement of the Special Court,present
+23,special-court-publisher.pdf,16,Appeal order type,not being interlocutory order,present
+23,special-court-publisher.pdf,16,Appeal period,period of thirty days from the date,present
+23,special-court-publisher.pdf,16,Late appeal discretion,Supreme Court may entertain an appeal after the expiry,present
+23,special-court-publisher.pdf,16,Court-published Act number,"Arbitration Act, 1940 \(10 of 1940\)",present
+24,amendment-2019.pdf,2,Enacted section 11 amendment,3\. In section 11 of the principal Act,present
+24,amendment-2019.pdf,4,Section 10 adds Part IA,PART IA ARBITRATION COUNCIL OF INDIA,present
+24,commencement-2019.pdf,2,August 2019 commencement list,"section 1; \(2\) section 4 to section 9.{0,35}\(3\) section 11 to section 13.{0,35}\(4\) section 15",present
+24,commencement-2023.pdf,2,October 2023 specifically appoints section 10,"12th day of October, 2023.{0,45}provisions of section 10",present
+24,arbitration-act-june2026.pdf,13,Consolidated appointment request to the Court,"the Supreme Court or, as the case may be, the High Court",present
+25,arbitration-act-june2026.pdf,15,Section 12(5) waiver form and timing,"subsequent to disputes having arisen between them, waive the applicability",present
+25,arbitration-act-june2026.pdf,15,Express written agreement,an express agreement in writing,present
+25,arbitration-core-2024.pdf,112,CORE extends waiver principle,principle of express waiver contained under the proviso to Section 12,present
+26,arbitration-core-2024.pdf,111,Post-judgment appointment event,appointments to be made after the date of this judgment,present
+26,arbitration-core-2024.pdf,112,Only three-member appointments in the direction,applies to three-\s*member tribunals,present
+27,arbitration-core-2024.pdf,111,PSU empanelling and compulsory selection,Act does not prohibit PSUs from empanelling potential arbitrators,present
+27,arbitration-core-2024.pdf,111,Other party's selection must remain unforced,cannot mandate the other party to select its arbitrator,present
+28,sci-nov2025-severability.pdf,40,Exclusive appointment and negative covenant,vests exclusive appointment power in one party and forecloses arbitration,present
+28,sci-nov2025-severability.pdf,40,Substantive agreement survives,substantive agreement to arbitrate survives,present
+29,arbitration-act-june2026.pdf,15,Replacement rule,according to the rules that were applicable to the appointment of the arbitrator being replaced,present
+30,arbitration-act-june2026.pdf,15,Default challenge trigger,within fifteen days after becoming aware,present
+30,arbitration-act-june2026.pdf,15,Section 34 challenge after arbitral decision,setting aside such an arbitral award in accordance with section 34,present
+31,arbitration-act-june2026.pdf,12,Default interval and further time,ninety days from the date of such order or within such further time,present
+32,arbitration-act-june2026.pdf,12,Post-constitution efficacy qualification,"Once the arbitral tribunal has been constituted.{0,280}efficacious",present
+33,arbitration-act-june2026.pdf,17,Receipt default and alternative agreement,"Commencement of arbitral proceedings.{0,30}Unless otherwise agreed",present
+33,arbitration-act-june2026.pdf,17,Respondent receipt,referred to arbitration is received by the respondent,present
+33,arbitration-act-june2026.pdf,28,Section 43(2) incorporates section 21,commenced on the date referred to in section 21,present
+34,arbitration-act-june2026.pdf,18,Pleadings period from written appointment notice,"within a period of six months.{0,180}received notice, in writing",present
+34,arbitration-act-june2026.pdf,19,General award period from pleadings,twelve months from the date of completion of pleadings,present
+35,arbitration-act-june2026.pdf,20,Party extension cap,"by consent.{0,130}not exceeding six months",present
+36,arbitration-act-june2026.pdf,20,Extension timing and conditions,either prior to or after the expiry,present
+36,arbitration-act-june2026.pdf,20,Application and sufficient cause,on the application of any of the parties and may be granted only for sufficient cause,present
+36,rohan-builders.pdf,16,Extension available when applied for after expiry,even after the expiry,present
+37,arbitration-act-june2026.pdf,20,Attribution and rate ceiling,"reasons attributable to the arbitral tribunal.{0,180}not exceeding five per cent",present
+37,arbitration-act-june2026.pdf,20,General hearing condition,opportunity of being heard before the fees is reduced,present
+38,arbitration-act-june2026.pdf,20,Disposal target and service clock,"endeavour shall be made to dispose.{0,150}sixty days from the date of service",present
+39,arbitration-act-june2026.pdf,20,Written agreement at or before appointment,"before or at the time of appointment.{0,140}agree in writing",present
+39,arbitration-act-june2026.pdf,21,Six-month clock,six months from the date the arbitral tribunal enters upon the reference,present
+39,arbitration-act-june2026.pdf,21,Extension provisions incorporated,sub-sections \(3\) to \(9\) of section 29A shall apply,present
+40,arbitration-act-june2026.pdf,21,Signed copy served to each party,a signed copy shall be delivered to each party,present
+40,arbitration-act-june2026.pdf,24,Ordinary receipt and request disposal,"received the arbitral award.{0,235}disposed of by the arbitral tribunal",present
+41,arbitration-act-june2026.pdf,23,"Correction, interpretation and agreement","if so agreed by the parties.{0,175}interpretation of a specific point",present
+41,arbitration-act-june2026.pdf,23,Additional award on omitted claims,claims presented in the arbitral proceedings but omitted,present
+41,arbitration-act-june2026.pdf,23,Tribunal's additional-award interval,additional arbitral award within sixty days,present
+42,arbitration-act-june2026.pdf,24,Sufficient cause and outer cap,"sufficient cause.{0,190}further period of thirty days, but not thereafter",present
+42,my-preferred-hosted.pdf,37,Application filed beyond the condonable period,dismissed as it was filed beyond the condonable period of 30 days,present
+43,my-preferred-hosted.pdf,32,Closure rule for the prescribed period,3-month limitation period under Section 34\(3\),present
+43,my-preferred-hosted.pdf,6,Separate grace-period rule,does not apply when the 30-day condonable period expires,present
+44,my-preferred-hosted.pdf,33,General Clauses Act proviso controls,Section 10 of the GCA stands excluded,present
+44,civil-general-clauses-1897.pdf,11,General Clauses Act holiday exclusion,"nothing.{0,40}shall apply to any act or proceeding to which",present
+45,arbitration-act-june2026.pdf,24,Statutory severability proviso,if the decisions on matters submitted to arbitration can be separated,present
+45,arbitration-gayatri-balasamy-2025-hosted.pdf,16,Consequence of inseparability,the award cannot be set aside in part,present
+45,arbitration-gayatri-balasamy-2025-hosted.pdf,36,Majority formulation,when the award is severable,present
+46,sci-2025-summaries.html,,Landmark summary's wrong locator,proviso of Section 32\(2\)\(a\)\(iv\),present
+46,arbitration-gayatri-balasamy-2025-hosted.pdf,16,Majority's actual locator,proviso to Section 34\(2\)\(a\)\(iv\),present
+46,arbitration-act-june2026.pdf,23,Section 32 concerns termination,32\. Termination of proceedings,present
+46,arbitration-act-june2026.pdf,24,Actual power and proviso,if the decisions on matters submitted to arbitration can be separated,present
+47,arbitration-gayatri-balasamy-2025-hosted.pdf,36,Apparent error classes,"clerical, computational or typographical errors",present
+47,arbitration-gayatri-balasamy-2025-hosted.pdf,21,Manifest correction excludes a merits examination,manifest errors,present
+48,arbitration-gayatri-balasamy-2025-hosted.pdf,37,Post-award interest in some circumstances,post award interest may be modified in some circumstances,present
+48,arbitration-gayatri-balasamy-2025-hosted.pdf,33,Facts and circumstances condition,post-award interest if the facts and circumstances justify,present
+49,arbitration-gayatri-balasamy-2025-hosted.pdf,37,Constitutional route and qualifications,"Article 142 of the Constitution applies.{0,150}limits of the constitutional power",present
+50,arbitration-act-june2026.pdf,24,Appropriateness and request,where it is appropriate and it is so requested by a party,present
+50,arbitration-act-june2026.pdf,25,Tribunal opportunity and limited purpose,eliminate the grounds for setting aside the arbitral award,present
+51,arbitration-act-june2026.pdf,25,Period expires before enforcement,time for making an application to set aside the arbitral award under section 34 has expired,present
+51,arbitration-act-june2026.pdf,25,Filing alone does not make award unenforceable,shall not by itself render that award unenforceable,present
+51,arbitration-act-june2026.pdf,25,Separate stay application,separate application made for that purpose,present
+52,arbitration-act-june2026.pdf,26,Prima facie statutory conditions,prima facie case is made out,present
+52,arbitration-act-june2026.pdf,26,Unconditional stay and its duration,shall stay the award unconditionally pending disposal,present
+53,arbitration-act-june2026.pdf,26,Appeals confined to listed orders,shall lie from the following orders,present
+53,arbitration-act-june2026.pdf,26,Second appeal restriction and separate Supreme Court route,No second appeal shall lie,present
+54,civil-commercial-courts-july2026.pdf,9,Commercial statutory period,within a period of sixty days,present
+54,borse-brothers.pdf,34,Noncommercial limitation provisions,Articles 116 and 117,present
+54,borse-brothers.pdf,70,Exceptional condonation,exception and not by way of rule,present
+55,arbitration-act-june2026.pdf,33,Listed refusals,"refusing to.{0,120}refer the parties to arbitration under section 45",present
+55,arbitration-act-june2026.pdf,33,Refusal to enforce under section 48,enforce a foreign award under section 48,present
+56,arbitration-act-june2026.pdf,32,Evidence for enforcement,47\. Evidence,present
+56,arbitration-act-june2026.pdf,33,Court satisfaction and deemed decree,Where the Court is satisfied that the foreign award is enforceable,present
+57,supreme-court-after-award-2026.pdf,2,Jurisdiction survives late award,Court are not impaired by the indiscretion of the arbitrator,present
+57,supreme-court-after-award-2026.pdf,2,The late award lacks enforcement effect,unenforceable under Section 36,present
+57,supreme-court-after-award-2026.pdf,27,Conclusion on extension,power of the court to consider extension is not impaired,present
+58,supreme-court-extension-forum-2026.pdf,24,Section 29A uses the definition,Court as defined in Section 2\(1\)\(e\),present
+58,arbitration-act-june2026.pdf,8,Domestic jurisdiction branch,"other than international commercial arbitration, the principal Civil Court",present
+58,arbitration-act-june2026.pdf,8,International jurisdiction branch,"in the case of international commercial arbitration, the High Court",present
+59,arbitration-act-june2026.pdf,27,Prior qualified Part I application,any application under this Part has been made in a Court,present
+59,supreme-court-after-award-2026.pdf,20,Section 42 excludes section 11,Section 42 of the Act relating to jurisdiction for applications will also not apply to Section 11,present
+60,arb-law-2026-october-sc.pdf,37,Filing-date cutoff,applications filed thereunder on or after 23\.10\.2015,present
+60,arb-law-2026-october-sc.pdf,37,Earlier filings used the earlier text,The unamended Section 34 of,present
+61,arbitration-act-june2026.pdf,25,Prior notice and affidavit wording,only after issuing a prior notice to the other party,present
+61,bihar-prior-notice-official.pdf,22,Supreme Court's directory holding,Section 34\(5\) being held to be directory,present
+61,bihar-prior-notice-official.pdf,22,Petition restored for merits,will now be disposed of on its merits,present
+62,bihar-prior-notice-official.pdf,22,Published report's locator,adding Section 13\(6\) by the 2015 Amendment Act,present
+62,arbitration-act-june2026.pdf,25,Section 34(6) disposal period,\(6\) An application under this section shall be disposed of expeditiously,present
+62,arbitration-act-june2026.pdf,15,Section 13(6) fee subject,arbitrator who is challenged is entitled to any fees,present
+63,bihar-prior-notice-official.pdf,22,Service-based disposal direction,year from the date of service of notice to the opposite party,present
+63,bihar-prior-notice-official.pdf,22,Court notice after the section 34(3) period,notice after the period mentioned in Section 34\(3\) has elapsed,present
+63,bihar-prior-notice-official.pdf,22,Filing-based disposal direction,period of one year from the date of filing of the said application,present

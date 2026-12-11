@@ -1,0 +1,35 @@
+finding,document,pdf_page,label,pattern,expect
+CE01,cantonment-electoral-1951.pdf,1,Gazette cover dated 28 April 1951,"NEW DELHI, SATURDAY, APRIL 28, 1951",present
+CE01,cantonment-electoral-1951.pdf,2,Banaras electoral-roll order cites section 26(4),S\.R\.O\. 191\..*sub-section \(4\) of Section 26.*Banaras Cantonment Board,present
+CE02,mineral-oils-duty-1961.pdf,1,Original 1961 Gazette and section 3(1) recital,"SEPTEMBER 28, 1961.*G\.S\.R\. 1205.*sub-section.*section 3 of the Mineral Oils",present
+CE02,mineral-oils-act-1958.pdf,138,Act 27 of 1958 and section 3(1),"No\. 27 of 1958.*4th September, 1958.*3\. \(1\) There shall be levied and collected",present
+CE03,industries-council-1955.pdf,3,Development Council order prints section 6,S\.R\.O\. 606/INDRA/6/5\..*powers conferred by section 6,present
+CE03,industries-act-1951.pdf,9,Section 6 creates Development Councils,6\. Establishment and constitution of Development Councils,present
+CE03,industries-investigation-1957.pdf,1,Investigation order prints Act 65 of 1951,S\.R\.O\. 1745\. Section 15.*\(65 of 1951\),present
+CE03,industries-exemption-1971.pdf,1,Exemption order prints Act 65 of 1951,S\.O\. 5145/IDRA/29B/71/8\. Section 29B.*\(65 of 1951\),present
+CE04,industries-management-1971.pdf,1,Extension order prints 65 of 1931,"18A of the Industries \(Development and Regulation\) Act, 1951 \(65 of 1931\)",present
+CE04,industries-act-1951.pdf,18,Section 18A and the duration provision,18A\. Power of Central Government to assume management.*\(2\) Any notified order issued,present
+CE05,postal-notice-1957.pdf,1,Postal rate notice prints 6 of 1398,"section 7 of the Indian Post Office Act, 1898 \(6 of 1398\)",present
+CE05,postal-gazette-2024.pdf,2,A later postal Gazette prints 6 of 1898,"Indian Post Office Act, 1898 \(6 of 1898\)",present
+CE06,companies-filing-1958.pdf,12,Foreign-company accounts recital prints I of 1956,"G\.S\.R\. 494\. Proviso to sub-section \(1\) of section 594 of the Companies Act, 1956 \(I of 1956\)",present
+CE06,companies-administration-1971.pdf,1,Company Law Board recital prints 1 of 1956,"G\.S\.R\. 117\. Sub-section \(2\) of Section 10E of the Companies Act, 1956 \(1 of 1956\)",present
+CE06,companies-act-1956.pdf,1,Companies Act identifier,"COMPANIES ACT, 1956.*Act No\. 1 OF 1956",present
+CE07,pngrb-notice-2008.pdf,76,Gas pipeline recital and its definition,"Regulatory Act, 2006 \(19 of 2006\).*Regulatory Board Act, 2006",present
+CE07,pngrb-act-2006.pdf,1,Statutory short title and identifier,"PETROLEUM AND NATURAL GAS REGULATORY BOARD ACT, 2006.*19 OF 2006",present
+CE07,pngrb-act-2006.pdf,32,Section 61 regulation-making power,"61\. Power of Board to make Regulations.*The Board may, by notification",present
+CE08,pngrb-notice-2008.pdf,76,May 2008 pipeline regulations,"the 6th May, 2008.*G\.S\.R\. 340",present
+CE08,pngrb-commencement-judgment.pdf,34,General commencement excludes section 16,Section 16 were brought into force on 01\.10\.2007,present
+CE08,pngrb-commencement-judgment.pdf,35,Section 16 starts on 15 July 2010,Section 16 of the Act by notification dated 12\.07\.2010 with effect from 15\.07\.2010,present
+CE09,nid-amendment-2019.pdf,3,Amendment substitutes Institutes in the short title,"In section 1 of the principal Act, in sub-section \(1\).*word “Institutes” shall be substituted",present
+CE09,nid-amendment-2019.pdf,1,Amendment commences on 13 January 2020,"13th day of January, 2020.*all the provisions of the said Act shall come into force",present
+CE09,nid-academic-ordinance-2020.pdf,9,August 2020 ordinance uses the earlier title,"26th August, 2020.*section 31 of the National Institute of Design Act, 2014 \(18 of 2014\)",present
+CE09,nid-recruitment-notification-2021.pdf,4,January 2021 recruitment rules use the earlier title,"G\.S\.R\. 819.*of the National Institute of Design Act, 2014 \(18 of 2014\)",present
+CE10,finance-bill-2020.pdf,51,Finance Bill declaration names clause 139,"Declaration under the Provisional Collection of Taxes Act, 1931.*115 \(a\), 115 \(b\), 139 and 145",present
+CE10,finance-act-2020.pdf,1,Finance Act receives assent on 27 March,"assent of the President on the 27th March, 2020",present
+CE10,finance-act-2020.pdf,60,Enacted Health Cess provision,141\. \(1\) In the case of goods specified in the Fourth Schedule.*Health Cess,present
+CE10,finance-cess-notification-2020.pdf,2,April Gazette substitutes the enacted section,"9th April, 2020.*2nd February, 2020.*clause 139 of the Finance Bill.*section 141 of Finance Act, 2020",present
+CE11,finance-act-2020.pdf,1,Original appointed-day list,sections 116 to 129 and section 132 shall come into force,present
+CE11,finance-act-2020-corrigendum.pdf,1,Corrected appointed-day list,For 116 to 129 and section 132\. Read 118 to 131 and section 134,present
+CE12,acts-of-parliament-1953.pdf,8,1953 amendment to section 3A,"2\. Amendment of section 3A, Act XXXII of 1934.*Tariff Commission established under the Tariff Commission Act, 1951",present
+CE12,acts-of-parliament-1953.pdf,9,Six months measured from introduction in Parliament,"does not become law within six months from the date of .*introduction, in Parliament",present
+CE12,indian-tariff-pondicherry-1955.pdf,6,February 1955 Pondicherry recital,"section 3A of the Indian Tariff Act, 1934.*as applied to the [Ss]tate of Pondicherry",present

@@ -1,0 +1,122 @@
+finding,document,pdf_page,label,pattern,expect
+1,waste-tyre-amendment-2022.pdf,10,Definition and citation,"recycling target.{0,95}paragraph 6 of this Schedule",present
+1,waste-tyre-amendment-2022.pdf,11,Target table under paragraph 4,4\. Modalities of extended producer responsibility regime,present
+1,waste-tyre-amendment-2022.pdf,13,Transaction heading under paragraph 6,6\. Transaction of extended producer responsibility certificates,present
+1,hazardous-wastes-amendment-2022-12.pdf,2,December import-schedule instruction,"in Schedule III, in Part B",present
+1,hazardous-wastes-amendment-2023-07.pdf,3,July import-schedule instruction,"In Schedule VIII to the said rules, against serial number 4 related to Basel No\. B1110",present
+1,hazardous-wastes-amendment-2024-03.pdf,4,March changes to paragraph 6,after sub-paragraph \(5\) of paragraph 6,present
+2,waste-tyre-amendment-2022.pdf,11,Paragraphs 2 and 3,"2\. Application.{0,220}retreader.{0,120}3\. Registration",present
+2,waste-tyre-amendment-2022.pdf,11,Separate registration wording,more than one category under paragraph 3,present
+3,waste-tyre-amendment-2022.pdf,13,Printed expiry reference,earlier as per sub-paragraph \(2\) of paragraph 7,present
+3,waste-tyre-amendment-2022.pdf,13,Cancellation upon adjustment,certificate so adjusted shall be automatically extinguished and cancelled,present
+3,waste-tyre-amendment-2022.pdf,14,Return filing at paragraph 7(2),"7\. Responsibilities of the producer.{0,350}\(2\) The producer shall be responsible to file annual",present
+4,waste-tyre-annual-return-notice-2023.pdf,1,CPCB notice date statement,amended rules are effective from 1st April 2022,present
+4,waste-tyre-amendment-2022.pdf,1,Electronic Gazette identifier,CG-DL-E-22072022-237454,present
+4,waste-tyre-amendment-2022.pdf,9,Gazette heading and commencement,"21st July, 2022.{0,1600}date of their publication",present
+4,waste-tyre-amendment-2022.pdf,11,First target year,2022-2023 \(the year in which,present
+5,waste-tyre-amendment-2022.pdf,13,End-of-financial-year expiry basis,two years from the end of the financial year in which it was generated,present
+5,waste-tyre-amendment-2022.pdf,13,Earlier liability and adjustment,"priority in adjustment shall be given to earlier liability.{0,130}extinguished and cancelled",present
+6,waste-tyre-amendment-2022.pdf,11,New-tyre rates and base-year rule,"35% of the quantity.{0,450}70% of the quantity.{0,450}100% of the quantity",present
+6,waste-tyre-amendment-2022.pdf,12,Previous-year waste-tyre import obligation,100% of the tyre imported in year \(Y-1\),present
+7,waste-tyre-amendment-2022.pdf,11,Establishment cut-off and duration,"Units established after the 1st April, 2022,.{0,105}after two years",present
+8,waste-tyre-amendment-2022.pdf,12,One-year deferral,shall be deferred by one year,present
+8,waste-tyre-amendment-2022.pdf,12,Registered-recycler clearance,shall be extinguished only after end of life disposal through a registered recycler,present
+9,waste-tyre-amendment-2022.pdf,13,Three-factor formula,QEPR = QP x CF x WP,present
+9,waste-tyre-credit-guidance-cpcb.pdf,10,CPCB worked example,"QEPR = 10 X 1\.333 X 1.{0,80}QEPR = 13\.33 MT",present
+10,waste-tyre-amendment-2022.pdf,14,Producer and recycler return wording,"file annual and quarterly returns.{0,165}month succeeding the quarter",present
+10,waste-tyre-return-relaxation-2026.pdf,1,Original date as stated in the 2026 notice,extended from 30th April 2026,present
+11,waste-tyre-amendment-2022.pdf,12,Retreader registration for certificates,retreader shall have to get registered on the portal,present
+11,hazardous-wastes-amendment-2024-03.pdf,4,Inserted retreader duties,"8\. \(A\) Responsibilities of the retreader.{0,390}annual and quarterly returns",present
+12,hazardous-wastes-amendment-2024-03.pdf,3,Hindi text for Schedule IX paragraph 9(6),"प रा 9 के.{0,530}प्रयुतिय तेल अयातक",present
+12,hazardous-wastes-amendment-2024-03.pdf,5,English text for Schedule IX paragraph 9(6),"filed under these rules by a producer, recycler and retreader",present
+12,hazardous-wastes-amendment-2024-03.pdf,2,Hindi text for the separate oil provision,प्रयुतिय तेल अयातक,present
+13,waste-tyre-return-relaxation-2026.pdf,1,CPCB notice sent to all registrants,"All the registered entities.{0,315}filing quarterly and annual returns",present
+13,waste-tyre-return-relaxation-2026.pdf,2,Ministry order for annual returns and named roles,filing of annual returns by the producers and recyclers,present
+13,waste-tyre-amendment-2022.pdf,11,Schedule IX registration includes retreaders,"2\. Application.{0,220}retreader.{0,120}3\. Registration",present
+14,waste-tyre-amendment-2022.pdf,13,Tyre certificate purchase ceiling,preceding years plus 10% of the current year liability,present
+14,end-of-life-vehicles-rules-2025.pdf,26,Vehicle certificate purchase ceiling,obligation of current year plus any leftover obligation of preceding years,present
+15,waste-tyre-amendment-2022.pdf,12,Ordinary reclaimed-rubber weight,Reclaimed Rubber\s+1\.30,present
+15,waste-tyre-amendment-2022.pdf,13,Importer-adjustment rule,"WP for imported waste tyres shall be 1.{0,165}dividing it by WP",present
+15,waste-tyre-credit-guidance-cpcb.pdf,10,CPCB separate stock guidance,there are two separate stocks for domestic and import tyres,present
+16,used-oil-amendment-2023.pdf,13,Definition's subdivision wording,provisions of rule \(2\) of rule 27,present
+16,used-oil-amendment-2023.pdf,16,Producer duties identify the sub-rule,targets as per sub-\s*rule \(2\) of rule 27,present
+17,used-oil-amendment-2023.pdf,17,First sub-rule (1),\(1\)\s*The Department of Industry in the State,present
+17,used-oil-amendment-2023.pdf,17,Second (1) and subsequent (2),"\(1\) Municipalities and Local Bodies.{0,390}\(2\) The State Pollution Control Boards",present
+18,used-oil-amendment-2023.pdf,13,Joint base rule and narrower proviso,"All producers and used oil importers.{0,500}entirely on the producer only",present
+18,used-oil-amendment-2023.pdf,16,Separate importer obligation,"32\. Responsibility of used oil importer.{0,230}sub-\s*rule \(2\) of rule 27",present
+19,used-oil-amendment-2023.pdf,15,Producer ceiling wording,"29\. Transaction.{0,290}preceding years plus 10 per cent",present
+19,used-oil-amendment-2023.pdf,15,Quarterly purchasing roles,by the producers and used oil importers by proportionately purchasing,present
+20,used-oil-amendment-2023.pdf,13,Registration roles and counterparty rule,"\(a\) producers.{0,140}\(b\) collection agents.{0,120}\(c\) recyclers.{0,100}\(d\) used oil importers",present
+20,used-oil-amendment-2023.pdf,13,General registered-counterparty wording,shall not deal with any entity not registered under sub-\s*rule \(1\),present
+20,used-oil-amendment-2023.pdf,17,Bulk-generator handover,handed over only to the registered recyclers or producer or collection agents,present
+21,used-oil-amendment-2023.pdf,12,Strict quantity threshold,more than 100 metric tonnes of used oil per annum,present
+21,used-oil-amendment-2023.pdf,17,Bulk-generator duties,35\. Responsibilities of the bulk generators,present
+22,used-oil-amendment-2023.pdf,14,Part A ladder and Part B rate,"shall be 50% of the.{0,930}100 per cent of the used oil imported in year \(Y-1\)",present
+23,used-oil-amendment-2023.pdf,14,Oil establishment clock,two years from the end of the financial year in which the unit was established,present
+23,waste-tyre-amendment-2022.pdf,11,Tyre establishment wording,"Units established after the 1st April, 2022,.{0,105}after two years",present
+24,used-oil-amendment-2023.pdf,15,Weights and regulatory cap,"lubrication oil 1\.0.{0,220}maximum permissible percentage.{0,90}0\.25",present
+25,used-oil-amendment-2023.pdf,15,Quarterly purchases,producers and used oil importers by proportionately purchasing,present
+25,used-oil-amendment-2023.pdf,16,Importer annual return,"32\. Responsibility of used oil importer.{0,550}30th June",present
+25,used-oil-amendment-2023.pdf,16,Collection agent and recycler quarterly returns,"filing quarterly returns in the laid down form.{0,1210}filing quarterly returns in the prescribed form",present
+25,used-oil-amendment-2023.pdf,17,Recycler annual return,filing annual returns in the prescribed form provided on the portal,present
+26,used-oil-amendment-2023.pdf,16,Portal clock,"online portal shall be functional.{0,90}within six months",present
+26,used-oil-amendment-2023.pdf,18,Standards clock,"38\. Responsibilities of the Bureau of Indian Standards.{0,410}within nine months",present
+27,hazardous-wastes-amendment-2024-03.pdf,4,Enabling power and full oil role list,"by a producer, collection agents, recycler and used oil importer",present
+27,used-oil-return-relaxation-2026.pdf,1,Order limits its grant to producers and recyclers,filing of annual returns by the producers and recyclers,present
+27,used-oil-return-relaxation-2026.pdf,1,New November date,"Annual Returns till 30th November, 2026",present
+28,hazardous-wastes-amendment-2024-03.pdf,4,Inserted provision's cross-reference,platform established under sub-paragraphs \(6\),present
+28,used-oil-amendment-2023.pdf,15,Existing oil rule 29(6),\(6\) One or more trading platform for sale and purchase,present
+29,hazardous-wastes-amendment-2024-03.pdf,4,Used-oil compensation reference,"hundred per cent and thirty per cent.{0,230}under rule 39",present
+29,hazardous-wastes-amendment-2024-03.pdf,4,Tyre compensation reference,"hundred per cent and thirty per cent.{0,230}paragraph 10 of this Schedule",present
+29,non-ferrous-scrap-amendment-2025.pdf,17,Non-ferrous compensation reference,"hundred per cent and thirty per cent.{0,230}obligation under rule 60",present
+30,waste-tyre-amendment-2022.pdf,15,Former tyre prosecution,11\. Prosecution,present
+30,used-oil-amendment-2023.pdf,18,Former oil prosecution,40\. Prosecution,present
+30,tyre-and-oil-contravention-amendment-2024.pdf,2,New rule 40 and section 15,"40\. Action for contravention.{0,230}section 15 of the Act",present
+30,tyre-and-oil-contravention-amendment-2024.pdf,3,New Schedule IX paragraph 11 and section 15,"11\. Action for contravention.{0,230}section 15 of the Act",present
+31,hazardous-wastes-amendment-2024-03.pdf,1,Electronic Gazette marker,CG-DL-E-13032024-252946,present
+31,hazardous-wastes-amendment-2024-03.pdf,3,Two exceptions to publication commencement,"except para 6 and para 7.{0,100}Day of April, 2024",present
+31,hazardous-wastes-amendment-2024-03.pdf,4,Amended oil rule addresses,"6\. In rule 29.{0,1370}7\. In rule 30",present
+31,used-oil-amendment-2023.pdf,12,Commencement of the used-oil chapter,"come into force from the 1st day of April, 2024",present
+32,non-ferrous-scrap-amendment-2025.pdf,17,Total product weight in rule 51(3),Schedule-XIII which shall be assessed in respect of the total weight of the new product,present
+32,non-ferrous-scrap-amendment-2025.pdf,23,Non-ferrous metal quantity in the footnote,percentage is with respect to the total quantity of the non-ferrous metal,present
+33,non-ferrous-scrap-amendment-2025.pdf,15,Distinct registration capacities,\(a\)\s*manufacturer;\s*\(b\)\s*producer,present
+33,non-ferrous-scrap-amendment-2025.pdf,17,Roles named in rule 50(4),"by a producer, collection agents, refurbisher and recycler",present
+33,non-ferrous-scrap-amendment-2025.pdf,17,Manufacturer return dates,"manufacturer shall file a half yearly return.{0,185}30th June",present
+34,non-ferrous-scrap-amendment-2025.pdf,22,Recycling product list and grade qualifier,"Motors, pumps, alternators and other such product \(other than automobile grade\)",present
+34,non-ferrous-scrap-amendment-2025.pdf,23,Refurbishment list's corresponding entry,"Motors, pumps, alternators and other such product\s*6\.",present
+35,non-ferrous-scrap-draft-2024.pdf,18,Draft start,"come into force on the 1st Day of April, 2025",present
+35,non-ferrous-scrap-amendment-2025.pdf,13,Enacted start,"come into force on the 1st day of April, 2026",present
+36,non-ferrous-scrap-amendment-2025.pdf,22,First and continuing producer rates,"2026-2027\s+10%.{0,1125}2032-2033 onwards\s+75%",present
+36,non-ferrous-scrap-amendment-2025.pdf,22,Prior-year import rate,100 per cent of the non-ferrous metals imported in the year \(Y-1\),present
+37,non-ferrous-scrap-amendment-2025.pdf,22,Product-life formula,"year Y-X, where ‘X’ is the average life",present
+37,non-ferrous-scrap-amendment-2025.pdf,22,CPCB assigns average lives,Average life of products made of aluminium or copper or zinc or their alloys,present
+38,non-ferrous-scrap-draft-2024.pdf,22,Draft quarterly purchases,certificates every quarter,present
+38,non-ferrous-scrap-amendment-2025.pdf,16,Final half-yearly purchases,certificates every half-yearly,present
+38,non-ferrous-scrap-amendment-2025.pdf,17,Final half-yearly and annual returns,filing of half yearly and annual returns,present
+39,non-ferrous-scrap-amendment-2025.pdf,16,Final amount added back,Only seventy-five per cent of the quantity deferred,present
+39,non-ferrous-scrap-draft-2024.pdf,22,Draft had the same rate,only 75 per cent of the deferred quantity,present
+40,non-ferrous-scrap-amendment-2025.pdf,17,Grant and two possible grounds,"requirements, the exemption may be granted by the Central Pollution Control Board on case to case basis",present
+40,non-ferrous-scrap-amendment-2025.pdf,17,Definitions of the two grounds,"Note 1\. Statutory requirement.{0,275}Note 2\. Technical requirement",present
+41,non-ferrous-scrap-amendment-2025.pdf,13,April commencement,"come into force on the 1st day of April, 2026",present
+41,non-ferrous-scrap-amendment-2025.pdf,17,Portal and first half-yearly return,functional by the Central Pollution Control Board within six months,present
+41,non-ferrous-scrap-amendment-2025.pdf,20,BIS standards interval,"59\. Responsibilities of the Bureau of Indian Standards.{0,240}within six months",present
+42,non-ferrous-scrap-amendment-2025.pdf,22,Continuing recycling row,2032-2033 onwards\s+75%,present
+42,non-ferrous-scrap-amendment-2025.pdf,23,Four-period content header,2028-29\s+2029-30\s+2030-31\s+2031-32,present
+42,non-ferrous-scrap-amendment-2025.pdf,23,No onwards label in Schedule XIII,"Schedule-XIII.{0,430}onwards",absent
+43,non-ferrous-scrap-amendment-2025.pdf,23,Three printed rates by metal,"Aluminium\s+5\s+10\s+10\s+10.{0,100}Copper\s+5\s+10\s+15\s+20.{0,90}Zinc\s+5\s+10\s+15\s+25",present
+44,non-ferrous-scrap-amendment-2025.pdf,13,At-least threshold and e-retailer wording,"at least one thousand tons.{0,160}includes e-retailer",present
+44,non-ferrous-scrap-amendment-2025.pdf,15,The five capacities,manufacturer;\s*\(b\)\s*producer;\s*\(c\)\s*collection agent;\s*\(d\)\s*refurbisher;\s*and\s*\(e\)\s*recycler,present
+44,non-ferrous-scrap-amendment-2025.pdf,18,Bulk-consumer collection duties,56\. Responsibilities of the bulk consumers,present
+45,non-ferrous-scrap-amendment-2025.pdf,20,Opening scope,Where manufacturer or producer or collection agent or refurbisher or recycler,present
+45,non-ferrous-scrap-amendment-2025.pdf,20,After-three-years clause,after three years no environmental compensation shall be returned to the producer,present
+46,hazardous-wastes-amendment-2024-03.pdf,3,Definition and separate authorisation duty,"deposition centre specified in the Solid Waste Management Rules, 2016",present
+46,solid-waste-rules-2026.pdf,79,Replacement and savings wording,"Solid Waste Management Rules, 2016, except as respect of things done or omitted to be done before such supersession",present
+46,solid-waste-rules-2026.pdf,88,Deposition-centre function in the 2026 rules,"act as a deposition centre for e-waste, special care waste",present
+47,hazardous-wastes-rules-2016.pdf,64,Original brine-sludge entry,16\.3\s+Brine sludge,present
+47,hazardous-wastes-amendment-2026.pdf,2,Named Schedule I deletion,"16\.3 Brine sludge.{0,32}shall be omitted",present
+47,hazardous-wastes-amendment-2026.pdf,2,Scope excludes a Schedule II instruction,\bSchedule II\b,absent
+48,hazardous-wastes-rules-2016.pdf,58,Ordinary 90-day period,store the hazardous and other wastes for a period not exceeding ninety days,present
+48,hazardous-wastes-amendment-2024-03.pdf,4,Two small-generator bands,"five to ten tonnes per annum.{0,160}less than five tons per annum.{0,115}sixty five days",present
+49,hazardous-wastes-amendment-2024-03.pdf,5,Form 2 special condition,hazardous waste generated sporadically,present
+49,hazardous-wastes-amendment-2024-03.pdf,5,Routine waste and consented capacity,"within one month from identification.{0,185}beyond the consented capacity",present
+50,hazardous-wastes-amendment-2024-03.pdf,4,Qualified addition and separate omission,"Polysiloxanes - only post-industrial or pre-consumer.{0,270}Polysiloxanes shall be omitted",present

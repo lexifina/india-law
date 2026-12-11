@@ -1,0 +1,124 @@
+finding,document,pdf_page,label,presence
+1,bbau-act-official.pdf,13,English section 31(4),present
+1,arbitration-act-june2026.pdf,39,Repeal provision,present
+2,arbitration-act-june2026.pdf,7,Act 26 of 1996,present
+3,cau-act-official.pdf,12,English section 31(4),present
+3,arbitration-act-june2026.pdf,39,Repeal provision,present
+4,cau-act-official.pdf,12,English text,present
+4,arbitration-act-june2026.pdf,39,Repeal provision,present
+5,tezpur-act-official.pdf,12,English section 32(4),present
+5,arbitration-act-june2026.pdf,39,Repeal provision,present
+6,ignou-act-official.pdf,11,English section 31(2),present
+6,arbitration-act-june2026.pdf,39,Repeal provision,present
+7,jamia-act-official.pdf,12,India Code section 29(4),present
+7,jamia-university-act.pdf,12,University section 29(4),present
+7,arbitration-act-june2026.pdf,39,Repeal provision,present
+8,pondicherry-uni-act-official.pdf,13,Section 31(2),present
+8,arbitration-act-june2026.pdf,39,Repeal provision,present
+9,jamia-catalogue.json,,Jamia catalogue bundle,present
+9,jamia-act-official.pdf,4,English Jamia Act identity,present
+10,hindi-uni-1996-act-official.pdf,5,Act number and date,present
+10,hindi-uni-1996-act-official.pdf,14,Section 32(4),present
+10,arbitration-act-june2026.pdf,7,Commencement footnote,present
+10,arbitration-act-june2026.pdf,39,Repeal and savings,present
+11,urdu-uni-1996-act-official.pdf,4,Act number and date,present
+11,urdu-uni-1996-act-official.pdf,12,Section 31(4),present
+11,arbitration-act-june2026.pdf,7,Commencement footnote,present
+11,arbitration-act-june2026.pdf,39,Repeal and savings,present
+12,nehu-act-official.pdf,10,Section 30,present
+12,arbitration-act-june2026.pdf,39,Repeal provision,present
+13,hyderabad-act-official.pdf,11,Section 30,present
+13,arbitration-act-june2026.pdf,39,Repeal provision,present
+14,ycmou-act-official.pdf,18,Section 31(2),present
+14,arbitration-act-june2026.pdf,39,Repeal provision,present
+15,mh-agri-uni-act-official.pdf,37,Section 57 and cross-referencing footnote,present
+16,up-krishi-act-official.pdf,16,Section 27,present
+16,arbitration-act-june2026.pdf,39,Repeal provision,present
+17,visva-bharati-act-official.pdf,18,Section 38(2),present
+17,arbitration-act-june2026.pdf,39,Repeal provision,present
+18,central-universities-enacted.pdf,12,Section 33(4),present
+18,jamia-act-official.pdf,12,Jamia section 29(4),present
+19,central-universities-enacted.pdf,12,Section 33(3) proviso,present
+19,jamia-act-official.pdf,12,Section 29(3),present
+19,jamia-act-official.pdf,12,Article list on the Jamia page,absent
+20,ignou-act-official.pdf,11,IGNOU section 31(1),present
+20,jamia-act-official.pdf,12,Jamia section 29(2),present
+21,ignou-act-official.pdf,11,IGNOU exception,present
+21,ycmou-act-official.pdf,18,Maharashtra exception,present
+22,jamia-act-official.pdf,12,Jamia student cross-reference,present
+22,pondicherry-uni-act-official.pdf,13,Pondicherry student cross-reference,present
+23,jamia-act-official.pdf,12,Jamia appeal threshold and time,present
+23,pondicherry-uni-act-official.pdf,13,Pondicherry appeal threshold and time,present
+24,jamia-act-official.pdf,12,Jamia Executive Council,present
+24,bbau-act-official.pdf,13,Ambedkar University Board of Management,present
+25,maharashtra-non-trading-act.pdf,17,Section 41(1) and footnote,present
+25,maharashtra-non-trading-act.pdf,18,Section 41(3) and footnote,present
+26,maharashtra-non-trading-act.pdf,17,Written referral,present
+26,maharashtra-non-trading-act.pdf,18,Delegation condition,present
+27,delhi-development-act.pdf,24,Delhi Development Act section 39(7),present
+27,arbitration-act-june2026.pdf,39,Repeal provision,present
+28,mmrda-act-alternate.pdf,21,MMRDA Act section 28(8),present
+28,arbitration-act-june2026.pdf,39,Repeal provision,present
+29,coal-bearing-areas-act.pdf,9,Coal Bearing Areas Act section 14(7),present
+29,arbitration-act-june2026.pdf,39,Repeal provision,present
+30,brahma-act-official.pdf,9,Brahmaputra Board Act section 23(6),present
+30,arbitration-act-june2026.pdf,39,Repeal provision,present
+31,river-act-official.pdf,9,River Boards Act section 22(5),present
+31,arbitration-act-june2026.pdf,39,Repeal provision,present
+32,requisition-act-official.pdf,8,Requisitioning and Acquisition of Immovable Property Act section 8(1)(g),present
+32,arbitration-act-june2026.pdf,39,Repeal provision,present
+33,antiquities-act-official.pdf,9,Antiquities and Art Treasures Act section 20(1)(g),present
+33,arbitration-act-june2026.pdf,39,Repeal provision,present
+34,religious-endowments-act-official.pdf,7,Section 16 incorporation,present
+35,religious-endowments-act-official.pdf,7,Section 17 reference,present
+36,special-court-act-official.pdf,7,India Code section 10,present
+36,special-court-publisher.pdf,16,Special Court section 10,present
+36,arbitration-act-june2026.pdf,39,Repeal provision,present
+37,special-court-act-official.pdf,7,Section 9B definition and section 10 appeal,present
+38,delhi-development-act.pdf,23,Delhi location and fraction distinctions,present
+39,mmrda-act-alternate.pdf,20,Mumbai section 26(2) cap,present
+39,delhi-development-act.pdf,23,Delhi section 37(2) fraction,present
+40,delhi-development-act.pdf,23,Government ownership exemption and letting proviso,present
+41,mmrda-act-alternate.pdf,20,Public institution and continuing use,present
+42,delhi-development-act.pdf,23,Delhi section 38(2),present
+42,mmrda-act-alternate.pdf,20,Mumbai section 27(2),present
+43,delhi-development-act.pdf,23,Delhi section 38(3)–(4),present
+43,mmrda-act-alternate.pdf,20,Mumbai section 27(3)–(4),present
+44,delhi-development-act.pdf,23,Central appointments and valuation expertise,present
+44,mmrda-act-alternate.pdf,20,State appointments,present
+44,mmrda-act-alternate.pdf,21,Judicial and technical qualifications,present
+45,delhi-development-act.pdf,24,Delhi list,present
+45,mmrda-act-alternate.pdf,21,Mumbai list,present
+46,delhi-development-act.pdf,24,Delhi majority award,present
+46,mmrda-act-alternate.pdf,21,Mumbai majority award,present
+47,delhi-development-act.pdf,24,Delhi removal and award powers,present
+47,mmrda-act-alternate.pdf,21,Mumbai removal and award powers,present
+48,coal-bearing-areas-act.pdf,9,Section 14(1)–(2),present
+49,coal-bearing-areas-act.pdf,9,Section 14(3),present
+50,coal-bearing-areas-act.pdf,9,Section 14(6),present
+51,coal-bearing-areas-act.pdf,11,Section 20(1) award,present
+51,coal-bearing-areas-act.pdf,11,Section 20(2) order,present
+52,coal-bearing-areas-act.pdf,11,Section 20(4) stay provision,present
+53,brahma-act-official.pdf,9,Board–State dispute,present
+53,river-act-official.pdf,8,Two or more interested Governments,present
+53,river-act-official.pdf,9,Reference by one Government,present
+54,brahma-act-official.pdf,9,Section 23(2)–(3) sequence,present
+55,river-act-official.pdf,9,Section 22 judicial qualifications,present
+56,arbitration-act-june2026.pdf,8,Section 2(4),present
+56,mp-rs-chevron-2025.pdf,27,Supreme Court statutory-arbitration discussion,present
+57,sci-contract-old-code-2018.pdf,4,2005 deed and earlier Act,present
+57,sci-contract-old-code-2018.pdf,14,Section 7 and commencement conditions,present
+57,sci-contract-old-code-2018.pdf,15,Applied Act,present
+57,arbitration-act-june2026.pdf,7,General commencement date,present
+58,goa-extension-act-official.pdf,4,India Code commencement footnote,present
+58,goa-extension-reprint-court.pdf,2,High Court reproduction,present
+59,goa-extension-act-official.pdf,4,Section 4 consistency proviso,present
+60,goa-extension-act-official.pdf,5,Section 5(1)(a) fallback,present
+60,goa-extension-act-official.pdf,5,Section 5(2) adaptation limit,present
+61,puducherry-extension-act-official.pdf,4,Section 3(1)–(2),present
+61,puducherry-extension-act-official.pdf,8,Schedule Act entry,present
+62,puducherry-extension-act-official.pdf,4,Section 4(1) exception,present
+63,merged-act-official.pdf,5,Section 3(1) competence condition,present
+63,merged-act-official.pdf,14,Second Schedule identity,present
+64,jamia-act-official.pdf,12,India Code version,present
+64,jamia-university-act.pdf,12,University version,present

@@ -1,0 +1,65 @@
+finding,document,pdf_page,label,pattern,expect
+H01,haryana-shops-ordinance-2025.pdf,2,November ordinance Gazette date,"NOVEMBER\s+12,\s*2025",present
+H01,haryana-shops-amendment-2026.pdf,2,assent date,"assent of the Governor of Haryana on the 28th January, 2026",present
+H01,haryana-shops-amendment-2026.pdf,1,February Gazette date,"FEBRUARY 5,\s*2026",present
+H01,haryana-shops-amendment-2026.pdf,2,deemed commencement date,"effect from the 12th November, 2025",present
+H01,haryana-shops-amendment-2026.pdf,4,ordinance repeal and saving,"Ordinance No\. 4 of 2025.{0,220}deemed to have been done or taken under this Act",present
+H02,haryana-shops-amendment-2026.pdf,2,general branch threshold,except section 13A shall apply to the shops and establishments employing twenty or more workers,present
+H02,haryana-shops-amendment-2026.pdf,2,small shop branch,"section 13A.{0,95}less than twenty workers",present
+H03,haryana-shops-osh-registration.pdf,1,exemption power,powers conferred by Section 28,present
+H03,haryana-shops-osh-registration.pdf,1,after finalization of the rules,"registered under Section 3.{0,160}after finalization of the Haryana Rules",present
+H03,haryana-shops-osh-registration.pdf,1,notice expressly names both,under Section 13 or Section 13A,present
+H03,haryana-shops-parent-1958.pdf,26,enabling provision heading,"\b28.{0,130}Power to grant",present
+H04,haryana-shops-amendment-2026.pdf,2,registration deadline,"twenty or more workers shall, within a period of one month",present
+H04,haryana-shops-amendment-2026.pdf,2,certificate output,issue online registration certificate,present
+H04,haryana-shops-amendment-2026.pdf,3,intimation deadline,"less than twenty workers shall, within a period of one month",present
+H04,haryana-shops-amendment-2026.pdf,3,intimation identifier,Basic Information Performa ID Number,present
+H05,haryana-shops-amendment-2026.pdf,3,change deadline,seven days after the change has taken place,present
+H05,haryana-shops-amendment-2026.pdf,3,closure deadline,thirty days of closing,present
+H06,haryana-shops-amendment-2026.pdf,2,daily change,".nine hours., the words .ten hours.",present
+H06,haryana-shops-amendment-2026.pdf,2,overtime change,".fifty., the words and sign .one hundred fifty-six.",present
+H06,haryana-shops-amendment-2026.pdf,2,rest change,".five hours., the words .six hours.",present
+H06,haryana-shops-parent-1958.pdf,14,quarterly context,exceed fifty within a period,present
+H07,haryana-shops-parent-1958.pdf,15,ten-hour statutory spread-over,more tllan ten hours in a day,present
+H07,haryana-shops-section10-exemption.pdf,1,sections for exemption,Section 9 \(Opening and closing hours\) & Section 10 \(Close day\),present
+H07,haryana-shops-section10-exemption.pdf,1,spread-over including rest,inclusive of his interval for rest shall not exceed twelve hours,present
+H07,haryana-shops-parent-1958.pdf,17,weekly day off in other establishments,"one day in a week, in any other establishment",present
+H07,haryana-shops-section10-exemption.pdf,1,separate night-work application,from 08:00 PM to 06:00 AM shall apply for grant of exemption,present
+H07,haryana-shops-section10-exemption.pdf,2,applicable compliance preserved,all Labour Legislations applicable on the Establishment,present
+H08,haryana-shops-amendment-2026.pdf,3,intent in false-entry provision,with intent to deceive,present
+H08,haryana-shops-amendment-2026.pdf,3,wilful omission,wilfully omits,present
+H08,haryana-shops-amendment-2026.pdf,4,general penalty has no specific alternative,no penalty has been provided for such contravention,present
+TN01,tamil-nadu-urban-rules-original-gazette.pdf,13,2023 rules start,shall come into force on the 13th April 2023,present
+TN01,tamil-nadu-urban-second-amendment-2024.pdf,7,assent,5th July 2024,present
+TN01,tamil-nadu-urban-second-amendment-2024.pdf,7,deemed start,Sub-section \(1\) of section 36 shall be deemed to have come into force on the 13th day of April 2023,present
+TN01,tamil-nadu-urban-second-amendment-2024.pdf,15,new rulemaking words,may make rules prospectively or retrospectively,present
+TN02,tamil-nadu-urban-rules-original-gazette.pdf,265,original three-year term,period of three years from the date of issue,present
+TN02,tamil-nadu-urban-rules-2025-amendment.pdf,1,2025 March cutoff,31st day of March of the third year,present
+TN02,tamil-nadu-urban-local-bodies-2026-rules.pdf,1,later ten-year period,period of ten years from the date of issue,present
+TN03,tamil-nadu-urban-local-bodies-2026-rules.pdf,1,registration trigger,"registered under the Tamil Nadu Shops and Establishments Act, 1947",present
+TN03,tamil-nadu-urban-local-bodies-2026-rules.pdf,1,matched trade and location,the same premises and the same trade or business,present
+TN03,tamil-nadu-urban-local-bodies-2026-rules.pdf,1,other rules continue,shall not affect the operations of other provisions,present
+TN04,tamil-nadu-shops-act-1947.pdf,43,state threshold,employing ten or more workers,present
+TN04,tamil-nadu-shops-act-1947.pdf,43,twenty-four-hour deemed grant,"twenty four hours.{0,170}deemed to have been granted",present
+TN04,tamil-nadu-shops-registration-commencement.pdf,1,appointment for the 2018 Act,"Tamil Nadu Act 27 of 2018.{0,120}appoints the 02\.07\.2024",present
+TN05,tamil-nadu-urban-rules-original-gazette.pdf,263,initial schedules,"trade or business mentioned in Schedules I, II or III",present
+TN05,tamil-nadu-urban-rules-2025-amendment.pdf,1,addition for unlisted trades,"grant licence, for the trade or business other than the trade or business specified in the Schedules I, II and III",present
+TN06,tamil-nadu-urban-rules-2025-amendment.pdf,1,collection options,collected for one year or two years or three years,present
+TN06,tamil-nadu-urban-local-bodies-2026-rules.pdf,1,new term and renewal,renewed for successive period of ten years,present
+TN07,tamil-nadu-urban-local-bodies-act.pdf,90,principal vesting,118\. Vesting of public streets,present
+TN07,tamil-nadu-urban-local-bodies-act.pdf,90,withdrawal,"\(2\) The Government may, by notification, withdraw",present
+TN07,tamil-nadu-urban-section118-notice.pdf,1,authority invoked,sub-section \(2\) of section 118,present
+TN07,tamil-nadu-urban-section118-notice.pdf,1,object of the operative order,from the control of the Avadi City Municipal Corporation,present
+PB01,punjab-electricity-duty-act-translation-2026.pdf,2,authoritative Punjabi Gazette provenance,authoritative text thereof in Punjabi under section 6-A,present
+PB01,punjab-electricity-old-control.pdf,1,control exemption has section 12,section 12 of the Punjab Electricity,present
+H02,haryana-shops-parent-1958.pdf,6,definition in a recital,2\. \(1\) In lhis Act,present
+H07,haryana-shops-parent-1958.pdf,16,close day section,10\. \(1\) Savc as otherwise,present
+H07,haryana-shops-parent-1958.pdf,26,conditions of employment section,30\. \(1\) No woman,present
+H02,haryana-shops-parent-1958.pdf,27,rulemaking subsection,34\. \(1\) Government may make,present
+TN07,tamil-nadu-urban-local-bodies-act.pdf,7,municipality constitution section,3\. Constitution of municipality,present
+TN07,tamil-nadu-urban-local-bodies-act.pdf,14,councillor number fixation,7\. Fixation of total number of councillors,present
+TN07,tamil-nadu-urban-local-bodies-act.pdf,42,wards committee,49\. Constitution of wards committee,present
+TN07,tamil-nadu-urban-local-bodies-act.pdf,47,no-confidence and removal,"\(12\).{0,1400}52\. Government to remove Councillor",present
+TN07,tamil-nadu-urban-local-bodies-act.pdf,58,finance commission,72\. Constitution of Finance Commission,present
+TN07,tamil-nadu-urban-local-bodies-act.pdf,71,taxation appeal committee,100\. Taxation Appeals Committee,present
+TN01,tamil-nadu-urban-local-bodies-act.pdf,134,original rule power,198\. Power to make rules,present

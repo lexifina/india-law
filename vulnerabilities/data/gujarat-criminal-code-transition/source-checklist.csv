@@ -1,0 +1,145 @@
+finding,document,pdf_page,label,pattern,expect
+0,gujarat-rules-index.html,,High Court index's Criminal Manual notice identity,C\.2001/93 dated 03\.11\.2026,present
+0,gujarat-rules-index.html,,High Court index's Civil Manual notice identity,C\.2006/80 dated 03\.11\.2026,present
+0,gujarat-rules-index.html,,High Court index's Rules notice identity,C\.2002/93 dated 03\.11\.2026,present
+0,gujarat-criminal-manual-notification-2026.pdf,86,Last printed Criminal Manual serial,"301\..{0,75}Substitute the following",present
+0,gujarat-civil-manual-notification-2026.pdf,4,Last Civil Manual serial,"10\..{0,70}677",present
+0,gujarat-high-court-rules-notification-2026.pdf,5,Last High Court Rules serial,"23.{0,15}433",present
+0,bsa-commencement.pdf,2,Separate Evidence Act appointment notice,S\.O\. 849\(E\),present
+0,ncrb-bnss-crosswalk.html,,Official comparative security and maintenance chapters,CHAPTER X ORDER FOR MAINTENANCE OF WIVES,present
+0,ncrb-bns-crosswalk.html,,Official comparative classification of public tranquillity,CHAPTER\s*XI\s+OF OFFENCES AGAINST THE PUBLIC TRANQUILLITY,present
+0,ncrb-bsa-crosswalk.html,,Official comparative evidence text title,"BHARATIYA SAKSHYA ADHINIYAM, 2023",present
+1,gujarat-criminal-manual-notification-2026.pdf,1,Criminal Manual commencement instruction,effect from the date of publication in the Official Gazette,present
+1,gujarat-civil-manual-notification-2026.pdf,1,Civil Manual commencement instruction,effect from the date of publication in the Official Gazette,present
+1,gujarat-high-court-rules-notification-2026.pdf,1,High Court Rules commencement instruction,effect from the date of publication in the Official Gazette,present
+2,gujarat-rules-index.html,,High Court index date,C\.2001/93 dated 03\.11\.2026,present
+3,gujarat-criminal-manual-notification-2026.pdf,1,Manual's general commencement date,"came.in force on 1.{0,4} July, 2024",present
+3,bns-commencement.pdf,2,Official exception to the date,except the provision of sub-section \(2\) of section 106,present
+4,bnss-july-appointment.pdf,2,Appointment and First Schedule exception,"section 106\(2\) of the Bharatiya Nyaya Sanhita, 2023, in the First Schedule",present
+4,bns-commencement.pdf,2,BNS subsection exception for comparison,sub-section \(2\) of section 106,present
+5,gujarat-criminal-manual-notification-2026.pdf,1,Manual filed-proceeding wording,any pending proceeding filed before,present
+5,bnss-act.pdf,156,Central list and temporal predicate,"there is any appeal, application, trial, inquiry or investigation pending",present
+6,sci-parvinder-singh-2026.pdf,21,Ministerial act and inquiry,A mere ministerial act cannot be termed as an,present
+6,sci-parvinder-singh-2026.pdf,23,Complaint filed before the cognizance date,"cognizance was only taken subsequently, on 02\.07\.2024",present
+7,bnss-act.pdf,73,Prior hearing proviso at cognizance,no cognizance of an offence shall be taken,present
+7,sci-parvinder-singh-2026.pdf,24,Supreme Court's decision on noncompliance,the first proviso to Section 223\(1\) of the BNSS vitiates,present
+8,bnss-act.pdf,157,Exception and immediately-before condition,not being appointments as Special Magistrates,present
+9,bnss-act.pdf,157,Old sanction and absence of proceeding,any sanction accorded or consent given under the said Code,present
+9,bnss-act.pdf,157,No proceeding under that code,which no proceeding was commenced under that Code,present
+10,bnss-act.pdf,157,Earlier expired period,had expired on or before the commencement,present
+10,bnss-act.pdf,157,Longer period alone excluded,by reason only of the fact that a longer period,present
+11,gujarat-civil-manual-notification-2026.pdf,2,Civil Manual filed-proceeding wording,pending proceedings filed before,present
+11,bsa-act-2023.pdf,45,Statutory evidence saving list,"application, trial, inquiry, investigation, proceeding or appeal pending",present
+11,bsa-commencement.pdf,2,Evidence law's appointed date,"appoints the 1st day of July, 2024",present
+12,gujarat-criminal-manual-notification-2026.pdf,2,Area specified in the note,area comprising Ahmedabad City,present
+12,gujarat-criminal-manual-notification-2026.pdf,2,Two office labels,Chief Judicial Magistrate,present
+13,bnss-act.pdf,5,All or any powers as High Court directs,"such Magistrate shall have all or any of the.{0,35}powers",present
+13,bnss-act.pdf,5,Direction predicate,as the High Court may direct,present
+14,gujarat-civil-manual-notification-2026.pdf,2,Spelling in the note,Bharatiya Shakshya Adhiniyam,present
+14,gujarat-civil-manual-notification-2026.pdf,2,Spelling in the operative section reference,Bharatiya Sakshya Adhiniyam,present
+14,bsa-act-2023.pdf,1,Enacted title,BHARATIYA SAKSHYA ADHINIYAM,present
+15,gujarat-criminal-manual-notification-2026.pdf,6,Paragraph 20's published expiry locator,Magistrate shall act according to the provisions of section 187\(2\),present
+15,bnss-act.pdf,59,Initial custody subsection points to subsection 3,as provided in sub-section \(3\),present
+15,bnss-act.pdf,60,Total-period expiry rule,"on the expiry of the said period of ninety days, or sixty days",present
+16,gujarat-criminal-manual-notification-2026.pdf,5,Manual's aggregate-period wording,exceeding fifteen days in the whole or in parts,present
+16,bnss-act.pdf,59,Statute's separate initial window,at any time during the initial forty days or sixty days,present
+17,bnss-act.pdf,60,Ninety-day class,imprisonment for a term of ten years or more,present
+17,bnss-act.pdf,60,Sixty-day class,"sixty days, where the investigation relates to any other offence",present
+18,bnss-act.pdf,60,Readiness and furnishing requirement,released on bail if he is prepared to and does furnish bail,present
+18,bnss-act.pdf,60,Explanation I's condition,so long as he does not furnish bail,present
+19,gujarat-criminal-manual-notification-2026.pdf,2,General electronic production wording,production of accused through Audio Video,present
+19,gujarat-criminal-manual-notification-2026.pdf,4,Specific police-custody provision,produced before him in person for the first time,present
+19,bnss-act.pdf,60,Continued in-person requirement,subsequently every time till the accused remains in the custody of the police,present
+20,gujarat-criminal-manual-notification-2026.pdf,4,Manual's further judicial custody wording,extend further detention in judicial custody,present
+20,bnss-act.pdf,60,Permitted production modes in that branch,either in person or through the audio-video electronic means,present
+21,bnss-act.pdf,75,Recipients and advocate qualifier,furnish to the accused and the victim \(if represented,present
+22,gujarat-criminal-manual-notification-2026.pdf,19,Manual's phrase order,production or appearance of the accused and the victim,present
+22,bnss-act.pdf,75,Accused appearance before the separate recipient clause,"production or appearance of the accused, furnish to the accused and the victim",present
+23,crpc-1973-crpf.pdf,89,Earlier section 207 timing words,the Magistrate shall without delay furnish,present
+23,bnss-act.pdf,75,New fourteen-day ceiling,in no case beyond fourteen days,present
+24,gujarat-criminal-manual-notification-2026.pdf,20,Deemed furnishing on electronic supply,electronic form shall be considered as duly furnished,present
+24,bnss-act.pdf,75,Voluminous-document provision,if the Magistrate is satisfied that any such document is voluminous,present
+25,bnss-act.pdf,75,Police-report disclosure,230. In any case where the proceeding has been instituted on a police report,present
+25,bnss-act.pdf,75,Other-than-police-report disclosure,"231. Where, in a case instituted otherwise than on a police report",present
+25,bnss-act.pdf,75,Committal includes both institution routes,232. When in a case instituted on a police report or otherwise,present
+26,gujarat-criminal-manual-notification-2026.pdf,22,Manual's introductory section 231 reference,Cases where the provisions of section 231,present
+26,bnss-act.pdf,75,Both statutory institution paths,on a police report or otherwise,present
+26,bnss-act.pdf,75,Both disclosure sections named before committing,section 230 or section 231,present
+27,gujarat-criminal-manual-notification-2026.pdf,22,Earlier two-month instruction,within a period not exceeding two months from the date of submission,present
+27,gujarat-criminal-manual-notification-2026.pdf,23,New cognizance trigger,within 90 days from the date on which Magistrate takes,present
+27,bnss-act.pdf,76,Enacted new committal period,within a period of ninety days from the date of taking cognizance,present
+28,bnss-act.pdf,76,Official extension wording,period not exceeding one hundred and eighty days for the reasons to be recorded,present
+28,gujarat-criminal-manual-notification-2026.pdf,23,Manual stated conditions,period not exceeding 180 days for the reasons to be recorded,present
+29,bnss-act.pdf,76,Forwarding obligation,Any application filed before the Magistrate,present
+29,gujarat-criminal-manual-notification-2026.pdf,23,Applicants and forwarding event,Court of Session with the committal of the case,present
+30,gujarat-criminal-manual-notification-2026.pdf,25,Manual states the two-adjournment cap and procedure,not more than two adjournments may be granted,present
+30,bnss-act.pdf,105,Central adjournment proviso,not more than two adjournments may be granted,present
+31,bnss-act.pdf,89,Ceiling and exclusions,not punishable with death or imprisonment for life or imprisonment for a term exceeding,present
+32,gujarat-criminal-manual-notification-2026.pdf,27,Manual's three-year description,imprisonment for three years may be tried,present
+32,bnss-act.pdf,89,Statutory term ceiling,for a term exceeding three years,present
+33,gujarat-criminal-manual-notification-2026.pdf,27,Manual's separate listed-offence branch,offences specified in clause \(i\) to \(viii\) of this section shall be tried,present
+33,bnss-act.pdf,89,Statutory class of Magistrates,"Magistrate of the first class, shall try in a summary way",present
+34,gujarat-criminal-manual-notification-2026.pdf,27,Manual hearing and reasons,a reasonable opportunity of being heard and for the reasons to be recorded,present
+34,bnss-act.pdf,89,Central hearing and reason predicates,"after giving the accused a reasonable opportunity of being heard, for reasons to be recorded",present
+35,gujarat-criminal-manual-notification-2026.pdf,27,Manual three-month sentence cap,for a term exceeding three months shall be passed,present
+35,bnss-act.pdf,90,Central sentence cap,for a term exceeding three months shall be passed in the case of any conviction,present
+36,gujarat-criminal-manual-notification-2026.pdf,29,Paragraph 115 identifies section 258,Section 258 of the Bharatiya,present
+36,gujarat-criminal-manual-notification-2026.pdf,30,Manual extension and written reasons,period of 45 days for reasons to be recorded,present
+36,bnss-act.pdf,83,Central session-trial period,"thirty days from the date of.{0,30}completion of arguments",present
+37,bnss-act.pdf,121,General pronouncement event and period,"after the termination of the trial.{0,80}not later than forty-five days",present
+37,bnss-act.pdf,83,Sessions-trial clock starts with arguments,"from the date of.{0,30}completion of arguments",present
+38,gujarat-criminal-manual-through-02nov2026.pdf,66,Earlier paragraph contains both references,proviso to Section 256 and of section 317,present
+38,gujarat-criminal-manual-notification-2026.pdf,25,One insertion gives both new sections,section 279 and of section 355,present
+39,gujarat-criminal-manual-through-02nov2026.pdf,49,Earlier witness-commission locator,Section 503 of the Code of Criminal Procedure,present
+39,gujarat-criminal-manual-notification-2026.pdf,16,Both replacement addresses,"Section 284 of the Code of Criminal Procedure.{0,45}Section 319",present
+40,gujarat-civil-manual-notification-2026.pdf,2,Earlier privilege locators,section 123 or section 124,present
+40,gujarat-civil-manual-notification-2026.pdf,2,New privilege locators,section 129 or section 130,present
+40,bsa-act-2023.pdf,37,Separate new privilege sections,129\. No one shall be permitted,present
+40,evidence-act-1872.pdf,51,Earlier affairs of State privilege,123\. Evidence as to affairs of State,present
+41,gujarat-civil-manual-notification-2026.pdf,2,Old subsection and new clause,section 77\(b\),present
+41,gujarat-civil-manual-notification-2026.pdf,2,Companion legislature wording,Parliament or a State,present
+41,bsa-act-2023.pdf,26,New public-document evidence section,77. The following public documents,present
+42,gujarat-civil-manual-notification-2026.pdf,3,Historical list,"476, 476-A, 478 and 480",present
+42,gujarat-civil-manual-notification-2026.pdf,3,1973 Code list,"sections 340, 341 and 345",present
+42,gujarat-civil-manual-notification-2026.pdf,3,BNSS list,"sections 379, 380 and.{0,12}384",present
+43,gujarat-civil-manual-v1-pre.pdf,296,Existing subject-list conjunction,"or The Bharatiya Nagarik Suraksha Sanhita, 2023",present
+43,gujarat-civil-manual-notification-2026.pdf,4,New conjunction at paragraph 569,Substitute the word “and”,present
+44,gujarat-hc-rules-pre-2026.pdf,6,Earlier rule refers to Chapter VIII,Chapter VIII Code of Criminal Procedure,present
+44,gujarat-high-court-rules-notification-2026.pdf,2,New single-judge chapter text,Chapter IX of the Bharatiya,present
+44,bnss-act.pdf,36,New security chapter,CHAPTER IX SECURITY FOR KEEPING THE PEACE,present
+44,bnss-act.pdf,42,Separate new maintenance chapter,CHAPTER X ORDER FOR MAINTENANCE,present
+45,gujarat-hc-rules-pre-2026.pdf,6,Earlier roman-looking reference,Appeals under Section 341\(i\),present
+45,gujarat-high-court-rules-notification-2026.pdf,1,Subsection correction,"Section 341.{0,45}with.{0,10}\(1\)",present
+45,gujarat-high-court-rules-notification-2026.pdf,1,New appeal subsection,Section 380 \(1\),present
+46,gujarat-hc-rules-pre-2026.pdf,167,Earlier advocate-appearance chapter reference,Chapter XXVI of the Code of Criminal Procedure,present
+46,gujarat-high-court-rules-notification-2026.pdf,5,New chapter under Rule 433,Chapter XXVIII of,present
+46,bnss-act.pdf,118,New administration-of-justice heading,CHAPTER XXVIII PROVISIONS AS TO OFFENCES,present
+47,gujarat-criminal-manual-notification-2026.pdf,66,Annual Statement 11 public-tranquillity insertion,"Public tranquility Chapter 8.{0,160}Chapter IX of B\.N\.S",present
+47,bns-full.pdf,50,Chapter IX is elections,CHAPTER\s*IX\s+OF OFFENCES RELATING TO ELECTIONS,present
+47,bns-full.pdf,54,Chapter XI is public tranquillity,CHAPTER\s*XI\s+OF OFFENCES AGAINST THE PUBLIC TRANQUILLITY,present
+48,gujarat-criminal-manual-notification-2026.pdf,66,Contempt row begins at item 224,"224\..{0,150}Contempts of the",present
+48,gujarat-criminal-manual-notification-2026.pdf,67,Embedded text reads XII,"lawful authority.{0,180}Chapter XII, B\.N\.S",present
+48,bns-full.pdf,57,Chapter XII is offences by or relating to public servants,CHAPTER\s*XII\s+OF OFFENCES BY OR RELATING TO PUBLIC SERVANTS,present
+48,bns-full.pdf,59,Chapter XIII is contempt of authority,CHAPTER\s*XIII\s+OF CONTEMPTS OF THE LAWFUL AUTHORITY,present
+49,gujarat-criminal-manual-notification-2026.pdf,68,Document offences insertion leaves chapter implicit,"marks, Chapter XVIII.{0,155}IPC, 1860 / B\.N\.S",present
+49,bns-full.pdf,92,Enacted subject heading,CHAPTER\s*XVIII\s+OF OFFENCES RELATING TO DOCUMENTS AND TO PROPERTY MARKS,present
+50,gujarat-criminal-manual-through-02nov2026.pdf,320,Existing note prints XLII and XLVI,"Chapter XXXVI, XLII and XLVI \(section 330\)",present
+50,crpc-1973-crpf.pdf,164,1973 Code ends with Chapter XXXVII,CHAPTER XXXVII MISCELLANEOUS,present
+51,gujarat-criminal-manual-notification-2026.pdf,62,First half of the replacement anchor,"205\..{0,100}existing word .XXVII",present
+51,gujarat-criminal-manual-notification-2026.pdf,63,Second half of the replacement anchor,before the words and figures .\(section 369\),present
+51,gujarat-criminal-manual-through-02nov2026.pdf,320,Actual existing position in Note 2,XLVI \(section 330\),present
+52,gujarat-criminal-manual-notification-2026.pdf,85,Earlier heading and corrected old-code address,"Section 172.{0,100}Section 173",present
+52,crpc-1973-crpf.pdf,77,Old report provision,173. Report of police officer on completion,present
+52,bnss-act.pdf,62,New report provision,193\. \(1\) Every investigation under this Chapter,present
+53,gujarat-criminal-manual-notification-2026.pdf,85,Inserted BNSS counterpart,SECTION 394\(1\) OF THE BHARATIYA,present
+54,gujarat-criminal-manual-notification-2026.pdf,68,Public health receives BNS Chapter XV,Chapter XV of B\.N\.S,present
+54,gujarat-criminal-manual-notification-2026.pdf,68,Religion receives BNS Chapter XVI,"Chapter XVI, BNS",present
+54,bns-full.pdf,73,Chapter XV public health heading,CHAPTER\s*XV\s+OF OFFENCES AFFECTING THE PUBLIC HEALTH,present
+54,bns-full.pdf,77,Chapter XVI religion heading,CHAPTER\s*XVI\s+OF OFFENCES RELATING TO RELIGION,present
+55,gujarat-criminal-manual-notification-2026.pdf,2,Separate court-designation instruction,Court of Chief Metropolitan,present
+55,gujarat-criminal-manual-notification-2026.pdf,2,Two mapped court names,Additional Chief Judicial Magistrate,present
+56,gujarat-criminal-manual-notification-2026.pdf,14,Manual's woman Magistrate instruction,recorded by a woman Magistrate,present
+56,bnss-act.pdf,57,Central fallback and presence safeguard,in her absence by a male Magistrate in the presence of a woman,present
+57,gujarat-criminal-manual-notification-2026.pdf,15,Assistance in the Manual,interpreter or a special educator,present
+57,bnss-act.pdf,57,Recording requirement after assistance,shall be recorded through audio-video electronic means,present
+58,bnss-act.pdf,57,Evidence effect and correct statutory address,"examination-in-chief, as specified in section 142",present

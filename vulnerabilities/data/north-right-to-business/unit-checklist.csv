@@ -1,0 +1,162 @@
+group,label,document,pdf_page,pattern
+Punjab 2020 Act sections,1,punjab-principal-and-amendments.pdf,2,(?<![\w.])1\.\s+
+Punjab 2020 Act sections,2,punjab-principal-and-amendments.pdf,2,(?<![\w.])2\.\s+
+Punjab 2020 Act sections,3,punjab-principal-and-amendments.pdf,3,(?<![\w.])3\.\s+
+Punjab 2020 Act sections,4,punjab-principal-and-amendments.pdf,4,(?<![\w.])4\.\s+
+Punjab 2020 Act sections,5,punjab-principal-and-amendments.pdf,4,(?<![\w.])5\.\s+
+Punjab 2020 Act sections,6,punjab-principal-and-amendments.pdf,4,(?<![\w.])6\.\s+
+Punjab 2020 Act sections,7,punjab-principal-and-amendments.pdf,5,(?<![\w.])7\.\s+
+Punjab 2020 Act sections,8,punjab-principal-and-amendments.pdf,5,(?<![\w.])8\.\s+
+Punjab 2020 Act sections,9,punjab-principal-and-amendments.pdf,6,(?<![\w.])9\.\s+
+Punjab 2020 Act sections,10,punjab-principal-and-amendments.pdf,6,(?<![\w.])10\.\s+
+Punjab 2020 Act sections,11,punjab-principal-and-amendments.pdf,7,(?<![\w.])11\.\s+
+Punjab 2020 Act sections,12,punjab-principal-and-amendments.pdf,7,(?<![\w.])12\.\s+
+Punjab 2020 Act sections,13,punjab-principal-and-amendments.pdf,7,(?<![\w.])13\.\s+
+Punjab 2020 Act sections,14,punjab-principal-and-amendments.pdf,7,(?<![\w.])14\.\s+
+Punjab 2020 Act sections,15,punjab-principal-and-amendments.pdf,8,(?<![\w.])15\.\s+
+Punjab 2020 Act sections,16,punjab-principal-and-amendments.pdf,8,(?<![\w.])16\.\s+
+Punjab 2020 Act sections,17,punjab-principal-and-amendments.pdf,8,(?<![\w.])17\.\s+
+Punjab 2020 Act sections,18,punjab-principal-and-amendments.pdf,8,(?<![\w.])18\.\s+
+Punjab 2020 Act sections,19,punjab-principal-and-amendments.pdf,9,(?<![\w.])19\.\s+
+Punjab 2021 amendment sections,1,punjab-principal-and-amendments.pdf,10,(?<![\w.])1\.\s+
+Punjab 2021 amendment sections,2,punjab-principal-and-amendments.pdf,10,(?<![\w.])2\.\s+
+Punjab 2021 amendment sections,3,punjab-principal-and-amendments.pdf,11,(?<![\w.])3\.\s+
+Punjab 2021 amendment sections,4,punjab-principal-and-amendments.pdf,11,(?<![\w.])4\.\s+
+Punjab 2021 amendment sections,5,punjab-principal-and-amendments.pdf,11,(?<![\w.])5\.\s+
+Punjab 2021 amendment sections,6,punjab-principal-and-amendments.pdf,11,(?<![\w.])6\.\s+
+Punjab 2025 amendment sections,1,punjab-amendment-2025.pdf,2,(?<![\w.])1\.\s+
+Punjab 2025 amendment sections,2,punjab-amendment-2025.pdf,2,(?<![\w.])2\.\s+
+Punjab 2025 amendment sections,3,punjab-amendment-2025.pdf,2,(?<![\w.])3\.\s+
+Punjab 2025 amendment sections,4,punjab-amendment-2025.pdf,3,(?<![\w.])4\.\s+
+Punjab 2025 amendment sections,5,punjab-amendment-2025.pdf,3,(?<![\w.])5\.\s+
+Punjab 2025 amendment sections,6,punjab-amendment-2025.pdf,3,(?<![\w.])6\.\s+
+Punjab 2025 amendment sections,7,punjab-amendment-2025.pdf,3,(?<![\w.])7\.\s+
+Punjab 2025 amendment sections,8,punjab-amendment-2025.pdf,4,(?<![\w.])8\.\s+
+Punjab 2025 amendment sections,9,punjab-amendment-2025.pdf,4,(?<![\w.])9\.\s+
+Punjab 2025 amendment sections,10,punjab-amendment-2025.pdf,4,(?<![\w.])10\.\s+
+Punjab 2025 amendment sections,11,punjab-amendment-2025.pdf,4,(?<![\w.])11\.\s+
+Punjab 2025 amendment sections,12,punjab-amendment-2025.pdf,5,(?<![\w.])12\.\s+
+Punjab 2025 amendment sections,13,punjab-amendment-2025.pdf,6,(?<![\w.])13\.\s+
+Punjab 2025 rules,1,punjab-rules-2025.pdf,2,(?<![\w.])1\.\s+
+Punjab 2025 rules,2,punjab-rules-2025.pdf,2,(?<![\w.])2\.\s+
+Punjab 2025 rules,3,punjab-rules-2025.pdf,2,(?<![\w.])3\.\s+
+Punjab 2025 rules,4,punjab-rules-2025.pdf,3,(?<![\w.])4\.\s+
+Punjab 2025 rules,5,punjab-rules-2025.pdf,4,(?<![\w.])5\.\s+
+Punjab 2025 rules,6,punjab-rules-2025.pdf,7,(?<![\w.])6\.\s+
+Punjab 2025 rules,7,punjab-rules-2025.pdf,7,(?<![\w.])7\.\s+
+Punjab 2025 rules,8,punjab-rules-2025.pdf,8,(?<![\w.])8\.\s+
+Chandigarh English modifications,1,chandigarh-extension-2026.pdf,19,(?<![\w.])1\.\s+
+Chandigarh English modifications,2,chandigarh-extension-2026.pdf,19,(?<![\w.])2\.\s+
+Chandigarh English modifications,3,chandigarh-extension-2026.pdf,19,(?<![\w.])3\.\s+
+Chandigarh English modifications,4,chandigarh-extension-2026.pdf,19,(?<![\w.])4\.\s+
+Chandigarh English modifications,5,chandigarh-extension-2026.pdf,20,(?<![\w.])5\.\s+
+Chandigarh English modifications,6,chandigarh-extension-2026.pdf,20,(?<![\w.])6\.\s+
+Chandigarh English modifications,7,chandigarh-extension-2026.pdf,20,(?<![\w.])7\.\s+
+Chandigarh English modifications,8,chandigarh-extension-2026.pdf,20,(?<![\w.])8\.\s+
+Chandigarh English modifications,9,chandigarh-extension-2026.pdf,20,(?<![\w.])9\.\s+
+Chandigarh English modifications,10,chandigarh-extension-2026.pdf,20,(?<![\w.])10\.\s+
+Chandigarh English modifications,11,chandigarh-extension-2026.pdf,21,(?<![\w.])11\.\s+
+Chandigarh English modifications,12,chandigarh-extension-2026.pdf,21,(?<![\w.])12\.\s+
+Chandigarh English modifications,13,chandigarh-extension-2026.pdf,21,(?<![\w.])13\.\s+
+Chandigarh English modifications,14,chandigarh-extension-2026.pdf,21,(?<![\w.])14\.\s+
+Chandigarh English modifications,15,chandigarh-extension-2026.pdf,21,(?<![\w.])15\.\s+
+Chandigarh Hindi modifications,1,chandigarh-extension-2026.pdf,1,(?<![\w.])1\.\s+
+Chandigarh Hindi modifications,2,chandigarh-extension-2026.pdf,1,(?<![\w.])2\.\s+
+Chandigarh Hindi modifications,3,chandigarh-extension-2026.pdf,2,(?<![\w.])3\.\s+
+Chandigarh Hindi modifications,4,chandigarh-extension-2026.pdf,2,(?<![\w.])4\.\s+
+Chandigarh Hindi modifications,5,chandigarh-extension-2026.pdf,3,(?<![\w.])5\.\s+
+Chandigarh Hindi modifications,6,chandigarh-extension-2026.pdf,3,(?<![\w.])6\.\s+
+Chandigarh Hindi modifications,7,chandigarh-extension-2026.pdf,3,(?<![\w.])7\.\s+
+Chandigarh Hindi modifications,8,chandigarh-extension-2026.pdf,3,(?<![\w.])8\.\s+
+Chandigarh Hindi modifications,9,chandigarh-extension-2026.pdf,3,(?<![\w.])9\.\s+
+Chandigarh Hindi modifications,10,chandigarh-extension-2026.pdf,3,(?<![\w.])10\.\s+
+Chandigarh Hindi modifications,11,chandigarh-extension-2026.pdf,4,(?<![\w.])11\.\s+
+Chandigarh Hindi modifications,12,chandigarh-extension-2026.pdf,4,(?<![\w.])12\.\s+
+Chandigarh Hindi modifications,13,chandigarh-extension-2026.pdf,4,(?<![\w.])13\.\s+
+Chandigarh Hindi modifications,14,chandigarh-extension-2026.pdf,4,(?<![\w.])14\.\s+
+Chandigarh Hindi modifications,15,chandigarh-extension-2026.pdf,4,(?<![\w.])15\.\s+
+Haryana 2026 Act sections,1,haryana-act-2026.pdf,2,(?<![\w.])1\.\s+
+Haryana 2026 Act sections,2,haryana-act-2026.pdf,2,(?<![\w.])2\.\s+
+Haryana 2026 Act sections,3,haryana-act-2026.pdf,3,(?<![\w.])3\.\s+
+Haryana 2026 Act sections,4,haryana-act-2026.pdf,3,(?<![\w.])4\.\s+
+Haryana 2026 Act sections,5,haryana-act-2026.pdf,3,(?<![\w.])5\.\s+
+Haryana 2026 Act sections,6,haryana-act-2026.pdf,3,(?<![\w.])6\.\s+
+Haryana 2026 Act sections,7,haryana-act-2026.pdf,3,(?<![\w.])7\.\s+
+Haryana 2026 Act sections,8,haryana-act-2026.pdf,3,(?<![\w.])8\.\s+
+Haryana 2026 Act sections,9,haryana-act-2026.pdf,3,(?<![\w.])9\.\s+
+Haryana 2026 Act sections,10,haryana-act-2026.pdf,4,(?<![\w.])10\.\s+
+Haryana 2026 Act sections,11,haryana-act-2026.pdf,4,(?<![\w.])11\.\s+
+Haryana 2026 Act sections,12,haryana-act-2026.pdf,4,(?<![\w.])12\.\s+
+Haryana 2026 Act sections,13,haryana-act-2026.pdf,4,(?<![\w.])13\.\s+
+Haryana 2026 Act sections,14,haryana-act-2026.pdf,4,(?<![\w.])14\.\s+
+Haryana 2026 Act sections,15,haryana-act-2026.pdf,4,(?<![\w.])15\.\s+
+Haryana 2026 Act sections,16,haryana-act-2026.pdf,5,(?<![\w.])16\.\s+
+Haryana 2026 Act sections,17,haryana-act-2026.pdf,5,(?<![\w.])17\.\s+
+Haryana 2026 Act sections,18,haryana-act-2026.pdf,5,(?<![\w.])18\.\s+
+Haryana 2026 Act sections,19,haryana-act-2026.pdf,5,(?<![\w.])19\.\s+
+Haryana 2026 Act sections,20,haryana-act-2026.pdf,5,(?<![\w.])20\.\s+
+Haryana 2026 Act sections,21,haryana-act-2026.pdf,5,(?<![\w.])21\.\s+
+Punjab 2025 forms,I,punjab-rules-2025.pdf,9,"FORM\s*[-–]\s*I\b.{0,60}DECLARATION OF INTENT"
+Punjab 2025 forms,II,punjab-rules-2025.pdf,13,"FORM\s*[-–]\s*II\b.{0,60}DECLARATION OF INTENT"
+Punjab 2025 forms,I(E),punjab-rules-2025.pdf,17,FORM\s*[-–]\s*I\s*\(E\)
+Punjab 2025 forms,II(E),punjab-rules-2025.pdf,22,FORM\s*[-–]\s*II\s*\(E\)
+Punjab 2025 forms,III,punjab-rules-2025.pdf,28,FORM\s*[-–]\s*III\b
+Punjab 2025 forms,IV,punjab-rules-2025.pdf,31,FORM\s*[-–]\s*IV\b
+Punjab scrutiny committee seats,1,punjab-rules-2025.pdf,7,Deputy Commissioner Chairperson
+Punjab scrutiny committee seats,2,punjab-rules-2025.pdf,7,"General Manager, District Industries Member Centre-cum-Additional Chief Executive"
+Punjab scrutiny committee seats,3,punjab-rules-2025.pdf,7,Department of Town and Country Planning Member
+Punjab scrutiny committee seats,4,punjab-rules-2025.pdf,7,Department of Local Government Member
+Punjab scrutiny committee seats,5,punjab-rules-2025.pdf,7,Department of Revenue Member
+Punjab scrutiny committee seats,6,punjab-rules-2025.pdf,7,"Department of Labour \(Deputy Director, Factories\)"
+Punjab scrutiny committee seats,7,punjab-rules-2025.pdf,7,Department of Forest and Wildlife Member Preservation
+Punjab scrutiny committee seats,8,punjab-rules-2025.pdf,7,Punjab Pollution Control Board Member
+Punjab scrutiny committee seats,9,punjab-rules-2025.pdf,7,Nominee from Punjab Small Industries & Member Export Corporation
+Punjab approval table rows,1,chandigarh-extension-2026.pdf,33,"1\. The Punjab Municipal Act,1911"
+Punjab approval table rows,2,chandigarh-extension-2026.pdf,34,2\. The Punjab Regional and Town Planning
+Punjab approval table rows,3,chandigarh-extension-2026.pdf,34,3\. The Punjab Fire Prevention and Fire Safety Act
+Punjab approval table rows,4,chandigarh-extension-2026.pdf,34,4\. The Punjab Factory Rules
+Punjab approval table rows,5,chandigarh-extension-2026.pdf,34,5\. The Punjab Shops and Commercial
+Punjab approval table rows,6,chandigarh-extension-2026.pdf,34,6\. The Building and Other Construction
+Punjab approval table rows,7,chandigarh-extension-2026.pdf,34,"7\. The Factories Act, 1948"
+Punjab approval table rows,8,chandigarh-extension-2026.pdf,34,8\. The Water \(Prevention and
+Punjab approval table rows,9,chandigarh-extension-2026.pdf,35,9\. Department of Forest and Wildlife
+Punjab approval table rows,10,chandigarh-extension-2026.pdf,35,10\. Punjab Small Industries
+Chandigarh English approval table rows,1,chandigarh-extension-2026.pdf,21,1\. Punjab Municipal Corporation Act
+Chandigarh English approval table rows,2,chandigarh-extension-2026.pdf,21,2\. Capital of Punjab
+Chandigarh English approval table rows,3,chandigarh-extension-2026.pdf,21,3\. The Haryana Fire and Emergency Service Act
+Chandigarh English approval table rows,4,chandigarh-extension-2026.pdf,21,4\. Punjab Factory Rules
+Chandigarh English approval table rows,5,chandigarh-extension-2026.pdf,21,5\. Punjab Shops and Commercial
+Chandigarh English approval table rows,6,chandigarh-extension-2026.pdf,21,6\. Building and Other Construction Workers
+Chandigarh English approval table rows,7,chandigarh-extension-2026.pdf,21,7\. The Water \(Prevention and Control
+Chandigarh English approval table rows,8,chandigarh-extension-2026.pdf,22,8\. Department of Forest and Wildlife
+Chandigarh English approval table rows,9,chandigarh-extension-2026.pdf,22,9\. Chandigarh Power Distribution Limited
+Chandigarh English approval table rows,10,chandigarh-extension-2026.pdf,22,10\. Water Supply Bye-Laws
+Chandigarh Hindi approval table rows,1,chandigarh-extension-2026.pdf,4,1\. पंिाब नगर जनगम
+Chandigarh Hindi approval table rows,2,chandigarh-extension-2026.pdf,4,2\. पंिाब की रािधानी
+Chandigarh Hindi approval table rows,3,chandigarh-extension-2026.pdf,4,3\. हररयाणा अजि
+Chandigarh Hindi approval table rows,4,chandigarh-extension-2026.pdf,4,4\. पंिाब कारखाना
+Chandigarh Hindi approval table rows,5,chandigarh-extension-2026.pdf,5,5\. पंिाब िुकान
+Chandigarh Hindi approval table rows,6,chandigarh-extension-2026.pdf,5,6\. भवन एवं अन्द्य
+Chandigarh Hindi approval table rows,7,chandigarh-extension-2026.pdf,5,7\. िल \(प्रिूषण
+Chandigarh Hindi approval table rows,8,chandigarh-extension-2026.pdf,5,8\. वन एवं वन्द्यिीव
+Chandigarh Hindi approval table rows,9,chandigarh-extension-2026.pdf,5,9\. चण्डीगढ़ जवद्युत्
+Chandigarh Hindi approval table rows,10,chandigarh-extension-2026.pdf,5,10\. िलापूर्तग
+Haryana approval table rows,1,haryana-act-2026.pdf,6,1\. Town and Country Planning Department
+Haryana approval table rows,2,haryana-act-2026.pdf,6,2\. Urban Local Bodies Department
+Haryana approval table rows,3,haryana-act-2026.pdf,6,3\. Fire Department
+Haryana approval table rows,4,haryana-act-2026.pdf,6,4\. Haryana State Pollution Control Board
+Haryana approval table rows,5,haryana-act-2026.pdf,6,5\. Haryana State Industrial and Infrastructure Development
+Haryana approval table rows,6,haryana-act-2026.pdf,6,6\. Labour Department
+Haryana approval table services,1(i),haryana-act-2026.pdf,6,\(i\) Change of land use in industrial zone
+Haryana approval table services,1(ii),haryana-act-2026.pdf,6,\(ii\) NOC for establishment of unit
+Haryana approval table services,1(iii),haryana-act-2026.pdf,6,\(iii\) NOC for unit falling outside
+Haryana approval table services,1(iv),haryana-act-2026.pdf,6,\(iv\) Building plan approval
+Haryana approval table services,2(i),haryana-act-2026.pdf,6,\(i\) Change of land use in industrial area within municipal limit
+Haryana approval table services,2(ii),haryana-act-2026.pdf,6,\(ii\) Approval of building plan
+Haryana approval table services,3(h),haryana-act-2026.pdf,6,\(h\) Fire Fighting Scheme
+Haryana approval table services,3(ii),haryana-act-2026.pdf,6,\(ii\) NOC for Fire Service
+Haryana approval table services,4(i),haryana-act-2026.pdf,6,\(i\) Consent for establishment
+Haryana approval table services,4(j),haryana-act-2026.pdf,6,\(j\) Consent to operate
+Haryana approval table services,5(i),haryana-act-2026.pdf,6,\(i\) Building plan approval
+Haryana approval table services,5(ii),haryana-act-2026.pdf,6,\(ii\) Issue of plinth level certificate
+Haryana approval table services,6(i),haryana-act-2026.pdf,6,\(i\) Shop registration

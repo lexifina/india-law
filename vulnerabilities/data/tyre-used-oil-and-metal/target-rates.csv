@@ -1,0 +1,30 @@
+table,category,document,pdf_page,financial_year,rate_percent,base,continues
+new-tyre recycling targets,new tyres,waste-tyre-amendment-2022.pdf,11,2022-2023,35,2020-2021,False
+new-tyre recycling targets,new tyres,waste-tyre-amendment-2022.pdf,11,2023-2024,70,2021-2022,False
+new-tyre recycling targets,new tyres,waste-tyre-amendment-2022.pdf,11,2024-2025,100,2022-2023,False
+base or lubrication oil recycling targets,oil producers,used-oil-amendment-2023.pdf,14,2024-2025,5,2022-2023,False
+base or lubrication oil recycling targets,oil producers,used-oil-amendment-2023.pdf,14,2025-2026,10,2023-2024,False
+base or lubrication oil recycling targets,oil producers,used-oil-amendment-2023.pdf,14,2026-2027,20,2024-2025,False
+base or lubrication oil recycling targets,oil producers,used-oil-amendment-2023.pdf,14,2027-2028,20,2025-2026,False
+base or lubrication oil recycling targets,oil producers,used-oil-amendment-2023.pdf,14,2028-2029,40,2026-2027,False
+base or lubrication oil recycling targets,oil producers,used-oil-amendment-2023.pdf,14,2029-2030,40,2027-2028,False
+base or lubrication oil recycling targets,oil producers,used-oil-amendment-2023.pdf,14,2030-2031,50,(Y-2),True
+metal recycling targets,metal producers,non-ferrous-scrap-amendment-2025.pdf,22,2026-2027,10,Y-X,False
+metal recycling targets,metal producers,non-ferrous-scrap-amendment-2025.pdf,22,2027-2028,10,Y-X,False
+metal recycling targets,metal producers,non-ferrous-scrap-amendment-2025.pdf,22,2028-2029,30,Y-X,False
+metal recycling targets,metal producers,non-ferrous-scrap-amendment-2025.pdf,22,2029-2030,30,Y-X,False
+metal recycling targets,metal producers,non-ferrous-scrap-amendment-2025.pdf,22,2030-2031,50,Y-X,False
+metal recycling targets,metal producers,non-ferrous-scrap-amendment-2025.pdf,22,2031-2032,50,Y-X,False
+metal recycling targets,metal producers,non-ferrous-scrap-amendment-2025.pdf,22,2032-2033,75,Y-X,True
+metal recycled-content targets,Aluminium,non-ferrous-scrap-amendment-2025.pdf,23,2028-29,5,denominator in Schedule XIII footnote,False
+metal recycled-content targets,Aluminium,non-ferrous-scrap-amendment-2025.pdf,23,2029-30,10,denominator in Schedule XIII footnote,False
+metal recycled-content targets,Aluminium,non-ferrous-scrap-amendment-2025.pdf,23,2030-31,10,denominator in Schedule XIII footnote,False
+metal recycled-content targets,Aluminium,non-ferrous-scrap-amendment-2025.pdf,23,2031-32,10,denominator in Schedule XIII footnote,False
+metal recycled-content targets,Copper,non-ferrous-scrap-amendment-2025.pdf,23,2028-29,5,denominator in Schedule XIII footnote,False
+metal recycled-content targets,Copper,non-ferrous-scrap-amendment-2025.pdf,23,2029-30,10,denominator in Schedule XIII footnote,False
+metal recycled-content targets,Copper,non-ferrous-scrap-amendment-2025.pdf,23,2030-31,15,denominator in Schedule XIII footnote,False
+metal recycled-content targets,Copper,non-ferrous-scrap-amendment-2025.pdf,23,2031-32,20,denominator in Schedule XIII footnote,False
+metal recycled-content targets,Zinc,non-ferrous-scrap-amendment-2025.pdf,23,2028-29,5,denominator in Schedule XIII footnote,False
+metal recycled-content targets,Zinc,non-ferrous-scrap-amendment-2025.pdf,23,2029-30,10,denominator in Schedule XIII footnote,False
+metal recycled-content targets,Zinc,non-ferrous-scrap-amendment-2025.pdf,23,2030-31,15,denominator in Schedule XIII footnote,False
+metal recycled-content targets,Zinc,non-ferrous-scrap-amendment-2025.pdf,23,2031-32,25,denominator in Schedule XIII footnote,False

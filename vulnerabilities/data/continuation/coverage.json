@@ -1,0 +1,606 @@
+{
+  "access_date": "2026-12-08",
+  "india_law_snapshot": "758a0a03fcbecc8579e061fd4681f2662a2c9506",
+  "global_law_snapshot": "f2c98dd20ed447881b3e22f94c51c840faf89025",
+  "india_code": {
+    "central": {
+      "acts_collection": {
+        "items_read": 848,
+        "items_reported": 848,
+        "raw_page_stream_sha256": "b469029e2dc684c0e18d74658ec54038641cba60bc511980ff8d191a8bd448f0"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 406,
+        "indexed_in_india_law": 442
+      },
+      "excluded": {
+        "duplicate_section_records": 3,
+        "missing_structured_text_or_identifier": 2496
+      },
+      "flags": {
+        "missing_subunit": 515,
+        "placeholder_ref": 54,
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 745,
+      "section_coverage": {
+        "additional_act_index_entry": 14010,
+        "indexed_in_india_law": 18948,
+        "outside_catalogued_acts": 9
+      },
+      "section_files_screened": 32967,
+      "section_groups_screened": 793,
+      "sections_collection": {
+        "items_read": 35466,
+        "items_reported": 35466,
+        "raw_page_stream_sha256": "494931da82ce6702467bdba58aed2902bb7406b43c765096d6790679bd919962"
+      }
+    },
+    "rajasthan": {
+      "acts_collection": {
+        "items_read": 481,
+        "items_reported": 481,
+        "raw_page_stream_sha256": "1ac5e145d9bf59fbed8a531f1526f1cfbcc005544c5ce51ffc178be4472e5fd9"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 481
+      },
+      "excluded": {
+        "ambiguous_section_versions": 3,
+        "missing_structured_text_or_identifier": 916
+      },
+      "flags": {
+        "missing_subunit": 132,
+        "target_outside_section_index": 2
+      },
+      "possible_placeholders": 1,
+      "section_coverage": {
+        "additional_act_index_entry": 5811,
+        "outside_catalogued_acts": 136
+      },
+      "section_files_screened": 5947,
+      "section_groups_screened": 217,
+      "sections_collection": {
+        "items_read": 6869,
+        "items_reported": 6869,
+        "raw_page_stream_sha256": "331607ed92f0d3200e9dec1ff9df129991ee271e32e81ff92b9360bc3cbbbdfb"
+      }
+    },
+    "uttar-pradesh": {
+      "acts_collection": {
+        "items_read": 424,
+        "items_reported": 424,
+        "raw_page_stream_sha256": "c84b91eb5447a0fd7cbfddb64bd2f0a4fcbda315167b79fd47da57ff612f793b"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 424
+      },
+      "excluded": {
+        "ambiguous_section_versions": 2,
+        "missing_structured_text_or_identifier": 96
+      },
+      "flags": {
+        "missing_subunit": 119,
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {
+        "additional_act_index_entry": 9125,
+        "outside_catalogued_acts": 4
+      },
+      "section_files_screened": 9129,
+      "section_groups_screened": 330,
+      "sections_collection": {
+        "items_read": 9229,
+        "items_reported": 9229,
+        "raw_page_stream_sha256": "46be64b600da04fdc579cb6841378deef62f4781324e9aa3e69cbe9b327556a8"
+      }
+    },
+    "andaman-and-nicobar-islands": {
+      "acts_collection": {
+        "items_read": 70,
+        "items_reported": 70,
+        "raw_page_stream_sha256": "48f25ca39666f758c6477fc6a06059334a07a7428a1253fd152a1a26bb9a2459"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 70
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 169
+      },
+      "flags": {
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {
+        "additional_act_index_entry": 10
+      },
+      "section_files_screened": 10,
+      "section_groups_screened": 3,
+      "sections_collection": {
+        "items_read": 179,
+        "items_reported": 179,
+        "raw_page_stream_sha256": "f73f4eb080b013664e3a9af2a7575f518459227690bb541dcb6bef462da04869"
+      }
+    },
+    "chandigarh": {
+      "acts_collection": {
+        "items_read": 263,
+        "items_reported": 263,
+        "raw_page_stream_sha256": "3ca1d2d2e5c6fdd22a7a7c8486339f2d19ee6f6c9a0c2f4755b9880efa55ef54"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 263
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 186
+      },
+      "flags": {
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {},
+      "section_files_screened": 0,
+      "section_groups_screened": 0,
+      "sections_collection": {
+        "items_read": 186,
+        "items_reported": 186,
+        "raw_page_stream_sha256": "9452671f420a0b59140b68f52747f821ce98344dfe70d924db5dc9ed4b3e9849"
+      }
+    },
+    "delhi": {
+      "acts_collection": {
+        "items_read": 142,
+        "items_reported": 142,
+        "raw_page_stream_sha256": "1f87f1a50413fe51b7185fb262e5bb46f676187751442c1d0f27e15f424a1b63"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 142
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 1
+      },
+      "flags": {
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {},
+      "section_files_screened": 0,
+      "section_groups_screened": 0,
+      "sections_collection": {
+        "items_read": 1,
+        "items_reported": 1,
+        "raw_page_stream_sha256": "670ab48c339f69749203abc885ed08496e71dd956bdd1557c74f707573714366"
+      }
+    },
+    "gujarat": {
+      "acts_collection": {
+        "items_read": 246,
+        "items_reported": 246,
+        "raw_page_stream_sha256": "b815bd220a5c6fe6f655a93cab897da4199316725346fa9b5156970be5e57510"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 246
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 1
+      },
+      "flags": {
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {},
+      "section_files_screened": 0,
+      "section_groups_screened": 0,
+      "sections_collection": {
+        "items_read": 1,
+        "items_reported": 1,
+        "raw_page_stream_sha256": "b62b273bf0ffd62737573f9d5067a00bf6064a84e7f8a6af93f3b1b0d964d221"
+      }
+    },
+    "haryana": {
+      "acts_collection": {
+        "items_read": 272,
+        "items_reported": 272,
+        "raw_page_stream_sha256": "a94cfa669ee42dd7f2545bb3b4ee5a28fb39d72f0bdea39e55e5cd4ce4c28f60"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 272
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 1
+      },
+      "flags": {
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {},
+      "section_files_screened": 0,
+      "section_groups_screened": 0,
+      "sections_collection": {
+        "items_read": 1,
+        "items_reported": 1,
+        "raw_page_stream_sha256": "e4a552cdb73d95d9f8bd27ad679d3487828cfda2a81c5465c45bffd7b6f23c52"
+      }
+    },
+    "jammu-and-kashmir": {
+      "acts_collection": {
+        "items_read": 132,
+        "items_reported": 132,
+        "raw_page_stream_sha256": "91e2f32cb4f06dc68f24f8b7113758acb9eefcfc0ebe6c20437ad9d0abb06a7b"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 132
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 79
+      },
+      "flags": {
+        "missing_subunit": 12,
+        "placeholder_ref": 3,
+        "target_outside_section_index": 1
+      },
+      "possible_placeholders": 48,
+      "section_coverage": {
+        "additional_act_index_entry": 4565
+      },
+      "section_files_screened": 4565,
+      "section_groups_screened": 130,
+      "sections_collection": {
+        "items_read": 4644,
+        "items_reported": 4644,
+        "raw_page_stream_sha256": "b968f5a988b1baa18c705ab0ca2de603e560467ee5a7f9477ee7aca927be85a6"
+      }
+    },
+    "jharkhand": {
+      "acts_collection": {
+        "items_read": 161,
+        "items_reported": 161,
+        "raw_page_stream_sha256": "b00d666b7b0d3f226418c2a8eb797d5974611f8990acc7f0ae8565a891bdce2f"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 161
+      },
+      "excluded": {
+        "ambiguous_section_versions": 1,
+        "missing_structured_text_or_identifier": 9
+      },
+      "flags": {
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {
+        "additional_act_index_entry": 789,
+        "outside_catalogued_acts": 46
+      },
+      "section_files_screened": 835,
+      "section_groups_screened": 19,
+      "sections_collection": {
+        "items_read": 846,
+        "items_reported": 846,
+        "raw_page_stream_sha256": "ba774e047589bbbba8e2c8dc051f1a0b1e57759f1c9d6599c83dd0c9e2700333"
+      }
+    },
+    "kerala": {
+      "acts_collection": {
+        "items_read": 651,
+        "items_reported": 651,
+        "raw_page_stream_sha256": "f10a5cec7870e736cbd470b15f76ef4d9f5a7c5bcf9c41b731fb3ec1203f8454"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 650
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 1
+      },
+      "flags": {
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {
+        "additional_act_index_entry": 6
+      },
+      "section_files_screened": 6,
+      "section_groups_screened": 1,
+      "sections_collection": {
+        "items_read": 7,
+        "items_reported": 7,
+        "raw_page_stream_sha256": "616306f6cda9b98ff3996f1ae2c2f3ba57823e6bfef7cc1a43ab5a6fe4ea68e2"
+      }
+    },
+    "madhya-pradesh": {
+      "acts_collection": {
+        "items_read": 269,
+        "items_reported": 269,
+        "raw_page_stream_sha256": "dc6b16e8c028e761647b512c5acef9a1e7a0933e7820eff3043cb90ff65eb42d"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 269
+      },
+      "excluded": {},
+      "flags": {
+        "missing_subunit": 1,
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {
+        "additional_act_index_entry": 11
+      },
+      "section_files_screened": 11,
+      "section_groups_screened": 1,
+      "sections_collection": {
+        "items_read": 11,
+        "items_reported": 11,
+        "raw_page_stream_sha256": "6f2287fa6cde8c09bb12b913e6a60f3a383db503ad6c85390915ecdcfce50a07"
+      }
+    },
+    "maharashtra": {
+      "acts_collection": {
+        "items_read": 470,
+        "items_reported": 470,
+        "raw_page_stream_sha256": "61d2c4d3e61a0e74f6d6500b1ead35ec08f3375dd7a6c11afb8a659b8fb5d6c1"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 218,
+        "indexed_in_india_law": 252
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 1834
+      },
+      "flags": {
+        "missing_subunit": 98,
+        "placeholder_ref": 2,
+        "target_outside_section_index": 1
+      },
+      "possible_placeholders": 9,
+      "section_coverage": {
+        "additional_act_index_entry": 2331,
+        "indexed_in_india_law": 7002,
+        "outside_catalogued_acts": 20
+      },
+      "section_files_screened": 9353,
+      "section_groups_screened": 311,
+      "sections_collection": {
+        "items_read": 11187,
+        "items_reported": 11187,
+        "raw_page_stream_sha256": "d1afbb03ee943f24347a91c1b521c3fe5d5798d17429211d7c4306813c58515f"
+      }
+    },
+    "meghalaya": {
+      "acts_collection": {
+        "items_read": 109,
+        "items_reported": 109,
+        "raw_page_stream_sha256": "9e1c2d2464401e9dfc7c79b4a158b7a59378dcd23180fdaf23b9cc616fff7eb7"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 109
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 21
+      },
+      "flags": {
+        "missing_subunit": 22,
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {
+        "additional_act_index_entry": 3012
+      },
+      "section_files_screened": 3012,
+      "section_groups_screened": 105,
+      "sections_collection": {
+        "items_read": 3033,
+        "items_reported": 3033,
+        "raw_page_stream_sha256": "9bde8b5e5dc7e8df487dc6c55630065db8a8314680a9e01c7e03fe6e9ab0295f"
+      }
+    },
+    "puducherry": {
+      "acts_collection": {
+        "items_read": 104,
+        "items_reported": 104,
+        "raw_page_stream_sha256": "6f0848345de3678c655c26187fa6f9781b042416f059b94c54a274f6f58dc86c"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 104
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 4
+      },
+      "flags": {
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {},
+      "section_files_screened": 0,
+      "section_groups_screened": 0,
+      "sections_collection": {
+        "items_read": 4,
+        "items_reported": 4,
+        "raw_page_stream_sha256": "a1a517cdb4d0206d1e23395973ebde507270172f35ee9e5248fff56e213d138c"
+      }
+    },
+    "punjab": {
+      "acts_collection": {
+        "items_read": 354,
+        "items_reported": 354,
+        "raw_page_stream_sha256": "87d7fcd7a00edf46f15b91214c03c1c26b90efbb31653a9c8c84aaaaec880933"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 354
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 2
+      },
+      "flags": {
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {},
+      "section_files_screened": 0,
+      "section_groups_screened": 0,
+      "sections_collection": {
+        "items_read": 2,
+        "items_reported": 2,
+        "raw_page_stream_sha256": "d96eae5d3c272e5e3b8b7deeec867935341b4a9afa973421ba1de93167d96bb6"
+      }
+    },
+    "tamil-nadu": {
+      "acts_collection": {
+        "items_read": 404,
+        "items_reported": 404,
+        "raw_page_stream_sha256": "8a88a1722a28b00c9f3fa254b9244d15596092bdd1f4892f769af75d5b261236"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 404
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 141
+      },
+      "flags": {
+        "missing_subunit": 43,
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {
+        "additional_act_index_entry": 929,
+        "outside_catalogued_acts": 2
+      },
+      "section_files_screened": 931,
+      "section_groups_screened": 48,
+      "sections_collection": {
+        "items_read": 1072,
+        "items_reported": 1072,
+        "raw_page_stream_sha256": "a3a9a38c80c7fa7d62c5f13dd87b83379ee576c828057de018cd795c079889ba"
+      }
+    },
+    "telangana": {
+      "acts_collection": {
+        "items_read": 293,
+        "items_reported": 293,
+        "raw_page_stream_sha256": "c33f1b4d6c86a3a46da92b3ebcef70dbc30ed97f68632951e2daa9efbf8d7986"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 293
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 92
+      },
+      "flags": {
+        "missing_subunit": 9,
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 4,
+      "section_coverage": {
+        "additional_act_index_entry": 1450
+      },
+      "section_files_screened": 1450,
+      "section_groups_screened": 108,
+      "sections_collection": {
+        "items_read": 1542,
+        "items_reported": 1542,
+        "raw_page_stream_sha256": "387b46a4e5146a0790ab0be96fd6abed1f53bf59234f8f387a5ccf5bcfff8dd2"
+      }
+    },
+    "uttarakhand": {
+      "acts_collection": {
+        "items_read": 279,
+        "items_reported": 279,
+        "raw_page_stream_sha256": "74251a7d2e7487e23ac23aaa232686658932e6e04bf89bd3abaee4a2a78d19a9"
+      },
+      "catalogue_act_ids": {
+        "additional_act_index_entry": 279
+      },
+      "excluded": {
+        "missing_structured_text_or_identifier": 233
+      },
+      "flags": {
+        "missing_subunit": 17,
+        "target_outside_section_index": 0
+      },
+      "possible_placeholders": 0,
+      "section_coverage": {
+        "additional_act_index_entry": 382
+      },
+      "section_files_screened": 382,
+      "section_groups_screened": 18,
+      "sections_collection": {
+        "items_read": 615,
+        "items_reported": 615,
+        "raw_page_stream_sha256": "dc416ad106a9b0c355f2fa138f967fb40986de554468d253553db23d246f0349"
+      }
+    }
+  },
+  "india_code_nagaland": {
+    "acts": {
+      "collection": "8d828482-977c-46fe-9a89-e302b236bc34",
+      "page_size": 100,
+      "pages_cached": 3,
+      "pages_reported": 3,
+      "items_cached": 246,
+      "items_reported": 246
+    },
+    "sections": {
+      "collection": "4e04e4e2-296d-4826-aa94-3a585f22f6ac",
+      "page_size": 100,
+      "pages_cached": 1,
+      "pages_reported": 0,
+      "items_cached": 0,
+      "items_reported": 0
+    }
+  },
+  "gazette_dates": {
+    "as_of": "2026-12-08",
+    "coverage": {
+      "central/gazette": 22020,
+      "regulators/ibbi": 230,
+      "regulators/irdai": 443,
+      "regulators/pfrda": 287,
+      "regulators/trai": 587,
+      "states/gazette": 39527,
+      "union-territories/gazette": 2238
+    },
+    "observations": {
+      "explicit_expiry_cue": 25,
+      "files": 65332,
+      "files_with_publication_date": 63785,
+      "later_date_substitutions": 523,
+      "named_instrument_hint": 60,
+      "published_after_earlier_date": 207
+    }
+  },
+  "repeal_references": {
+    "files/central/acts/*/schedule-*.md": 383,
+    "files/central/acts/*/sec-*.md": 20580,
+    "files/central/gazette/**/*.md": 22020,
+    "files/constitution/art-*.md": 499,
+    "files/regulators/**/*.md": 1547,
+    "files/states/*/acts/*/schedule-*.md": 197,
+    "files/states/*/acts/*/sec-*.md": 10893,
+    "files/states/*/gazette/**/*.md": 39527,
+    "files/union-territories/*/gazette/**/*.md": 2238,
+    "hit_files": 1099,
+    "hit_title_years": 182,
+    "registered_titles": 218,
+    "rows/before_repeal": 1033,
+    "rows/commencement_unverified": 985,
+    "rows/on_or_after_repeal": 131,
+    "rows/undated_provision": 187,
+    "verified_distinct_title_years": 216
+  },
+  "definition_references": {
+    "files": 31481,
+    "direct_citations": 300,
+    "parent_resolved": 120,
+    "target_label_extracted": 101,
+    "flags": 8
+  },
+  "india_code_inventory": {
+    "direct_jurisdictions": 37,
+    "act_records_reported": 11452,
+    "section_collections_with_records": 19,
+    "section_collections_without_records": 18,
+    "section_records_read": 74895,
+    "section_bodies_screened": 68598,
+    "section_candidate_flags": 1031
+  }
+}

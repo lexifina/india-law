@@ -1,0 +1,72 @@
+finding,document,pdf_page,label,pattern,expect
+GA01,goa-port-1964.pdf,1,Goa Gazette prints 132(J) and 1964,"132 \(J\) of the Major Port Trusts Act, 1964",present
+GA01,major-port-trusts-mumbai.pdf,1,Principal Act number and year,Act No\. 38 of 1963,present
+GA01,major-port-trusts-mumbai.pdf,55,Subsection one of the Gazette publication provision,\(1\) Any requirement in this Act that a notification,present
+GA01,major-port-trusts-mumbai.pdf,55,Subsection two of the Gazette publication provision,"\(2\) Any notification, order, rule or regulation",present
+GA02,port-commencement.pdf,1,3 November 2021 Act commencement,"appoints the 3rd day of November, 2021",present
+GA02,major-port-authorities-gazette.pdf,25,Repeal of the old Act,"The Major Port Trusts Act, 1963 is here\s*by repealed",present
+GA02,major-port-authorities-gazette.pdf,18,Temporary TAMP functions until the board is constituted,"until the constitution of the Adjudicatory Board, the Tariff Authority for Major Ports",present
+GA02,port-board-2025.pdf,2,Transfer at the constitution of the new board,shall cease to exist from the date of constitution of the Adjudicatory Board,present
+GA03,jnpa-2024-order.pdf,1,Old section 111 is the source of the March 2019 guidelines,"Section 111 of the Major Port Trusts Act, 1963.*?dated 5 March 2019 issued Tariff Guidelines, 2019",present
+GA03,major-port-authorities-gazette.pdf,26,Continued force depends on two savings conditions,if in force at the commencement of this Act and not inconsistent,present
+GA03,major-port-authorities-gazette.pdf,20,Guidelines remit expressly excludes tariff-setting,"functions, other than tariff setting.*?Tariff Guidelines of 2005, 2008, 2013, 2018 and 2019",present
+GA04,drawback-january-2026.pdf,2,English Gazette gives Act 11 of 1944,"the Central Excise Act, 1944 \(11 of 1944\)",present
+GA04,central-excise-act.pdf,6,Correct Act identifier,ACT NO\. 1 OF 1944,present
+GA04,central-excise-act.pdf,84,Section 37 rulemaking power,37\. Power of Central Government to make rules,present
+GA05,finance-act-2025.pdf,42,Statutory cut-off and appointment,"31A\.\s*\(1\) The Central Government shall, by notification, constitute one",present
+GA05,excise-2025-dispute-resolution.pdf,2,New four boards appointed by notification,4\. Interim Board for Settlement-IV Chennai,present
+GA06,pfrda-act-publisher.pdf,17,Standalone Act file cites section 28,For the purposes of adjudging under section 28,present
+GA06,pfrda-compendium.pdf,26,2026 compendium adds section 16(7),For the purposes of adjudging under 2\s*\[sub-section \(7\) of section 16 or section 28,present
+GA06,pfrda-adjudication-2026.pdf,3,Amendment updates regulation 3 to match the Act,In regulation 3 .*?section 28.*?sub-section \(7\) of section 16 or section 28,present
+GA07,indian-stamp-act.pdf,20,Central remit names selected instruments,in relation to stamp-duty in respect of bills of exchange,present
+GA07,indian-stamp-act.pdf,20,Other duties generally allocated to State Government,"Save as aforesaid, the State Government",present
+GA08,nnmc-act.pdf,29,One-year clock from enactment,one year after the enactment of this Act,present
+GA08,nnmc-commencement.pdf,2,Operative list includes section 56 subsection 5,sub-section \(5\) of section 56 of the said Act shall come into force,present
+GA08,nnmc-rules.pdf,13,Commission's decision must respect subsection 56(5),period of one year .*?sub-section \(5\) of section 56,present
+GA09,nnmc-rules.pdf,13,Rule 21(d) uses two dental examples,"association of dental professionals, association of resident dentists",present
+GA09,nnmc-dental-rules-comparator.pdf,12,Same dental examples in the dental context,"association of dental professionals, association of resident dentists",present
+GA10,nnmc-rules.pdf,12,Leave rule uses two (1) labels for different decision-makers,16\. Leave sanctioning authority.*?\(1\) The Central Government.*?\(1\) The Chairperson.*?\(2\),present
+GA11,inc-withdrawal-punjab.pdf,2,Operative withdrawal of recognition,is hereby withdrawn with effect,present
+GA11,inc-withdrawal-jharkhand.pdf,3,Operative limit is registration in the State,registered only in the State of Jharkhand,present
+GA11,inc-act.pdf,8,Conditional State registration remedy,shall be entitled to be registered only in the (?:1\[)?State,present
+GA12,inc-business-regulations.pdf,12,2015 rule cites wrong Act title year,"Indian Nursing Council Act, 1945 \(XLVIII of 1947\)",present
+GA12,inc-business-regulations.pdf,12,Vice-President definition points to inspection section,Vice-President elected under section 13\(1\),present
+GA12,inc-act.pdf,5,Council election of the Vice-President,elect from among its members a Vice-President,present
+GA13,ka-act-prs-scan.pdf,4,Karnataka Act 14 of 1990,(?:ACT|Act)(?: No\.)? 14 OF 1990,present
+GA13,ka-cooperative-draft-5455.pdf,6,March draft prints 14 of 1980,Karnataka Act 14 of 1980,present
+GA13,ka-cooperative.pdf,2,May final version repeats 14 of 1980,Karnataka Act 14 of 1980,present
+GA13,ka-employment-services.pdf,6,Employment Service rules also print 14 of 1980,Karnataka Act 14 of 1980,present
+GA14,ka-act-prs-scan.pdf,5,Old notice period reads thirty days,thirty days,present
+GA14,ka-act-prs-scan.pdf,12,2003 amendment substitutes fifteen days,fifteen days,present
+GA14,ka-act-prs-scan.pdf,14,2010 amendment addresses post number and nature,number and nature of the posts,present
+GA15,ais-act.pdf,1,Statutory subsection 3(1) Central rules after consultation,after consultation with the Governments of the States concerned,present
+GA15,ais-1971-west-bengal.pdf,1,"Text layer gives 81, checked as 61 in Gazette image",81 of 1951,present
+GA15,ais-1995-karnataka.pdf,2,English text layer has letter i as subsection,sub-section \(i\) of Section 3,present
+GA16,mmdr-penalty-rules-2026.pdf,9,Penalty decision references rule 6,factors specified in rule 6,present
+GA16,mmdr-penalty-rules-2026.pdf,10,Rule 6 supplies summary disposal,6\. Summary disposal,present
+GA16,mmdr-penalty-rules-2026.pdf,10,Rule 5 enumerates the amount factors,5\. Factors,present
+GA17,mmdr-2026-fund-accounting.pdf,9,Procedure places section 9C(4) in the amendment Act,9C\s*\(4\).*?Amendment.*?2025,present
+GA17,mmdr-act-2026-base.pdf,15,Principal section reflects the three percent payment,three per cent,present
+GA17,mmdr-2025-amendment.pdf,2,Act changes the royalty percentage in principal section,two per cent.*?three per cent,present
+GA18,mmdr-17a-sail.pdf,4,Opening prints clause a of subsection 1A,clause \(a\) of sub-section \(1A\) of Section 17A,present
+GA18,mmdr-17a-sail.pdf,4,Body gives subsection 1A without a letter,powers vested under Section 17A\(1A\),present
+GA18,mmdr-act-2026-base.pdf,31,Reservation paragraph is an unlettered subsection,\(1A\) The Central Government may in consultation with the State Government,present
+GA19,odisha-1731.pdf,1,2024 Gazette recites subsection f of section 20,sub-section \(f\) of Section 20,present
+GA19,odisha-1731.pdf,3,Annexed 1972 subsection was inspected in the image,sub-section,absent
+GA19,indian-forest-central.pdf,9,Section 20 is the final reservation publication provision,20\. Notification declaring forest reserved,present
+GA19,odisha-forest-1972.pdf,45,Odisha savings for prior instruments,"91\. The Indian Forest Act, 1927",present
+GA20,hmda-manikonda.pdf,1,Issue heading says draft variation and confirmation,DRAFT VARIATION .*?CONFIRMATION,present
+GA20,hmda-manikonda.pdf,1,Operative deletion and redesignation,hereby makes the following variation .*?now deleted,present
+GA20,hmda-act-current.pdf,25,Plan modification notifies a distinct public-objection stage,\(3\) Before making any modifications,present
+GA21,punjab-section-38-2026.pdf,1,2026 recruitment amendment prints subsection (1),sub-section \(1\) of Section 38,present
+GA21,punjab-section-38-2025.pdf,1,Comparable 2025 recruitment notice cites subsection (2),sub-section \(2\) of Section 38,present
+GA21,punjab-act-localgov.pdf,32,Appointment and conditions rules power in subsection (2),\(2\) The State Government may make rules,present
+GA22,punjab-building-draft.pdf,2,Building bye-law draft was published for comment,the draft is published,present
+GA22,punjab-building-draft.pdf,2,Notice specifies thirty days from publication,thirty days,present
+GA23,haryana-vector-draft.pdf,2,English text disjoins sub-clause and clause,Sub-clause \(viii\) or Clause \(e\) of Section 200,present
+GA23,haryana-vector-base.pdf,6,Promulgated parent citation was inspected in the image,section 200,absent
+GA12,inc-business-correction.pdf,3,Replacement recital prints 47 instead of 48,Nursing Council Act 1947 \(XLVII of 1947\),present
+GA24,mmdr-432-1958.pdf,1,Commencement year was read from the image,"Act, 1937",present
+GA24,mmdr-436-1958.pdf,1,Principal title wording was read from the image,Regulation and Development,present
+GA25,excise-2008-35b.pdf,2,Searchable layer reads 113 where the Gazette image prints 1B,sub-section \(113\) of Section 35B,present
+GA25,central-excise-act.pdf,67,Section 35B(1B) authorizes the Board to form committees,\(1B\).*?constitute such Committees,present

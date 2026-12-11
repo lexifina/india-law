@@ -1,0 +1,41 @@
+finding,document,pdf_page,label,pattern,expect
+WB01,land-rule-3186.pdf,1,extra text-layer date,"OCTOBER 7, 2026",present
+WB01,land-rule-3186.pdf,1,masthead date in searchable text,"THURSDAY, OCTOBER 8, 2026",present
+WB01,land-notification-3613.pdf,1,later description of publication,Kolkata Gazette dated 08\.10\.2026,present
+WB02,land-rule-3186.pdf,1,previous basis named in deletion,before coming into force of the West Bengal Land Reforms \(Third Amendment\) Act,present
+WB02,land-rule-3186.pdf,1,replacement permits Gazette notices,"State Government, from time to time, by notification",present
+WB02,land-rule-3186.pdf,1,prepublication and response period,"17\.09\.2026.{0,130}within 15 days",present
+WB02,land-notification-2221.pdf,1,earlier conversion date,3661-LP dated 07/11/2017,present
+WB02,land-third-amendment-bill-2017.pdf,2,explanatory statement describes a one-time measure,This one time provision,present
+WB02,land-third-amendment-2017.pdf,2,proviso contains no express 2017 date,07[/\-.]11[/\-.]2017,absent
+WB03,land-deadline-2024.pdf,1,previous receipt deadline,extended up to 31\.03\.2026,present
+WB03,land-deadline-2024.pdf,1,previous conversion date,made before 07\.11\.2017,present
+WB03,land-notification-3613.pdf,1,changed occurrence cutoff,extended from 07\.11\.2017 to 31\.03\.2026,present
+WB03,land-notification-3613.pdf,1,application receipt and bar,31\.03\.2027\. No application shall be entertained,present
+WB03,land-notification-3613.pdf,2,immediate effect,This will take immediate effect,present
+WB04,land-third-amendment-2017.pdf,2,public interest and an order,"public interest, the State Government may, by order, regularise",present
+WB04,land-third-amendment-2017.pdf,2,water body exclusion and other provisions,"water body of any description or size, in accordance with the other provisions",present
+WB04,land-third-amendment-2017.pdf,2,payment,on payment of such fee,present
+WB04,land-notification-2221.pdf,2,earlier case-by-case approval,"on case to case basis, taking due approval",present
+WB04,land-notification-3613.pdf,1,only partial modification,in partial modification,present
+WB05,land-notification-3613.pdf,2,first area band,Area upto 10 decimal,present
+WB05,land-notification-3613.pdf,2,second area band,Area more than 10 decimal and upto 1 acre,present
+WB05,land-notification-3613.pdf,2,rural homestead numbers in table extraction,600\s+1800\s+1200\s+2400,present
+WB06,finance-final-schedule.pdf,2,two printed upper labels,"d\) Above Rs\. 50,000 but not exceeding Rs\.100,000 d\) Above Rs\. 1,00,000",present
+WB06,finance-final-schedule.pdf,2,upper monthly amounts,170 per month Rs\. 208 per month,present
+WB07,finance-draft-schedule.pdf,4,draft start for Part C,"whole of Part C of the Schedule will come into force with effect from the 1st day of October, 2026",present
+WB07,finance-final-schedule.pdf,4,final start for salaries and Part B,whole of Part B of the Schedule will come into force with effect from 01\.10\.2026,present
+WB07,finance-final-schedule.pdf,4,final start for Part C and other Part A entries,whole of Part C of the Schedule will be effective from the F\.Y\. starting on and from 01\.04\.2027,present
+WB08,finance-final-schedule.pdf,3,factory registration under the old Act,"factories liable to get registered under the Factories Act, 1948",present
+WB08,osh-code.pdf,76,factories statute on repeal list,"143\. \(1\) The following enactments shall stand repealed.{0,160}\(a\) The Factories Act, 1948",present
+WB08,osh-code.pdf,77,saved action and corresponding provisions,corresponding provisions of this Code,present
+WB08,osh-commencement.pdf,9,OSH commencement,"21\W{1,3}day of November, 2025 as the date",present
+WB09,finance-2026-act.pdf,3,enacted notice number,No\. 756-L,present
+WB09,finance-final-schedule.pdf,1,cites enactment in Part I,Part-I vide Notification No\.756-L,present
+WB09,finance-2026-act.pdf,4,section 3(2A) inserted,\(2A\) Notwithstanding anything contained in sub-section \(2\),present
+WB09,finance-final-schedule.pdf,1,invokes the Schedule power,power under sub-section \(3\) of section 3,present
+WB10,panchayat-february-bill.pdf,1,Bill publication,Bill No\. 9 of 2026,present
+WB10,panchayat-february-bill.pdf,2,appointment of a commencement date,"State Government may, by notification in the Official Gazette, appoint",present
+WB10,panchayat-february-bill.pdf,2,Gram Panchayat casual vacancy,"section 12 of the West Bengal Panchayat Act.{0,460}three years.{0,220}filling casual vacancy",present
+WB10,panchayat-february-bill.pdf,2,Panchayat Samiti casual vacancy,"section 101 of the principal Act.{0,420}three years.{0,240}filling casual vacancy",present
+WB10,panchayat-february-bill.pdf,2,Zilla Parishad casual vacancy,"section 146 of the principal Act.{0,420}three years.{0,250}filling casual vacancy",present

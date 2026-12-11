@@ -1,0 +1,80 @@
+finding,document,pdf_page,label,pattern,expect
+0,forest-rules-2024-amendment.pdf,2,2024 amendment targets Rule 13 provisos,"In rule 13.{0,125}third, fourth, and fifth proviso",present
+0,forest-rules-2025-november.pdf,2,November amendment inserts Nodal Officer assistance,"Nodal Officer of the State Forest Department.{0,170}facilitate and assist",present
+0,forest-main-office-april-2026.pdf,3,April office report records the pending listing posture,"Writ Petition and connected matters.{0,120}are listed",present
+0,tribal-fra-page.html,,August progress report listed in the official register,\(A\) MPR Aug 2026,present
+1,forest-act-amendment-2023.pdf,2,Enacted alternative in notified or recorded forest,"recorded in Government record as forest, as on or after the 25th October, 1980",present
+1,forest-interim-2024.pdf,11,Interim order retains Godavarman scope,peremptorily ensure compliance with the ambit of the expression .forest. as explained,present
+2,forest-act-amendment-2023.pdf,2,Cutoff and authorised order for conversion,"12th December, 1996 in pursuance of an order, issued by any authority authorised",present
+2,forest-odisha-1a-2024.pdf,1,Ministry asks for original authority's order,copy of order issued by any authority authorised by a State Government,present
+2,forest-odisha-1a-2024.pdf,1,Actual settlement transition in Odisha letter,Sabik settlement was changed to non-forest land during Hal settlement,present
+3,forest-rules-2023.pdf,33,One-year consolidated record,"within a period of one year, shall prepare a consolidated record",present
+3,forest-interim-2024.pdf,12,Deadline to forward earlier reports,no later than by 31 March 2024,present
+3,forest-interim-2024.pdf,12,Deadline to digitise and publish,no later than by 15 April 2024,present
+3,forest-interim-2024.pdf,12,Earlier reports may be expanded by new committees,shall however not preclude the Expert Committees from expanding,present
+4,forest-godavarman-2026-judgment.pdf,46,Relevant date described by the Court,date of coming into force of the Master Plan,present
+4,forest-godavarman-2026-judgment.pdf,46,Conditional holding against subsequent classification,subsequently declared a forest or a deemed forest overriding,present
+5,forest-godavarman-2026-judgment.pdf,44,Permissions before work remain undertaken,"requisite permissions, as may be required, shall be obtained before any work",present
+5,forest-godavarman-2026-judgment.pdf,47,Pre-work afforestation in operative direction,"prior to the commencement of any work on the site, compensatory afforestation shall be undertaken",present
+6,forest-rules-2023.pdf,25,Original independent Nodal inspection at over 100 hectares,more than hundred hectares of forest land by the Nodal Officer,present
+6,forest-rules-2023.pdf,34,Older schedule inspection label includes Nodal Officer,Site inspections by DCF/CF/Nodal Officer,present
+6,forest-rule9-2026.pdf,2,Current rule allows listed forest-circle officers,Conservator of Forests or Chief Conservator of Forests or Regional Chief Conservator of Forests,present
+7,forest-rule9-2026.pdf,2,Current statutory trigger is strictly above forty,involves more than forty hectares of forest land,present
+7,forest-rules-2025-august.pdf,11,Earlier amended schedule column label,column heading .40 to 100\*,present
+7,forest-advisory-minutes-2026.pdf,23,Tirap record places proposed area above the boundary,diversion of 40\.28 ha of Reserved Forest,present
+8,forest-rules-2023.pdf,25,Initial completeness examination by identified officials,shall independently undertake preliminary examination of the completeness,present
+8,forest-rules-2023.pdf,25,Five hectares or less excepted from feasibility consideration,except involving forest land of five hectares or less,present
+9,forest-rules-2023.pdf,25,One relisting on the identity number,re-list the proposal only once using the same proposal identity number,present
+9,forest-rules-2023.pdf,25,Permanent deletion after a still incomplete relisting,rejected and deleted permanently from the portal,present
+10,forest-rules-2023.pdf,29,Original lapse for two years without compliance,"more than two years, the .In- Principle. approval shall be deemed to be null and void",present
+10,forest-rules-2025-august.pdf,8,Replacement revocation clause at five years,"five years, the in-principle or Stage -I approval may be revoked",present
+10,forest-rules-2025-august.pdf,8,Reasoned extension of validity,extend the validity of in-principal or Stage -I approval,present
+11,forest-rules-2023.pdf,34,Earlier approval conditions preserved in transition,without amending the conditions stipulated in the .In-principle. approval,present
+11,forest-rule11-rule16-clarification-2024.pdf,1,Earlier rules clarified as live absent revocation,"valid and live, unless revoked by the Central Government",present
+12,forest-rules-2023.pdf,29,Ordinary online approval process,The whole process of obtaining approval shall be carried out in the online portal,present
+12,forest-rules-2025-august.pdf,8,Special applications may be permitted offline,may be permitted to submit an application for prior approval through offline mode,present
+13,forest-rules-2025-august.pdf,8,Working permission follows Stage I for linear proposals,after obtaining the .in-principle or Stage-I approval. of linear project proposals,present
+13,forest-rules-2025-august.pdf,8,Early permission still refers to rights legislation,on compliance of the provisions of other applicable statutes including the Scheduled Tribe and Other Traditional Forest Dwellers,present
+14,forest-rules-2023.pdf,28,Earlier protected forest formality,notification of the land identified for raising compensatory afforestation as Protected Forest,present
+14,forest-rules-2025-august.pdf,8,New transfer and mutation option for early work,transfer and effect mutation of land identified for raising compensatory afforestation as forest land,present
+14,forest-rules-2025-august.pdf,10,New mutation option in management provision,same shall be transferred and mutated as forest land in favour of the Forest Department or notified as protected forest,present
+15,forest-rules-2023.pdf,28,State order follows final approval and settlement,"after receiving the .Final. approval of the Central Government.{0,245}ensuring settlement of rights",present
+15,forest-advisory-minutes-2026.pdf,25,Advisory minutes record a future Gram Sabha meeting,"After receipt of in-principle approval, a Gramsabha meeting will be held regarding Forest Rights Act",present
+15,forest-advisory-minutes-2026.pdf,27,Committee recommends only in-principle approval,recommended the proposal for grant of .in- principle. approval for diversion of 40\.28,present
+16,forest-act-amendment-2023.pdf,2,Inclusive forest roadside area limit,maximum size of 0\.10 hectare in each case,present
+17,forest-section1a-guidelines.pdf,7,Commencement deadline in first sentence,shall commence the work within a period of two years,present
+17,forest-section1a-guidelines.pdf,7,Lapse sentence refers to commencement or completion,no commencement or completion of project work is undertaken,present
+18,forest-exemptions-september-2024.pdf,2,Levy payment deadline on receipt,"within a period of one month, shall deposit the compensatory levies",present
+18,forest-exemptions-september-2024.pdf,2,Suspension follows three months after approval,"within a period of three months of approval, the State Government shall suspend",present
+18,forest-section1a-guidelines.pdf,8,Other statutory compliance at handover,"prior to handing over the forest land to the user agency, shall ensure fulfilment and compliance",present
+19,forest-rules-2025-august.pdf,9,Underground exemption without surface rights,"no compensatory afforestation shall be charged in respect of underground mining.{0,140}without surface rights",present
+19,forest-wildlife-sequence-2024.pdf,2,Openings needing surface use returned to normal diversion route,"opening of a tunnel involves the forest area, requiring its use rights by the user agency",present
+20,fra-act-rules-handbook.pdf,13,Sixty days from passing of Gram Sabha resolution,within sixty days from the date of passing of the resolution,present
+20,fra-act-rules-handbook.pdf,14,Sixty days from SDLC decision,within sixty days from the date of decision of the Sub-Divisional Level Committee,present
+20,fra-act-rules-handbook.pdf,28,Adverse result must be communicated personally,such decision or recommendation on the claim shall be communicated in person,present
+21,fra-rules-original-amendment-2012.pdf,10,Printed extension wording,sixty days which shall be extendable to a period of thirty days,present
+22,fra-act-rules-handbook.pdf,26,At least two evidence items at filing,at least two of the evidences mentioned in rule 13,present
+22,fra-act-rules-handbook.pdf,31,Deciding bodies consider more than one,shall consider more than one of the above-mentioned evidences,present
+23,fra-act-rules-handbook.pdf,28,Remand instead of rejecting an incomplete recommendation,shall remand the claim to the Gram Sabha for re-consideration instead of modifying or rejecting the same,present
+24,fra-act-rules-handbook.pdf,28,Field verification result final after repeat absence,again fail to attend the verification process the Gram Sabha.s decision on the field verification shall be final,present
+25,fra-act-rules-handbook.pdf,29,Earlier of state deadline and three months after title,"under the relevant State laws or within a period of three months, whichever is earlier",present
+26,fra-act-rules-handbook.pdf,11,Felling ceiling inclusive,not exceeding seventy-five trees per hectare,present
+26,fra-act-rules-handbook.pdf,11,Area ceiling exclusive,less than one hectare in each case,present
+26,fra-act-rules-handbook.pdf,11,Facility requires Gram Sabha recommendation,same is recommended by the Gram Sabha,present
+27,fra-act-rules-handbook.pdf,12,Prior free informed consent in writing,"free informed consent of the Gram Sabhas.{0,135}has been obtained in writing",present
+27,fra-act-rules-handbook.pdf,12,Site readiness follows the package,no resettlement shall take place until facilities and land allocation,present
+28,fra-act-rules-handbook.pdf,12,Habitat with statutory relocation protected from subsequent diversion,shall not be subsequently diverted by the State Government or the Central Government or any other entity for other uses,present
+29,fra-act-rules-handbook.pdf,8,Traditional institution and unrestricted participation,"traditional village institutions and elected village committees, with full and unrestricted participation of women",present
+29,fra-progress-august-2026.pdf,5,District committee for a named district reported,constitution of DLC for the implementation of FRA in East Khasi Hills District,present
+30,fra-act-rules-handbook.pdf,8,Older handbook Act excludes the state,extends to the whole of India except the State of Jammu,present
+30,jk-reorganisation-2019.pdf,25,Union territories covered by operation of Table 1,"All Central laws in Table -1 of the Fifth Schedule.{0,210}Union territory of Ladakh",present
+30,jk-reorganisation-2019.pdf,41,Scheduled forest rights legislation entry,"The Scheduled Tribes and Other Traditional Forest Dwellers \(Recognition of Forests Rights\) Act, 2007",present
+31,forest-rules-2023.pdf,31,General degraded land dispensation uses minimum double,"Special dispensation for raising compensatory afforestation over degraded forest land, minimum double",present
+31,forest-rules-2025-august.pdf,9,New specified minerals proviso uses three times,three times the forest area proposed for diversion,present
+31,forest-rules-2025-august.pdf,9,Exception keyed to more than 33 per cent,forest area more than 33% of their geographical area,present
+32,forest-rules-2025-august.pdf,11,Forty-five days measured from referral receipt,period of forty five days from the receipt of such communication,present
+32,forest-2025-rule15-notification.pdf,2,Separate 1 October 2025 appointment provision,"appoints the 1st day of October, 2025 as the effective date",present
+33,forest-rules-2023.pdf,25,Relisting proviso cites subrule two,generated under sub-rule \(2\) above,present
+33,forest-rules-2023.pdf,25,Identity number generated by the third sub-rule,\(3\) A proposal identity number shall be generated online,present
+34,forest-rules-2023.pdf,28,Central final approval is in sub-rule six,\(6\) The Central Government after having received the compliance report,present
+34,forest-rules-2023.pdf,29,Handover points to sub-rule seven,After issue of final approval under sub- rule \(7\),present

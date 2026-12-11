@@ -1,0 +1,107 @@
+finding,document,pdf_page,label,pattern,expect
+1,banking-regulation-act-1949.pdf,24,Legacy relative definition in section 12B,"relative.{0,80}section 6 of the Companies Act,\s*1956",present
+1,rbi-commercial-shareholding-2025-2026.html,,Final commercial-bank directions,"Updated as on October 1, 2026.{0,18200}relative.{0,80}Section 2\(77\) of the Companies Act,\s*2013",present
+2,companies-act-1956-nclt.pdf,283,Paternal grandfather in Schedule IA,"LIST OF RELATIVES.{0,430}Father.s father",present
+2,companies-definitions-rules-2014.pdf,3,Rule 4 list,"List of relatives.{0,680}Sister",present
+2,banking-regulation-act-1949.pdf,24,Prior approval at five per cent,"previous approval of the Reserve Bank.{0,650}five per cent",present
+3,rbi-act-1934.pdf,49,Legacy report and RBI report contents,"section 227 of the Companies Act,\s*1956.{0,190}contents of the report",present
+3,rbi-nbfc-audit-directions-2026.html,,Modern report and separate board report,"under Section 143 of the Companies Act,\s*2013.{0,390}separate report to the Board",present
+4,rbi-act-1934.pdf,52,Combined corporate standards locators,"section 133.{0,135}section 469.{0,125}section 210A of the Companies Act,\s*1956",present
+4,companies-act-1956-nclt.pdf,110,Former committee constitution,210A\. CONSTITUTION OF NATIONAL ADVISORY COMMITTEE,present
+4,companies-act-2013-current.pdf,91,Current standards procedure,133\. Central Government to prescribe accounting standards,present
+5,rbi-act-1934.pdf,53,Former Board in deposit order,Company Law Board constituted under section 10E,present
+5,rbi-act-1934.pdf,66,Former Board in non-compliance offence,"\(4AAA\).{0,180}Company Law Board.{0,65}section 45QA",present
+5,companies-act-2013-current.pdf,247,Dissolution of the Company Law Board,"466\. Dissolution.{0,450}shall stand dissolved",present
+5,rbi-statutes-depositor-judgment-2025.pdf,129,Supreme Court treatment of section 45QA,"45\s*\(QA\).{0,220}deposit",present
+6,banking-regulation-act-1949.pdf,53,Winding-up reference to former company section 434,"section 434 of the Companies Act,\s*1956",present
+6,companies-act-1956-nclt.pdf,188,1956 inability-to-pay provision,434\. COMPANY WHEN DEEMED UNABLE TO PAY ITS DEBTS,present
+6,companies-act-2013-current.pdf,235,2013 pending transfer provision,434\. Transfer of certain pending proceedings,present
+7,banking-regulation-act-1949.pdf,52,Court order followed by two RBI application routes,"High Court shall order the winding up.{0,440}\(2\) The Reserve Bank shall make an application.{0,370}\(3\) The Reserve Bank may make",present
+7,banking-regulation-act-1949.pdf,53,Copy to Registrar names subsection 1,copy of every application made by the Reserve Bank under sub\s*-\s*section \(1\),present
+8,banking-regulation-act-1949.pdf,53,Two and five working days and written certification,"two working days.{0,350}five working days.{0,200}certifies in writing",present
+9,banking-regulation-act-1949.pdf,9,Banking Act and other law,"2\. Application of other laws.{0,225}Companies Act,\s*1956",present
+9,banking-regulation-act-1949.pdf,10,Company definition in banking statute,"company.{0,80}section 3 of the Companies Act,\s*1956",present
+9,companies-act-2013-current.pdf,19,Modern company law applies subject to banking consistency,"banking companies.{0,120}except in so far as.{0,150}Banking Regulation Act",present
+10,banking-regulation-act-1949.pdf,14,Mutual-interest association and registration condition,"protection of their mutual interests.{0,120}section 25",present
+10,banking-regulation-act-1949.pdf,17,Board-related section 25 address,"company registered under section 25 of the Companies Act,\s*1956",present
+10,companies-act-2013-current.pdf,33,Modern section 8,Formation of companies with charitable objects,present
+11,banking-laws-amendment-2025.pdf,2,Co-operative bank director tenure insertion,"eight years.{0,120}ten years in case of a co-operative bank",present
+11,august-banking-commencement-2025.pdf,2,August cohort includes amendment section 4,"1st day of August,\s*2025.{0,150}sections\s*3,\s*4,\s*5",present
+12,banking-regulation-act-1949.pdf,21,Minimum capital and old commencement locator,"11\. Requirement.{0,190}section 149 of the Companies Act,\s*1956",present
+12,banking-regulation-act-1949.pdf,23,Separate capital and voting provision,12\. Regulation of paid-up capital,present
+12,banking-regulation-act-1949.pdf,25,Commission ceiling and issue-price base,"two and one-half per cent.{0,55}price at which",present
+13,banking-regulation-act-1949.pdf,26,Write-off requirement and additional exception clause,"capitalised expenses.{0,310}written off.{0,150}Companies Act,\s*1956",present
+14,banking-regulation-act-1949.pdf,29,Own-share collateral bar,"section 77.{0,175}security of its own shares",present
+14,banking-regulation-act-1949.pdf,30,Remission and prior RBI approval,"section 293.{0,170}prior approval of the Reserve Bank",present
+15,banking-regulation-act-1949.pdf,37,Separate banking form and former corporate schedule,"Part I of Schedule VI.{0,85}Companies Act,\s*1956",present
+15,banking-regulation-act-1949.pdf,39,Registrar filing under former section 220,"section 220 of the Companies Act,\s*1956",present
+15,companies-act-2013-current.pdf,96,Current general financial-statement filing,137\. Copy of financial statement to be filed with Registrar,present
+16,banking-regulation-act-1949.pdf,38,Information about associate enterprises,"29A\. Power in respect of associate enterprises.{0,410}necessary or expedient",present
+16,banking-regulation-act-1949.pdf,40,Inspection duty and direction condition,"35\. Inspection.{0,410}on being directed so to do",present
+16,banking-regulation-act-1949.pdf,41,Inspection duty on direction by Government,"by the Central Government shall.{0,180}inspection",present
+17,banking-regulation-act-1949.pdf,38,Prior approval and a special report to RBI,"previous approval of the Reserve Bank.{0,1000}make a report of such audit to",present
+17,banking-regulation-act-1949.pdf,39,Former auditor-duty provision,"section 227 of the Companies Act,\s*1956",present
+18,banking-regulation-act-1949.pdf,42,Amendments and prior RBI approval,"35B\. Amendments of provisions.{0,1770}approval of the Reserve Bank",present
+18,banking-regulation-act-1949.pdf,46,Part IIA override,section 36AA or section 36AB shall have effect,present
+19,banking-regulation-act-1949.pdf,46,Initial and aggregate setting,"not exceeding six months.{0,325}total period shall not exceed twelve months",present
+19,banking-regulation-act-1949.pdf,46,Board vacation,vacate their offices,present
+20,banking-regulation-act-1949.pdf,53,RBI application and earlier liquidator vacating,"Reserve Bank in this behalf.{0,530}shall vacate office",present
+20,banking-regulation-act-1949.pdf,53,Compatible company liquidator rules,"39A\. Application.{0,310}in so far as they are not inconsistent",present
+21,banking-regulation-act-1949.pdf,54,Stay protects full payment as claims accrue,"40\. Stay of proceedings.{0,480}pay its depositors in full",present
+21,banking-regulation-act-1949.pdf,55,"Meeting purpose, delay and expense","42\. Power to dispense.{0,480}justify the delay and expense",present
+22,banking-regulation-act-1949.pdf,54,Two months for preliminary report,"submit a preliminary report.{0,105}within two months",present
+22,banking-regulation-act-1949.pdf,54,Fifteen days for notice,Within fifteen days from the date of the winding up order,present
+23,banking-regulation-act-1949.pdf,55,Presumption subject to official liquidator doubt,"shall presume such claims to have been proved.{0,170}reason for doubting its correctness",present
+24,banking-regulation-act-1949.pdf,55,Early priority amount and credit balance,two hundred and fifty rupees or the balance at his credit,present
+25,banking-regulation-act-1949.pdf,57,Voluntary winding-up certificate,"voluntarily wound up unless.{0,250}pay in full",present
+26,banking-regulation-act-1949.pdf,57,Number and value voting conditions,majority in number representing two-thirds in value,present
+26,banking-regulation-act-1949.pdf,57,RBI sanction in writing,sanctioned by the Reserve Bank by an order in writing,present
+26,banking-regulation-act-1949.pdf,58,Former Central Government route,"section 396 of the Companies Act,\s*1956.{0,180}consultation",present
+27,banking-regulation-act-1949.pdf,58,Written certification of workability and depositor interests,"in writing as not being incapable of being worked.{0,110}interests of the depositors",present
+27,banking-regulation-act-1949.pdf,63,High Court and the former compromise section,"45B\. Power of High Court.{0,620}section 391 of the Companies Act,\s*1956",present
+28,banking-regulation-act-1949.pdf,63,Part IIIA override continuation,"shall have effect notwithstanding anything inconsistent.{0,120}Companies Act,\s*1956",present
+28,banking-regulation-act-1949.pdf,64,Listed contributory and absence of dispute,"section 467.{0,610}has not appeared to dispute his liability",present
+29,banking-regulation-act-1949.pdf,66,Special bank damages locator,"45H\. Special provisions.{0,250}section 543 of the Companies Act,\s*1956",present
+29,companies-act-2013-current.pdf,189,Modern general damages provision,340\. Power of Tribunal to assess damages against delinquent directors,present
+30,banking-regulation-act-1949.pdf,66,High Court summary jurisdiction and old corporate source,"45J\. Special provisions.{0,700}Companies Act,\s*1956",present
+30,banking-regulation-act-1949.pdf,67,Former section 263 judgment particulars,"particulars specified in section 263.{0,85}Code of Criminal Procedure,\s*1973",present
+31,banking-regulation-act-1949.pdf,67,Application or sanction and public examination,"45L\. Public examination.{0,1350}where such sanction has been given",present
+31,banking-regulation-act-1949.pdf,67,Sanctioned arrangement and former section 543,"\(2\) Where a compromise or arrangement is sanctioned.{0,290}section 543",present
+32,banking-regulation-act-1949.pdf,68,1956 sanction address paired with 1953 transition,"45M\. Special provisions.{0,550}section 391.{0,170}1956.{0,240}1953",present
+32,banking-regulation-act-1949.pdf,68,Original section 153 identified in the amendment note,"section 153 of the Indian Companies Act,\s*1913",present
+33,banking-regulation-act-1949.pdf,68,Former Limitation Act reference,"45-O\. Special period.{0,170}Indian Limitation Act,\s*1908",present
+33,banking-regulation-act-1949.pdf,69,No-period category and longer of the two clocks,"no period of limitation.{0,900}twelve years.{0,235}five years.{0,135}whichever is longer",present
+34,banking-regulation-act-1949.pdf,77,Older private company exemptions,49\. Special provisions for private banking companies,present
+34,banking-regulation-act-1949.pdf,77,Name change and no-objection certificate,"49B\. Change of name.{0,460}certifies in writing that it has no objection",present
+34,banking-regulation-act-1949.pdf,77,Memorandum application and certificate,"49C\. Alteration of memorandum.{0,510}certifies that there is no objection",present
+35,banking-regulation-act-1949.pdf,80,Corporate reference with Part III and IIIA exception,"references to the provisions of the Companies Act,\s*1956.{0,95}except in Part III and Part IIIA",present
+36,banking-regulation-act-1949.pdf,91,Applied co-operative bank evidence clause,"Bankers[’'] Books Evidence Act,\s*1891.{0,175}co-operative bank",present
+36,bankers-books-act-2026.pdf,9,Express compatibility bridge,"reference to the repealed enactment in any other legislation.{0,380}corresponding provisions",present
+37,bankers-books-start-2026.pdf,2,October 2026 commencement notice,"5041\(E\).{0,260}1st day of October,\s*2026",present
+37,bankers-books-act-2026.pdf,9,Three institution cohorts,"instituted before,\s*on.{0,50}or after the date of commencement",present
+38,bankers-books-act-2026.pdf,5,Distinct First and Second Schedule forms,"First Schedule.{0,950}Second Schedule",present
+38,bankers-books-act-2026.pdf,6,Authentication and authorisation,"manually or by means of digital or electronic signature.{0,620}officer",present
+39,rbi-act-1934.pdf,37,Scheduled-bank definition address,"as defined.{0,35}section 3 of the Companies Act,\s*1956",present
+39,rbi-act-1934.pdf,40,NBFC company definition address,"company.{0,80}section 3 of the Companies Act,\s*1956",present
+39,rbi-act-1934.pdf,44,Company-group definition,"companies in the same group.{0,270}Companies Act,\s*1956",present
+40,rbi-act-1934.pdf,50,Former company winding-up route,"45MC\. Power of Bank.{0,1150}Companies Act,\s*1956",present
+40,fsp-notification-2019.pdf,2,Notified NBFC class and minimum,"Non-banking financ(?:ial|e) companies.{0,260}500 crore",present
+40,fsp-process-rules-2019.pdf,8,Only appropriate regulator application,except upon an application made by the appropriate regulator,present
+41,rbi-act-1934.pdf,64,Order of Central Government,"57\. Liquidation of the Bank.{0,330}order of the.{0,55}Central Government",present
+42,state-bank-of-india-act-1955.pdf,17,Former private-company definition,"private company.{0,105}Companies Act,\s*1956",present
+42,state-bank-of-india-act-1955.pdf,21,Two per cent corporate holding exception for meetings,"not more than two per cent.{0,135}Companies Act,\s*1956",present
+43,state-bank-of-india-act-1955.pdf,24,Acquisition and earlier corporate Act,"provisions of the Companies Act,\s*1956",present
+43,state-bank-of-india-act-1955.pdf,24,SBI director arrangement,"35A\. Arrangement with the State Bank.{0,650}shall be valid and effective",present
+43,bank-undertakings-act-1970.pdf,20,Corresponding new bank director arrangement,"16A\. Arrangement with corresponding new bank.{0,690}shall be valid and effective",present
+44,state-bank-of-india-act-1955.pdf,26,Modern SBI unclaimed transfer categories,"Investor Education and Protection Fund.{0,220}seven years.{0,850}any bond",present
+44,banking-laws-amendment-2025.pdf,6,Former and current fund section addresses,"section 205C of.{0,95}Companies Act,\s*1956.{0,215}section 125 of the.{0,35}Companies Act,\s*2013",present
+45,state-bank-of-india-act-1955.pdf,27,SBI current qualification and prior approval,"41\. Audit.{0,220}section 141 of the Companies Act,\s*2013.{0,280}previous approval",present
+45,banking-laws-amendment-2025.pdf,6,State Bank qualification replacement,"16\. In the State Bank of India Act,\s*1955.{0,460}section 141 of the Companies(?:\s+\d+ of \d{4}\.){0,2}\s+Act,\s*2013",present
+46,bank-undertakings-act-1970.pdf,15,Two adjacent auditor qualification locators in the compilation,"section 141 of the Companies Act,\s*2013.{0,80}section 226 of the Companies Act,\s*1956",present
+46,banking-laws-amendment-2025.pdf,6,The Gazette substitutes the 2013 phrase,"17\. In the Banking Companies.{0,650}section 226 of the Companies Act,\s*1956.{0,160}section 141",present
+46,august-banking-commencement-2025.pdf,2,Section 17 in the August cohort,"1st day of August,\s*2025.{0,170}15,\s*16,\s*17",present
+47,deposit-insurance-act-1961.pdf,19,Historic incorporation in the guarantee fund section,"Guarantee Corporation of India Limited.{0,140}Companies Act,\s*1956",present
+47,deposit-insurance-act-1961.pdf,21,Old auditor qualification and approval condition,"section 226 of the Companies Act,\s*1956.{0,180}previous approval of the Reserve Bank",present
+47,deposit-insurance-act-1961.pdf,23,Express company and insurance exclusion,"43\. Companies Act,\s*1956 and Insurance Act,\s*1938",present
+48,bank-undertakings-act-1970.pdf,5,Foreign-company exclusion and corporate definition fallback,"foreign company.{0,100}section 591 of the Companies Act,\s*1956",present
+48,companies-act-2013-current.pdf,22,Modern foreign-company definition,"\(42\).{0,18}foreign company.{0,230}electronic mode",present

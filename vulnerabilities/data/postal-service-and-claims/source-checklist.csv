@@ -1,0 +1,70 @@
+finding,document,pdf_page,label,pattern,expect
+0,post-office-act-2023.pdf,3,Section 10 specifies prescribed liability,shall not incur any liability except such liability as may be prescribed,present
+0,post-office-act-commencement-2024.pdf,1,Commencement on 18 June 2024,"appoints the 18th day of June, 2024",present
+0,post-office-act-2023.pdf,4,Act saves earlier consistent instruments until superseded,"not inconsistent therewith.{0,150}unless and until they are superseded",present
+0,post-amendment-2026-270950.pdf,4,Premium regulations effective 17 March 2026,"come into force on the 17th day of March, 2026",present
+0,next-day-jan-order.pdf,1,January instructions describe a pre-launch pilot,pre-launch tech enabled pilot|prelaunch tech enabled pilot,present
+0,post-amendment-2026-271369.pdf,2,Upper insurance value increased for eligible items,words .not exceeding five lakh rupees. shall be substituted,present
+0,post-amendment-2026-275494.pdf,2,Seventh amendment concerns deceased addressees and rule 65,"Item addressed to a deceased person.{0,400}In regulation 65",present
+1,post-office-regulations-2024.pdf,130,Domestic non-receipt minimum and outside limit,after fifteen days and within sixty days of booking the item for non-receipt,present
+1,complaint-guidelines.html,,General web gate follows expiry of service norm,may be registered after expiry of the prescribed service delivery norm,present
+1,domestic-speed-parcel.html,,Local parcel published outer norm two days,"Local.{0,35}1\s*[-–]\s*2 Days",present
+2,post-office-regulations-2024.pdf,130,Damage complaint within two days of receipt,"within two days of receipt of the item, in case of damaged or loss in the item",present
+2,domestic-speed-parcel.html,,Published outer norm in remaining territory is five days,"Rest of the Country.{0,35}4\s*[-–]\s*5 Days",present
+2,complaint-guidelines.html,,General gate contains no damage qualifier,for that service and within 60 days of the transaction,present
+3,post-office-regulations-2024.pdf,130,Domestic liability application stops sixty days after posting,"No claim for compensation shall be admitted, if it is made more than sixty days",present
+3,post-office-regulations-2024.pdf,130,Loss assessment uses the later of booking and complaint dates,"sixty days from the date of booking or thirty days from the date of receipt of the complaint, whichever is later",present
+4,post-office-regulations-2024.pdf,134,Compensation clock measures thirty days from complaint or claim,within the period of thirty days from the date of complaint or receipt of claim,present
+4,post-office-regulations-2024.pdf,134,Default settlement clock contains a recorded-reasons proviso,in event of any delay for reasons to be recorded in writing,present
+4,post-office-regulations-2024.pdf,130,Declared lost payment follows within ten days,"so declared as lost, shall be paid thereafter within a period of ten days",present
+5,complaint-guidelines.html,,General complaint filing ceiling within sixty days,within 60 days of the transaction,present
+5,post-office-regulations-2024.pdf,132,"International parcels, registered and insured six months","parcels or registered or insured items posted, within a period of six months",present
+5,post-office-regulations-2024.pdf,133,International EMS four months,"Express Mail Service items posted, within a period of four months",present
+6,post-office-regulations-2024.pdf,132,ITPS expressly listed for six-month inquiry condition,"within six months for registered, International Tracked Packet Service, and parcel",present
+6,post-office-regulations-2024.pdf,132,Six-month complaint list omits ITPS as a named class,\(b\) in case of parcels or registered or insured items posted,present
+6,post-office-regulations-2024.pdf,133,Four-month complaint branch names EMS,\(c\) in case of Express Mail Service items posted,present
+6,post-office-regulations-2024.pdf,152,Tracked Packet is defined separately,116\. International tracked packet service \(ITPS\),present
+7,post-office-regulations-2024.pdf,132,International delay referred to Table IX,"delay in delivery, loss or damage or part damage of international item are mentioned in Table IX of Schedule III",present
+7,post-office-regulations-2024.pdf,199,Table IX has loss and damage categories,"\(i\) Compensation payable in event of loss.{0,3100}\(ii\) Compensation payable in event of damage",present
+7,post-office-regulations-2024.pdf,199,No delay category in Table IX opening page,in event of delay in delivery,absent
+7,post-office-regulations-2024.pdf,200,No delay category on Table IX continuation,in event of delay in delivery,absent
+8,post-office-regulations-2024.pdf,134,Regulation 80 exclusion lists total insured loss,"when an insured letter or box or parcel is lost, or destroyed, or its contents are wholly abstracted",present
+8,post-office-regulations-2024.pdf,163,Regulation 142 positive cover names lost insured letter or parcel,insured by the post office and when such letter or parcel has been lost,present
+9,post-office-regulations-2024.pdf,164,Foreign-insured recipient rule includes loss,item insured by a foreign administration is lost,present
+9,post-office-regulations-2024.pdf,164,Foreign-insured recipient needs delivery reservation and waiver,after having made reservation in taking delivery and if he furnished proof that the sender has waived,present
+10,post-office-regulations-2024.pdf,132,International damage complaint period is twenty-four hours,within twenty-four hours of receipt of the item,present
+10,post-office-regulations-2024.pdf,133,Insured loss or damage exclusion requires immediate notice,without immediately making a complaint of abstraction of or damage,present
+11,domestic-speed-parcel.html,,Public parcel formula gives double postage or Rs 1000,Double the Speed Post charges or INR 1000 whichever is less,present
+11,post-office-rules-2024.pdf,8,Rule caps compensation at actual loss or damage,compensation shall not exceed the amount of the loss or damage,present
+11,post-office-regulations-2024.pdf,178,Speed Post domestic table expressly uses actual value,1000 whichever is less depending upon the actual value,present
+12,post-amendment-2026-275011.pdf,4,Last Mile compensation imports base parcel Table V,compensation as specified in Table V of Schedule I relating to the India post parcel,present
+12,post-office-regulations-2024.pdf,178,Table V domestic compensation identifies Speed Post,"COMPENSATION FOR DOMESTIC ITEMS.{0,300}Speed Post \(Domestic\)",present
+12,post-office-regulations-2024.pdf,178,No India Post Parcel row in beginning of domestic compensation table,"COMPENSATION FOR DOMESTIC ITEMS.{0,800}India Post Parcel",absent
+12,post-office-regulations-2024.pdf,179,Former registered compensation was the remaining table row,Registered Item ₹100 or the actual value,present
+12,post-amendment-2025-266429.pdf,5,2025 amendment directs removal of former registered-item row,heading .Registered Item. and the corresponding entry shall be omitted,present
+13,post-amendment-2025-266429.pdf,4,Insurance scope changed from accountable items to Speed Post items,"for the words .Any accountable item., the words .Speed Post item. shall be substituted",present
+13,post-amendment-2026-271369.pdf,2,2026 insurance amendment changes amount only,"in sub-regulation \(1\), for the words .not exceeding one lakh rupees",present
+13,post-amendment-2025-262728.pdf,4,Gyan clause says insurance may be availed,"value-added service of registration, proof of delivery and insurance, may be availed",present
+13,post-amendment-2026-275011.pdf,4,Last Mile clause says insurance shall be available,"proof of delivery, insurance, cash on delivery and other value-added services shall be available for India post parcel last mile",present
+14,twentyfour-speed-sop.pdf,11,24 Speed Post claim window has seven calendar days from commitment,filed within 7 calendar days from the committed delivery date,present
+14,fortyeight-speed-sop.pdf,11,48 Speed Post uses the same commitment-based window,must be filed within 7 calendar days from the committed delivery date,present
+14,twentyfour-speed-sop.pdf,11,Premium policy covers loss as well as delay,"Delay in delivery.{0,50}Loss of article",present
+14,post-amendment-2026-270950.pdf,4,24 Speed Post commitment is by next day,providing delivery services by next day from the date of booking,present
+14,next-day-faq.html,,Public FAQ advertises a seven-day delay claim,claimable online within 7 days,present
+15,post-amendment-2026-270950.pdf,4,48 Speed Post Gazette uses working days,"48 Speed Post.{0,65}within two working days",present
+15,next-day-home.html,,Public banner uses D+2 without a working-day qualifier,48 Speed Post Document: Guaranteed delivery within 2 Days \(D\+2\),present
+16,post-amendment-2026-274848.pdf,5,August retail Table IV C names a local up-to-200 band,"Tariff for .48 Speed Post. under Document category for Retail Customers.{0,225}Weight/Distance Local",present
+16,next-day-march-clarification.pdf,1,March instruction excludes local 48 Speed Post booking,booking of local articles shall not be permitted under .48 SPEED POST,present
+17,next-day-home.html,,Premium website advertises seven days a week,"We deliver throughout the week, including Sundays",present
+17,next-day-march-clarification.pdf,2,24 Speed Post operational text excludes national holidays,"delivery services shall be available on Sundays and all.{0,155}15 August",present
+18,post-amendment-2025-266429.pdf,4,Domestic registration regulation omitted,Regulation 132 shall be omitted,present
+18,post-office-regulations-2024.pdf,202,Schedule IV still heads with regulation 132,"VALUE ADDED SERVICES.{0,40}See regulations 132\(1\)",present
+19,post-office-regulations-2024.pdf,127,Accountable returned parcels ordinarily held thirty days,thirty days when they are accountable,present
+19,post-office-regulations-2024.pdf,127,Regulation 68 text allows immediate printed-matter disposal,"printed or handwritten papers, shall be disposed of forthwith",present
+19,post-office-regulations-2024.pdf,128,Regulation 68 also waits for expiration of regulation 67 term,On the expiration of the period specified in regulation 67,present
+20,post-office-regulations-2024.pdf,125,General paid recall or alteration charge declared irrecoverable,"Postage and applicable fee, once paid, shall, in no circumstances, be refunded",present
+20,post-office-regulations-2024.pdf,125,Exception refunds fee if request not fulfilled,"in such cases, the fee charged for such a request shall be refunded",present
+20,post-office-regulations-2024.pdf,179,Recall or alteration schedule charge is six rupees,of the addressee of an item Rupee six per item,present
+20,post-amendment-2026-274553.pdf,3,2026 deletes only regulation 57(1) proviso,"in regulation 57, in sub-regulation \(1\), the proviso shall be omitted",present
+21,post-amendment-2025-262728.pdf,5,Gyan postage points to Table X,"Gyan Post.{0,40}shall be as mentioned in Table X of Schedule I",present
+21,post-amendment-2025-262728.pdf,5,Inserted caption has no Roman numeral,"after Table IX, the following Table shall be inserted, namely:- Table The rate for postage of Gyan post",present

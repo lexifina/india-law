@@ -1,0 +1,56 @@
+finding,document,pdf_page,label,pattern,expect
+1,ecommerce-rules-2020.pdf,7,original English enabling address,sub-clause \(zg\) of sub-section \(1\) of section 101,present
+1,consumer-act-2019.pdf,37,statute has specific ecommerce clause,\(zg\) the measures to be taken,present
+1,ecommerce-amendment-2021.pdf,2,later preamble cites subsection 2,sub-clause \(zg\) of sub-section \(2\) of section 101,present
+1,ecommerce-amendment-2026.pdf,5,new preamble cites subsection 2,clause \(zg\) of sub-section \(2\),present
+2,ecommerce-rules-2020.pdf,8,same clause label used twice,"\(a\) be a company.{0,575}\(a\) appoint a nodal person",present
+2,ecommerce-corrigendum-2020.pdf,1,correction of other labels,"in page 8, in line 40",present
+2,ecommerce-amendment-2021.pdf,2,entire subrule replaced,"rule 4, for sub-rule \(1\)",present
+3,ecommerce-rules-2020.pdf,8,original English outside-India description,branch or agency outside India owned or controlled by a person resident in India,present
+3,ecommerce-rules-2020.pdf,8,original citation to iii,sub-clause \(iii\) of clause \(v\) of section 2,present
+3,ecommerce-amendment-2021.pdf,1,revised Hindi cites iv,खंड \(v\) के उपखंड \(iv\),present
+3,ecommerce-amendment-2021.pdf,2,outside-India English description and revised iv citation,"branch or agency outside India.{0,160}sub-clause \(iv\)",present
+4,ecommerce-amendment-2026.pdf,5,ranking definition includes services,sellers on the platform or to the goods or services,present
+4,ecommerce-amendment-2026.pdf,6,disclosure clause expressly names goods and sellers,determining the ranking of goods or sellers,present
+5,ecommerce-amendment-2026.pdf,5,copy duty between timed duties,"forty-eight hours, provides the complainant with a copy.{0,135}within one month",present
+6,nch-convergence.html,,current programme described as voluntary,on a voluntary and free-of-charge basis,present
+6,ecommerce-rules-2020.pdf,9,existing best endeavours rule,endeavour on a best effort basis,present
+6,ecommerce-amendment-2026.pdf,5,new mandatory wording,shall become a partner in the convergence process,present
+7,ecommerce-amendment-2026.pdf,6,prior-price rule's wording,service thirty days prior to the announcement,present
+7,pib-ecommerce-amendment.html,,Department describes the preceding window,during the 30 days preceding the announcement,present
+8,ecommerce-amendment-2026.pdf,6,trigger and required prior price,"announces a price reduction.{0,135}shall indicate the prior price",present
+8,pib-ecommerce-amendment.html,,Department uses previously offered prices,lowest price at which the goods or services were offered,present
+9,ecommerce-amendment-2026.pdf,6,announcing actors,an e-commerce entity or the seller announces,present
+10,ecommerce-amendment-2026.pdf,6,own-brand limb,bearing a brand or name which is common with that of the marketplace,present
+10,ecommerce-amendment-2026.pdf,6,consent wording follows second limb,"advertise any seller as being associated.{0,220}express and affirmative consent",present
+10,pib-ecommerce-amendment.html,,consent applied to described purposes together,for specified purposes without express and affirmative consent,present
+11,ecommerce-amendment-2026.pdf,6,invoice named for entity,"in its invoice, the name of the seller",present
+11,gst-invoice-rules.pdf,56,tax invoice identifies the supplier,"name, address and Goods and Services Tax Identification Number of the supplier",present
+12,dca-achievements.html,,Department describes declaration submission as mandatory,mandates e-commerce platforms to conduct self-audits for detecting dark patterns and submit self-declarations,present
+12,pib-dark-patterns-declarations.html,,earlier release describes declarations as voluntary,voluntarily submitted self-declaration letters,present
+12,ecommerce-amendment-2026.pdf,6,new display duty,a certificate to this effect shall be displayed prominently,present
+13,ecommerce-amendment-2026.pdf,6,yearly audit wording,conduct yearly self-audit,present
+14,lm-filter-february-2026.pdf,2,original filter commencement,"shall come into force on the 1st day of July, 2026",present
+14,lm-filter-april-2026.pdf,2,replacement instrument's commencement,"shall come into force on the 1st day of July, 2027",present
+14,lm-filter-april-2026.pdf,2,later subrule independently dated July 2027,"with effect from the 1st day of July, 2027",present
+14,lm-fourth-september-2026.pdf,2,subsequent amendment addresses a different subrule,sub-rule \(8\) shall be omitted,present
+15,pib-legal-metrology.html,,broader official description of the delayed date,"country-of-origin disclosure provisions for e-commerce platforms, effective from 1 July 2027",present
+15,ecommerce-rules-2020.pdf,1,original Gazette publication date,CG-DL-E-23072020-220661,present
+15,ecommerce-rules-2020.pdf,10,original seller origin disclosure,offered for sale by the seller including country of origin,present
+15,pib-ecommerce-amendment.html,,separate January start,"shall come into force from January 1, 2027",present
+16,lm-declarations-2017.pdf,10,packaging alternatives,country of origin or manufacture or assembly,present
+16,ecommerce-amendment-2026.pdf,5,full origin name from platform,full and complete name of the country of origin,present
+17,lm-registration-may-2026.pdf,3,annual update,shall update annually its details,present
+17,lm-registration-may-2026.pdf,3,wording on prior-year quantities,"to be manufactured, packed or imported during the previous year",present
+18,lm-registration-may-2026.pdf,3,added labelling permission in certified warehouses,bonded warehouses of Authorised Economic Operators Tier-2 and Tier-3 certified operators,present
+19,fssai-labelling-original-2020.pdf,28,base commencement the day of publication,shall come into force on the date of their publication,present
+19,fssai-labelling-september-2025.pdf,1,previous compilation notes compliance from July 2022,"Compliance w\.e\.f 1st July, 2022",present
+19,fssai-labelling-march-2026.pdf,5,July 2027 applies to specific March amendment,"They shall come into force on 1st July,\s*2027",present
+19,fssai-milk-logo-november-2026.pdf,3,separate July 2028 milk-logo commencement,come into force on 1st July 2028,present
+20,ecommerce-amendment-2026.pdf,6,marketplace food-date qualification,"Provided that in respect of food products, the requirement relating to display of best before or use",present
+20,ecommerce-amendment-2026.pdf,7,seller and inventory provisions qualify food dates,"Provided that in respect of food products, the requirement relating to display of best before or use",present
+20,pib-ecommerce-amendment.html,,the general summary lists both food dates,including best before/use before dates,present
+20,fssai-labelling-original-2020.pdf,29,food label online exception includes both dates,"best before, use by date, expiry date",present
+21,ecommerce-rules-2020.pdf,10,seller information heading requires display,following information to the e-commerce entity to be displayed on its platform or website,present
+21,ecommerce-amendment-2026.pdf,7,seller identification clause,any identification number issued by the Central Government,present
+21,aadhaar-act-consolidated.pdf,16,statute restricts public display,"shall be published, displayed or posted publicly, except for the purposes",present

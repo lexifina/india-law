@@ -1,0 +1,97 @@
+finding,document,pdf_page,label,pattern,expect
+0,electricity-act-2003.pdf,30,Act section 43 duty to supply,within one month after receipt of the application,present
+1,electricity-act-2003.pdf,31,Energy and equipment securities separately listed,in respect of the electricity supplied to such persons,present
+1,electricity-act-2003.pdf,32,Prepayment exception attaches to clause (a),security in pursuance of clause \(a\) of sub-section \(1\),present
+1,electricity-act-2003.pdf,32,Willingness to use pre-payment meter triggers exception,prepared to take the supply through a pre-payment meter,present
+2,electricity-act-2003.pdf,34,Written notice with fifteen clear days,fifteen clear days. notice in writing,present
+3,electricity-act-2003.pdf,34,Dispute deposit under protest and supply protection,"supply of electricity shall not be cut off if such person deposits, under protest",present
+3,electricity-act-2003.pdf,34,Deposit must be the lesser figure,"preceding six months, whichever is less",present
+4,electricity-rahamatullah-2020.pdf,14,First due follows bill issue,charges would become .first due. only after the bill is issued,present
+4,electricity-prem-cottex-2021.pdf,15,Consumer cannot neglect to pay before a bill is raised,"if the licensee has not raised any bill, there can be no negligence",present
+5,electricity-act-2003.pdf,34,Age exception for continuous arrears,shown continuously as recoverable as arrear,present
+5,electricity-rahamatullah-2020.pdf,17,Court distinguishes supplementary demand from disconnection,does not preclude the licensee company from raising a supplementary demand,present
+6,electricity-ninan-2023.pdf,79,Section 56 remedy is disconnection and right to recover survives,remedy of disconnection of electric supply\. The right to recover still subsists,present
+6,electricity-ninan-2023.pdf,80,Civil remedies and statutory supply conditions distinguished,licensee is entitled to recover electricity arrears through civil remedies,present
+7,electricity-ninan-2023.pdf,177,Reconnection premise refers to same premises,same premises for which electricity was already provided,present
+7,electricity-ninan-2023.pdf,178,Different premises means fresh connection,"premises are different, it will be considered as a fresh connection",present
+8,electricity-ninan-2023.pdf,166,Fresh application in 2006,fresh electricity connection for the premises on 28 December 2006,present
+8,electricity-ninan-2023.pdf,166,Gujarat supply code changed in 2010,only in 2010 that clause 4\.1\.11 of the said Electricity Supply Code was amended,present
+9,electricity-consumer-rules-2020.pdf,15,Earlier ordinary ceilings,"seven days in metro cities, fifteen days in other municipal areas and thirty",present
+9,electricity-consumer-amendment-2024.pdf,4,Current ordinary ceilings,"three days in metropolitan areas, seven days in other municipal areas and fifteen days",present
+9,electricity-consumer-amendment-2024.pdf,4,Complete application event,after submission of application complete in all respects,present
+10,electricity-consumer-amendment-2024.pdf,4,Rural requirement and hilly maximum,"for rural areas of States and Union Territories having hilly terrain.{0,210}thirty days",present
+10,electricity-consumer-amendment-2024.pdf,5,Listed hilly jurisdictions,"States of Arunachal Pradesh, Himachal Pradesh, Manipur",present
+11,electricity-consumer-amendment-2024.pdf,4,Extension and substation separate proviso,"requires extension of distribution mains, or commissioning of new sub-\s*stations",present
+11,electricity-consumer-amendment-2024.pdf,4,Works case ninety-day maximum,commissioning within a period not exceeding ninety days,present
+12,electricity-consumer-amendment-2024.pdf,5,Ballot run by the distribution licensee,transparent ballot to be held by the distribution licensee,present
+12,electricity-consumer-amendment-2024.pdf,5,Individual connection trigger is strictly above half,more than fifty percent of the owners prefer individual connection,present
+13,electricity-consumer-amendment-2024.pdf,5,Separately accounted backup electricity,individual consumption of back up power supplied by the Association,present
+13,electricity-consumer-amendment-2024.pdf,5,Separately accounted common-area supply,electricity consumption for common area,present
+13,electricity-consumer-amendment-2024.pdf,5,Single point responsibility and individual connection responsibility,"Association shall be responsible for metering, billing, and collection.{0,115}responsibilities shall vest with the distribution licensee",present
+14,electricity-consumer-amendment-2024.pdf,5,Separate EV charging connection,separate connection for supply of electricity for Electric Vehicle charging,present
+14,electricity-consumer-amendment-2024.pdf,5,EV connection timeline cross-reference,in accordance with the sub-rule 11 of Rule 4,present
+15,electricity-consumer-amendment-2024.pdf,5,Thirty-day testing window,testing of meters shall be done by the distribution licensee within thirty days,present
+15,electricity-consumer-amendment-2024.pdf,5,Five days for comparison meter,install an additional meter within five days,present
+15,electricity-consumer-amendment-2024.pdf,5,Three-month minimum run,"verify the consumption, for a minimum period of three months",present
+16,electricity-consumer-amendment-2024.pdf,5,Complete solar applications up to ten kilowatts,"systems upto 10 kW capacity, complete in all respects",present
+16,electricity-consumer-amendment-2024.pdf,6,Default five kilowatts for network cost,capacity of 5 kW or a higher capacity as prescribed by the State Commission,present
+17,electricity-consumer-amendment-2024.pdf,5,Study takes fifteen days and is presumed feasible when untimely,"period of fifteen days.{0,140}presumed that the proposal is technically feasible",present
+17,electricity-consumer-amendment-2024.pdf,6,Installation certificate starts commissioning clock,within fifteen\s*days from the date of submission of the installation certificate,present
+18,electricity-consumer-amendment-2021.pdf,3,Fallback applies when State rules do not provide arrangements,"regulations does not provide for net-metering, net-billing or net feed-in",present
+18,electricity-consumer-amendment-2021.pdf,3,Five hundred or lower sanctioned load,"five hundred Kilowatt or upto the sanctioned load, whichever is lower",present
+19,electricity-consumer-amendment-2022.pdf,4,Temporary subscriber hours and augmentation limit,not later than forty eight hours\s*and within seven days in case augmentation,present
+20,electricity-consumer-amendment-2023.pdf,4,Commercial and industrial demand threshold,Commercial and Industrial consumers having maximum demand more than ten Kilowatt,present
+20,electricity-consumer-amendment-2023.pdf,4,Enacted ToD dates,"2024 and for other consumers except agricultural consumers.{0,90}2025",present
+20,electricity-consumer-amendment-2023.pdf,4,Smart installation immediate ToD clause,made effective immediately after installation of smart meters,present
+21,electricity-consumer-amendment-2023.pdf,4,Bill based on actual maximum,"for that billing cycle, shall be calculated based on the actual recorded maximum demand",present
+21,electricity-consumer-amendment-2023.pdf,4,Three exceedances in financial year,exceeded the sanctioned load limit atleast three times,present
+21,electricity-consumer-amendment-2023.pdf,4,Reset effective next financial year,automatically reset from the billing cycle in next financial year,present
+22,electricity-consumer-amendment-2023.pdf,4,Pre-installation maximum-demand penalty excluded,for the period before the installation date,present
+23,electricity-consumer-rules-2020.pdf,17,Annual provisional billing cap,not generate more than two provisional bills for a consumer during one financial year,present
+23,electricity-consumer-rules-2020.pdf,17,Continuing cycles and force majeure exception,continues for more than two billing cycles except under extraordinary situation due to force majeure,present
+24,electricity-consumer-rules-2020.pdf,18,First English paragraph marked one,"Reliability of supply.{0,8}\(1\) The distribution licensee shall supply 24x7",present
+24,electricity-consumer-rules-2020.pdf,18,Second English paragraph marked one,\(1\) The Commission shall specify the following parameters,present
+24,electricity-consumer-amendment-2022.pdf,3,2022 inserts after two,"after sub-rule \(2\), the following sub-rule shall be inserted",present
+25,electricity-consumer-rules-2020.pdf,20,Automatic compensation requires demonstrable remote measurement,automatically compensated for those parameters which can be monitored remotely,present
+25,electricity-consumer-rules-2020.pdf,20,Separate claim portal,online facility on which consumers may register and claim the compensation amount,present
+26,electricity-cea-metering-2026.pdf,3,Ordinary network-based smart meter requirement,All consumers in areas with communication network,present
+26,electricity-cea-metering-2026.pdf,3,State Commission permission for no-network prepayment,"prepayment meters, conforming to relevant IS, shall be allowed by the respective State Electricity Regulatory",present
+27,electricity-cea-metering-2026.pdf,3,Smart interface meter for open access at 650 V inclusive,permitted open access at voltage level not exceeding 650 V,present
+27,electricity-cea-metering-2026.pdf,4,Distinct entry for up to 650 V,Consumer permitted open access at voltage level not exceeding 650 V,present
+28,electricity-consumer-amendment-2023.pdf,4,National daily remote reading of smart meters,read remotely at least once in a day,present
+28,electricity-merc-supply-enacted-amendment-2024.pdf,8,Maharashtra monthly general prepayment reading,pre-payment meters shall be read remotely by the Distribution Licensee once every month,present
+28,electricity-merc-supply-enacted-amendment-2024.pdf,8,Daily access for smart prepayment consumers,access for checking their consumption and balance amount at least on daily basis,present
+29,electricity-merc-supply-2021.pdf,36,Regulation 15.6.2 reconciliation minimum,"maximum period of Six \(6\) months or from the date of last testing, whichever is shorter",present
+29,electricity-merc-supply-enacted-amendment-2024.pdf,8,2024 adds laboratory list proviso under 15.6.2,list of NABL accredited laboratories for testing of meters shall be made available,present
+30,electricity-merc-cgrf-amendment-2024.pdf,3,General one forum per Circle,establish one \(1\) Forum in each distribution Circle,present
+30,electricity-merc-cgrf-amendment-2024.pdf,3,Pending grievances remain with original forum,pending grievances as on date of notification of these Regulations before such Forum shall be decided by such Forum only,present
+31,electricity-merc-cgrf-notification-2026.pdf,1,October order cancelled,notification is hereby cancelled and repealed with this notification,present
+31,electricity-merc-cgrf-notification-2026.pdf,1,Pune now in Mumbai Ombudsman table,"Electricity Ombudsman \(Mumbai\).{0,175}Pune",present
+31,electricity-merc-cgrf-notification-2026.pdf,2,Separate Pune Ombudsman letters withdrawn,constitution of the Electricity Ombudsman \(Pune\) are hereby withdrawn,present
+32,electricity-derc-faq-march2026.pdf,2,Delhi consumers can apply under section 142,file application before the DERC under Section 142,present
+33,electricity-derc-seventh-amendment-2025.pdf,2,Earlier interest from working capital,"interest on the said amount.{0,320}part of the estimated cost",present
+33,electricity-derc-seventh-corrigendum.pdf,1,Corrigendum provides maximum 45-day payment,promptly and maximum within the period of 45 days,present
+33,electricity-derc-seventh-corrigendum.pdf,1,First interest clause deleted,"Clause \(iv\)\(d\).{0,120}is hereby deleted",present
+33,electricity-derc-seventh-corrigendum.pdf,2,Late interest clause deleted,"Clause \(iv\)\(f\).{0,120}is hereby deleted",present
+34,electricity-derc-order-july2026.pdf,3,Applicability only to identified scheme sites,apply only to the establishment of sites identified by the State Nodal Agency,present
+34,electricity-derc-order-july2026.pdf,3,Threshold up to 200 kW,LT connections upto 200 kW,present
+35,electricity-derc-order-july2026.pdf,3,Scheme costs excluded from revenue requirement,shall not be considered in the Annual Revenue Requirement,present
+35,electricity-derc-order-july2026.pdf,4,Separate account for work and receipts,maintain separate accounts and records in respect of all works,present
+36,electricity-consumer-draft-nov2026.pdf,2,Draft has placeholder Gazette number,"G\.S\.R\. .{1,12}\(E\)",present
+36,electricity-consumer-draft-nov2026.pdf,2,Proposed 2027 start,"come into force on 1st April, 2027",present
+37,electricity-consumer-amendment-2024.pdf,4,Metros only in earlier three-day category,three days in metropolitan areas,present
+37,electricity-consumer-draft-nov2026.pdf,2,Draft includes municipal corporation areas,three days in metropolitan and municipal corporation areas,present
+38,electricity-consumer-draft-nov2026.pdf,3,Strict default outlier thresholds,exceeds five times or falls below one-fifth,present
+38,electricity-consumer-draft-nov2026.pdf,3,State Commission can determine limits,other limits as may be determined by the State Commission,present
+38,electricity-consumer-draft-nov2026.pdf,3,Review thirty days from bill generation,resolved within thirty days from the date of generation,present
+39,electricity-consumer-draft-nov2026.pdf,4,Draft average payment condition while pending,continues to pay electricity charges based on the average consumption,present
+39,electricity-consumer-draft-nov2026.pdf,4,Draft bar on disconnection while issue pending,no disconnection of supply shall be done,present
+40,electricity-consumer-draft-nov2026.pdf,4,Draft first ToD deadline April 2028,"implemented no later than 1st April, 2028",present
+40,electricity-consumer-draft-nov2026.pdf,4,Draft second ToD deadline April 2029,"but no later than 1st April, 2029",present
+41,electricity-consumer-draft-nov2026.pdf,2,Storage proviso deferred to April 2028,"proviso to sub-rule \(4A\) shall come into force on the 1st April, 2028",present
+41,electricity-consumer-draft-nov2026.pdf,6,Fallback storage threshold strictly above ten kilowatts,exceeds ten kilowatts \(10 kW\),present
+42,electricity-consumer-draft-nov2026.pdf,4,Installed generation can exceed sanctioned load,capacity of the installed RE generation unit may exceed the sanctioned load,present
+42,electricity-consumer-draft-nov2026.pdf,4,Excess injection requires separate approval,"inject electricity into the distribution system in excess of its sanctioned load, unless specifically authorised",present
+43,electricity-consumer-draft-nov2026.pdf,6,Draft two levels of forum,"at least two levels, one at the company level",present
+43,electricity-consumer-draft-nov2026.pdf,7,Initial grievance ceiling forty-five days,not exceeding forty five days from the date of receipt,present
+43,electricity-consumer-draft-nov2026.pdf,7,Company forum approach ninety days from decision,may approach the company level forum within ninety days of the decision,present

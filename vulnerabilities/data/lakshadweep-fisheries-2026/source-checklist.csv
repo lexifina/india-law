@@ -1,0 +1,65 @@
+finding,document,pdf_page,label,pattern,expect
+1,lakshadweep-marine-fisheries-2026.pdf,1,Parent provision requires a date appointed by notification,"It shall come into force on such date as the Administrator may, by notification in the Official Gazette, appoint",present
+1,lakshadweep-marine-fisheries-2026.pdf,2,Official Gazette means the Union territory Gazette,"Official Gazette.{0,95}means the Official Gazette of the Union territory of Lakshadweep",present
+1,lakshadweep-gazette-53.pdf,1,Republication is for general information,Extraordinary Gazette of the Union Territory of Lakshadweep for general information,present
+1,lakshadweep-gazette-53.pdf,17,Rules state publication as their date,come into force on the date of their publication in the Lakshadweep Gazette,present
+1,general-clauses-1897.pdf,7,General Clauses definition includes article 240 Regulations,Regulation made by the President \(under article 240 of the Constitution,present
+1,general-clauses-1897.pdf,14,Rules made in advance wait for parent commencement,shall not take effect till the commencement of the Act or Regulation,present
+2,lakshadweep-marine-fisheries-2026.pdf,8,Adjudication order cites section 17,either pass an order in accordance with section 17 or dismiss the proceedings,present
+2,lakshadweep-marine-fisheries-2026.pdf,9,Section 15 applies after section 13 procedure,"15\. \(1\) If the adjudicating officer, after following the procedure under section 13",present
+2,lakshadweep-marine-fisheries-2026.pdf,11,Section 17 gives review to the Appellate Authority,17\. The Appellate Authority may call for and examine the records of any order passed by an adjudicating officer,present
+2,lakshadweep-gazette-53.pdf,20,Rule 11 uses section 13(7) and section 15,reasoned order under sub-section \(7\) of section 13 read with section 15,present
+2,lakshadweep-marine-fisheries-correction.pdf,1,February correction starts with a spelling change on page 1,"at page 1, line 3, for .proivide., read .provide.",present
+2,lakshadweep-marine-fisheries-correction.pdf,1,Final February correction is also on page 1,"\(iv\) at page 1, line 5, for .matterrs., read .matters.",present
+3,lakshadweep-marine-fisheries-2026.pdf,8,Abandonment period begins at receipt of notice,period of six months from the date of receipt of a notice under sub-section \(4\),present
+3,lakshadweep-marine-fisheries-2026.pdf,9,Separate penalty route ends upon presentation of valid licence,period up to six months or till the time a valid licence is presented,present
+3,lakshadweep-gazette-53.pdf,20,Rule 12 uses date of seizure,unclaimed for a period of six months from the date of seizure of the fishing vessel,present
+4,lakshadweep-marine-fisheries-2026.pdf,6,Section 8 names the destination port authority,to the authorised officer who had granted licence and to the port authority having jurisdiction,present
+4,lakshadweep-marine-fisheries-2026.pdf,13,Delegation repeats port authority,to the authorised officer and port authority under section 8,present
+4,lakshadweep-gazette-53.pdf,19,Rule 6 names the destination authorised officer,to the authorised officer having jurisdiction over the destination port,present
+5,lakshadweep-marine-fisheries-2026.pdf,7,Vessel and fish report advances within prescribed time,"enter and search such fishing vessel and seize such fishing vessel and fish found on it.{0,185}within such time as may be prescribed",present
+5,lakshadweep-marine-fisheries-2026.pdf,7,Gear report is due in seven days,"under section 5,.{0,300}within seven days from the date of such seizure",present
+5,lakshadweep-marine-fisheries-2026.pdf,7,No timely notice triggers statutory release,shall be released if no notice under this sub-section is issued within a period of fourteen days,present
+5,lakshadweep-gazette-53.pdf,19,Rule 8 qualified time limit names section 12(1),"fishing vessel and fish under sub-section \(1\) of section 12.{0,175}within seven days from the date of seizure, unless prevented by sufficient cause",present
+6,lakshadweep-marine-fisheries-2026.pdf,6,Licence appeal goes to the adjudicating officer,"prefer an appeal to the adjudicating officer, in such form and manner as may be prescribed",present
+6,lakshadweep-marine-fisheries-2026.pdf,13,Rulemaking includes licence appeal form and manner,the form and manner of preferring an appeal to the adjudicating officer under sub-section \(1\) of section 11,present
+6,lakshadweep-marine-fisheries-2026.pdf,10,Appeal against adjudicator goes to Appellate Authority,"order of the adjudicating officer may,.{0,140}prefer an appeal to the Appellate Authority",present
+6,lakshadweep-gazette-53.pdf,25,Form III is a refusal communication,Form III Communication of refusal to grant licence,present
+7,lakshadweep-marine-fisheries-2026.pdf,4,Offshore platforms require licences,No person shall establish or operate any offshore platform without a valid licence,present
+7,lakshadweep-marine-fisheries-2026.pdf,5,Both licence application branches need prescribed form and fee,"Every application under sub-section \(3\) or sub-section \(8\) shall be in such form, contain such particulars, and be accompanied by such fee, as may be prescribed",present
+7,lakshadweep-gazette-53.pdf,17,Rule 4 application is for using a fishing vessel,Every application for the grant or renewal of licence under section 6 to use a fishing vessel,present
+7,lakshadweep-gazette-53.pdf,18,Rule 4 fee table frames charges by vessel class,"Class of vessel.{0,80}License Fee",present
+7,lakshadweep-gazette-53.pdf,23,Form I covers using a fishing vessel,Form I Application for grant of licence/renewal for using fishing vessel,present
+8,lakshadweep-marine-fisheries-2026.pdf,7,Section 12 requires prescribed detention place and manner,"shall detain the seized fishing vessel, at such place and in such manner as may be prescribed",present
+8,lakshadweep-marine-fisheries-2026.pdf,8,Interim release conditions are prescribed,"security deposit in the form of bond or such other form, subject to such conditions as may be prescribed",present
+8,lakshadweep-marine-fisheries-2026.pdf,13,Parent delegates release conditions,conditions for release of seized fishing vessels by adjudicating officer under sub-section \(5\) of section 13,present
+9,lakshadweep-marine-fisheries-2026.pdf,6,Section 9 names the owner,"Every owner of a licensed fishing vessel shall furnish to the authorised officer, voyage reports",present
+9,lakshadweep-gazette-53.pdf,19,Rule 7 expressly names the owner or master,Every owner or master of a licensed fishing vessel shall furnish a monthly voyage report,present
+10,lakshadweep-marine-fisheries-2026.pdf,2,Owner definition uses Merchant Shipping Act 1958,"name the fishing vessel is registered under the provisions of the Merchant Shipping Act, 1958",present
+10,lakshadweep-marine-fisheries-2026.pdf,4,Fishing vessel licence expressly requires 1958 registration subject to proviso,"it is registered as a fishing vessel under the Merchant Shipping Act, 1958",present
+10,lakshadweep-gazette-53.pdf,4,October republication keeps the 1958 reference,"it is registered as a fishing vessel under the Merchant Shipping Act, 1958",present
+10,merchant-shipping-2025.pdf,1,Merchant Shipping 2025 commenced on 15 March,"appoints the 15th day of March, 2026 as the date",present
+10,merchant-shipping-2025.pdf,13,Part III contains Indian vessel registration,15\. \(1\) No vessel shall be an Indian vessel unless,present
+10,merchant-shipping-2025.pdf,89,Part III applies to fishing vessels through section 261,"Part II, Part III, Part XI and Part XIV.{0,160}\(b\) fishing vessel",present
+10,merchant-shipping-2025.pdf,118,Repeal includes the 1958 Act and preserves qualifying references,"324\. \(1\) The Merchant Shipping Act, 1958",present
+10,merchant-shipping-2025.pdf,119,Legacy vessel registrations are deemed to continue,any vessel registered under the enactments hereby repealed shall be deemed to have been registered under this Act,present
+10,general-clauses-1897.pdf,10,General construction provision names the repealed one,be construed as references to the provision so re-enacted,present
+10,coastal-shipping-2025.pdf,1,Coastal Shipping commencement is also March 15,"appoints the 15th day of March, 2026 as the date",present
+10,coastal-shipping-2025.pdf,14,Coastal Shipping section 42 repeals remaining Part XIV,"Part XIV of the Merchant Shipping Act, 1958.{0,95}except section 411A thereof, is hereby repealed",present
+11,lakshadweep-marine-fisheries-2026.pdf,8,Identity provision envisages other viable notified means,including Aadhaar number or any other alternate and viable means of identification,present
+11,lakshadweep-gazette-53.pdf,26,Form IV names an Aadhaar ID and mobile number,"Details of Crew.{0,55}Aadhar ID and Mobile Number",present
+12,lakshadweep-marine-fisheries-2026.pdf,2,Fishing includes recreational fishing,including recreational and sport fishing,present
+12,lakshadweep-gazette-53.pdf,18,Short motorised fee and deposit row,10 meters 500 2500,present
+12,lakshadweep-gazette-53.pdf,18,Recreational fee and deposit row,Recreational fishing craft 5000 20000,present
+13,lakshadweep-marine-fisheries-2026.pdf,12,Section 23 is recovery of dues,"23\. All amounts, penalties and other sums.{0,160}recovered by the Administration",present
+13,lakshadweep-marine-fisheries-2026.pdf,13,Section 24 is the rulemaking power,"24\. \(1\) The Administrator may, by notification, make rules",present
+13,lakshadweep-gazette-53.pdf,17,Rules preamble cites section 24,exercise of the powers conferred by section 24,present
+13,lakshadweep-gazette-53.pdf,22,Explanatory note prints section 23,provides in section 23 for making rules,present
+14,lakshadweep-marine-fisheries-2026.pdf,2,Adjudicating office definition reads section 13(2),"adjudicating officer.{0,100}under sub-section \(2\) of section 13",present
+14,lakshadweep-marine-fisheries-2026.pdf,2,Appellate office definition reads section 16(1),"Appellate Authority.{0,100}under sub-section \(1\) of section 16",present
+14,lakshadweep-gazette-53.pdf,32,Adjudicator notice cites section 3 with the definition,section 3 read with clause \(a\) of section 2,present
+14,lakshadweep-gazette-53.pdf,33,Appellate notice cites section 3 with the definition,section 3 read with clause \(d\) of section 2,present
+15,lakshadweep-gazette-53.pdf,23,Raw PDF text contains a separate draft planning form,"FORM.{0,25}See Rule 16\(i\).{0,130}Town and Country Planning and Development",present
+15,lakshadweep-gazette-53.pdf,23,Fisheries Form I back-references rule 4,"Form I Application for grant.{0,135}\(See rule 4\)",present
+16,lakshadweep-marine-fisheries-2026.pdf,7,Statutory fish disposal addresses unavailable storage and necessity,"In the absence of suitable facilities for the storage of the fish seized, and where the authorised officer considers the disposal of such fish necessary",present
+16,lakshadweep-gazette-53.pdf,19,Rule 9 uses perishability or risk from retention,"is of a perishable nature or its continued retention is likely to result in deterioration, loss of quality or reduction in value",present

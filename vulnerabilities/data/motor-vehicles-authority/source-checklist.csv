@@ -1,0 +1,60 @@
+finding,document,pdf_page,label,pattern,expect
+MV01,motor-vehicles-act-aug2026.pdf,1,Correct Act number,ACT NO\. 59 OF 1988,present
+MV01,mva-international-categories-2021.pdf,3,Original number and year after section 41,"section 41 of the Motor Vehicles, Act, 1988 \(59 of 1989\)",present
+MV02,mva-delhi-auto-fare-2023.pdf,2,Auto and taxi fare Act number,Motor Vehicles Act 1988 \(15 of 1988\),present
+MV02,motor-vehicles-act-aug2026.pdf,13,Administrator definition in clause 41,\(41\) “State Government” in relation to a Union territory means the Administrator,present
+MV03,mva-haryana-fare-before-2019.pdf,2,"Before substitution, Haryana uses the former fare clause",clause \(i\) of Sub-section \(1\) of Section 67,present
+MV03,mva-haryana-fare-after-2019.pdf,2,November repeats the former fare clause,"4th November, 2019.*?clause \(i\) of Sub section \(1\) of Section 67",present
+MV03,motor-vehicles-amendment-2019.pdf,12,Section 31 replaces subsection 67(1),"31\. In section 67 of the principal Act.*?for sub-section \(1\), the following sub-section shall be substituted",present
+MV03,mva-commencement-2019.pdf,2,September commencement date,"1\s*st day of September, 2019",present
+MV03,mva-commencement-2019.pdf,3,Appointment covers amending section 31,Section 29 to 35 \(both inclusive\),present
+MV04,mva-telangana-fare-2022.pdf,1,Nested fare address in the heading,SECTION 67\(1\)\(d\)\(i\),present
+MV04,motor-vehicles-act-aug2026.pdf,49,Factor (d) followed by the direction power,"\(d\) promoting effective competition among the transport service providers,\s*may, from time to time",present
+MV05,mva-punjab-timetables-2025.pdf,1,Timetable directions under subsection 1,Section 67 \(1\).*?framing and approval of time tables,present
+MV05,mva-kerala-routes-2026.pdf,2,Scheme cites subsection 3,sub-section \(3\) of section 67.*?hereby approve the proposal,present
+MV05,motor-vehicles-act-aug2026.pdf,49,Notification of State transport schemes,make schemes for the transportation of goods and passengers,present
+MV06,mva-delhi-compounding-2025.pdf,3,Notice attributes Rs 2000 to section 194,fine of Rs\. 2000/- in accordance with the provisions of sub-section \(1\) of section 194,present
+MV06,mva-delhi-compounding-2025.pdf,3,Separate amount notified for compounding,compound the aforementioned offence with the amount of Rupees 2000,present
+MV06,motor-vehicles-amendment-2019.pdf,37,Section 78 raises the base,of two thousand rupees and an additional amount of one thousand rupees per tonne of excess load.*?of twenty thousand rupees,present
+MV06,mva-commencement-2019.pdf,3,Appointment covers amending section 78,Section 78 to 87 \(both inclusive\),present
+MV06,motor-vehicles-act-aug2026.pdf,106,Amended section expressly includes section 115,section 113 or section 114 or section 115.*?twenty thousand rupees,present
+MV07,mva-jan-vishwas-2023.pdf,49,Prior substitution includes sections 194 and 194E,"section 192B, section 194, section 194A.*?section 194E",present
+MV07,motor-jan-vishwas-2026.pdf,79,2026 amendment replaces the list,"In section 200, in sub-section \(1\), for the portion.*?the following shall be substituted",present
+MV07,motor-vehicles-act-aug2026.pdf,110,Limited 194E entry in the new list,second or subsequent offence under section 194E,present
+MV07,motor-2026-commencement.pdf,2,Motor Vehicles amendments take effect,"15th day of August, 2026.*?serial number 51",present
+MV08,mva-delhi-compounding-2025.pdf,2,Notice identifies the issuing Delhi Administrator,Lieutenant Governor of the National Capital Territory of Delhi,present
+MV08,mva-delhi-compounding-2025.pdf,2,Same road description names a Haryana terminal,Kherki Daula on NH 48 in the State of.*?Haryana,present
+MV09,motor-vehicles-act-aug2026.pdf,110,Annual revision retains old base terminology,The fines and penalties.*?ten per cent\. in value of the existing fines,present
+MV09,motor-vehicles-act-aug2026.pdf,115,State multiplier expressly includes a fine or penalty,each fine or penalty under this Act,present
+MV10,motor-vehicles-act-aug2026.pdf,100,Fallback rule states no other amount and first warning,"if no fine or penalty is provided for the offence, for the first contravention be issued a warning",present
+MV10,motor-vehicles-act-aug2026.pdf,115,New warning rulemaking address,\(ba\) the manner in which warning for contraventions shall be recorded,present
+MV11,mva-goa-signs-2018.pdf,2,Goa Gazette keeps both nested labels,Section 116\(1\)\(a\) of the Motor Vehicles Act,present
+MV11,motor-vehicles-act-aug2026.pdf,77,Traffic sign authority has subsection 1 clause a,"Power to erect traffic signs.{0,12}\(1\)\s*\(a\)",present
+MV11,motor-vehicles-act-aug2026.pdf,50,Express stage-carriage route clause 68(3)(ca),\(ca\) Government to formulate routes for plying stage carriages,present
+MV12,mva-challan-final-2026.pdf,5,Physical versus electronic delivery windows,physical means within a period of fifteen days.*?within a period of three days,present
+MV12,mva-challan-final-2026.pdf,5,Contest deadline starts at issuance,forty-five days from the date of such issuance,present
+MV13,mva-challan-final-2026.pdf,5,Resolution window starts from contest-period expiry,next thirty days from the expiry of the period specified under sub-rule\s*\(5\),present
+MV13,mva-challan-final-2026.pdf,5,Unresolved or quashed challan ceases to have effect,quashes the challan.*?shall cease to have effect,present
+MV14,mva-challan-final-2026.pdf,5,Rejection wording names receipt and upload,thirty days from the receipt or uploading of such order,present
+MV14,mva-challan-final-2026.pdf,5,Court application and deposit,application before a court after depositing fifty per cent,present
+MV15,mva-challan-draft-2025.pdf,5,Draft daily reminders precede payment expiry,every day from the fifteenth day before the expiry,present
+MV15,mva-challan-final-2026.pdf,5,Final daily reminders start at expiry,every day from the expiry of the period specified,present
+MV16,mva-challan-final-2026.pdf,5,First default depends on no contest,Where a person does not contest the challan,present
+MV16,mva-challan-final-2026.pdf,5,Rejection route has later default and fifteen days,If the person referred under sub-rule \(9\).*?within the next fifteen days,present
+MV16,mva-challan-final-2026.pdf,5,Transaction clause joins both paths,under sub-rule \(7\) and \(10\).*?shall not be processed,present
+MV16,mva-challan-final-2026.pdf,6,Transaction flag,‘Not to be Transacted’,present
+MV17,mva-challan-draft-2025.pdf,4,Draft counts as substantiated by challan history,as substantiated by the challan history,present
+MV17,mva-challan-final-2026.pdf,4,Final threshold and calendar base,"five or more offences or contraventions.*?one year commencing on and from the 1st January, 2026",present
+MV17,mva-challan-final-2026.pdf,4,Previous years excluded from later count,no offence or contravention recorded in any previous one year period shall be taken into account,present
+MV17,mva-challan-final-2026.pdf,1,Gazette date,"JANUARY\s+21,\s*2026",present
+MV18,mva-challan-final-2026.pdf,6,Initial challan names registered owner,shall be issued in the name of the registered owner of the vehicle,present
+MV18,mva-camera-original-2021.pdf,12,Existing procedure allows dispute of the driver's identity,owner of the vehicle was not driving the vehicle at the time of offence,present
+MV18,mva-challan-final-2026.pdf,6,Final amendment changes the dispute destination,"including on the portal, before the specified authority under sub-rule \(5\) of rule 167",present
+MV19,mva-licensing-rule-2021.pdf,34,Recital calls q a subsection,sub-section \(q\) of section 27,present
+MV19,motor-vehicles-act-aug2026.pdf,26,Section 27 opens an unnumbered list,27\. Power of Central Government to make rules.*?Central Government may make rules,present
+MV19,motor-vehicles-act-aug2026.pdf,27,Final clause in the same list is q,"\(q\) any other matter which is, or has to be, prescribed",present
+MV20,mva-camera-original-2021.pdf,12,Traffic camera certificate cites former Evidence Act,sub-section\s*\(4\) of section 65B of the Indian Evidence Act 1872,present
+MV20,bsa-commencement.pdf,2,Evidence Act transition date,"appoints the 1st day of July, 2024",present
+MV20,bsa-act-2023.pdf,23,New evidence certificate signature wording,and an expert shall be evidence.*?certificate specified in the Schedule,present
+MV20,bsa-act-2023.pdf,45,Repeal and pending-proceeding saving,"170\. \(1\) The Indian Evidence Act, 1872 is hereby repealed.*?appeal pending",present
+MV20,mva-old-law-reference-notice-2024.pdf,2,References to corresponding new provisions,Indian Evidence Act.*?Bharatiya Sakshya Adhiniyam.*?corresponding provisions,present

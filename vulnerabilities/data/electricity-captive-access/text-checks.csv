@@ -1,0 +1,43 @@
+document,pdf_page,subject,matched_text
+captive-amendment-2026.pdf,1,electronic Gazette identifier,CG-DL-E-14032026-270954
+captive-amendment-2026.pdf,6,deferred proportional and verification provisions,"sub-rule (4) of Rule 3 shall come into force on the 1st April, 2026"
+captive-amendment-2026.pdf,6,plant ownership requirement,not less than twenty-six per cent of the ownership
+captive-amendment-2026.pdf,6,plant consumption requirement,not less than fifty-one per cent of the aggregate electricity
+captive-amendment-2026.pdf,7,proportional exception,where any captive user holds not less than twenty-six per cent ownership in the power plant
+captive-amendment-2026.pdf,7,whole-plant treatment trigger,where the minimum captive consumption requirement is not met
+captive-amendment-2026.pdf,7,excess individual consumption proviso,consumption by an individual captive user in excess of one hundred per cent
+captive-amendment-2026.pdf,7,inter-State verifying agency,verification shall be carried out by the National Load Despatch Centre
+captive-amendment-2026.pdf,8,Schedule III example 1 B,only consumption up to 23.33% qualifies
+captive-amendment-2026.pdf,8,Schedule III example 2 collective test,entire consumption (28%) counts for plant verification
+captive-amendment-2026.pdf,9,Schedule III example 3,actual consumption (80%) qualifies because ownership is ≥26%
+cea-compendium-2026.pdf,61,old-year verification retained,up to FY 2025-26 shall be undertaken by the Central Electricity Authority
+delhi-open-access-2026.pdf,4,Delhi aggregation geography,located in area of a same distribution licensee
+gerc-banking-errata-2026.pdf,2,errata keeps revenue less cost,Net Banking Cost (S_s) is calculated as Revenue (R_s) minus Cost (Q_s)
+gerc-banking-errata-2026.pdf,2,corrected numerator sum,ANB = Sum(s=1 to S) {Net Banking Cost (S_s)}
+gerc-banking-guidelines-2026.pdf,2,ordinary quarterly deadline,Within 30 days of the Quarter end
+gerc-banking-guidelines-2026.pdf,2,missing meter-data instruction,"where meter data is missing or faulty for any Time Block, the corresponding cell shall not be left blank"
+gerc-banking-guidelines-2026.pdf,3,independent SLDC filing,"SLDC), Gujarat, shall submit to the Commission every quarter"
+gerc-banking-guidelines-2026.pdf,3,affidavit for every filing,Every submission shall be supported by an affidavit in Format F-8
+gerc-banking-guidelines-2026.pdf,4,consumer code cross-reference,under para 5(g)
+gerc-banking-guidelines-2026.pdf,8,recorded injection numeric field,Actual injection recorded at the generation-end meter of the RE source. kWh Number
+gerc-banking-guidelines-2026.pdf,14,affidavit identifies licensee,designation) of ____________________ (name of Distribution Licensee)
+gerc-banking-reasons-2026.pdf,62,statement of arithmetic equivalence,the two formulations are arithmetically equivalent
+gerc-open-access-2024.pdf,6,Gujarat inter-State agency,captive status shall be determined by Central Electricity Authority
+gerc-open-access-2024.pdf,25,Schedule I older individual band,shares in ownership in the power plant within a variation not exceeding 10%
+gerc-open-access-fifth-2026.pdf,1,Fifth Amendment Gazette year,NOTIFICATION NO. 05 OF 2026
+gerc-open-access-fifth-2026.pdf,2,earlier publication cutoff,31st August 2026 or earlier date on which the Commission notifies such charges
+gerc-open-access-first-2024.pdf,2,First Amendment banking provisions,Regulation 17.6 (viii) shall be substituted
+gerc-open-access-fourth-2026.pdf,2,Fourth Amendment banking provisions,Regulation 17.6 (viii) of the Principal Regulations shall be substituted
+gerc-open-access-second-2025.pdf,1,Second Amendment banking provisions,Regulation 17.6 (viii) shall be substituted
+gerc-open-access-sixth-2026.pdf,2,new banking rate starts,Rs. 1.00 per unit shall be effective from 1st September 2026
+gerc-open-access-sixth-2026.pdf,8,cost expression in annexure,Revenue to Discom minus Cost to Discom
+gerc-open-access-sixth-2026.pdf,10,single-sum banking denominator,TBE = {Sum(D_s) - Sum(H_s)}
+gerc-open-access-sixth-2026.pdf,10,nested banking denominator,TBE = Sum(s=1 to S) {Sum(D_s) – Sum(H_s)}
+gerc-open-access-third-2025.pdf,2,Third Amendment banking provisions,Regulation 17.6 (viii) of the Principal Regulations shall be substituted
+gerc-regulations.html,,Fifth Amendment registry year,Fifth Amendment 30-06-2026 05 of 2016
+green-open-access-2023.pdf,2,Central aggregation geography,located in same electricity division of a distribution licensee
+jk-ladakh-open-access-2024.pdf,22,Additional Surcharge opening label,19. Additional Surcharge Cross Subsidy Surcharge shall be levied
+mperc-later-order-2026.pdf,37,generation-meter installation,gross generation meters on 10.05.2025
+mperc-later-order-2026.pdf,39,impossible historical reading,cannot be read as requiring metering data for a period for which it was impossible
+nldc-consultation-2026.pdf,1,first public inter-State draft,stakeholder consultation on ist June 2026
+nldc-consultation-2026.pdf,1,October consultation status,pre-publication procedure is available

@@ -1,0 +1,91 @@
+finding,document,pdf_page,label,pattern,expect
+0,secured-recovery-2016-act.pdf,1,Gazette amending Act number,No\. 44 OF 2016,present
+1,secured-recovery-sarfaesi-act.pdf,17,Written demand sixty days,"by notice in writing.{0,130}sixty days from the date of notice",present
+1,secured-recovery-sarfaesi-act.pdf,17,Demand identifies debt and assets,details of the amount payable by the borrower and the secured assets intended,present
+2,secured-recovery-sarfaesi-act.pdf,17,Classification carve out for debt securities,"classification of secured debt as non-performing asset.{0,95}debt securities",present
+2,secured-recovery-sarfaesi-act.pdf,17,Debenture trustee default provision,"in the event of default, the debenture trustee shall be entitled",present
+3,secured-recovery-sarfaesi-act.pdf,17,Reasons communicated within fifteen days of objection receipt,within fifteen days\] of receipt of such representation,present
+3,secured-recovery-sarfaesi-act.pdf,17,2013 note replacing former week,"Act 1 of 2013, s\. 5, for .within one week",present
+4,secured-recovery-sarfaesi-act.pdf,23,Rejection communication alone does not confer application,shall not entitle the person \(including borrower\) to make an application,present
+4,secured-recovery-sarfaesi-act.pdf,22,Proceeding applies to a measure taken,aggrieved by any of the measures referred to in sub-section \(4\),present
+5,secured-recovery-sarfaesi-act.pdf,19,Threshold measured in outstanding value,sixty per cent\.\] in value of the amount outstanding as on a record date,present
+5,secured-recovery-sarfaesi-act.pdf,19,2013 note replacing the former three-fourths threshold,"Act 1 of 2013, s\. 5, for .three-fourth",present
+6,secured-recovery-sarfaesi-act.pdf,31,Section 26D title and registration condition,unless the security interest created in its favour by the borrower has been registered,present
+7,secured-recovery-sarfaesi-act.pdf,31,Priority after registration,"after the registration of security interest, the debts due.{0,70}shall be paid in priority",present
+7,secured-recovery-sarfaesi-act.pdf,31,Pending insolvency or bankruptcy triggers IBC qualifier,insolvency or bankruptcy proceedings are pending in respect of secured assets,present
+8,secured-recovery-sarfaesi-act.pdf,34,Financial asset exclusion not exceeding one lakh,any financial asset not exceeding one lakh,present
+8,secured-recovery-sarfaesi-act.pdf,35,Amount due below twenty percent of principal and interest,amount due is less than twenty per cent\. of the principal amount and interest,present
+9,secured-recovery-sarfaesi-act.pdf,20,Affidavit addresses the sixty days notice,affirming that the period of sixty days notice,present
+9,secured-recovery-sarfaesi-act.pdf,21,Affidavit addresses consideration of representation,"objection or representation.{0,124}considered by the secured creditor",present
+9,secured-recovery-sarfaesi-act.pdf,21,Affidavit affirms legal compliance,provisions of this Act and the rules made thereunder had been complied with,present
+10,secured-recovery-sarfaesi-act.pdf,21,Magistrate extension capped at aggregate sixty days,pass the order within such further period but not exceeding in aggregate sixty days,present
+10,secured-recovery-c-bright-2020.pdf,13,Delay does not make Magistrate functus officio,does not render the District Mag-\s*istrate Functus Officio,present
+11,secured-recovery-hindon-forge.pdf,62,Rejects wait for physical possession as prerequisite,physical possession must first be taken before the remedy under section 17\(1\) can be availed of,present
+12,secured-recovery-sarfaesi-act.pdf,23,Cause of action local to tribunal,"\(a\) the cause of action, wholly or in part, arises",present
+12,secured-recovery-sarfaesi-act.pdf,23,Location of asset is alternative,\(b\) where the secured asset is located,present
+12,secured-recovery-sarfaesi-act.pdf,23,Branch maintaining debt account is alternative,"\(c\) the branch or any other office.{0,145}debt claimed is outstanding",present
+13,secured-recovery-sarfaesi-act.pdf,23,Restoration must be required,require restoration of the management or restoration of,present
+13,secured-recovery-sarfaesi-act.pdf,23,Other aggrieved applicant can receive restoration,"borrower or such other aggrieved person, who has made an application",present
+14,secured-recovery-sarfaesi-act.pdf,24,Ordinary sixty-day disposal period,disposed of within sixty days from the date of such application,present
+14,secured-recovery-sarfaesi-act.pdf,24,Four month ceiling and DRAT direction,"within the period of four months.{0,200}expeditious",present
+15,secured-recovery-sarfaesi-act.pdf,23,Forty-five days from enforcement measure,forty-\s*five days from the date on which such measure,present
+15,secured-recovery-sarfaesi-act.pdf,25,Thirty days from receipt of DRT order,Appellate Tribunal within thirty days from the date of receipt of the order,present
+16,secured-recovery-sarfaesi-act.pdf,25,Claimed or determined whichever less,"as claimed by the secured creditors or determined by the Debts Recovery Tribunal, whichever is less",present
+16,secured-recovery-sarfaesi-act.pdf,25,SARFAESI reduction floor,not less than twenty-five per cent,present
+16,secured-recovery-rdb-dspace.pdf,17,RDB base is determination under section 19,amount of debt so due from him as determined by the Tribunal under section 19,present
+17,secured-recovery-rdb-dspace.pdf,17,Consent orders excluded from appeal,No appeal shall lie to the Appellate Tribunal from an order made by a Tribunal with the consent,present
+17,secured-recovery-rdb-dspace.pdf,17,Separate condonation for sufficient cause,Appellate Tribunal may entertain an appeal after the expiry,present
+18,secured-recovery-sarfaesi-act.pdf,24,Section 17A omitted under adaptation orders,17A\. \[Making of application to Court of District Judge in certain cases\.\] Omitted,present
+18,secured-recovery-sarfaesi-act.pdf,25,Section 18B omitted under adaptation orders,18B\. \[Appeal to High Court in certain cases\.\] Omitted,present
+18,secured-recovery-sarfaesi-act.pdf,25,Caveat still names both old references,section 17 or section 17A or sub-section \(1\) of section 18\s*or section 18B,present
+19,secured-recovery-supreme-court-sep2025.pdf,30,Rule 8(5) Jammu and Kashmir property statute reference,"provision of Jammu and Kashmir Transfer of Property Act, 1977 shall apply",present
+19,secured-recovery-jk-reorganisation-2019.pdf,42,Table 2 lists Svt 1977 Act XLII,Svt 1977 XLII The Transfer of Property Act,present
+19,secured-recovery-jk-reorganisation-2019.pdf,44,Heading of Table 3 repealed State laws,STATE LAWS INCLUDING GOVERNOR.S ACTS WHICH ARE REPEALED,present
+19,secured-recovery-jk-reorganisation-2019.pdf,48,Repeal table lists Jammu and Kashmir property Act,"The Jammu and Kashmir Transfer of Property Act, Svt 1977",present
+19,secured-recovery-jk-removal-order-2019.pdf,6,Order describes Table 2 and Table 3 conflict,"the Jammu and Kashmir Transfer of Property Act, Svt\.1977 has been repealed by TABLE-3",present
+19,secured-recovery-jk-removal-order-2019.pdf,9,Order removes the Table 2 entry,"TABLE\s*[-–]\s*2 of the Fifth Schedule, serial number 1 and the entries relating thereto shall be omitted",present
+20,secured-recovery-hindon-forge.pdf,32,Possession notice seven days from taking possession,not later than seven days from the date of taking possession,present
+20,secured-recovery-supreme-court-sep2025.pdf,30,Sale notice served separately,serve to the borrower a notice of thirty days for sale,present
+21,secured-recovery-supreme-court-sep2025.pdf,30,Approved valuer and reserve consultation,"approved valuer and in consultation with the secured creditor, fix the reserve price",present
+22,secured-recovery-supreme-court-sep2025.pdf,119,Part of one composite notice,parts of one single composite .notice of sale,present
+22,secured-recovery-supreme-court-sep2025.pdf,126,Simultaneous issue permitted,"published in the newspaper, simultaneously on the same date",present
+23,secured-recovery-supreme-court-sep2025.pdf,120,Latest event controls thirty-day period,"period of thirty-days from the date on which he served, affixed or published",present
+23,secured-recovery-supreme-court-sep2025.pdf,126,Actual sale follows thirty-day gap,"whichever is later, as the case may be, till the date of actual sale",present
+24,secured-recovery-supreme-court-sep2025.pdf,32,Earlier failed sale and not less than fifteen days,"serve, affix and publish notice of sale of not less than fifteen days",present
+25,secured-recovery-supreme-court-sep2025.pdf,31,Private sale terms in writing,secured creditors and the proposed purchaser in writing,present
+25,secured-recovery-supreme-court-sep2025.pdf,127,No newspaper publication for quotations or private treaty,"obtaining quotation or private treaty.{0,140}no requirement of publication",present
+26,secured-recovery-2018-rules-amendment.pdf,3,Short form points to detailed terms on creditor website,"For detailed terms and conditions of the sale, please refer to the link provided",present
+26,secured-recovery-2018-rules-amendment.pdf,2,Detailed website terms include known encumbrances,including the details of the encumbrances known to the secured creditor,present
+27,secured-recovery-supreme-court-sep2025.pdf,41,Former language of date fixed for sale or transfer,before the date fixed for sale or transfer,present
+27,secured-recovery-sarfaesi-act.pdf,18,Amended date of publication language,before the date of publication of notice for public auction,present
+28,secured-recovery-sarfaesi-act.pdf,18,Substitution commenced 1 September 2016,for sub-section \(8\) \(w\.e\.f\. 1-9-2016\),present
+28,secured-recovery-supreme-court-sep2025.pdf,136,Loan date not controlling,in accordance with the date on which the loan was obtained is completely misconceived,present
+29,secured-recovery-supreme-court-sep2025.pdf,130,Valid publication on expiry of thirty days after notice steps,the expiry of thirty-days as required under Rule 9\(1\),present
+29,secured-recovery-supreme-court-sep2025.pdf,130,Extinction tied to valid publication,be this date on which the right of redemption of the borrower would stand extinguished,present
+30,secured-recovery-supreme-court-sep2025.pdf,32,Ordinary no confirmation below reserve,"no sale under this rule shall be confirmed, if the amount offered by sale price is less than the reserve",present
+30,secured-recovery-supreme-court-sep2025.pdf,32,Consent from borrower and secured creditor,with the consent of the borrower and the secured creditor,present
+31,secured-recovery-supreme-court-sep2025.pdf,32,Quarter deposit includes earnest money,"twenty five per cent\. of the amount of the sale price, which is inclusive of earnest money",present
+31,secured-recovery-supreme-court-sep2025.pdf,32,Initial deposit at latest next working day,not later than next working day,present
+32,secured-recovery-supreme-court-sep2025.pdf,32,Fifteenth day after confirmation,fifteenth day of confirmation of sale,present
+32,secured-recovery-supreme-court-feb2024.pdf,27,Written extension by creditor and purchaser and three-month cap,"agreed upon in writing between the purchaser and the secured creditor, in any case not exceeding three months",present
+33,secured-recovery-supreme-court-feb2024.pdf,75,Forfeiture irrespective of higher subsequent price,irrespective of whether a subsequent sale takes place at a higher price,present
+34,secured-recovery-supreme-court-sep2025.pdf,33,Confirmation and payment required for certificate,On confirmation of sale by the secured creditor and if the terms of payment have been complied with,present
+35,secured-recovery-sc-june2026.pdf,15,March 2010 outer payment date,fifteen days expired on 26\.03\.2010,present
+35,secured-recovery-sc-june2026.pdf,16,Later payment made on March 31,"payment of the remaining 75%, on 31\.03\.2010",present
+35,secured-recovery-sc-june2026.pdf,17,No written extension evidence,or that any written agreement extending the time was entered into,present
+36,secured-recovery-sc-june2026.pdf,22,Limitation issue expressly left open,"first issue relating to limitation\. The same is, accordingly, left open",present
+37,secured-recovery-sc-june2026.pdf,20,Bidder refund plus interest,auction purchaser shall be entitled to refund of the entire amount,present
+37,secured-recovery-sc-june2026.pdf,21,Restoration on conforming payment,Upon payment being made within the period stipulated,present
+38,secured-recovery-muthurathinasabathy-2026.pdf,16,Confirmation does not foreclose review,mere factum of confirmation cannot preclude judicial scrutiny,present
+38,secured-recovery-muthurathinasabathy-2026.pdf,19,Certificate not issued in relevant circumstances,issue the sale certificate,present
+39,secured-recovery-dfs-annual-2024-25.pdf,11,DF Services confirms ten to twenty lakh increase,increased from .?10 lakh to .?20 lakh,present
+40,secured-recovery-efiling-2023-publisher.html,,2023 mandatory e-filing for applicants,e-filing of pleadings by applicants is mandatory and any other form of filing shall not be taken on record,present
+40,secured-recovery-2025-gazette.pdf,2,Substituted filing rule names RDB and SARFAESI,Pleadings as prescribed for specific purposes under the Recovery of Debts and Bankruptcy Act,present
+40,secured-recovery-2025-gazette.pdf,2,Substituted rule requires electronic form in e-DRT,"shall be filed by an applicant in electronic form, through the e[-\s]DRT",present
+41,secured-recovery-drt-2024-gazette.pdf,2,Mumbai Chairperson additionally discharges Delhi functions for specified appeals,"Chairperson of the Debts Recovery Appellate Tribunal, Mumbai to discharge also",present
+41,secured-recovery-drt-2024-gazette.pdf,2,Delegation identifies appeals and connected proceedings,Appeal\s*No\. 5 of 2023 arising out of S\.A\. No\. 19 of 2023,present
+42,secured-recovery-nsel-2025.pdf,68,Earlier decision recognises MPID priority in its specific field,would prevail in the State of Maharashtra in respect of the specific subject matter,present
+42,secured-recovery-sc-mpid-nov2026.pdf,82,November opinion refers to three-judge bench,constitute an appropriate three-Judge Bench,present
+42,secured-recovery-sc-mpid-nov2026.pdf,83,Deposits versus all other debts question referred,fall within the ambit of the expression .all other debts.,present
+43,secured-recovery-sc-mpid-nov2026.pdf,83,Specific payment direction stayed,part of the direction of the High Court shall remain stayed,present
+43,secured-recovery-sc-mpid-nov2026.pdf,83,Stay lasts until larger bench decides,till the larger Bench decides the issue,present

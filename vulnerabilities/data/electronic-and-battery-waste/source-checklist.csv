@@ -1,0 +1,118 @@
+finding,document,pdf_page,label,pattern,expect
+1,e-waste-rules-2022.pdf,30,Schedule I caption,"3 \(v\), 6, 8, 10 \(7\), 16 \(13\)",present
+1,e-waste-rules-2022.pdf,25,Rules 9(7) and 10,"\(7\) accept waste electrical and electronic equipment.{0,1850}10\. Responsibilities of State Government",present
+2,e-waste-rules-2022.pdf,23,Rule 4 categories,"following category, namely: - \(a\) manufacturer; \(b\) producer; \(c\) refurbisher; or \(d\) recycler",present
+2,e-waste-rules-2022.pdf,25,Rule 9(10) handoff,dismantler shall give dismantled material to registered recycler only,present
+2,e-waste-amendment-2024-03-08.pdf,2,Dismantler definition as amended,"dismantler.{0,160}in accordance with the guidelines",present
+2,e-waste-rules-2022.pdf,29,Rule 24 audit,"verify compliance of these rules by producers, manufacturer, refurbisher, dismantlers",present
+3,e-waste-rules-2022.pdf,36,Schedule III and IV boundary,"2026-2027 70% of the quantity.{0,1150}number of years of sales operations is less than average life",present
+3,e-waste-rules-2022.pdf,37,Schedule IV and switch note,2025-2026 onwards 20% of the sales figure of the financial year two years back,present
+3,e-waste-rules-2022.pdf,37,Equality trigger,number of years of sales operation equals the average life,present
+4,e-waste-rules-2022.pdf,23,Importer in producer definition,who imports used electrical and electronic equipment,present
+4,e-waste-rules-2022.pdf,36,Schedule III used import note,"100% extended producer responsibility obligation for the imported material after end of life, if not re-exported",present
+5,e-waste-rules-2022.pdf,25,Rule 12 solar duties,store solar photo-voltaic modules or panels or cells waste generated up to the year 2034- ?2035,present
+5,e-waste-rules-2022.pdf,36,Schedule III solar exception,E-Waste recycling targets shall not be applicable for waste generated from solar,present
+5,e-waste-rules-2022.pdf,37,Schedule IV solar exception,E-Waste recycling targets shall not be applicable for waste generated from solar,present
+5,e-waste-solar-storage-guidelines.pdf,3,CPCB implementation summary,storing the waste solar photo-voltaic modules or panels or cells up to the year 2034-35,present
+6,e-waste-rules-2022.pdf,24,Ordinary return clock,end of the month succeeding the quarter or year,present
+6,e-waste-rules-2022.pdf,25,Special solar return clock,on or before the end of the year to which the return relates,present
+7,e-waste-rules-2022.pdf,21,Principal commencement,"come into force from the 1st day of April, 2023",present
+7,e-waste-rules-2022.pdf,28,Original disclosure place,reduction of hazardous substances provisions in the product user documentation,present
+7,e-waste-amendment-2023-01-30.pdf,2,Shared commencement and substituted disclosure,"1st day of April, 2023.{0,300}as and when required by the Central Pollution Control Board",present
+8,e-waste-amendment-2023-01-30.pdf,2,January item 37,37\. Lead in Medical Devices,present
+8,e-waste-amendment-2023-07-24.pdf,8,Omission and insertion,"37 and the entries relating thereto shall be omitted.{0,185}Schedule-II A",present
+8,e-waste-amendment-2023-07-24.pdf,9,Final Schedule II A item,24\. Cadmium in X-ray measurement filters,present
+9,e-waste-rules-2022.pdf,28,Immediate express limits clause,Every producer of applications listed in Schedule-II shall ensure,present
+9,e-waste-amendment-2023-07-24.pdf,8,Amendment names two sub-rules,"in sub-rule \(3\) and sub-rule \(13\), after the words.{0,45}Schedule II.{0,55}Schedule II A",present
+9,e-waste-amendment-2023-07-24.pdf,9,One express cap in Schedule II A,not exceeding 20 mg of mercury per switch,present
+10,e-waste-amendment-2023-07-24.pdf,8,Rules 16(2A) and 16(2B),"on or before the 1st April, 2025.{0,315}till the 1st April, 2028.{0,180}spares are not available",present
+11,e-waste-rules-2022.pdf,30,Beginning of Schedule I,"Mainframes, Minicomputers ITEW1",present
+11,e-waste-rules-2022.pdf,33,End of Schedule I product codes,electrical and electronic components LIW2,present
+11,e-waste-amendment-2023-07-24.pdf,10,Schedule II B ends at 21,21\. Fluorescent and other Mercury containing lamps CEEW5,present
+11,e-waste-amendment-2023-07-24.pdf,13,Schedule II C ends at 85,85\. Equipment having electrical and electronic components LIW2,present
+12,e-waste-rules-2022.pdf,24,Ordinary annual deadline,end of the month succeeding the quarter or year,present
+12,e-waste-amendment-2024-03-08.pdf,2,Outer relaxation limit,further period not exceeding nine months,present
+12,e-waste-returns-extension-2026.pdf,2,Dated Ministry memorandum,"27.{0,6} August, 2026",present
+12,e-waste-returns-extension-2026.pdf,2,New due date and covered returns,"annual returns by the producers and recyclers till 30.{0,5} September, 2026",present
+13,e-waste-returns-extension-2026.pdf,1,CPCB cover notice,"All the registered entities.{0,245}filing quarterly and annual returns",present
+13,e-waste-returns-extension-2026.pdf,2,Both returns in the request,requested Ministry to extend timeline for filling quarterly and annual returns,present
+13,e-waste-returns-extension-2026.pdf,2,Annual returns in the grant,Ministry hereby extends the timeline for filing of annual returns by the producers and recyclers,present
+13,e-waste-amendment-2024-03-08.pdf,2,Rule 9A power,"Central Government may.{0,190}by order, relax any",present
+14,e-waste-rules-2022.pdf,28,Rule 18 deadline,"submit an annual report to the Ministry.{0,285}within one month of the end of the financial year",present
+14,e-waste-amendment-2024-03-08.pdf,2,Rule 9A regulated actors,"by a manufacture, producer, refurbisher or recycler",present
+14,e-waste-returns-extension-2026.pdf,2,Actual narrower grant,annual returns by the producers and recyclers,present
+15,e-waste-amendment-2024-03-08.pdf,3,Statutory 30% floor,hundred per cent\. and thirty per cent\.|hundred per cent and thirty per cent,present
+15,e-waste-environmental-compensation-2025.pdf,12,Copper compensation and floor,"2575 1875 101 456.{0,340}772 Cu Rs/k 562",present
+15,e-waste-environmental-compensation-2025.pdf,13,Equipment category row,ITEW 112 34,present
+16,e-waste-environmental-compensation-2025.pdf,12,Transport basis and gold compensation,"Rs\. 25 per kg of E-Waste.{0,1150}EC 2575 1875 101 456",present
+16,e-waste-environmental-compensation-2025.pdf,12,Gold processing rate,Rs\. per gm Rs\. per kg 2550,present
+17,e-waste-rules-2022.pdf,29,Original prosecution wording,"23\. Prosecution\..{0,590}may be prosecuted under section 15",present
+17,e-waste-amendment-2024-11-12.pdf,2,Revised rule 23,"23\. Action for contravention.{0,175}penalty in accordance with the provisions of section 15",present
+18,e-waste-moef-third-amendment-label.pdf,2,Ministry-linked copy and Gazette title,"G\.S\.R\.699\(E\).{0,1400}Second Amendment Rules, 2024",present
+18,e-waste-amendment-2024-11-12.pdf,2,Same title in Gazette,"E-Waste \(Management\) Second Amendment Rules, 2024",present
+18,e-waste-amendment-2024-03-08.pdf,2,Other March instrument,164\(E\),present
+19,e-waste-rules-2022.pdf,27,Rule 14(2) Gazette example,75 per cent of the reaming 40 tonne i\.e\. 30 tonnes,present
+19,e-waste-rules-2022.pdf,27,Future target year,2028-2029 for that item,present
+20,e-waste-rules-2022.pdf,26,E-waste certificate validity,two years from the end of the financial year in which it was generated,present
+20,battery-waste-rules-2022.pdf,33,Battery certificate validity,shall be valid for a period of seven years,present
+21,e-waste-ngt-action-taken-2026.pdf,11,List of 17 without facilities,"17 States and Union Territories without e-waste recycling facilities.{0,235}Jammu & Kashmir",present
+21,e-waste-ngt-action-taken-2026.pdf,11,Only Union territory exception,no registered recyclers in any of the UT except Jammu & Kashmir,present
+21,e-waste-ngt-action-taken-2026.pdf,11,Facilities and full response count,19 SPCBs/PCCs who have reported registered recycling facilities,present
+22,battery-waste-rules-2022.pdf,29,Original marketed battery duty,Battery that they introduce in the market,present
+22,battery-waste-amendment-2023-10-25.pdf,8,Self-use and pre-consumer reporting,"Battery which they put to self-use.{0,560}Form 3 in respect of pre-\s*consumer waste battery",present
+23,battery-waste-amendment-2023-10-25.pdf,8,Rule 4(6A),"Producer stops its operations.{0,160}Batteries already made available in the market till closure of operations",present
+24,battery-waste-rules-2022.pdf,33,Former duration and completed application clock,"two weeks from the submission of a completed application.{0,170}five years",present
+24,battery-waste-amendment-2023-10-25.pdf,9,Deeming and new validity,"registration shall be deemed to be done, if not refused.{0,215}cancelled or withdrawn",present
+24,battery-waste-amendment-2023-10-25.pdf,10,Renewal clause omitted,sub-rule \(6\) shall be omitted,present
+25,battery-waste-rules-2022.pdf,29,Former Form 1(C) plan,responsibility plan in the Form 1\(C\),present
+25,battery-waste-amendment-2023-10-25.pdf,8,Current Form 1(C) and clock,"furnish a return regarding the Battery manufactured or assembled or imported.{0,200}30th June",present
+25,battery-waste-amendment-2023-10-25.pdf,12,Replacement Form 1(C) heading and separate Form 3,"return regarding Battery placed in market.{0,650}Annual returns to be submitted by Producer",present
+26,battery-waste-rules-2022.pdf,32,Original imported battery factor,A=0\.2 for Waste Battery sourced through imports allowed,present
+26,battery-waste-amendment-2023-10-25.pdf,9,Current no-credit and separate accounting clauses,"No Extended Producer Responsibility certificate shall be generated.{0,280}separate accounting shall be maintained",present
+27,battery-waste-rules-2022.pdf,31,Quarterly return reference,recovery targets provided under sub-rule 4 of rule 10,present
+27,battery-waste-rules-2022.pdf,32,Former recovery table,Recovery of minimum percentage target,present
+27,battery-waste-amendment-2023-10-25.pdf,9,Omission and replacement basis,sub-rules \(4\) and \(5\) shall be omitted,present
+27,battery-environmental-compensation-2024.pdf,7,The later guideline repeats the link,rule 4 of rule 10,present
+28,battery-waste-rules-2022.pdf,31,The extant-regulation examples,"regulations such as Solid Waste Management Rules, 2016, Plastic Waste Management Rules, 2016 and E- ?waste \(Management\) Rules, 2016",present
+28,e-waste-rules-2022.pdf,21,E-waste replacement and savings,"supersession of the E-waste \(Management\) Rules, 2016",present
+29,battery-waste-rules-2022.pdf,48,Form 2(A) users and field,"Application to be submitted by recycler or refurbisher.{0,100}Name of the recycler",present
+29,battery-waste-rules-2022.pdf,50,Form 4 users and field,"Quarterly return to be submitted by recycler or refurbisher.{0,145}Name of the recycler",present
+30,battery-waste-rules-2022.pdf,31,Original rule 9(5),\(5\) Refurbisher shall not deal with any other entity,present
+30,battery-waste-amendment-2023-10-25.pdf,9,Replacement names recycler,\(5\) Recycler shall not deal with any other entity,present
+31,battery-waste-rules-2022.pdf,30,Former table years and rows,2024-25 2025-26 2026-27 2027-28 and onwards 3\. Automotive 35,present
+31,battery-waste-amendment-2024-06-20.pdf,2,Replacement header and automotive row,"Year 2027-2028.{0,155}Automotive 35 35 40 40",present
+32,battery-waste-amendment-2023-10-25.pdf,10,Covered three-wheeler classes,"three wheelers, including E-rickshaw",present
+32,battery-waste-amendment-2023-10-25.pdf,11,First collection row,2026-2027 Minimum 70% of the quantity of Battery placed in the market in 2021-22,present
+32,battery-waste-amendment-2024-06-20.pdf,2,Later content table,Year 2027-2028,present
+33,battery-waste-amendment-2024-03-14.pdf,3,Different former and current bases,"60% of the average quantity of Battery placed in the market per year during the ten year cycle.{0,205}60% of the remaining quantity",present
+33,battery-waste-amendment-2024-03-14.pdf,3,Seven-year substitution,"seven year cycle.{0,240}60% of the remaining quantity",present
+34,battery-waste-rules-2022.pdf,46,Original last-cycle row label,"\(xiv\).{0,400}\(viii\) 2043-44",present
+34,battery-waste-amendment-2024-03-14.pdf,3,Gazette correction,"after Sl\.No\. \(xiv\), for the figure .\(viii\)., the figure .\(xv\).",present
+35,battery-waste-rules-2022.pdf,32,Original category and process rules,A surplus under refurbishing cannot be used for recycling,present
+35,battery-waste-amendment-2023-10-25.pdf,9,Replacement same-category clause,"only be used for off- setting, carry forward and sale for the same category",present
+36,battery-waste-rules-2022.pdf,32,Battery purchase cap,plus ten percent of the current year liability,present
+36,e-waste-rules-2022.pdf,27,E-waste purchase cap,plus 5 per cent of the current year liability,present
+37,battery-waste-rules-2022.pdf,35,Original guideline actor,Committee for Implementation constituted by Central Pollution Control Board under rule 15 shall prepare,present
+37,battery-waste-amendment-2024-03-14.pdf,3,Replacement author and concurrence,"The Central Pollution Control Board shall prepare and recommend guidelines.{0,580}for concurrence",present
+37,battery-environmental-compensation-2024.pdf,2,Ministry concurrence,Ministry hereby provides concurrence,present
+38,battery-waste-amendment-2024-12-03.pdf,3,Amendment to rule 13(2) and (9),"sub-rule \(2\) shall be omitted.{0,110}sub-rule \(9\).{0,230}section 15 of the Act",present
+38,battery-waste-rules-2022.pdf,35,Surviving state route and 60 days,does not take action in sixty days,present
+39,e-waste-rules-2022.pdf,29,E-waste refund percentages,"85 per cent.{0,300}60 per cent.{0,250}30 per cent",present
+39,battery-waste-rules-2022.pdf,35,Battery refund percentages,"75 percent return.{0,125}60 percent return.{0,125}40 percent return",present
+40,battery-waste-rules-2022.pdf,30,Rule 4(11) ordinary date,by 30th June of the next financial year,present
+40,battery-waste-amendment-2023-10-25.pdf,8,Separate Form 1(C) date,"Form 1\(C\).{0,100}30th June",present
+40,battery-waste-amendment-2023-10-25.pdf,10,Rule 14(6) extension power,Central Government may by order relax timelines under this rules upto nine months,present
+40,battery-returns-extension-2026.pdf,1,Ministry battery extension,"annual returns by the producers.{0,120}30.{0,6} November,? 2026",present
+41,battery-waste-amendment-2023-10-25.pdf,10,Original registration-number marking clause,appropriately marked with Extended Producer Responsibility registration number issued under rule 4,present
+41,battery-waste-amendment-2025-02-24.pdf,2,Scoped Rule 26 proviso,shall not apply to packaging covered under rule 26 of the Legal Metrology,present
+42,battery-waste-amendment-2025-02-24.pdf,2,Written information and code option,subject to providing the information in writing to the Central Pollution Control Board,present
+42,battery-waste-amendment-2025-02-24.pdf,3,Brochure and quarterly list,"product information brochure.{0,290}update their details every quarter",present
+43,battery-waste-amendment-2025-02-24.pdf,3,Cadmium and lead marking thresholds,"less than or equal to 0\.002% \(20 parts per million\).{0,120}0\.004% \(40 parts per million\)",present
+44,battery-waste-amendment-2024-12-03.pdf,1,Electronic Gazette identifier,CG-DL-E-04122024-259140,present
+44,battery-waste-amendment-2024-12-03.pdf,2,Hindi starts at 2,अथाात्;-\s*2\. बैटरी,present
+44,battery-waste-amendment-2024-12-03.pdf,3,English starts at 2,namely:.+\b2\. In the Battery Waste Management Rules,present
+44,battery-waste-amendment-2024-12-03.pdf,3,English numbered short title absent,\b1\.\s*(?:Short title|\(1\)\s*These rules),absent
+28,solid-waste-rules-2026.pdf,79,solid-waste successor and savings,"(?:suppression|supersession) of the Solid Waste Management Rules, 2016",present
+45,e-waste-ngt-action-taken-2026.pdf,11,boards reporting compliance,reported by 12 SPCBS/PCCs,present
+45,e-waste-ngt-action-taken-2026.pdf,11,boards without documented records,not maintained/reported by 24 SPCBs/PCCs,present
+45,e-waste-rules-2022.pdf,28,rule 19 final-disposal transport,Transportation of waste generated from manufacturing or recycling destined for final disposal,present

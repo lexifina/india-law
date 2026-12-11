@@ -1,0 +1,82 @@
+finding,document,pdf_page,label,pattern,expect
+0,wildlife-act-original-1972.pdf,1,Gazetted Act number and title,"THE WILD LIFE \(PROTECTION\) ACT, 1972.{0,35}No\. 53",present
+0,wildlife-protected-area-guidance.pdf,3,Ministry guidance supersedes earlier versions,guidelines are being issued in supersession of the earlier guidelines,present
+1,wildlife-protected-area-guidance.pdf,3,Sanctuary intention triggers section 29 via section 18A,section 29 of the WLPA as per section 18A,present
+2,wildlife-protected-area-guidance.pdf,3,Intention-stage National Park subject to section 29,section 29 of the WLPA as per section 35\s*\(3A\),present
+2,wildlife-commencement-2023.pdf,1,Amendment commencement date,"appoints the 1st day of April, 2023",present
+4,wildlife-protected-area-guidance.pdf,3,Consultation for final park under section 35(6),Section\s*35\(6\) of WLPA mandates consultation with the NBWL,present
+4,wildlife-protected-area-guidance.pdf,7,Warden recommendation and State Board stage,for placing before the State Board for Wild,present
+4,wildlife-nbwl-minutes-2026.pdf,3,Separate recommendation process of Standing Committee,proposals for consideration before the SC-NBWL,present
+5,wildlife-protected-area-guidance.pdf,4,Prior approval covers commercial government lodges,"prior approval of the NBWL for construction of tourist lodges, including Government lodges",present
+6,wildlife-protected-area-guidance.pdf,4,Boundary of tiger reserve requires NTCA recommendation and NBWL approval,recommendation of the NTCA and the approval of the NBWL,present
+7,wildlife-protected-area-guidance.pdf,4,Linking areas and the public interest condition,"linking one Protected Area or tiger reserve with another Protected Area or tiger reserve for ecologically unsustainable uses, except in public interest",present
+7,wildlife-protected-area-guidance.pdf,4,Both national bodies named for linking area review,approval of NBWL and advice by the National Tiger Conservation Authority,present
+8,wildlife-protected-area-guidance.pdf,8,Conservation and community reserve activity treatment,do not require consideration by the SCNBWL,present
+8,wildlife-protected-area-guidance.pdf,8,ESZ condition preserves paragraph 1.6,"form part of ESZs, guidelines in para 1\.6 shall be applicable",present
+9,wildlife-protected-area-guidance.pdf,8,Survey permit subject to Standing Committee in invasive case,issued only after consideration by the SCNBWL,present
+9,wildlife-protected-area-guidance.pdf,8,Covered survey follows full procedure,"section 29 or 35\(6\) of WLPA, then also the entire procedure",present
+10,wildlife-protected-area-guidance.pdf,10,Strict protected-area 50 hectare threshold,more than 50 ha within a sanctuary or National Park,present
+10,wildlife-protected-area-guidance.pdf,10,Additional report prepared by accredited agency,study report prepared by an agency accredited,present
+11,wildlife-protected-area-guidance.pdf,9,Animal passage plan with Warden and submitted with proposal,animal passage plan shall be prepared by the User Agency in consultation with the Chief Wild Life Warden for submission along with the project proposal,present
+12,wildlife-protected-area-guidance.pdf,5,Ten kilometre referral screen,"within 10 km zone of the boundary of National Parks or sanctuaries, if ESZ has not been notified",present
+12,wildlife-protected-area-guidance.pdf,5,Rail and EIA classes identified for referral,"Indian Railways.{0,130}Schedule of the Environment Impact Assessment Notification",present
+12,wildlife-esz-july-2025.pdf,20,General one kilometre comparison,one kilometer which has been provided by our order dated 26\.04\.2023,present
+13,wildlife-nbwl-minutes-2026.pdf,3,Meeting 88 and January date,88TH MEETING OF THE STANDING COMMITTEE OF THE NATIONAL BOARD FOR WILD LIFE HELD ON 19th January 2026,present
+13,wildlife-nbwl-minutes-2026.pdf,121,Ordinary hold until notification,if the draft or final notification of the ESZ has not been published,present
+13,wildlife-nbwl-minutes-2026.pdf,121,Chair permission for case-by-case exceptional matters,"exceptional or extraordinary cases.{0,180}permission of the Chairman",present
+14,wildlife-esz-april26-2023.pdf,50,Draft or final and proposals received,"draft and final notification has been issued.{0,100}received by the Ministry",present
+14,wildlife-esz-april26-2023.pdf,51,Interstate or common boundary qualification,located on inter-State borders and/or share common boundaries,present
+14,wildlife-esz-july-2025.pdf,20,Draft notification governs in a qualifying case,"draft notification specifying particular limits.{0,180}same has to be as per",present
+14,wildlife-esz-july-2025.pdf,21,No draft ordinary default,"Only where no such draft notification are issued, the ESZ area would continue upto one kilometer",present
+15,wildlife-esz-april26-2023.pdf,50,Final notice stays without effect thirty days from issuance,shall not be given effect for a period of 30 days from the date of issuance,present
+15,wildlife-esz-april26-2023.pdf,50,Aggrieved person may apply in the proceedings,approach this Court directly by filing an application in the present proceedings,present
+16,wildlife-esz-april28-2023.pdf,10,Mining barred inside a wider ESZ,"will not be permitted, even if it falls in an area which is beyond one kilometer",present
+16,wildlife-esz-april28-2023.pdf,11,Mining ban extends out to the independent floor,ban on mining will travel beyond the ESZ area,present
+16,wildlife-esz-july-2025.pdf,21,July order preserves mining restriction,"mining activities within the distance of one kilometer.{0,140}restriction shall continue",present
+17,wildlife-tiger-esz-2025.pdf,59,Entire tiger buffer is included,entire buffer zone should be included in the Eco Sensitive Zone,present
+17,wildlife-tiger-esz-2025.pdf,60,One-year direction for all tiger reserves,"all Tiger Reserves, including buffer and fringe areas, no later than 1 year",present
+18,wildlife-tiger-esz-2025.pdf,56,Core or critical habitat exclusion,Tiger Safari shall not be permitted in the core or a critical tiger habitat,present
+18,wildlife-tiger-esz-2025.pdf,56,Buffer land and corridor condition,"degraded forest land.{0,50}in buffer area provided that is not part of a tiger corridor",present
+19,wildlife-tiger-esz-2025.pdf,56,Full rescue and rehabilitation centre,only in association with a full-fledged rescue and rehabilitation centre,present
+19,wildlife-tiger-esz-2025.pdf,58,CZA approval of enclosure design,Enclosure design must be approved by the CZA,present
+20,wildlife-tiger-esz-2025.pdf,63,Tourism infrastructure subject to ESZ notification,Development of tourism infrastructure in buffer zones should be regulated in accordance with the ESZ notifications,present
+20,wildlife-tiger-esz-2025.pdf,64,New eco-friendly resorts excluded from identified corridors,New eco-friendly resorts may be allowed in buffer but shall not be allowed in an identified corridor,present
+21,wildlife-chambal-2026.pdf,20,Prosecution duty in direction E,"owner, and all persons involved are prosecuted",present
+21,wildlife-chambal-2026.pdf,21,Recovery of compensation in direction F,recovery of environmental compensation from all violators,present
+21,wildlife-chambal-2026.pdf,21,Polluter Pays direction,"Polluter Pays.{0,45}restitution as well as remediation",present
+22,wildlife-commencement-2023.pdf,1,April Act commencement,"appoints the 1st day of April, 2023",present
+22,wildlife-live-species-gazette-2024.pdf,1,Registration rule Gazette dated leap day,"NEW DELHI, THURSDAY, FEBRUARY 29, 2024",present
+22,wildlife-live-species-gazette-2024.pdf,9,Rules commence on publication,come into force on the date of their publication in the Official Gazette,present
+22,wildlife-live-species-gazette-2024.pdf,9,Evidence from before amendment commencement,proof of the acquisition prior to such commencement,present
+22,wildlife-live-species-gazette-2024.pdf,9,Initial period keyed to rule commencement,six months from the date of commencement of these rules,present
+23,wildlife-registration-authority-2024.pdf,1,Geographic limitation,in their respective jurisdictions,present
+23,wildlife-registration-authority-2024.pdf,1,Functions delegated under section 49M,perform the functions of the Management Authority under Section 49M,present
+24,wildlife-live-species-gazette-2024.pdf,9,Rule 3(2) sets the fee,\(2\)\s*Every application form shall be accompanied with a fee,present
+24,wildlife-live-species-gazette-2024.pdf,9,Rule 3(6) orders the report,"\(6\) The Deputy Conservator of Forests.{0,175}report in Form II",present
+24,wildlife-live-species-gazette-2024.pdf,9,Rule 3(7) cites report under subsection 2,\(7\) On receipt of the report under sub-rule \(2\),present
+24,wildlife-live-species-gazette-2024.pdf,10,Birth certificate cites its actual preceding report,On receipt of the report submitted under sub-rule \(4\),present
+24,wildlife-live-species-gazette-2024.pdf,12,Form II heading points to Rule 3(6),See sub-rule \(6\) of rule 3 and sub-rule \(4\) of rule 4,present
+25,wildlife-live-species-gazette-2024.pdf,9,Birth application mentions possession certificates,under sub-rule \(7\) of rule 3 for any animal species shall report the birth,present
+25,wildlife-live-species-gazette-2024.pdf,10,Rule 4(5) issues another certificate in Form III,"\(5\) On receipt of the report submitted under sub-rule \(4\).{0,155}Form III",present
+25,wildlife-live-species-gazette-2024.pdf,10,Transfer and death clauses refer to both,under sub-rule \(7\) of rule 3 or sub-rule \(5\) of rule 4,present
+26,wildlife-live-species-gazette-2024.pdf,9,Birth reporting period specified,within a period of seven days of such birth,present
+26,wildlife-live-species-gazette-2024.pdf,10,Veterinary report required,along with post mortem report issued by a veterinary practitioner,present
+26,wildlife-live-species-gazette-2024.pdf,10,No period in bounded death reporting clause,Manner for reporting death(?:(?!Maintenance of stock).)*?(?:within|not later than|\b(?:days|hours)\b),absent
+27,wildlife-live-species-gazette-2024.pdf,10,Every order signed and dated,order of the Management Authority or the authorised officer shall be in writing and shall be signed and dated,present
+27,wildlife-live-species-gazette-2024.pdf,10,Appeal expressly gives sixty days,appeal to the Central Government within a period of sixty days,present
+27,wildlife-live-species-gazette-2024.pdf,10,No express trigger in bounded appeal clause,10\. Appeal(?:(?!11\. Dealing).)*?(?:from the date|receipt of|from (?:the|such) (?:order|refusal|cancellation)|communicat),absent
+28,wildlife-live-species-gazette-2024.pdf,9,Definition of animal species uses Schedule IV,"animal species.{0,80}living specimens of any animal species listed in Schedule IV",present
+29,wildlife-live-species-gazette-2024.pdf,10,Registration rule refers to the breeding licence section,comply with the provisions of Section 49 N,present
+29,wildlife-breeders-rules-2023.pdf,8,Breeding application addressed to the Warden,Appendix I or renewal of Licence shall make an application to the Chief Wild Life Warden,present
+29,wildlife-breeders-rules-2023.pdf,9,Grant of breeder licence by the Warden,grant the Licence to the applicant in Form IV,present
+30,wildlife-trade-rules-2023.pdf,16,Printed application clause addresses Appendix I,intending to introduce any specimen of species included in Appendix I of Schedule IV,present
+31,wildlife-trade-rules-2023.pdf,16,Refers to Scientific Authority within fifteen days,"within a period of fifteen days, seek advice of Scientific Authority",present
+31,wildlife-trade-rules-2023.pdf,16,Scientific advice clock runs from referral,"receipt of such request, shall within a period of thirty days",present
+31,wildlife-trade-rules-2023.pdf,16,Decision clock runs from filing,"fifteen days from the receipt of the application, grant certificate of introduction from the sea",present
+32,wildlife-licensing-rules-2024.pdf,21,Pre-convention application keyed to Act commencement,"specimen acquired prior to the commencement of the Wild Life \(Protection\) Amendment Act, 2022",present
+32,wildlife-licensing-rules-2024.pdf,21,Certificate separately requires pre-listing date,is prior to the date on which the species concerned was first included in the Appendices,present
+33,wildlife-trade-rules-2023.pdf,15,Scientific referral where studies absent,where non-detriment finding studies have not been carried out,present
+33,wildlife-trade-rules-2023.pdf,15,Advice or Appendix III application starts clock,"on receipt of advice from the Scientific Authority under sub-rule \(3\).{0,155}listed in Appendix III",present
+34,wildlife-breeders-rules-2023.pdf,9,Rule 8 heading cancellation,"Cancellation of Licence.{0,200}order for cancellation",present
+34,wildlife-breeders-rules-2023.pdf,9,Appeal from order under Rule 8,Any person aggrieved by order under rule 8 may prefer an appeal,present
+34,wildlife-breeders-rules-2023.pdf,13,Form V asks why grant was refused,Reasons for cancellation of licence or refusal for grant of licence,present

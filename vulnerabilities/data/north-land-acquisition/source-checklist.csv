@@ -1,0 +1,95 @@
+finding,document,pdf_page,label,pattern,expect
+1,up-municipal-english.pdf,90,Agreement and general compulsory route,"Land\s+Acquisition\s+Act,?\s+1894 or other law",present
+1,land-acquisition-2013-current.pdf,47,Repeal and saving,"114\.\s*Repeal and saving.{0,80}Land\s+Acquisition\s+Act,?\s+1894",present
+2,up-municipal-english.pdf,202,Section 365 routes,"enter into an.{0,60}agreement.{0,100}purchase, leasing or exchange",present
+2,up-municipal-english.pdf,202,Old Act as modified,"Land\s+Acquisition\s+Act,?\s+1894.{0,65}modified by the provisions of this Chapter",present
+3,up-municipal-english.pdf,201,Mandatory modifications and residual exception,"modification affects the boundaries.{0,240}sufficient importance",present
+4,up-municipal-english.pdf,202,Separate-scheme condition,"(?:other than|otherwise than) by agreement.{0,250}separate scheme",present
+5,up-municipal-english.pdf,202,Five-year rule and two exclusions,"Bhavi Sarak Yojna or a Nagar Prasar Yojna.{0,235}five years",present
+6,up-municipal-english.pdf,195,Deferred street cap,"in no case exceed twenty years.{0,100}363",present
+6,up-municipal-english.pdf,196,City expansion cap,"in no case exceed twenty years.{0,100}363",present
+7,up-municipal-english.pdf,195,Owner’s notice timing,within the time limit for its execution or within three years thereafter,present
+8,up-municipal-english.pdf,195,Six-month acquisition step,expiration of six months from the date of such notice,present
+8,up-municipal-english.pdf,195,Tribunal for resulting compensation,Tribunal referred to in section 372,present
+10,up-municipal-english.pdf,203,India Code extension words,extend the said period by the year,present
+10,up-municipal-gorakhpur.pdf,227,Gorakhpur extension words,extend the said period by one year,present
+11,up-municipal-english.pdf,203,Abandonment condition,"367-A.{0,160}prior.{0,28}approval",present
+11,up-municipal-english.pdf,203,Release before award,not complete up to the stage of making of award,present
+12,up-municipal-english.pdf,205,Single Presiding Officer,"single member, to be.{0,50}referred to as its Presiding Officer",present
+12,up-municipal-english.pdf,205,Assessor proviso,eligible for appointment as an assessor of the Tribunal,present
+13,up-municipal-english.pdf,205,Pending-panel transition,"Chairman and two assessors.{0,410}said Chairman as its presiding officer",present
+14,up-municipal-english.pdf,207,Special-leave refusal,unless the Chairman of the Tribunal has refused to grant a certificate,present
+14,up-municipal-english.pdf,205,Single member title,its Presiding Officer,present
+15,up-municipal-english.pdf,205,Initial costs security,"exceeding Rs\. 7,000.{0,85}as security",present
+16,up-municipal-english.pdf,206,Certificate branch,"381\..{0,140}grants a certificate",present
+16,up-municipal-english.pdf,207,Leave branch and refusal,"special leave to appeal.{0,190}has refused to grant a certificate",present
+17,up-municipal-english.pdf,207,The three time provisions,"within thirty days from the date of decision.{0,460}sixty days from the date of the order of refusal",present
+18,up-municipal-english.pdf,207,Limitation Act provisions,section 5 and 12 of the Limitation Act,present
+19,up-municipal-english.pdf,206,Tribunal award deeming clause,"award of the Tribunal shall be deemed to be the award of the Court under the Land\s+Acquisition\s+Act,?\s+1894",present
+19,up-municipal-english.pdf,300,Second Schedule heading,SCHEDULE II \(SECTION 376\),present
+20,up-municipal-english.pdf,300,First publication of municipal notice,"first publication of a notice.{0,74}under section 357",present
+20,up-municipal-english.pdf,301,Prior instrument exception,"section 4 or section 6 of the said.{0,58}Act has previously been made and is still in force",present
+21,up-municipal-english.pdf,301,Declaration substitute,"sub-section \(4\) of section 348.{0,185}section 363",present
+21,up-municipal-english.pdf,195,Own-property owner request and notice of intention,owner of any property included in a Bhavi Sarak,present
+22,up-municipal-english.pdf,195,Principal Act heading,"Municipal Corporation\) Adhiniyam, 1959",present
+23,up-municipal-english.pdf,301,Existing section 23(2) solatium locator,"fifteen per centum.{0,115}sub-section \(2\) of section 23",present
+24,up-1894-validation-1991.pdf,3,Existing section 17(4) and hearing dispensation,"sub-section \(4\), the following prov.so",present
+26,up-municipal-english.pdf,303,Recent improvements exception,"within two years before the aforesaid date.{0,225}in good faith and not in contemplation",present
+27,up-municipal-english.pdf,302,"Payment, delivery and vesting","upon payment of the cost of acquisition.{0,200}vest in",present
+28,up-1894-validation-1991.pdf,3,Exact statutory date window,"on or after September 24, 1984 but before January 11, 1989",present
+29,up-1894-validation-1991.pdf,3,Deemed insertion,"deemed to have been inserted on September 24, 1984",present
+29,up-1894-validation-1991.pdf,3,Hearing direction and simultaneous declaration,"5-A shall not apply.{0,140}either sim.{0,5}aneously with",present
+30,up-housing-english.pdf,15,Section 28 publication requirements,"weekly for three consecutive weeks.{0,185}Hindi newspaper",present
+31,up-housing-english.pdf,16,Individual service clock,"29\. Within six weeks.{0,55}any notice is first",present
+31,up-housing-english.pdf,16,Objection periods,"sixty days from the receipt of the copy.{0,410}thirty days",present
+32,up-housing-english.pdf,17,Scheme effective dates,"if sanctioned by the state Government.{0,410}on appeal maintained",present
+33,up-housing-english.pdf,13,Six months and either route,"six months from the date of such notice.{0,105}acquire by agreement, or institute",present
+34,up-housing-english.pdf,13,Fifteen days or six months,"received a notice under clause \(b\), fifteen days notice.{0,80}six months notice",present
+35,up-housing-english.pdf,28,Housing acquisition authority and betterment levy,"such levy shall not be deemed to prevent the acquisition of the land under the Land\s+Acquisition\s+Act,?\s+1894",present
+36,up-housing-english.pdf,44,Preliminary substitution addresses,"under section 28 or under.{0,80}section 31",present
+36,up-housing-english.pdf,44,Declaration substitution addresses,"section 23 of this Act.{0,340}section 32",present
+37,up-housing-english.pdf,44,Expedited possession,"expiration of fifteen days.{0,85}publication of the notice",present
+37,up-housing-english.pdf,44,Omission of subsection (4),sub-section \(4\) shall be deemed to be omitted,present
+38,up-housing-chandra-sci-2024.pdf,6,Missing plots and individual notices,"672 and 673 are conspicuously missing.{0,110}No individual notices",present
+38,up-housing-chandra-sci-2024.pdf,7,Holding on khasra 673,qua Khasra No\.673 stands vitiated,present
+39,up-housing-chandra-sci-2024.pdf,8,Section 24(1) compensation and assessment direction,"Section 24\(1\) of the 2013 Act.{0,850}dispense with the procedure contemplated under Chapter II",present
+40,up-housing-chandra-sci-2024.pdf,8,Notice and objections,"within a period of six weeks.{0,100}within four weeks",present
+40,up-housing-chandra-sci-2024.pdf,9,Fixed deposit and release after title,"nationalized bank in the FDR.{0,480}not later than four weeks",present
+41,up-compensation-sci-2003.pdf,2,1984 benefits granted following Savitri Cairae,"Amendment\) Act, 1984.{0,215}solatium @ 30%",present
+41,up-compensation-sci-2003.pdf,3,Case-specific twenty-five per cent,development charges @ 25% is deducted,present
+42,rajasthan-rui-amend-1990.pdf,2,Deemed substitution date,"shall be deemed to have been substituted on the 1st day of August, 1987",present
+43,rajasthan-improvement-act.pdf,87,Earlier commencement-based formulation,pending on the date of commencement,present
+43,rajasthan-improvement-compilation.pdf,86,The alternate publication also uses commencement,pending on the date of commencement,present
+43,rajasthan-rui-amend-1990.pdf,2,Substituted interval,"pending between 24th day of September[., ]+1984 and 31st July[., ]+1987",present
+43,rajasthan-nangli-kota-sci-2024.pdf,52,Court’s dated version,"pending between 24th day of September, 1984 and 31st July, 1987",present
+44,rajasthan-improvement-act.pdf,88,Older valuation locator,Clause \(b\) of Sub-section \(6\) of Section 53,present
+44,rajasthan-rui-amend-1990.pdf,3,Replacement valuation locator,Official Gazette under sub-\s*section \(2\) of section 52,present
+44,rajasthan-nangli-kota-sci-2024.pdf,54,Court quotation of replacement locator,sub-section \(2\) of section 52,present
+45,rajasthan-rui-amend-1990.pdf,2,Protection against a stated variance ground,"shall not be re-opened.{0,160}at variance",present
+45,rajasthan-nangli-kota-sci-2024.pdf,53,Later step clause,"any further proceeding, action or order",present
+46,rajasthan-rui-amend-1990.pdf,2,Credit against the amount,"shall be deducted.{0,45}adjusted against the said amount",present
+47,rajasthan-rui-amend-1990.pdf,2,Conversion and different clocks,"declaration or award.{0,95}one year or.{0,60}two years",present
+47,rajasthan-nangli-kota-sci-2024.pdf,53,Section 4 or section 6 conversion,"section 4 or, as the case may be, under sub-section \(1\) of section 6",present
+48,rajasthan-rui-amend-1990.pdf,3,Six-month condition,paid within a period of six months,present
+49,rajasthan-finance-act-2007.html,,Published section 25 insertion,"After the existing sub-section \(5\) of section 60A.{0,195}\(6\) Every transfer of land",present
+50,rajasthan-rui-amend-1990.pdf,1,Section 2 substitution,2\. Substitution of section 60-A,present
+50,rajasthan-rui-amend-1990.pdf,3,Separate validation clause,3\. Validation,present
+51,rajasthan-improvement-act.pdf,72,Transfer after possession and payment,"Land has been acquired and its possession taken.{0,270}amount of interest thereon",present
+52,rajasthan-improvement-act.pdf,72,Urgent improvement or qualifying free allotment,"without recovering any amount.{0,420}allotted free of charge",present
+53,rajasthan-improvement-act.pdf,72,Former subsection renumbered as (2),"Sub-section \(7\) shall be re-numbered.{0,65}Sub-section \(2\)",present
+53,rajasthan-nangli-kota-sci-2024.pdf,57,Former transfer address as applied,Section 52\(7\) of the RUI Act,present
+54,rajasthan-improvement-act.pdf,81,Former section 53 marked omitted,Omitted Section 53 by Section 3,present
+55,rajasthan-nangli-kota-sci-2024.pdf,40,Individual service and posting findings,"not served individually.{0,160}not pasted at a conspicuous",present
+56,rajasthan-nangli-kota-sci-2024.pdf,52,Actual deposit date,reference court only on 31\.12\.1997,present
+56,rajasthan-nangli-kota-sci-2024.pdf,55,Six months from 1 August 1987,paid within six months from 01\.08\.1987,present
+57,rajasthan-nangli-kota-sci-2024.pdf,57,Payment and procedural grounds,timeline specified in Section 60A\(4\) as well as on the ground,present
+57,rajasthan-nangli-kota-sci-2024.pdf,58,Disposition,appeals stand dismissed,present
+58,indore-constitution-sci-2020.pdf,318,Exclusion of interim-order periods,"period of subsistence of interim orders.{0,160}excluded",present
+59,indore-constitution-sci-2020.pdf,317,Tender rule,person has been tendered the compensation as provided under Section 31,present
+59,indore-constitution-sci-2020.pdf,318,Refusal rule,refused to accept compensation,present
+60,indore-section-24-application-sci-2023.pdf,5,Possession and nonpayment finding,"19th January 2006.{0,350}though the compensation has not been paid",present
+61,indore-section-24-application-sci-2023.pdf,12,Payment of the 1894 Act award,under Section 11 of the 1894 Act has not been yet paid,present
+61,up-housing-chandra-sci-2024.pdf,8,2013 Act compensation direction,Section 24\(1\) of the 2013 Act,present
+62,rajasthan-improvement-act.pdf,71,Principal compulsory-acquisition authority,"Land\s+Acquisition\s+Act,?\s+1894\s*\(Central Act 1 of 1894",present
+62,rajasthan-improvement-compilation.pdf,70,Alternate compulsory-acquisition wording,"Land\s+Acquisition\s+Act,?\s+1894\s*\(Central Act 1 of 1894",present
+62,land-acquisition-2013-current.pdf,47,Central repeal and savings,"114\.\s*Repeal and saving.{0,80}Land\s+Acquisition\s+Act,?\s+1894",present
