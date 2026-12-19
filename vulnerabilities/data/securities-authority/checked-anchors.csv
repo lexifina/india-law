@@ -1,0 +1,57 @@
+finding,document,pdf_page,label,presence
+SE01,e.1957.826.pdf,1,Extracted recital contains an incorrect year,present
+SE01,e.1962.42.pdf,1,Extracted recital contains an incorrect year,present
+SE01,e.1961.177.pdf,1,Extracted recital contains an incorrect year,present
+SE02,e.1957.756.pdf,1,Original page prints 74 of 1954,present
+SE02,forward-act-1952.pdf,3,Enacted Act identifier 74 of 1952,present
+SE03,forward-act-1952.pdf,10,Written request from the governing body,present
+SE03,e.1957.756.pdf,1,The notice records the written request,present
+SE04,forward-act-1952.pdf,13,Section 16 governs consequences of existing contracts,present
+SE04,forward-act-1952.pdf,14,Section 17 supplies prohibition power,present
+SE04,e.1962.42.pdf,1,The same notice separately fixes a rate under section 16,present
+SE05,fmc-appointments-gazette-2015.pdf,1,Part I except section 132 starts on September 28,present
+SE05,fmc-appointments-gazette-2015.pdf,2,Section 132 starts on September 29,present
+SE05,forward-act-1952.pdf,19,Section 29A states repeal,present
+SE06,forward-act-1952.pdf,18,Recognition continues as a stock exchange,present
+SE06,forward-act-1952.pdf,19,Continuation of exchange instruments uses the earlier date,present
+SE07,sebi-act-1992.pdf,33,Rulemaking is vested in the Central Government,present
+SE07,sebi-act-1992.pdf,34,Regulations are made by the Board,present
+SE07,CG-DL-E-12032021-225859.pdf,8,The annual report rules cite section 29(2)(e),present
+SE08,CG-DL-E-19032020-218810.pdf,2,Special Court designation invokes three Acts with concurrence,present
+SE08,securities-laws-amendment-2014.pdf,1,Deemed commencement wording,present
+SE08,securities-laws-amendment-2014.pdf,5,Special Court chapter is inserted in the SEBI Act,present
+SE08,sebi-classic-credit-2017.pdf,100,Judgment addresses effect on older cases,present
+SE09,sebi-act-1992.pdf,26,Section 15T retains the reference to subsection 2,present
+SE09,securities-laws-amendment-2014.pdf,5,Section 18 omits that subsection,present
+SE09,sebi-act-1992.pdf,22,Settlement orders use the separate appeal exclusion,present
+SE10,sebi-act-1992.pdf,33,Section 28C is limited to specified IFSC activities,present
+SE10,ifsca-act-2019.pdf,5,Section 13 refers to scheduled regulators and their Acts,present
+SE10,ifsca-act-2019.pdf,12,First Schedule includes the Depositories Act,present
+SE11,CG-DL-E-21082020-221275.pdf,2,August appointment includes sections 12 and 28,present
+SE11,CG-DL-E-29092020-222097.pdf,2,October appointment includes sections 13 and 33,present
+SE12,CG-DL-E-28022024-252475.pdf,7,Unit proposal goes to the Approval Committee,present
+SE12,CG-DL-E-28022024-252475.pdf,7,Letter of approval follows committee approval,present
+SE13,ifsca-capital-intermediaries-2025.pdf,34,Principal regulations are named 2025,present
+SE13,ifsca-intermediaries-amendment-january-2026.pdf,3,January instrument calls the principal regulations 2026,present
+SE13,ifsca-intermediaries-amendment-august-2026.pdf,2,Second amendment refers to 2025 principal regulations,present
+SE14,ifsca-intermediaries-amendment-january-2026.pdf,1,Hindi January notification identity,present
+SE14,ifsca-intermediaries-amendment-january-2026.pdf,3,English uses section 28C and section 23G,present
+SE15,ifsca-intermediaries-amendment-january-2026.pdf,3,Same individual can be principal officer across listed activities,present
+SE15,ifsca-intermediaries-amendment-january-2026.pdf,3,Distribution requires its own vertical head,present
+SE16,CG-GJ-E-05092026-276001.pdf,17,Relaxation and savings each use 15,present
+SE16,CG-GJ-E-05092026-276001.pdf,10,Hindi page continues into the final clauses,present
+SE17,CG-GJ-E-05092026-276001.pdf,10,English recital displays the first malformed locator,present
+SE17,CG-GJ-E-05092026-276001.pdf,10,English recital displays the malformed clause range,present
+SE17,CG-GJ-E-05092026-276001.pdf,1,Hindi page has the same instrument reference,present
+SE18,CG-GJ-E-05092026-276001.pdf,17,Two named regulations cease to apply in IFSC,present
+SE18,CG-GJ-E-05092026-276001.pdf,17,Prior actions preserved as corresponding actions,present
+SE19,sebi-settlement-gazette-2026.pdf,70,Signed date printed on the English notice,present
+SE19,sebi-settlement-gazette-2026.pdf,1,Masthead dates the Gazette issue October 7,present
+SE19,sebi-settlement-gazette-2026.pdf,1,Electronic identifier encodes October 8,present
+SE19,sebi-settlement-regulations-2026.pdf,1,Regulator records 7 November and the day succeeding the 30th day,present
+SE20,sebi-settlement-regulations-2026.pdf,45,Already approved terms follow the old route,present
+SE20,sebi-settlement-regulations-2026.pdf,45,Recommended terms pending approval permit a thirty-day option,present
+SE20,sebi-settlement-regulations-2026.pdf,46,No recommendation means a new Internal Committee meeting,present
+SE20,sebi-settlement-regulations-2026.pdf,46,The former regulations stand repealed with savings,present
+SE21,sebi-settlement-gazette-2026.pdf,85,Gazette table describes an inquiry before the Board,present
+SE21,sebi-settlement-regulations-2026.pdf,16,Separate text supplies Section 15I(3),present

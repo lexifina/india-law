@@ -1,0 +1,53 @@
+finding,document,pdf_page,label,presence
+SS01,epf-scheme-2026.pdf,1,provident publication identifier,present
+SS01,eps-scheme-2026.pdf,1,pension publication identifier,present
+SS01,edli-scheme-2026.pdf,1,insurance publication identifier,present
+SS01,epf-scheme-2026.pdf,66,provident signature and clause,present
+SS01,eps-scheme-2026.pdf,43,pension signature and clause,present
+SS01,edli-scheme-2026.pdf,12,insurance signature and saving,present
+SS01,edli-scheme-2026.pdf,13,insurance operative date,present
+SS01,social-security-code-ministry.pdf,23,scheme-making provision,present
+SS02,wage-compounding-notice-archive.pdf,3,original inclusion,present
+SS02,wage-compounding-corrigendum.pdf,2,corrected exclusion,present
+SS02,code-on-wages-2019.pdf,25,statutory exclusion,present
+SS03,epf-scheme-2026.pdf,76,ordinary ceiling and previous reference,present
+SS03,epf-august-corrigenda.pdf,2,international worker correction,present
+SS03,epf-august-corrigenda.pdf,2,added address,present
+SS04,epf-scheme-2026.pdf,78,the two occurrences of less than,present
+SS04,epf-hindi-corrigendum.pdf,3,parallel Hindi change on principal page 15,present
+SS04,epf-august-corrigenda.pdf,2,line-specific change,present
+SS05,epf-scheme-2026.pdf,85,former interest reference,present
+SS05,epf-august-corrigenda.pdf,3,interest reference correction,present
+SS05,epf-scheme-2026.pdf,94,two neighboring subjects,present
+SS06,epf-scheme-2026.pdf,99,April waiver and July table,present
+SS06,epf-august-corrigenda.pdf,3,July replaced by April,present
+SS07,epf-scheme-2026.pdf,104,former Category-II address,present
+SS07,epf-august-corrigenda.pdf,3,corrected subparagraph,present
+SS07,epf-august-corrigenda.pdf,3,two named schemes,present
+SS08,eps-scheme-2026.pdf,55,old retention and withdrawal destinations,present
+SS08,eps-august-corrigenda.pdf,2,two corrected targets,present
+SS08,eps-scheme-2026.pdf,51,certificate nested under subclause i,present
+SS08,eps-scheme-2026.pdf,52,subject of paragraph 13,present
+SS09,eps-scheme-2026.pdf,51,dues in the deferred pension clause,present
+SS09,eps-august-corrigenda.pdf,1,dies in the correction,present
+SS10,september-wage-ceiling.pdf,2,notified general ceiling for Chapter III,present
+SS10,eps-membership-2026.pdf,2,"current provident membership, without pension membership",present
+SS10,eps-membership-2026.pdf,2,at or below notified ceiling,present
+SS10,eps-contribution-2026.pdf,2,new amount under paragraph 4(2),present
+SS10,eps-contribution-2026.pdf,2,omits Government from first proviso,present
+SS11,eps-membership-2026.pdf,1,September Gazette identifier,present
+SS11,eps-membership-2026.pdf,1,September masthead,present
+SS11,eps-membership-2026.pdf,2,September earlier date,present
+SS11,eps-contribution-2026.pdf,2,October notice date,present
+SS11,eps-contribution-2026.pdf,2,October earlier date,present
+SS12,edli-scheme-2026.pdf,13,nominee originally defined using paragraph 46,present
+SS12,edli-august-corrigenda.pdf,1,corrected paragraph,present
+SS12,epf-scheme-2026.pdf,86,nomination title,present
+SS12,epf-scheme-2026.pdf,87,withdrawal title,present
+SS12,edli-hindi-corrigendum.pdf,1,matching Hindi edition numbers,present
+SS13,edli-august-corrigenda.pdf,2,insertions at lines 20 and 30,present
+SS13,edli-august-corrigenda.pdf,2,third insertion at line 36,present
+SS14,edli-scheme-2026.pdf,22,form uses letter references,present
+SS14,edli-august-corrigenda.pdf,2,corrected arithmetic over numbered rows,present
+SS15,edli-scheme-2026.pdf,22,workload is the sum of opening and received,present
+SS15,edli-scheme-2026.pdf,22,both grievance percentages divide by workload,present

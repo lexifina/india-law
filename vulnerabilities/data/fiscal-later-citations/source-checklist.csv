@@ -1,0 +1,30 @@
+finding,document,pdf_page,label,pattern,expect
+FT01,karnataka-profession-tax-deadline-2026.pdf,1,Ordinary cutoff and dated May order,"dated:02/05/2026.{0,560}Before the 30th April of that year",present
+FT01,karnataka-profession-tax-deadline-2026.pdf,2,New cutoff in the order,"payment of the amount of tax due shall be paid before 5th day of May, 2026",present
+FT01,karnataka-profession-tax-act.pdf,33,Consistency limit in section 34,"34\. Power to remove difficulties.{0,325}not inconsistent with this Act",present
+FT02,karnataka-profession-tax-deadline-2026.pdf,2,Published before-May-5 wording,"shall be paid before 5th day of May, 2026",present
+FT03,karnataka-profession-tax-amendment-2026.pdf,2,Payment and notification provisos,"paid the tax payable by him under this Act for a year shall be deemed to have furnished the return.{0,175}exempt any class of enrolled persons from furnishing the return",present
+FT03,karnataka-profession-tax-return-2026.pdf,1,Supporting documents condition,"from furnishing returns, subject to the condition that the supporting documents",present
+FT04,karnataka-profession-tax-amendment-2026.pdf,1,April commencement of the provisos,"come into force with effect from the first day of April, 2026",present
+FT04,karnataka-profession-tax-return-2026.pdf,1,April date and immediate effect,"Dated: 01/04/2026.{0,400}exempts, with immediate effect",present
+FT04,karnataka-profession-tax-return-2026.pdf,1,May publication masthead,"BENGALURU, MONDAY, 04, MAY, 2026",present
+FT05,karnataka-profession-tax-return-2026.pdf,2,Hospital registration document in row seven,"documents issued under section 12 AB of the Income Tax Act\s*,1961",present
+FT05,income-tax-2025-original.pdf,1,Replacement Act commencement,"come into force on the 1st April, 2026",present
+FT05,income-tax-2025-original.pdf,356,Application under the replacement Act,"332\.\s*\(1\) The following persons may, for claiming benefits under this Part as a registered non-profit organisation, make an application for registration",present
+FT05,income-tax-2025-original.pdf,491,Repeal of the 1961 Act,"536\.\s*\(1\) The Income-tax Act, 1961 is hereby repealed",present
+FT05,income-tax-2025-original.pdf,492,Saving for compatible earlier approvals,"approval given, recognition granted.{0,310}not inconsistent with the corresponding provisions of this Act",present
+FT06,karnataka-profession-tax-rate-2025.pdf,2,Schedule's monthly and February rates,Rs\.200-00 per month \(except for the month of February\); \(ii\) Rs\.300-00 for the month of February,present
+FT06,constitution-2026.pdf,190,Annual ceiling in Article 276(2),shall not exceed 1\[two thousand and five hundred rupees\] per annum,present
+FT07,karnataka-bye-laws-draft-330.pdf,3,July 2024 municipal draft recital,"sub-section \(1\) of section 325 of the Karnataka Municipalities Act, 1964",present
+FT07,karnataka-bye-laws-draft-331.pdf,3,Same recital in the second archived copy,"sub-section \(1\) of section 325 of the Karnataka Municipalities Act, 1964",present
+FT07,karnataka-model-bylaws-2025.pdf,10,February 2025 final recital,"sub-section \(1\) of section 325 of the Karnataka Municipalities Act, 1964",present
+FT07,karnataka-municipalities-act.pdf,200,Unnumbered fire provision,"325\. Precautions against fire.{0,12}The Commissioner may by notice",present
+FT08,karnataka-bye-laws-draft-330.pdf,1,Corporation draft invokes both provisions,"section 508 read with section 428 of the Karnataka Municipal Corporations Act, 1976",present
+FT08,karnataka-municipal-corporations-ielrc.pdf,272,Publication of made rules and bye-laws,"428\. Publication of rules and bye-laws.{0,10}\(1\) When any rule or bye-law has been made",present
+FT08,karnataka-municipal-corporations-ielrc.pdf,322,Laying of section 508 orders,\(3\) All orders made under sub-section \(1\) shall be laid before both Houses of the State Legislature,present
+FT09,maharashtra-farmers-irrigation-act.pdf,8,Territorial condition in section 1(3),"the areas in respect of which the notification under section 5 has not been issued, it shall not come into force",present
+FT10,odisha-gst-act-2017.pdf,130,Repeal limit for Odisha VAT,"the Odisha Value Added Tax Act, 2004 so far as it relates to the goods other than the goods appearing in Entry 54",present
+FT10,odisha-gst-act-2017.pdf,131,Repeal listing for the Odisha Entry Tax Act,"\(ii\) the Odisha Entry Tax Act, 1999",present
+FT11,haryana-motor-vehicles-taxation-act.pdf,6,Original tax exemption wording,exempt a person or class of persons from liability to pay the whole or part of the tax,present
+FT11,haryana-motor-vehicles-taxation-act.pdf,12,Dated amendment and separate commencement dates,"23rd February, 2018.{0,640}with effect from the 1st April, 2017",present
+FT11,haryana-motor-vehicles-taxation-act.pdf,12,New penalty exemption and retrospective power,"whole or part of the tax or penalty.{0,260}may give it prospective or retrospective effect",present

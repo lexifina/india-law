@@ -1,0 +1,209 @@
+group,label,document,pdf_page,pattern
+Punjab Act sections,1,punjab-public-service-act-2018.pdf,2,(?<![\w.])1\.\s+
+Punjab Act sections,2,punjab-public-service-act-2018.pdf,2,(?<![\w.])2\.\s+
+Punjab Act sections,3,punjab-public-service-act-2018.pdf,4,(?<![\w.])3\.\s+
+Punjab Act sections,4,punjab-public-service-act-2018.pdf,4,(?<![\w.])4\.\s+
+Punjab Act sections,5,punjab-public-service-act-2018.pdf,4,(?<![\w.])5\.\s+
+Punjab Act sections,6,punjab-public-service-act-2018.pdf,5,(?<![\w.])6\.\s+
+Punjab Act sections,7,punjab-public-service-act-2018.pdf,6,(?<![\w.])7\.\s+
+Punjab Act sections,8,punjab-public-service-act-2018.pdf,6,(?<![\w.])8\.\s+
+Punjab Act sections,9,punjab-public-service-act-2018.pdf,7,(?<![\w.])9\.\s+
+Punjab Act sections,10,punjab-public-service-act-2018.pdf,7,(?<![\w.])10\.\s+
+Punjab Act sections,11,punjab-public-service-act-2018.pdf,8,(?<![\w.])11\.\s+
+Punjab Act sections,12,punjab-public-service-act-2018.pdf,8,(?<![\w.])12\.\s+
+Punjab Act sections,13,punjab-public-service-act-2018.pdf,9,(?<![\w.])13\.\s+
+Punjab Act sections,14,punjab-public-service-act-2018.pdf,9,(?<![\w.])14\.\s+
+Punjab Act sections,15,punjab-public-service-act-2018.pdf,10,(?<![\w.])15\.\s+
+Punjab Act sections,16,punjab-public-service-act-2018.pdf,11,(?<![\w.])16\.\s+
+Punjab Act sections,17,punjab-public-service-act-2018.pdf,12,(?<![\w.])17\.\s+
+Punjab Act sections,18,punjab-public-service-act-2018.pdf,12,(?<![\w.])18\.\s+
+Punjab Act sections,19,punjab-public-service-act-2018.pdf,12,(?<![\w.])19\.\s+
+Punjab Act sections,20,punjab-public-service-act-2018.pdf,12,(?<![\w.])20\.\s+
+Punjab Act sections,21,punjab-public-service-act-2018.pdf,13,(?<![\w.])21\.\s+
+Punjab Act sections,22,punjab-public-service-act-2018.pdf,13,(?<![\w.])22\.\s+
+Punjab Act oath form,Schedule (§13(2)),punjab-public-service-act-2018.pdf,13,Form of Oath or Affirmation
+Haryana Act sections,1,haryana-public-service-act-2014.pdf,1,(?<![\w.])1\.\s+
+Haryana Act sections,2,haryana-public-service-act-2014.pdf,1,(?<![\w.])2\.\s+
+Haryana Act sections,3,haryana-public-service-act-2014.pdf,2,(?<![\w.])3\.\s+
+Haryana Act sections,4,haryana-public-service-act-2014.pdf,2,(?<![\w.])4\.\s+
+Haryana Act sections,5,haryana-public-service-act-2014.pdf,2,(?<![\w.])5\.\s+
+Haryana Act sections,6,haryana-public-service-act-2014.pdf,2,(?<![\w.])6\.\s+
+Haryana Act sections,7,haryana-public-service-act-2014.pdf,3,(?<![\w.])7\.\s+
+Haryana Act sections,8,haryana-public-service-act-2014.pdf,3,(?<![\w.])8\.\s+
+Haryana Act sections,9,haryana-public-service-act-2014.pdf,3,Where the Second Grievance Redressal Authority is of the opinion
+Haryana Act sections,10,haryana-public-service-act-2014.pdf,4,(?<![\w.])10\.\s+
+Haryana Act sections,11,haryana-public-service-act-2014.pdf,4,(?<![\w.])11\.\s+
+Haryana Act sections,12,haryana-public-service-act-2014.pdf,4,(?<![\w.])12\.\s+
+Haryana Act sections,13,haryana-public-service-act-2014.pdf,4,(?<![\w.])13\.\s+
+Haryana Act sections,14,haryana-public-service-act-2014.pdf,5,(?<![\w.])14\.\s+
+Haryana Act sections,15,haryana-public-service-act-2014.pdf,5,(?<![\w.])15\.\s+
+Haryana Act sections,16,haryana-public-service-act-2014.pdf,6,(?<![\w.])16\.\s+
+Haryana Act sections,17,haryana-public-service-act-2014.pdf,7,(?<![\w.])17\.\s+
+Haryana Act sections,18,haryana-public-service-act-2014.pdf,8,(?<![\w.])18\.\s+
+Haryana Act sections,19,haryana-public-service-act-2014.pdf,8,(?<![\w.])19\.\s+
+Haryana Act sections,20,haryana-public-service-act-2014.pdf,8,(?<![\w.])20\.\s+
+Haryana Act sections,21,haryana-public-service-act-2014.pdf,9,(?<![\w.])21\.\s+
+Haryana Act sections,22,haryana-public-service-act-2014.pdf,9,(?<![\w.])22\.\s+
+Haryana Act sections,23,haryana-public-service-act-2014.pdf,9,(?<![\w.])23\.\s+
+Haryana Rules,1,haryana-public-service-rules-2014.pdf,1,(?<![\w.])1\.\s+
+Haryana Rules,2,haryana-public-service-rules-2014.pdf,1,(?<![\w.])2\.\s+
+Haryana Rules,3,haryana-public-service-rules-2014.pdf,1,(?<![\w.])3\.\s+
+Haryana Rules,4,haryana-public-service-rules-2014.pdf,1,(?<![\w.])4\.\s+
+Haryana Rules,5,haryana-public-service-rules-2014.pdf,2,(?<![\w.])5\.\s+
+Haryana Rules,6,haryana-public-service-rules-2014.pdf,2,The Recovery of Penalty
+Haryana Rules,7,haryana-public-service-rules-2014.pdf,2,(?<![\w.])7\.\s+
+Haryana Rules,8,haryana-public-service-rules-2014.pdf,3,(?<![\w.])8\.\s+
+Haryana Rules,9,haryana-public-service-rules-2014.pdf,3,(?<![\w.])9\.\s+
+Haryana Management Regulations,1,haryana-public-service-regulations-2015.pdf,1,(?<![\w.])1\.\s+
+Haryana Management Regulations,2,haryana-public-service-regulations-2015.pdf,1,(?<![\w.])2\.\s+
+Haryana Management Regulations,3,haryana-public-service-regulations-2015.pdf,2,(?<![\w.])3\.\s+
+Haryana Management Regulations,4,haryana-public-service-regulations-2015.pdf,4,(?<![\w.])4\.\s+
+Haryana Management Regulations,5,haryana-public-service-regulations-2015.pdf,4,(?<![\w.])5\.\s+
+Haryana Management Regulations,6,haryana-public-service-regulations-2015.pdf,5,(?<![\w.])6\.\s+
+Haryana Management Regulations,7,haryana-public-service-regulations-2015.pdf,5,(?<![\w.])7\.\s+
+Haryana Management Regulations,8,haryana-public-service-regulations-2015.pdf,6,(?<![\w.])8\.\s+
+Haryana Management Regulations,9,haryana-public-service-regulations-2015.pdf,6,(?<![\w.])9\.\s+
+Haryana Management Regulations,10,haryana-public-service-regulations-2015.pdf,6,(?<![\w.])10\.\s+
+Haryana Management Regulations,11,haryana-public-service-regulations-2015.pdf,6,(?<![\w.])11\.\s+
+Haryana Management Regulations,12,haryana-public-service-regulations-2015.pdf,7,(?<![\w.])12\.\s+
+Chandigarh extension modifications,1,chandigarh-public-service-extension.pdf,11,(?<![\w.])1\.\s+
+Chandigarh extension modifications,2,chandigarh-public-service-extension.pdf,11,(?<![\w.])2\.\s+
+Chandigarh extension modifications,3,chandigarh-public-service-extension.pdf,11,(?<![\w.])3\.\s+
+Chandigarh extension modifications,4,chandigarh-public-service-extension.pdf,11,(?<![\w.])4\.\s+
+Chandigarh extension modifications,5,chandigarh-public-service-extension.pdf,11,(?<![\w.])5\.\s+
+Chandigarh extension modifications,6,chandigarh-public-service-extension.pdf,12,(?<![\w.])6\.\s+
+Chandigarh extension modifications,7,chandigarh-public-service-extension.pdf,12,(?<![\w.])7\.\s+
+Chandigarh extension modifications,8,chandigarh-public-service-extension.pdf,12,(?<![\w.])8\.\s+
+Chandigarh extension modifications,9,chandigarh-public-service-extension.pdf,12,(?<![\w.])9\.\s+
+Chandigarh extension modifications,10,chandigarh-public-service-extension.pdf,12,(?<![\w.])10\.\s+
+Chandigarh 2019 rules,1,chandigarh-public-service-rules-2019.pdf,1,(?<![\w.])1\.\s+
+Chandigarh 2019 rules,2,chandigarh-public-service-rules-2019.pdf,2,(?<![\w.])2\.\s+
+Chandigarh 2019 rules,3,chandigarh-public-service-rules-2019.pdf,2,(?<![\w.])3\.\s+
+Chandigarh 2019 rules,4,chandigarh-public-service-rules-2019.pdf,3,(?<![\w.])4\.\s+
+Chandigarh 2019 rules,5,chandigarh-public-service-rules-2019.pdf,3,(?<![\w.])5\.\s+
+Chandigarh 2019 rules,6,chandigarh-public-service-rules-2019.pdf,4,(?<![\w.])6\.\s+
+Chandigarh 2019 rules,7,chandigarh-public-service-rules-2019.pdf,4,(?<![\w.])7\.\s+
+Chandigarh 2019 rules,8,chandigarh-public-service-rules-2019.pdf,5,(?<![\w.])8\.\s+
+Chandigarh 2019 rules,9,chandigarh-public-service-rules-2019.pdf,5,(?<![\w.])9\.\s+
+Chandigarh 2019 rules,10,chandigarh-public-service-rules-2019.pdf,5,(?<![\w.])10\.\s+
+Chandigarh 2019 rules,11,chandigarh-public-service-rules-2019.pdf,6,(?<![\w.])11\.\s+
+Chandigarh 2019 rules,12,chandigarh-public-service-rules-2019.pdf,7,12\.?\s*Recovery of Penalty
+Chandigarh 2019 rules,13,chandigarh-public-service-rules-2019.pdf,9,13\.?\s*REVISION
+Chandigarh 2019 rules,14,chandigarh-public-service-rules-2019.pdf,9,"14\.?\s*Salary, allowances"
+Chandigarh 2019 rules,15,chandigarh-public-service-rules-2019.pdf,10,(?<![\w.])15\.\s+
+Chandigarh 2025 amendment rules,1,chandigarh-public-service-rules-2025.pdf,1,(?<![\w.])1\.\s+
+Chandigarh 2025 amendment rules,2,chandigarh-public-service-rules-2025.pdf,1,(?<![\w.])2\.\s+
+Chandigarh forms,A,chandigarh-public-service-rules-2019.pdf,11,FORM\s*[–-]?\s*[‘\']?A
+Chandigarh forms,B,chandigarh-public-service-rules-2019.pdf,12,FORM\s*[–-]?\s*[‘\']?B
+Chandigarh forms,C,chandigarh-public-service-rules-2019.pdf,13,FORM\s*[–-]?\s*[‘\']?C
+Chandigarh forms,D,chandigarh-public-service-rules-2019.pdf,14,FORM\s*[–-]?\s*[‘\']?D
+Punjab planning rows,1,punjab-town-planning-2026.pdf,1,Change of Land Use for unauthorized standalone manufacturing
+Punjab planning rows,2,punjab-town-planning-2026.pdf,1,unauthorized standalone projects \(except manufacturing
+Punjab planning rows,3,punjab-town-planning-2026.pdf,1,"Approval of Building Plans.{0,45}Rice Sheller"
+Punjab planning rows,4,punjab-town-planning-2026.pdf,2,"Approval of Building Plans.{0,42}New Marriage"
+Punjab planning rows,5,punjab-town-planning-2026.pdf,2,Building Plan of Unauthorized standalone buildings
+Punjab planning rows,6,punjab-town-planning-2026.pdf,2,Completion/Partial Completion Certificate New Marriage Palaces
+Punjab planning rows,7,punjab-town-planning-2026.pdf,2,(?<!\w)7\s+(?:Notified partially|Already notified)
+Punjab planning rows,8,punjab-town-planning-2026.pdf,2,(?<!\w)8\s+(?:Notified partially|Already notified)
+Punjab planning rows,9,punjab-town-planning-2026.pdf,3,(?<!\w)9\s+(?:Notified partially|Already notified)
+Punjab planning rows,10,punjab-town-planning-2026.pdf,3,(?<!\w)(?:10|1O)\s+(?:Notified partially|Already notified)
+Punjab planning rows,11,punjab-town-planning-2026.pdf,3,\b11 PUNJAB GOVT\. GAZ.
+Punjab planning rows,12,punjab-town-planning-2026.pdf,3,(?<!\w)12\s+(?:Notified partially|Already notified)
+Punjab planning rows,13,punjab-town-planning-2026.pdf,4,\b13 14 15 16 17 Notified partially
+Punjab planning rows,14,punjab-town-planning-2026.pdf,4,\b13 14 15 16 17 Notified partially
+Punjab planning rows,15,punjab-town-planning-2026.pdf,4,\b13 14 15 16 17 Notified partially
+Punjab planning rows,16,punjab-town-planning-2026.pdf,4,\b13 14 15 16 17 Notified partially
+Punjab planning rows,17,punjab-town-planning-2026.pdf,4,\b13 14 15 16 17 Notified partially
+Punjab planning rows,18,punjab-town-planning-2026.pdf,5,\b18 19 20 21 Notified partially
+Punjab planning rows,19,punjab-town-planning-2026.pdf,5,\b18 19 20 21 Notified partially
+Punjab planning rows,20,punjab-town-planning-2026.pdf,5,\b18 19 20 21 Notified partially
+Punjab planning rows,21,punjab-town-planning-2026.pdf,5,\b18 19 20 21 Notified partially
+Punjab planning rows,22,punjab-town-planning-2026.pdf,5,"\b22 PUNJAB GOVT\. GAZ\..{0,1800}Land Use Classification"
+Punjab animal-service rows,1,punjab-animal-services-2026.pdf,1,(?<!\d)1\.?(?: [A-Z])
+Punjab animal-service rows,2,punjab-animal-services-2026.pdf,1,(?<!\d)2\.?(?: [A-Z])
+Punjab animal-service rows,3,punjab-animal-services-2026.pdf,2,(?<!\d)3\.?(?: [A-Z])
+Punjab animal-service rows,4,punjab-animal-services-2026.pdf,2,(?<!\d)4\.?(?: [A-Z])
+Punjab animal-service rows,5,punjab-animal-services-2026.pdf,2,(?<!\d)5\.?(?: [A-Z])
+Punjab animal-service rows,6,punjab-animal-services-2026.pdf,2,(?<!\d)6\.?(?: [A-Z])
+Punjab animal-service rows,7,punjab-animal-services-2026.pdf,2,(?<!\d)7\.?(?: [A-Z])
+Punjab animal-service rows,8,punjab-animal-services-2026.pdf,2,(?<!\d)8\.?(?: [A-Z])
+Punjab animal-service rows,9,punjab-animal-services-2026.pdf,2,(?<!\d)9\.?(?: [A-Z])
+Punjab animal-service rows,10,punjab-animal-services-2026.pdf,3,(?<!\d)10\.?(?: [A-Z])
+Punjab animal-service rows,11,punjab-animal-services-2026.pdf,3,(?<!\d)11\.?(?: [A-Z])
+Punjab animal-service rows,12,punjab-animal-services-2026.pdf,3,(?<!\d)12\.?(?: [A-Z])
+Punjab animal-service rows,13,punjab-animal-services-2026.pdf,3,(?<!\d)13\.?(?: [A-Z])
+Punjab animal-service rows,14,punjab-animal-services-2026.pdf,3,(?<!\d)14\.?(?: [A-Z])
+Punjab animal-service rows,15,punjab-animal-services-2026.pdf,3,(?<!\d)15\.?(?: [A-Z])
+Punjab animal-service rows,16,punjab-animal-services-2026.pdf,4,(?<!\d)16\.?(?: [A-Z])
+Punjab animal-service rows,17,punjab-animal-services-2026.pdf,4,(?<!\d)17\.?(?: [A-Z])
+Punjab animal-service rows,18,punjab-animal-services-2026.pdf,4,(?<!\d)18\.?(?: [A-Z])
+Punjab animal-service rows,19,punjab-animal-services-2026.pdf,4,(?<!\d)19\.?(?: [A-Z])
+Punjab animal-service rows,20,punjab-animal-services-2026.pdf,4,(?<!\d)20\.?(?: [A-Z])
+Haryana 2022 ULB base rows,1,haryana-ulb-base-2022.pdf,7,(?<!\d)1 Urban Local Bodies
+Haryana 2022 ULB base rows,2,haryana-ulb-base-2022.pdf,7,(?<!\d)2 Urban Local Bodies
+Haryana 2022 ULB base rows,3,haryana-ulb-base-2022.pdf,7,(?<!\d)3 Urban Local Bodies
+Haryana 2022 ULB base rows,4,haryana-ulb-base-2022.pdf,7,(?<!\d)4 Urban Local Bodies
+Haryana 2022 ULB base rows,5,haryana-ulb-base-2022.pdf,7,(?<!\d)5 Urban Local Bodies
+Haryana 2022 ULB base rows,6,haryana-ulb-base-2022.pdf,8,(?<!\d)6 Urban Local Bodies
+Haryana 2022 ULB base rows,7,haryana-ulb-base-2022.pdf,8,(?<!\d)7 Urban Local Bodies
+Haryana 2022 ULB base rows,8,haryana-ulb-base-2022.pdf,8,(?<!\d)8 Urban Local Bodies
+Haryana 2022 ULB base rows,9,haryana-ulb-base-2022.pdf,8,(?<!\d)9 Urban Local Bodies
+Haryana 2022 ULB base rows,10,haryana-ulb-base-2022.pdf,8,(?<!\d)10 Urban Local Bodies
+Haryana 2022 ULB base rows,11,haryana-ulb-base-2022.pdf,8,(?<!\d)11 Urban Local Bodies
+Haryana 2022 ULB base rows,12,haryana-ulb-base-2022.pdf,9,(?<!\d)12 Urban Local Bodies
+Haryana 2022 ULB base rows,13,haryana-ulb-base-2022.pdf,9,(?<!\d)13 Urban Local Bodies
+Haryana 2022 ULB base rows,14,haryana-ulb-base-2022.pdf,9,(?<!\d)14 Urban Local Bodies
+Haryana 2022 ULB base rows,15,haryana-ulb-base-2022.pdf,9,(?<!\d)15 Urban Local Bodies
+Haryana 2022 ULB base rows,16,haryana-ulb-base-2022.pdf,9,(?<!\d)16 Urban Local Bodies
+Haryana 2022 ULB base rows,17,haryana-ulb-base-2022.pdf,9,(?<!\d)17 Urban Local Bodies
+Haryana 2022 ULB base rows,18,haryana-ulb-base-2022.pdf,9,(?<!\d)18 Urban Local Bodies
+Haryana 2022 ULB base rows,19,haryana-ulb-base-2022.pdf,9,(?<!\d)19 Urban Local Bodies
+Haryana 2022 ULB base rows,20,haryana-ulb-base-2022.pdf,9,(?<!\d)20 Urban Local Bodies
+Haryana 2022 ULB base rows,21,haryana-ulb-base-2022.pdf,9,(?<!\d)21 Urban Local Bodies
+Haryana 2022 ULB base rows,22,haryana-ulb-base-2022.pdf,9,(?<!\d)22 Urban Local Bodies
+Haryana 2022 ULB base rows,23,haryana-ulb-base-2022.pdf,9,(?<!\d)23 Urban Local Bodies
+Haryana 2022 ULB base rows,24,haryana-ulb-base-2022.pdf,10,(?<!\d)24 Urban Local Bodies
+Haryana 2022 ULB base rows,25,haryana-ulb-base-2022.pdf,10,(?<!\d)25 Urban Local Bodies
+Haryana 2022 ULB base rows,26,haryana-ulb-base-2022.pdf,10,(?<!\d)26 Urban Local Bodies
+Haryana 2022 ULB base rows,27,haryana-ulb-base-2022.pdf,10,(?<!\d)27 Urban Local Bodies
+Haryana 2022 ULB base rows,28,haryana-ulb-base-2022.pdf,10,(?<!\d)28 Urban Local Bodies
+Haryana 2022 ULB base rows,29,haryana-ulb-base-2022.pdf,10,(?<!\d)29 Urban Local Bodies
+Haryana 2022 ULB base rows,30,haryana-ulb-base-2022.pdf,10,(?<!\d)30 Urban Local Bodies
+Haryana 2022 ULB base rows,31,haryana-ulb-base-2022.pdf,10,(?<!\d)31 Urban Local Bodies
+Haryana 2022 ULB base rows,32,haryana-ulb-base-2022.pdf,10,(?<!\d)32 Urban Local Bodies
+Haryana 2022 ULB base rows,33,haryana-ulb-base-2022.pdf,10,(?<!\d)33 Urban Local Bodies
+Haryana 2022 ULB base rows,34,haryana-ulb-base-2022.pdf,10,(?<!\d)34 Urban Local Bodies
+Haryana 2022 ULB base rows,35,haryana-ulb-base-2022.pdf,10,(?<!\d)35 Urban Local Bodies
+Haryana 2022 ULB base rows,36,haryana-ulb-base-2022.pdf,10,(?<!\d)36 Urban Local Bodies
+Haryana 2022 ULB base rows,37,haryana-ulb-base-2022.pdf,11,(?<!\d)37 Urban Local Bodies
+Haryana 2022 ULB base rows,38,haryana-ulb-base-2022.pdf,11,(?<!\d)38 Urban Local Bodies
+Haryana 2022 ULB base rows,39,haryana-ulb-base-2022.pdf,11,(?<!\d)39 Urban Local Bodies
+Haryana 2022 ULB base rows,40,haryana-ulb-base-2022.pdf,11,(?<!\d)40 Urban Local Bodies
+Haryana 2022 ULB base rows,41,haryana-ulb-base-2022.pdf,11,(?<!\d)41 Urban Local Bodies
+Haryana 2022 ULB base rows,42,haryana-ulb-base-2022.pdf,12,(?<!\d)42 Urban Local Bodies
+Haryana ULB added rows,43,haryana-ulb-amendment-2022.pdf,3,(?<!\d)43\.?\s*Urban
+Haryana ULB added rows,44,haryana-ulb-amendment-2022.pdf,4,(?<!\d)44\.?\s*Urban
+Haryana ULB added rows,45,haryana-ulb-amendment-2022.pdf,4,(?<!\d)45\.?\s*Urban
+Haryana ULB added rows,46,haryana-ulb-amendment-2022.pdf,4,(?<!\d)46\.?\s*Urban
+Haryana ULB added rows,47,haryana-ulb-dog-service-2026.pdf,2,47\s+Local Stray Dog|47\s+Urban
+Haryana ULB removed rows,1,haryana-ulb-de-notification-2025-march.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)1(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,19,haryana-ulb-de-notification-2025-october.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)19(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,20,haryana-ulb-de-notification-2025-october.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)20(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,21,haryana-ulb-de-notification-2025-october.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)21(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,23,haryana-ulb-de-notification-2025-october.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)23(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,24,haryana-ulb-de-notification-2025-october.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)24(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,25,haryana-ulb-de-notification-2025-october.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)25(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,26,haryana-ulb-de-notification-2025-october.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)26(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,27,haryana-ulb-de-notification-2025-october.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)27(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,28,haryana-ulb-de-notification-2025-october.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)28(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,31,haryana-ulb-de-notification-2025-october.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)31(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,32,haryana-ulb-de-notification-2025-october.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)32(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,4,haryana-public-service-de-notification-2026.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)4(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,5,haryana-public-service-de-notification-2026.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)5(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,17,haryana-public-service-de-notification-2026.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)17(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,18,haryana-public-service-de-notification-2026.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)18(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,22,haryana-public-service-de-notification-2026.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)22(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,29,haryana-public-service-de-notification-2026.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)29(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,30,haryana-public-service-de-notification-2026.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)30(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,33,haryana-public-service-de-notification-2026.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)33(?!\d).{0,90}shall be omitted"
+Haryana ULB removed rows,34,haryana-public-service-de-notification-2026.pdf,2,"serial numbers? [0-9, and]*?(?<!\d)34(?!\d).{0,90}shall be omitted"

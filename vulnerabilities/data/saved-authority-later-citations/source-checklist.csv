@@ -1,0 +1,39 @@
+finding,document,pdf_page,label,pattern,expect
+SA01,national-dental-commission-act.pdf,1,Provision-specific meaning of commencement,any reference in any such provision to the commencement of this Act shall be construed as a reference to the coming into force of that provision,present
+SA01,national-dental-commission-act.pdf,28,One-year regular staff provision,"continue for no longer than one year after the commencement of this Act, as an interim arrangement",present
+SA01,dental-first-commencement-2024.pdf,1,February 2024 commencement of section 58(5),"appoints the 29th February, 2024.{0,170}53 and 58\(5\) of the said Act shall come into force",present
+SA01,dental-repeal-notice-2026.pdf,1,March 2026 appointed day for repeal and dissolution,"1445\(E\).{0,300}appoints the 19th day of March, 2026 for the purposes of the said sub-section",present
+SA01,national-dental-commission-rules-2024.pdf,12,Rule 20 uses the same period,"20\. Compensation payable to erstwhile employees.{0,330}within a period of one year as provided in sub-section \(5\) of Section 58",present
+SA02,national-dental-commission-rules-2024.pdf,1,Printed March 2024 Gazette date,"NEW DELHI, WEDNESDAY, MARCH 13, 2024",present
+SA02,national-dental-commission-rules-2024.pdf,8,Rules made under section 53,"G\.S\.R\. 189\(E\).{0,390}of section 53 of the National Dental Commission Act, 2023",present
+SA02,dental-first-commencement-2024.pdf,1,Early commencement of rulemaking power,"appoints the 29th February, 2024.{0,170}53 and 58\(5\)",present
+SA02,dental-later-commencement-2026.pdf,1,March 2026 inclusion of section 55,"54 to 57, sub-section 1 to 4 and 6 of section 58.{0,150}19th day of March, 2026",present
+SA02,national-dental-commission-act.pdf,27,Rules and regulations to be laid before Parliament,"55\. Every rule and every regulation made, and every notification issued, under this Act shall be laid",present
+SA03,national-dental-commission-act.pdf,27,Two-year condition on the removal power,two years from the commencement of this Act,present
+SA03,dental-later-commencement-2026.pdf,1,March 2026 inclusion of section 57,"54 to 57, sub-section 1 to 4 and 6 of section 58.{0,150}19th day of March, 2026",present
+SA04,national-dental-commission-act.pdf,28,Saving for licences and registrations in force,"any licence to practice issued, any registration made.{0,440}which are in force as on the date of commencement of this Act",present
+SA04,dental-later-commencement-2026.pdf,1,March 2026 commencement of section 58(6),"sub-section 1 to 4 and 6 of section 58.{0,160}19th day of March, 2026",present
+SA05,haryana-engineers-gazette-2019.pdf,3,Earlier office order in the introductory recital,dated 07\.05\.1986 w\.e\.f\. date of office order,present
+SA05,haryana-engineers-gazette-2019.pdf,3,2019 substitution with immediate effect,"1965 shall be substituted as follows, with immediate effect",present
+SA06,electricity-supply-act-1948.pdf,88,Historical regulation power of the Board,"79\. POWER TO MAKE REGULATIONS.{0,15}The Board may, by notification",present
+SA06,haryana-engineers-gazette-2019.pdf,3,2019 Gazette names the Governor and the repealed Act,"1948 \(now repealed\), the Governor of Haryana is pleased to notify",present
+SA06,electricity-act-2003.pdf,82,Repeal of the 1948 Act,"185\. Repeal and saving.{0,400}the Electricity \(Supply\) Act, 1948.{0,210}are hereby repealed",present
+SA07,electricity-act-2003.pdf,82,Saving for earlier consistent instruments,"anything done or any action taken.{0,440}in so far as it is not inconsistent with the provisions of this Act",present
+SA07,electricity-act-2003.pdf,83,Conditional continuation of scheduled laws,"The provisions of the enactments specified in the Schedule, not inconsistent with the provisions of",present
+SA07,electricity-act-2003.pdf,84,Haryana Act in the Schedule,"The Haryana Electricity Reform Act, 1997 \(Haryana Act No\. 10 of 1998\)",present
+SA08,employment-guarantee-name-2009.pdf,33,Name substitution and deemed date,"2nd day of October, 2009.{0,470}the Mahatma Gandhi National Rural Employment Guarantee Act",present
+SA08,rural-guarantee-2026-repeal.pdf,2,Renamed Act in the 2026 repeal notice,"Mahatma Gandhi National Rural Employment Guarantee Act, 2005",present
+SA09,occupational-safety-central-rules-2026.pdf,139,New rules under the 2020 Code,"in exercise of the powers conferred by sections 133 and 134 of the Occupational Safety, Health and Working Conditions Code, 2020",present
+SA09,occupational-safety-central-rules-2026.pdf,139,Former section 62 in the supersession list,"Ease of Compliance to Maintain Register under various Labour Laws Rules, 2017.{0,115}by section 62 of the Building and Other Construction Workers",present
+SA10,tn-planning-2017-march.pdf,4,March 2017 recital cites Act 35 of 1971,"Planning Act, 1971 \(Tamil Nadu Act 35 of 1971\)",present
+SA10,tn-planning-2018-july.pdf,6,July 2018 recital cites Act 35 of 1971,Act 1971 \(Tamil Nadu Act 35 of 1971\),present
+SA10,tn-planning-2019-january.pdf,9,January 2019 recital cites Act 35 of 1971,Planning Act 1971 \(Tamil Nadu Act 35 of 1971\),present
+SA10,tn-planning-2019-july.pdf,2,July 2019 recital cites Act 35 of 1971,"Planning Act, 1971 \(Tamil Nadu Act 35 of 1971\)",present
+SA10,tn-planning-2019-august.pdf,4,August 2019 recital cites Act 35 of 1971,"Act, 1971 \(Tamil Nadu Act 35 of 1971\)",present
+SA10,tn-planning-2019-september.pdf,4,September 2019 recitals on PDF page four,"Act 1971 \(Tamil Nadu Act 35 of 1971\).{0,1700}Act 1971 \(Tamil Nadu Act 35 of 1971\)",present
+SA10,tn-planning-2019-september.pdf,5,September 2019 recitals on PDF page five,"Act 1971 \(Tamil Nadu Act 35 of 1971\).{0,1700}Act 1971 \(Tamil Nadu Act 35 of 1971\)",present
+SA10,tn-planning-2019-october.pdf,3,October 2019 recital cites Act 35 of 1971,Act 1971 \(Tamil Nadu Act 35 of 1971\),present
+SA10,planning-act-cag.pdf,1,Parent Act title and number,"PLANNING ACT, 1971 \(Tamil Nadu Act 35 of 1972\)",present
+SA11,water-act-1974.pdf,22,Water Act qualification references the 1956 Act,under section 226 of the Companies Act of 1956,present
+SA11,companies-act-2013-current.pdf,100,Companies Act 2013 auditor qualification,"141\. Eligibility, qualifications and disqualifications of auditors",present
+SA11,companies-repeal-notification-2019.pdf,1,2019 notification on repeal of the 1956 Act,"section 465 of the said Act in so far as they relate to the repeal of the Companies Act, 1956",present

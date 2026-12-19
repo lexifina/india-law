@@ -1,0 +1,67 @@
+finding,document,pdf_page,label,pattern,expect
+ESI01,esi-general-2026-draft.pdf,1,printed July masthead,"WEDNESDAY,\s*JULY 22,\s*2026",present
+ESI01,esi-general-2026-draft.pdf,1,electronic record identifier,CG-DL-E-29072026-274902,present
+ESI01,esi-general-2026-final.pdf,117,recited public availability,made available to the public on 22,present
+ESI01,esi-general-2026-final.pdf,117,recited consultation period,period of forty-five days,present
+ESI01,social-security-code-ministry.pdf,96,statutory minimum consultation window,not be less than forty-five days,present
+ESI02,esi-general-1950-regulations.pdf,8,earlier general regulations,"State Insurance \(General\) Regulations, 1950",present
+ESI02,esi-general-2026-final.pdf,117,supersession and saving,"supersession of the Employees.{0,85}1950.{0,70}things done or omitted",present
+ESI02,esi-wage-ceiling-and-exemption.pdf,2,separate rule 50 supersession,relate to rule 50,present
+ESI02,esi-wage-ceiling-and-exemption.pdf,4,rule 52 reference,as specified in rule 52,present
+ESI02,social-security-code-ministry.pdf,98,one-year condition for the named earlier rules,period of one year from the date of commencement,present
+ESI02,social-security-start-corrigendum.pdf,2,separates commencement entries for section 164,sub-sections \(2\) and \(3\) of section 164,present
+ESI02,motor-social-security-commencement.pdf,2,November commencement date,"21st day of November, 2025",present
+ESI03,esi-wage-ceiling-and-exemption.pdf,2,general monthly wage ceiling,twenty-one thousand per month,present
+ESI03,esi-wage-ceiling-and-exemption.pdf,2,disability monthly wage ceiling,twenty-five thousand rupees per month,present
+ESI03,esi-central-rules-1950-highcourt.pdf,25,average daily threshold in rule 52,"daily wages.{0,160}hundred seventy-six",present
+ESI04,esi-general-2026-final.pdf,136,English paragraph 4 followed by paragraph 6,"\(4\) Dependants.{0,1500}\(6\) Where the Branch Manager",present
+ESI04,esi-general-2026-final.pdf,20,Hindi paragraph 4 followed by paragraph 6,"\(4\).{0,1420}\(6\)",present
+ESI05,esi-general-2026-final.pdf,135,deemed claims under 29A,29A\. Deemed Claim,present
+ESI05,esi-general-2026-final.pdf,137,distinct Director General activation clause,administration of claims under Regulation 29A and 29B would come into effect from such date,present
+ESI05,esi-general-2026-final.pdf,137,funeral claim heading,29D\. Claim for funeral expenses,present
+ESI06,esi-general-2026-final.pdf,135,Form 8B for deemed benefits,employer has furnished the return in Form 8B,present
+ESI06,esi-general-2026-final.pdf,136,ordinary claim addresses after failure of a condition,"the benefit shall be paid on a claim under Regulation 29, 65 or 70",present
+ESI06,esi-general-2026-final.pdf,137,payment safeguard if an employer fails to file,benefit shall not be withheld by reason only of the failure of the employer,present
+ESI06,esi-general-2026-final.pdf,140,monthly return frequency,at least once in every month,present
+ESI06,esi-general-2026-final.pdf,141,separate nil return requirement,a nil return shall be furnished,present
+ESI07,esi-general-2026-final.pdf,136,broad same-period choice formula,entitled to more than one benefit for the same period,present
+ESI07,esi-general-2026-final.pdf,136,higher daily rate attribution,"higher daily rate, as provided in sub-section \(5\) of section 41",present
+ESI07,social-security-code-ministry.pdf,37,Code limits choice to subsection four,more than one of the benefits mentioned in sub-section \(4\),present
+ESI08,esi-general-2026-final.pdf,161,retained adoption age,adopts a child of up to 3 months age,present
+ESI08,social-security-code-ministry.pdf,14,Chapter IV inclusion,legally adopts a child of up to three months of age,present
+ESI08,social-security-code-ministry.pdf,47,original section 60(4) gate,legally adopts a child below the age of three months,present
+ESI08,adoptive-maternity-judgment.pdf,99,identified section and unconstitutional limit,"Section 60\(4\).{0,290}violative of Articles 14, and 21",present
+ESI08,adoptive-maternity-judgment.pdf,100,Court's replacement wording,a woman who legally adopts a child or a commissioning mother,present
+ESI09,esi-general-2026-final.pdf,145,English sickness list figure,Immature Cataract with vision 6/60 or less,present
+ESI09,esi-general-2026-final.pdf,29,Hindi sickness list figure,17\.\s+6/6\b,present
+ESI09,esi-general-2026-final.pdf,167,English discharge list figure,Immature Cataract with vision 6/6 or less,present
+ESI09,esi-general-2026-final.pdf,50,Hindi discharge list figure,17\.\s+6/6\b,present
+ESI09,esi-general-2026-draft.pdf,94,draft English sickness list figure,Immature Cataract with vision 6/60 or less,present
+ESI10,esi-general-2026-draft.pdf,110,draft January date for disablement,January of every year a life certificate,present
+ESI10,esi-general-2026-final.pdf,171,final April date and form,life certificate in Form 21 every year during the month of April,present
+ESI10,esi-general-2026-final.pdf,171,online rolling period,valid for a period of twelve months from the date of its last submission,present
+ESI10,esi-general-2026-final.pdf,171,January remains for dependants,January of every year a declaration and a life certificate,present
+ESI11,social-security-code-ministry.pdf,34,direct appeal alternative,Employees. Insurance Court directly,present
+ESI11,social-security-central-rules-2026.pdf,165,ordinary medical appeal period,within ninety days from the date of communication,present
+ESI11,social-security-central-rules-2026.pdf,165,court appeal and condonation,"Second appeal to Employees.{0,630}sufficient reasons",present
+ESI11,esi-general-2026-final.pdf,153,tribunal Form 23,"Rule 23 of the Central Rules, shall be in Form 23",present
+ESI12,esi-general-2026-final.pdf,172,ordinary proceedings period,three years from the date on which the cause of action arose,present
+ESI12,esi-general-2026-final.pdf,173,section 125 outer cap and declared amount cap,"eight years from the period.{0,480}after five years from the date of such declaration",present
+ESI12,social-security-code-ministry.pdf,75,section 125 initial five-year bar,"no proceeding under this sub-section shall be initiated.{0,160}period of five years",present
+ESI13,esi-general-2026-final.pdf,165,actual receipt limits the adjustment,amount of benefit actually received,present
+ESI13,esi-general-2026-final.pdf,166,written statement and reversal,"written statement of the calculation.{0,145}adjustment shall be reversed",present
+ESI14,esi-general-2026-draft.pdf,126,draft accident book address,ACCIDENT BOOK\s*\(Regulation 66\),present
+ESI14,esi-general-2026-final.pdf,198,final accident book address,ACCIDENT BOOK\s*\(Regulation 53\),present
+ESI14,esi-general-2026-final.pdf,153,Regulation 66 concerns commutation,66\. Commutation of permanent disablement benefit,present
+ESI15,esi-general-2026-draft.pdf,123,draft Form 7 penalty,fine up to Rs 2000,present
+ESI15,esi-general-2026-final.pdf,194,final Form 7 penalty,fine up to Rs 50000,present
+ESI15,social-security-code-ministry.pdf,81,false statement element,dishonestly makes a false return,present
+ESI15,social-security-code-ministry.pdf,82,statutory amount and linked clauses,"clauses \(d\), \(f\), \(i\), \(k\), \(l\) or\s+\(o\).{0,185}fifty thousand rupees",present
+ESI16,esi-general-2026-final.pdf,158,immediate invalidity and fresh filing deadline,"forthwith become invalid.{0,65}\[ninety\] days",present
+ESI16,esi-general-2026-final.pdf,159,fallback for no valid nomination,heir or legal representative,present
+ESI16,esi-general-2026-final.pdf,182,new nomination form,Form\s*[-–—]\s*1C,present
+ESI17,esi-general-2026-draft.pdf,112,draft relaxation language,"conditions.{0,10}he may deem fit",present
+ESI17,esi-general-2026-final.pdf,174,written public interest reasons and placement for ratification,"reasons to be recorded in writing.{0,145}Corporation for ratification",present
+ESI18,esi-general-2026-draft.pdf,96,recipients in the draft lead,send a report in Form 10 to the appropriate Branch Office and to the Insurance Medical Officer,present
+ESI18,esi-general-2026-final.pdf,148,final lead and no addressees,send a report in Form 10 of the insured person electronically or otherwise,present
+ESI18,esi-general-2026-final.pdf,148,recipients remain in the serious-injury proviso,report to the Insurance Medical Officer and the Branch Office,present

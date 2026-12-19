@@ -1,0 +1,18 @@
+document,pdf_page,source,check,target,excerpt
+wages,50,rule 47,unindexed_form,S,FORMS
+wages,61,Form IX,form_backlink,rules 22,rules 22
+wages,62,Form IX,form_backlink,rule 24,rule 24
+wages,65,Form IX,form_backlink,rule 25,rule 25
+wages,67,Form IX,form_backlink,rule 26,rule 26
+social-security,166,rule 25,repeated_subrule_label,2,(2)
+social-security,180,rule 39,unindexed_form,XIII,Form-XIII
+social-security,202,rule 64,parent_address,sub-section (1) of section 115,sub-section (1) of section 115
+social-security,219,Form XIII-A,form_backlink,rule 39(1),rule 39(1)
+social-security,220,Form XIII-B,form_backlink,rule 39 (2),rule 39 (2)
+occupational-safety,140,rule 2,unindexed_form,S,FORMS
+occupational-safety,146,rule 8,repeated_subrule_label,1,(1)
+occupational-safety,146,rule 8,repeated_subrule_label,2,(2)
+occupational-safety,180,rule 55,parent_address,sub -section (3) of section 13,sub -section (3) of section 13
+occupational-safety,193,rule 72,repeated_subrule_label,5,(5)
+occupational-safety,273,Form XI,rule_address,rule 7(2),rule 7(2)
+occupational-safety,303,Form XVIII,form_backlink,rule 72(5),rule 72(5)

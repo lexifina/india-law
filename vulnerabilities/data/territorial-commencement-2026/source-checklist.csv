@@ -1,0 +1,72 @@
+finding,document,pdf_page,label,pattern,expect
+1,excise-june-regulation.pdf,1,Regulation delegates appointment,"shall come into force on such date as the Administrator may, by notification in the Official Gazette, appoint",present
+1,excise-lakshadweep-republication.pdf,1,Gazette No. 37 masthead is dated 14 August,"No\.37 FRIDAY 14th AUGUST, 2026",present
+1,excise-lakshadweep-republication.pdf,1,Signature block names 11 August,Dated\.11\.08\.2026,present
+1,excise-lakshadweep-republication.pdf,1,Republication refers to central 5 June notice,"Notification No\.22 dated\.05\.06\.2026.{0,220}hereby republished",present
+1,excise-lakshadweep-commencement.pdf,1,Publication of the appointment in Gazette No. 74 is on 1 December,"No\.74 TUESDAY 01st DECEMBER, 2026",present
+1,excise-lakshadweep-commencement.pdf,1,Notice signed on 30 November,Dated:30\.11\.2026,present
+1,excise-lakshadweep-commencement.pdf,1,Appointed day identified as earlier Gazette publication,"appoints the 11th day of August, 2026, being the date on which the said Regulation was published in the Lakshadweep Gazette",present
+1,chatha-rice-mills-sci-2020.pdf,80,Court quotes delegated retrospectivity standard,"cannot make a subordinate legislation having retrospective effect unless the parent statute, expressly or by necessary implication, authorises it to do so",present
+1,chatha-rice-mills-sci-2020.pdf,117,Court discusses knowledge of executive notification,"A Notification, which is made by the Executive, must indeed be made known",present
+2,excise-june-regulation.pdf,25,Principal Regulation repeals the 1979 Regulation,"102\. \(1\) The Lakshadweep Prohibition Regulation, 1979 is hereby repealed",present
+2,excise-june-regulation.pdf,25,Principal savings use parent commencement,"any proceeding, inquiry or appeal pending immediately before the commencement of this Regulation",present
+2,excise-lakshadweep-rules.pdf,1,Rules Gazette date is 1 December,"No\.73 TUESDAY 01st DECEMBER, 2026",present
+2,excise-lakshadweep-rules.pdf,2,Excise Rules Rule 1(2) commences on Gazette publication,\(2\) They shall come into force on the date of their publication in the Official Gazette,present
+2,excise-lakshadweep-rules.pdf,23,Rule savings continue pending proceedings and old rates,"till these rules are notified, the rates of duties, fees and price structure in force shall continue",present
+2,excise-lakshadweep-rules.pdf,23,Rule savings use rules commencement,"Any proceeding, inquiry or appeal pending immediately before commencement shall continue under the repealed provisions",present
+2,constitution-2026.pdf,42,Article 20 uses the penalty available at the time of the offence,nor be subjected to a penalty greater than that which might have been inflicted under the law in force at the time of the commission of the offence,present
+2,general-clauses-1897.pdf,15,Prior instruments can continue on repeal and re-enactment,"repealed Act or Regulation shall, so far as it is not inconsistent with the provisions re-enacted",present
+3,excise-june-regulation.pdf,10,Section 27(3) names District Excise Officer to issue notice,"the District Excise Officer may, within a period of three years from the relevant date, serve notice",present
+3,excise-june-regulation.pdf,10,Section 27(3) names District Excise Officer to determine duty,"the District Excise Officer shall, after considering the representation.{0,150}determine the amount of duty",present
+3,excise-lakshadweep-rules.pdf,20,Rule 88 names Assistant Commissioner to issue notice,"Assistant Commissioner \(Excise\) may, within three years.{0,70}serve a notice",present
+3,excise-lakshadweep-rules.pdf,20,Rule 88 names Excise Commissioner to determine duty,"the Excise Commissioner shall, after considering the representation, if any, determine the amount payable",present
+4,excise-lakshadweep-rules.pdf,20,Rules 88 and 89 request form SCN-1 and SCN-2,"Form SCN-1.{0,950}Form SCN-2",present
+5,excise-june-regulation.pdf,17,Statute names District Excise Officer to compound,apply to the District Excise Officer for compounding of the offence,present
+5,excise-lakshadweep-rules.pdf,21,Rule 90 names Assistant Commissioner to compound,made to the Assistant Commissioner \(Excise\) in Form CO-1,present
+6,excise-june-regulation.pdf,17,Section 70 separately calls for prescribed disposal,not be released but shall be disposed of in such manner as may be prescribed,present
+6,excise-lakshadweep-rules.pdf,21,Rule 90(3) cites rule 101 for disposal,disposed of in the manner prescribed in rule 101,present
+6,excise-lakshadweep-rules.pdf,23,The rules finish with rule 97 and signature,"97\. Repeal and savings.{0,1400}Secretary \(Revenue\)",present
+7,excise-lakshadweep-rules.pdf,24,Forms table sends APP-1 to rule 90,APP-1 Memorandum of appeal rule 90,present
+7,excise-lakshadweep-rules.pdf,44,Appeal form's own caption points to rule 90,FORM APP-1 Memorandum of appeal \(See rule 90\),present
+7,excise-lakshadweep-rules.pdf,21,Rule 92 requires APP-1,"92\. Form and procedure for appeals.{0,150}Form APP-1",present
+7,excise-lakshadweep-rules.pdf,24,Forms table links E-7 to rule 80,"E-7 Transport permit rules 23, 43, 80",present
+7,excise-lakshadweep-rules.pdf,19,Rule 80 supplies the distinct F-20 recovery certificate,"80\. Certificate of recovery.{0,110}Form F- 20",present
+8,excise-lakshadweep-rules.pdf,14,Rule 62 calls for a higher fee in Schedule I,higher fee specified in Schedule I,present
+8,excise-lakshadweep-rules.pdf,21,Rule 92 calls for an appeal fee in Schedule I,and the fee specified in Schedule I,present
+8,excise-lakshadweep-rules.pdf,46,Schedule I gives retail and wholesale price calculations,"Schedule-I.{0,275}Maximum Wholesale price",present
+9,excise-lakshadweep-rules.pdf,46,Printed formula keeps landed cost separate from the cost before margin,"\(i\) \+\(ii\) =Landed Cost.{0,320}\(iv\) \+ \(v\) = Cost before Margin",present
+9,excise-lakshadweep-rules.pdf,46,Retail rounding says a rule will specify the multiple,rounded off to the next multiple \(will be specified in rule\),present
+10,excise-june-regulation.pdf,16,Ordinary court fallback if no Special Court,"in case no Special Court is established, such cases shall be tried by a Court of ordinary jurisdiction",present
+10,excise-lakshadweep-rules.pdf,23,Default sixty-day referral and thirty-day serious-offence referral,"within a period of sixty days.{0,135}imprisonment for a term exceeding three years, within thirty days",present
+11,fire-ddd-commencement-and-regulation.pdf,1,Daman Gazette masthead is July 17,"Daman 17th July, 2026",present
+11,fire-ddd-commencement-and-regulation.pdf,1,Appointment notice signature date is July 13,Dated: 13/07/2026,present
+11,fire-ddd-commencement-and-regulation.pdf,1,Appointment notice names July 7,"appoints the 07 day of July, 2026",present
+12,fire-ddd-regulation.pdf,21,Repeal refers to both successor territories,"Goa, Daman and Diu Fire Force Act, 1986 as applied to erstwhile Union territory of Daman and Diu and as extended to erstwhile Union territory of Dadra and Nagar Haveli",present
+12,fire-ddd-regulation.pdf,21,Earlier rules and proceedings carry a consistency condition,"any rule made or any direction given,.{0,205}so far as it is not inconsistent with the provisions of this Regulation",present
+13,fire-lakshadweep-appointment.pdf,1,Parent commencement is tied to publication of the May appointment,appoints the date of publication of this notification in the Lakshadweep Gazette as the date on which the said Regulation shall come,present
+13,fire-lakshadweep-appointment.pdf,1,Parent appointment Gazette masthead is May 27,"No\.14 WEDNESDAY 27th MAY, 2026",present
+13,fire-lakshadweep-rules.pdf,1,Fire Rules Gazette masthead is September 3,"No\.42 THURSDAY 03rd SEPTEMBER, 2026",present
+13,fire-lakshadweep-rules.pdf,2,Fire Rules commence on their own Gazette publication,It shall come into force from the date of its publication in the Lakshadweep Gazette,present
+13,fire-lakshadweep-rules.pdf,3,Appointment duty is keyed to parent commencement,such appointment shall be made immediately from the commencement of the Regulation,present
+14,fire-lakshadweep-regulation.pdf,7,Statute entrusts issuance of the enrolment certificate to nominated authority,The nominated authority shall issue an enrolment certificate to the Fire Safety Officer,present
+14,fire-lakshadweep-rules.pdf,3,Rule delegates issuance to Chief Fire Officer or Director,the Chief Fire Officer/\s*Director shall issue a certificate of enrolment of appointment of the Fire Safety Officer,present
+15,fire-lakshadweep-rules.pdf,14,Second appeal specified in Form J,"Form of Second Appeal.{0,150}preferred in Form-J",present
+15,fire-lakshadweep-rules.pdf,27,Form J is an enrolment certificate,FORM-J Certificate of Enrolment of Fire Safety Officer,present
+15,fire-lakshadweep-rules.pdf,28,Form K identifies first and second appeals,FORM-K FORM OF APPEAL TO THE FIRST/SECOND APPELLATE AUTHORITY,present
+16,fire-lakshadweep-rules.pdf,12,Rule 17 uses letters and calls out numbers,"b\. The collection Charge under sub-rule\(1\).{0,420}c\. The payment made to Fire Service under sub-rule \(2\)",present
+17,fire-lakshadweep-regulation.pdf,13,Fire tax rate is as prescribed by statute,fire tax shall be levied over and above the property tax at such rates as may be prescribed,present
+17,fire-lakshadweep-regulation.pdf,3,Prescribed means by rule,"prescribed.{0,50}means prescribed by rules made under this Regulation",present
+17,fire-lakshadweep-rules.pdf,12,Fire tax rule leaves rate to government notification,at the rate as may be notified by the government,present
+18,fire-andaman-regulation.pdf,12,Andaman first appeal uses the date of receipt,thirty days from the date of receipt of the notice or order,present
+18,fire-andaman-regulation.pdf,12,Andaman second appeal uses the date of receipt,"thirty days from the date of receipt of such order, to the Second Appellate Authority",present
+18,fire-ddd-regulation.pdf,17,Dadra first appeal uses the date of the order,thirty days from the date of the order appealed against,present
+18,fire-lakshadweep-regulation.pdf,17,Lakshadweep first appeal uses the date of the order,thirty days from the date of the order appealed against,present
+19,fire-andaman-regulation.pdf,1,Andaman Regulation requires an appointed date,"shall come into force on such date as the Administrator may, by notification, in the Official Gazette, appoint",present
+19,fire-andaman-draft-cover.pdf,1,Draft notice leaves signature date and identifier blank,"Port Blair, dated the [.…]+, 2026 No\. [.…]+",present
+19,fire-andaman-draft-cover.pdf,1,Draft's printed commencement depends on future Gazette publication,come into force from the date of its publication in the Andaman and Nicobar Gazette,present
+20,planning-lakshadweep-commencement.pdf,1,Planning notice appoints its own masthead date,"29th JULY, 2026.{0,850}hereby Appoints 29\.07\.2026",present
+21,fire-lakshadweep-regulation.pdf,13,Section 33 uses lettered clauses and specifies training procedure in c,\(c\) provide a course of instruction on prevention and extinguishment of fire in accordance with such procedure,present
+21,fire-lakshadweep-rules.pdf,12,Rule 15(2) names section 33(3),Under sub-section \(3\) of Section 33 of the Regulation,present
+22,fire-lakshadweep-rules.pdf,5,Rule 9(5) sends removal to rule 10,temporary structure shall be removed in the manner prescribed under Rule 10,present
+22,fire-lakshadweep-rules.pdf,6,Rule 10(5) expressly provides Form D,"under sub-section \(6\) of Section 28 of the regulation, an inventory \(Panchnama\) in Form-D shall be prepared",present
+22,fire-lakshadweep-rules.pdf,18,Form D caption names rule 9(5),FORM-D PANCHANAMA \[See Rule 9\(5\)\],present

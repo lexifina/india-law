@@ -1,0 +1,15 @@
+queue,result,citations
+first,empty or removed section text,23
+first,multiple compatible Act identities,184
+first,no compatible exact-title Act identity,4526
+first,no compatible publisher section record,1049
+first,printed section suffix requires review,6
+first,publisher section located,2023
+first,subsection marker requires review,159
+later,empty or removed section text,6
+later,multiple compatible Act identities,110
+later,no compatible exact-title Act identity,2404
+later,no compatible publisher section record,333
+later,printed section suffix requires review,1
+later,publisher section located,698
+later,subsection marker requires review,168

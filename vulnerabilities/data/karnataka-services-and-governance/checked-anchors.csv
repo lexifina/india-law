@@ -1,0 +1,91 @@
+finding,document,pdf_page,label,presence
+1,sakala-grievance-orders-2026.pdf,17,Number in the service notification,present
+1,sakala-amendment-act-2026.pdf,6,Karnataka Act 39,present
+1,karnataka-municipalities-amendment-act-28-2026.pdf,1,Act 28 short title,present
+2,sakala-principal-act.pdf,4,Former mandatory wording,present
+2,sakala-amendment-act-2026.pdf,6,Replacement schedule language,present
+2,sakala-rate-notice-2026.pdf,1,Rate issue date,present
+3,sakala-rate-notice-2026.pdf,31,Rate notice's cited amendment address,present
+3,sakala-amendment-act-2026.pdf,6,Instruction 2 and section 4,present
+3,sakala-amendment-act-2026.pdf,7,Instruction 4 inserting revision and complaint sections,present
+4,sakala-rate-notice-2026.pdf,31,Unfilled English date line,present
+4,sakala-rate-notice-2026.pdf,32,Immediate-effect wording,present
+4,sakala-grievance-orders-2026.pdf,14,Date given by later order,present
+5,sakala-rate-notice-2026.pdf,31,First four delay bands,present
+5,sakala-rate-notice-2026.pdf,32,Fifth band and overall cap,present
+6,sakala-amendment-act-2026.pdf,7,Retained fallback and Schedule alternative,present
+6,sakala-rate-notice-2026.pdf,31,Published cumulative amount at ten days,present
+7,sakala-amendment-act-2026.pdf,8,Statutory ceiling and written order,present
+7,sakala-rate-notice-2026.pdf,32,Notified first amount,present
+8,sakala-amendment-act-2026.pdf,8,Statutory repeat conditions,present
+8,sakala-rate-notice-2026.pdf,32,First and repeat amounts,present
+9,sakala-rate-notice-2026.pdf,32,Deficiency paragraph,present
+9,sakala-amendment-act-2026.pdf,7,Revision compensation condition,present
+10,sakala-amendment-act-2026.pdf,7,Government revision and time limit,present
+11,sakala-amendment-act-2026.pdf,7,Hearing on Government revision,present
+11,sakala-amendment-act-2026.pdf,9,Addition to the jurisdiction bar,present
+12,sakala-amendment-act-2026.pdf,9,Punitive orders and borrowed remedies,present
+12,sakala-principal-act.pdf,6,Existing two appeal populations,present
+13,sakala-principal-act.pdf,6,Officer's trigger,present
+13,sakala-principal-act.pdf,6,Citizen trigger and admission proviso,present
+14,sakala-final-rules-2026.pdf,3,First two recovery assignments,present
+14,sakala-final-rules-2026.pdf,4,Departmental fallback,present
+15,sakala-principal-act.pdf,5,Notice after payment,present
+15,sakala-principal-act.pdf,6,Representation after receipt,present
+16,sakala-final-rules-2026.pdf,4,Final rule 15(4),present
+17,sakala-draft-rules-2026.pdf,1,October draft and final-publication condition,present
+17,sakala-final-rules-2026.pdf,3,Date on the final notification,present
+18,sakala-grievance-orders-2026.pdf,17,Coverage wording and channel examples,present
+19,sakala-grievance-orders-2026.pdf,17,Ordinary and reassignment periods,present
+19,sakala-grievance-orders-2026.pdf,17,Overall period from registration,present
+20,sakala-grievance-orders-2026.pdf,17,Regular start and reassignment outer cap,present
+21,sakala-grievance-orders-2026.pdf,17,L2 and L3 durations,present
+21,sakala-grievance-orders-2026.pdf,18,Late case and negative feedback,present
+22,sakala-grievance-orders-2026.pdf,18,Closure criteria,present
+23,greater-bengaluru-commencement.pdf,1,Both transition notices,present
+24,greater-bengaluru-principal-act.pdf,132,Repealed Act and rules,present
+24,greater-bengaluru-principal-act.pdf,133,Continuity until superseded,present
+25,greater-bengaluru-principal-act.pdf,9,Earlier corporation wording,present
+25,greater-bengaluru-first-amendment-2025.pdf,3,September substitutions,present
+26,greater-bengaluru-second-amendment-2026.pdf,4,Act identifier and added slots,present
+27,greater-bengaluru-second-amendment-2026.pdf,5,Three-month delimitation period,present
+27,greater-bengaluru-second-amendment-2026.pdf,5,Election period and term proviso,present
+28,greater-bengaluru-principal-act.pdf,94,Former occupancy proviso,present
+28,greater-bengaluru-second-amendment-2026.pdf,6,January substituted terms and omission,present
+29,greater-bengaluru-principal-act.pdf,88,Original floor-area reference,present
+29,greater-bengaluru-principal-act.pdf,87,Relevant relinquishment section,present
+29,greater-bengaluru-principal-act.pdf,91,Printed target's scope,present
+29,greater-bengaluru-bill-december-2026.pdf,8,Proposed address,present
+30,greater-bengaluru-principal-act.pdf,93,Plinth plan reference,present
+30,greater-bengaluru-principal-act.pdf,92,Modified licence heading,present
+30,greater-bengaluru-principal-act.pdf,97,Revocation heading at the printed target,present
+30,greater-bengaluru-bill-december-2026.pdf,8,Proposed corrected reference,present
+31,greater-bengaluru-principal-act.pdf,45,Principal Act rank,present
+31,greater-bengaluru-bill-december-2026.pdf,7,Quoted replacement target,present
+32,greater-bengaluru-principal-act.pdf,88,Principal section 230(2),present
+32,greater-bengaluru-bill-december-2026.pdf,8,Bill insertion wording,present
+33,greater-bengaluru-bill-december-2026.pdf,8,Proposed officer in subsection (1),present
+33,greater-bengaluru-principal-act.pdf,90,Chief Commissioner in subsection (2),present
+34,greater-bengaluru-principal-act.pdf,86,Existing approval,present
+34,greater-bengaluru-bill-december-2026.pdf,7,Proposed approval,present
+34,greater-bengaluru-bill-december-2026.pdf,8,Proposed local amendment process,present
+35,greater-bengaluru-principal-act.pdf,120,Current common model process,present
+35,greater-bengaluru-bill-december-2026.pdf,9,Proposed common model approval,present
+36,greater-bengaluru-principal-act.pdf,120,Existing specific override,present
+36,greater-bengaluru-bill-december-2026.pdf,9,Proposed existing-bye-laws override,present
+37,greater-bengaluru-bill-december-2026.pdf,8,Payment condition before issue,present
+38,greater-bengaluru-principal-act.pdf,94,Existing planner in the occupancy process,present
+38,greater-bengaluru-bill-december-2026.pdf,8,Proposed planner and architect descriptions,present
+39,greater-bengaluru-bill-december-2026.pdf,9,Owner-request permission clause,present
+39,greater-bengaluru-principal-act.pdf,96,Separate principal enforcement provision,present
+40,greater-bengaluru-principal-act.pdf,93,Plinth certificate period,present
+40,greater-bengaluru-principal-act.pdf,94,Occupancy application period,present
+41,greater-bengaluru-advertisement-rules-2025.pdf,1,Draft commencement condition,present
+41,greater-bengaluru-advertisement-rules-2026.pdf,1,Final publication condition,present
+42,greater-bengaluru-advertisement-rules-2026.pdf,34,"Repeal, sub-clause address and pending-proceedings wording",present
+43,greater-bengaluru-advertisement-rules-2026.pdf,21,"Appeal period, predeposit and condonation",present
+44,greater-bengaluru-advertisement-rules-2026.pdf,15,Subsisting public or infrastructure rights saved,present
+44,greater-bengaluru-advertisement-rules-2026.pdf,16,Legacy window and arrears,present
+45,greater-bengaluru-principal-act.pdf,61,Payment date in the worked example,present
+45,greater-bengaluru-principal-act.pdf,62,Interest date in the example,present
+45,greater-bengaluru-commencement.pdf,1,Later commencement date,present

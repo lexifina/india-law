@@ -1,0 +1,22 @@
+item,direction,target,pdf_page,pattern
+1,1,section 10(i),3,"1\. In section 10, for the existing clause \(i\)"
+1,2,section 11A,4,"2\. After section 11, the following new section"
+2,1,section 9,4,"1\. In section 9,"
+2,2,section 5,5,"2\. In section 5,"
+3,1,section 2,5,"1\.\s*In section\s*2,"
+3,2,section 8I,5,Amendment 2\.\s*In section 8[I1]
+3,3,sections 8K–8R,5,"After section 8J, the following new sections"
+3,4,section 14A,8,"After section 14, the following new section 14"
+4,1,section 2,9,1\. In section \(2\)
+4,2,section 20(2),9,"\(2\) The Government may require the owner or occupiers, or both"
+4,3,section 21(2),10,"3\.\s*In section 21, for sub-section \(2\)"
+4,4,section 31,10,"For section 31, the following shall be"
+5,1,section 2,11,"In section 2, after clause \(zc\)"
+5,2,section 3(v),11,"In section 3, after clause \(iv\)"
+5,3,section 4,13,3\. In section 4
+5,4,section 5(10),14,"In section 5, after sub-section \(9\)"
+5,5,section 8A,14,"After section 8, the following section shall be"
+5,6,section 10,15,"6\.\s*In the principal Act, in section 1[0o]"
+5,7,section 21A,15,section 21A
+6,1,section 4,15,"In section 4, the proviso shall be deleted"
+6,2,section 9,15,2\. In section 9

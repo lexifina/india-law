@@ -1,0 +1,81 @@
+item,act_year,act_number,title,gazette_page,sections_omitted,subsections_omitted,chapter_or_schedule,act_folder,india_code_item,repository_texts_screened,india_code_sections_screened
+1,1870,7,"The Court-fees Act, 1870",3,,,,,6f74d5d7-8017-443c-a33d-3db8544a494b,0,0
+2,1871,1,"The Cattle-trespass Act, 1871",4,,,,,91822d67-14e4-465c-a0fe-554842ff855b,0,0
+3,1882,15,"The Presidency Small Cause Courts Act, 1882",9,88 95,,,,1e827a19-1318-4d9e-8b1a-b9e9c61d0c9f,0,102
+4,1898,9,"The Live-stock Importation Act, 1898",11,4,,,live-stock-importation-act-1898,e6499f75-af0c-4023-857f-c0c8dd8177a7,6,6
+5,1903,7,"The Works of Defence Act, 1903",11,,,,,b4349321-618c-4d07-8dcf-aa5ddf1f8800,0,0
+6,1925,39,"The Indian Succession Act, 1925",12,,,,indian-succession-act-1925,3eeb6aec-1e1f-42d4-9673-c04d21829663,0,0
+7,1934,2,"The Reserve Bank of India Act, 1934",13,,58b(4aa),,,3f9f5c4e-dce7-4144-b5ac-d2cc995b1761,0,140
+8,1940,23,"The Drugs and Cosmetics Act, 1940",13,29,30(1a) 30(2),,drugs-and-cosmetics-act-1940,8725a8a7-45a4-42e3-9046-e2a6383cd049,90,89
+9,1948,8,"The Pharmacy Act, 1948",15,,,,pharmacy-act-1948,ead36a50-3aa7-4b8d-b6b1-799b1e7228c9,0,0
+10,1948,9,"The Dock Workers (Regulation of Employment) Act, 1948",15,7 7a,,,dock-workers-regulation-of-employment-act-1948,6dd4c374-6844-43e3-8b71-4b6023e8812a,18,17
+11,1948,14,"The Damodar Valley Corporation Act, 1948",17,18 19,,,damodar-valley-corporation-act-1948,1f75b626-9620-4886-9dc2-7ed6b219d714,60,58
+12,1948,46,"The Coal Mines Provident Fund and Miscellaneous Provisions Act, 1948",17,,,,coal-mines-provident-fund-and-miscellaneous-provisions-act-1948,e71c2636-bb9f-4f72-8cb4-434d3e32d83a,0,0
+13,1948,61,"The Central Silk Board Act, 1948",19,,,,central-silk-board-act-1948,1251d860-341d-4029-9c73-f7c4721cac27,0,0
+14,1950,64,"The Road Transport Corporations Act, 1950",20,,,,road-transport-corporations-act-1950,fb1e089c-4822-4253-931a-5bb39f185e05,0,0
+15,1952,30,"The Requisitioning and Acquisition of Immovable Property Act, 1952",21,,,,,74762919-8817-4462-a523-cb26eb00fa16,0,0
+16,1952,62,"The Reserve and Auxiliary Air Forces Act, 1952",22,,,,,243ae348-2690-4157-aa4e-17eb23949b99,0,0
+17,1953,29,"The Tea Act, 1953",23,,,,,b427a2e8-c50a-4a6c-aae6-6b53aeab61b9,0,0
+18,1953,45,"The Coir Industry Act, 1953",23,20 21 22,,,,7d96bdf4-b5ed-47f4-ac0e-129784b08488,0,25
+19,1954,27,"The Delivery of Books and Newspapers (Public Libraries) Act, 1954",23,6,,,,210c70af-d146-4750-9521-df6a8fe33a83,0,10
+20,1956,31,"The Life Insurance Corporation Act, 1956",24,,,,life-insurance-corporation-act-1956,06ac45a3-29ef-4255-b1be-fe73a9bb853a,0,0
+21,1956,48,"The National Highways Act, 1956",25,,,,national-highways-act-1956,c501fbc8-8a29-4149-94cd-eb1e47a38c25,0,0
+22,1956,96,"The Slum Areas (Improvement and Clearance) Act, 1956",25,,,,,7d85a1b1-e3cc-4c1b-b95d-f6fe032590e6,0,0
+23,1957,14,"The Copyright Act, 1957",27,67,,,copyright-act-1957,6b893162-631a-453b-a7b9-89685716889b,118,104
+24,1957,20,"The Coal Bearing Areas (Acquisition and Development) Act, 1957",27,,,,coal-bearing-areas-acquisition-and-development-act-1957,467acc74-0916-47d2-8d9a-dca752c1d2d8,0,0
+25,1957,61,"The Delhi Development Act, 1957",27,,49(2),,delhi-development-act-1957,5729db32-a5db-4c94-83b6-7e57ab93b7a0,80,73
+26,1957,66,"The Delhi Municipal Corporation Act, 1957",30,310 318 330 340 355 360 361 364 369 370 373 374 377 378 380 382 385 387 396 400 401 402 409 410 411 414 465 466a,305(3) 305(4) 305(5) 305(6) 305(7) 309(2) 357(3),,delhi-municipal-corporation-act-1957,1375b52d-c6cd-48c1-85ab-2e09b01ab654,590,555
+27,1957,67,"The Mines and Minerals (Development and Regulation) Act, 1957",40,,,,,c5ac833d-0d53-4e5a-a8f8-690c911a898d,0,0
+28,1960,24,"The Delhi Land Holdings (Ceiling) Act, 1960",42,,,,delhi-land-holdings-ceiling-act-1960,3e3136f6-b42b-4446-85b3-7b3725453bff,0,0
+29,1961,52,"The Apprentices Act, 1961",44,,37(2),,apprentices-act-1961,ae2b0d24-070a-4d98-b714-767e759bb2b5,47,43
+30,1962,50,"The Petroleum and Minerals Pipelines (Acquisition of Right of User in Land) Act, 1962",46,,,,petroleum-and-minerals-pipelines-acquisition-of-right-of-user-in-land-act-1962,8510bbfc-a600-4b2e-8780-8fd3cd581d26,0,0
+31,1963,41,"The Textiles Committee Act, 1963",47,19 20,,,textiles-committee-act-1963,39c10750-25da-477d-87ea-21084d8f9e89,30,29
+32,1963,45,"The Administrators-General Act, 1963",48,,,,administrators-general-act-1963,148f2cce-5b31-4526-8f44-9598b624a02c,0,0
+33,1966,4,"The Seamen’s Provident Fund Act, 1966",49,,,,seamens-provident-fund-act-1966,5e04d948-a5d0-4e5f-8088-a23c39a92a05,0,0
+34,1968,27,"The Civil Defence Act, 1968",51,,,,civil-defence-act-1968,93313dad-9330-48e2-9721-bea57f81446e,0,0
+35,1970,39,"The Patents Act, 1970",52,119,,,,a49ad42b-f2dc-4ee2-9884-11ef0839798d,0,172
+36,1971,40,"The Public Premises (Eviction of Unauthorised Occupants) Act, 1971",52,,,,,1e1e82f8-d5c8-4bed-9232-2f074ab95370,0,0
+37,1972,13,"The Marine Products Export Development Authority Act, 1972",54,27,,,,1bf0151d-0092-4024-a719-ebb883658529,0,35
+38,1972,57,"The General Insurance Business (Nationalisation) Act, 1972",55,,,,,4f508704-39b3-4b11-bc6b-1497d50a0a50,0,0
+39,1972,78,"The Richardson and Cruddas Limited (Acquisition and Transfer of Undertaking) Act, 1972",56,25 26,24(2),,,fc604cfd-31a2-4deb-a9d8-3ec35cf24dc3,0,29
+40,1974,47,"The Oil Industry (Development) Act, 1974",58,,,,,973cf846-5b35-4346-91d8-9822e88a675b,0,0
+41,1978,34,"The Delhi Police Act, 1978",59,101 102 103 106 108 112 88 89 90 95 98 99,,,delhi-police-act-1978,4ef92b04-d832-445e-aa0c-4d561bfccf87,154,140
+42,1980,70,"The Hind Cycles Limited and Sen-Raleigh Limited (Nationalisation) Act, 1980",61,28,,,,246556d0-830c-4999-8bea-9908ccc4de1d,0,33
+43,1981,31,"The Dalmia Dadri Cement Limited (Acquisition and Transfer of Undertakings) Act, 1981",62,29,,,dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981,6eb01cc7-daae-4932-a045-a57916b69201,40,32
+44,1981,29,"The British India Corporation Limited (Acquisition of Shares) Act, 1981",63,17 18 19,,,british-india-corporation-limited-acquisition-of-shares-act-1981,64999139-88c6-4e8b-b53c-6cc98319ecbe,21,18
+45,1981,42,"The Maritime Zones of India (Regulation of Fishing by Foreign Vessels) Act, 1981",63,11 12,,,maritime-zones-of-india-regulation-of-fishing-by-foreign-vessels-act-1981,cf9bb596-9202-4bcf-a048-5d3b8753b085,29,24
+46,1984,17,"The Inchek Tyres Limited and the National Rubber Manufacturers Limited (Nationalisation) Act, 1984",63,28,,,,ea9f5093-95bf-4a8e-a963-0a13df303754,0,33
+47,1985,10,"The Calcutta Metro Railway (Operation and Maintenance) Temporary Provisions Act, 1985",64,,,,calcutta-metro-railway-operation-and-maintenance-temporary-provisions-act-1985,b1f1bad0-aa3a-4c01-952c-fb8d39c34a88,0,0
+48,1985,22,"The Handlooms (Reservation of Articles for Production) Act, 1985",68,,,,handlooms-reservation-of-articles-for-production-act-1985,39f01dfb-5fe2-4e20-bdd4-44c3cb74a2f7,0,0
+49,1985,82,"The Inland Waterways Authority of India Act, 1985",68,,,,inland-waterways-authority-of-india-act-1985,9bc530bf-1943-47ff-a618-741c520366c5,0,0
+50,1986,2,"The Agricultural and Processed Food Products Export Development Authority Act, 1985",69,23 26,,,,8e2118cd-1d0e-4258-ba8e-773e6eb3f449,0,36
+51,1988,59,"The Motor Vehicles Act, 1988",71,,12(4) 8(8) 9(9),,,2bbbcc40-38f1-4b15-ae94-646b85db4ee7,0,257
+52,1989,24,"The Railways Act, 1989",79,158 176,,,railways-act-1989,594fe49d-409b-46a2-950c-9ff5471d28a7,246,231
+53,1994,44,"The New Delhi Municipal Council Act, 1994",87,110 111 112 113 114 125 152 153 176 179 180 181 214 222 234 245 271 272 275 280 281 284 285 288 289 291 293 296 298 299 307 311 312 313 320 321 322 324 372 67 71 72 73 77 78 79 80 88,193(6) 209(3) 209(4) 209(5) 209(6) 209(7) 213(2) 265(3) 267(3),The Fourth Schedule shall be omitted,new-delhi-municipal-council-act-1994,84bdbd58-bf1b-4000-a4a2-6cce41e8e475,427,371
+54,1997,17,"The Lalit Kala Akadami (Taking Over of Management) Act, 1997",117,8 9,,,lalit-kala-akadami-taking-over-of-management-act-1997,1c0c61fb-f6e8-4fad-bc56-57f5bfeb0509,17,14
+55,2002,60,"The Metro Railways (Operation and Maintenance) Act, 2002",118,,,,,9616d898-1f3f-4d55-964e-6b16a641a096,0,0
+56,2003,13,"The Control of National Highways (Land and Traffic) Act, 2002",121,,39(3),,control-of-national-highways-land-and-traffic-act-2002,f9656094-9c52-49ff-9982-77e44a1edb9b,58,50
+57,2003,17,"The Offshore Areas Mineral (Development and Regulation) Act, 2002",122,,,,,1dac01fe-c3b4-4d72-8359-f2ed34193977,0,0
+58,2003,36,"The Electricity Act, 2003",123,141,,,electricity-act-2003,9e67d1ba-388a-411d-8151-1162bfc61789,189,187
+59,2005,29,"The Private Security Agencies (Regulation) Act, 2005",125,12,20(2),,,427f94bf-7afc-4447-a6d0-b4769cb08f07,0,24
+60,2005,53,"The Disaster Management Act, 2005",126,,,,disaster-management-act-2005,c749fc23-ea1a-4d98-8ed7-473d0d1d0941,0,0
+61,2006,19,"The Petroleum and Natural Gas Regulatory Board Act, 2006",126,44,,,petroleum-and-natural-gas-regulatory-board-act-2006,537cc4e7-a315-452b-939f-084efc05ed56,72,62
+62,2006,34,"The Food Safety and Standards Act, 2006",126,,,,food-safety-and-standards-act-2006,901412c2-ea41-4afb-b6d2-8686b27623e6,0,0
+63,2006,41,"The Cantonments Act, 2006",128,90 91 92,49(3),,cantonments-act-2006,9398cc83-b9d0-4cfc-bf79-d58c2a22b071,380,358
+64,2007,41,"The Carriage by Road Act, 2007",134,,,,carriage-by-road-act-2007,64d5d562-2896-4add-8a41-c96961859d19,0,0
+65,2009,27,"The Prevention and Control of Infectious and Contagious Diseases in Animals Act, 2009",134,,,,prevention-and-control-of-infectious-and-contagious-diseases-in-animals-act-2009,271bb73b-1edc-4205-8fbd-3e2cd75fb911,0,0
+66,2010,1,"The Legal Metrology Act, 2009",145,,,,legal-metrology-act-2009,0ad0a862-c909-4033-8dd5-f45ddff817e0,0,0
+67,2010,23,"The Clinical Establishments (Registration and Regulation) Act, 2010",152,,,,clinical-establishments-registration-and-regulation-act-2010,74e4e4dd-ba5f-4e8d-9376-bb8164381040,0,0
+68,2013,23,"The Pension Fund Regulatory and Development Authority Act, 2013",153,,,,,19926ab3-053a-48e3-9948-30731c2eaffe,0,0
+69,2015,11,"The Coal Mines (Special Provisions) Act, 2015",153,,,,coal-mines-special-provisions-act-2015,d5cdc202-2edf-48b6-881e-994432d7e250,0,0
+70,2016,16,"The Real Estate (Regulation and Development) Act, 2016",155,,,,real-estate-regulation-and-development-act-2016,769e081c-f8d1-4987-ab07-b93a11ae53ad,0,0
+71,2019,49,"The Recycling of Ships Act, 2019",155,,31(2),,recycling-of-ships-act-2019,4793a48f-4471-4f6e-bba6-ed6738e8e7de,56,47
+72,2021,1,"The Major Port Authorities Act, 2021",158,64,,Chapter VII shall be omitted,major-port-authorities-act-2021,a8e6458e-5da7-44d4-9dc7-9930f7faffe2,83,75
+73,2021,14,"The National Commission for Allied and Healthcare Professions Act, 2021",158,,,,,b87a0db4-08c8-40c7-be3f-ea2de1641560,0,0
+74,2021,20,"The Marine Aids to Navigation Act, 2021",159,,,,marine-aids-to-navigation-act-2021,a687d26d-617b-4069-81f0-19cdfe845234,0,0
+75,2021,24,"The Inland Vessels Act, 2021",161,,,,,56616371-ec19-4733-ba12-4cebb5717c64,0,0
+76,2022,13,"The Indian Antarctic Act, 2022",170,,,,indian-antarctic-act-2022,e5eed822-a7b7-4a39-9eab-6955f603f497,0,0
+77,2023,18,"The Jan Vishwas (Amendment of Provisions) Act, 2023",172,,,,jan-vishwas-amendment-of-provisions-act-2023,,0,0
+78,2025,20,"The Coastal Shipping Act, 2025",172,,,,coastal-shipping-act-2025,2ac30bdb-7e3c-4d2e-8ee4-c62fb8528653,0,0
+79,2025,24,"The Merchant Shipping Act, 2025",172,,,,,5a5bb080-385a-4542-8b8e-ac42e773708e,0,0
+80,2025,27,"The Indian Ports Act, 2025",174,,,,indian-ports-act-2025,3ff1fdd2-85fc-4db7-9aff-e07c2bbeecb8,0,0

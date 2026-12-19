@@ -1,0 +1,114 @@
+{
+  "snapshot_commit": "758a0a03fcbecc8579e061fd4681f2662a2c9506",
+  "global_law_commit": "f2c98dd20ed447881b3e22f94c51c840faf89025",
+  "snapshot": {
+    "as_of": "2026-12-08",
+    "files": {
+      "central/acts": 23311,
+      "central/amending-acts": 322,
+      "central/gazette": 22020,
+      "central/ordinances": 24,
+      "constitution": 500,
+      "regulators/ibbi": 230,
+      "regulators/irdai": 443,
+      "regulators/pfrda": 287,
+      "regulators/trai": 587,
+      "states/acts": 12267,
+      "states/amending-acts": 336,
+      "states/gazette": 39527,
+      "states/ordinances": 163,
+      "union-territories/gazette": 2238
+    },
+    "flags": {
+      "dead_currency": 959,
+      "dup_form_code": 1,
+      "dup_label": 1044,
+      "lapsed_limit": 2256,
+      "missing_subunit": 423,
+      "placeholder_ref": 18,
+      "publisher_flag": 151,
+      "stated_prepublication": 2178,
+      "dead_fine": 0
+    },
+    "numbered_files": {
+      "central/acts": 20582,
+      "constitution": 499,
+      "states/acts": 10893
+    },
+    "files_total": 102255,
+    "flags_total": 7030
+  },
+  "cross_act_and_authority": {
+    "authority_files_central": 22020,
+    "authority_files_regulators": 1547,
+    "authority_files_states": 39527,
+    "authority_files_union-territories": 2238,
+    "authority_rows": 26354,
+    "central_parent_titles_indexed": 453,
+    "cross_files_central": 20588,
+    "cross_files_constitution": 499,
+    "cross_files_states": 10893,
+    "cross_history_marked": 58,
+    "cross_matches": 1162,
+    "cross_source_files": 889,
+    "files_with_direct_authority_citation": 25530,
+    "files_with_power_formula": 36828,
+    "parent_outside_index": 19334,
+    "repealed_titles_in_register": 40,
+    "section_absent_in_snapshot": 179,
+    "section_present": 3684,
+    "section_present_subsection_marker_present": 3134,
+    "subsection_label_not_found_in_snapshot": 23,
+    "authority_review_rows": 202
+  },
+  "history": {
+    "date_coverage": {
+      "central": {
+        "comparable": 447,
+        "flags": 210
+      },
+      "goa": {
+        "comparable": 3,
+        "flags": 1
+      },
+      "maharashtra": {
+        "comparable": 522,
+        "flags": 184
+      }
+    },
+    "date_comparable_total": 972,
+    "date_flags_total": 395,
+    "applied_publisher_corrections": 11,
+    "central_archive": {
+      "commits": 414,
+      "law_file_additions": 6332,
+      "law_file_modifications": 0,
+      "law_file_deletions": 0,
+      "dangling_ref": 0,
+      "same_day_conflict": 0,
+      "repeal_gap": 0,
+      "late_extension": 0,
+      "stale_amount": 0
+    },
+    "maharashtra_archive": {
+      "commits": 917,
+      "act_folders": 305,
+      "act_tree_events": 423,
+      "file_changes": 20025,
+      "baseline_events": 320,
+      "law_events": 103,
+      "baseline_modifications": 6759,
+      "baseline_deletions": 359,
+      "law_labelled_file_modifications": 7,
+      "law_labelled_file_deletions": 0,
+      "dangling_ref": 233,
+      "dangling_ref_attributed_removal": 0,
+      "same_day_conflict": 0,
+      "repeal_gap": 0,
+      "late_extension": 0,
+      "stale_amount": 0
+    },
+    "date_flags_sha256": "b78f02465b3511edd350036b1895ad85f841883e8cf1f90b690f5826a6d8262c",
+    "maharashtra_deleted_reference_flags_sha256": "611df9a4259e38768cc7205a1925824346cd4f608656245695bb027ad9baf9c6"
+  }
+}

@@ -1,0 +1,109 @@
+finding,document,pdf_page,label,pattern,expect
+0,motor-vehicles-act-aug2026.pdf,1,Dated India Code consolidation,"As on the 15th August, 2026",present
+1,motor-vehicles-amendment-2019.pdf,18,Omission of Chapter X,Chapter X in the principal Act shall be omitted,present
+1,motor-vehicles-amendment-2019.pdf,45,Omission of the Second Schedule,the Second Schedule shall be omitted,present
+1,motor-vehicles-act-aug2026.pdf,97,2022 commencement on section 166,"Ins\. by s\. 53, ibid\. \(w\.e\.f\. 1-4-2022\)",present
+2,motor-repeal-2025.pdf,2,Preservation of incorporated enactments,"the repealed enactment has been applied, incorporated or referred to",present
+2,motor-repeal-2025.pdf,3,2019 Motor Vehicles amendment in repeal schedule,"2019 32 The Motor Vehicles \(Amendment\) Act, 2019",present
+3,motor-vehicles-act-aug2026.pdf,84,Omission date for Chapter X,32 of 2019\) s\. 50 \(w\.e\.f\. 1-4-2022,present
+3,motor-jan-vishwas-2026.pdf,73,Section 167 omits the reservation,without prejudice to the provisions of Chapter X,present
+3,motor-2026-commencement.pdf,2,Appointed date for entry 51,"15th day of August, 2026",present
+4,motor-vehicles-act-aug2026.pdf,97,Existing election cross-reference,"Workmen.s Compensation Act, 1923 \(8 of 1923\)",present
+4,motor-social-security-official.pdf,98,Repeal entry for Act 8 of 1923,"Employee.s Compensation Act, 1923",present
+4,motor-social-security-commencement.pdf,2,Commencement of repeal item 1,Items 1 and 2 and items 4 to 9,present
+5,motor-vehicles-amendment-2019.pdf,18,Chapter XI substitution,For Chapter XI of the principal Act,present
+5,motor-vehicles-act-aug2026.pdf,116,Retained former 163A laying target,sub-section \(4\) of section 163A,present
+6,motor-vehicles-act-aug2026.pdf,93,Old section 163 in the fund credit clause,"section 163, as it stood immediately before",present
+6,motor-vehicles-act-aug2026.pdf,94,Old section 161(3) in the discontinuance clause,"section 161, as it stood immediately before",present
+6,motor-rajaseekaran-2024.pdf,3,Former section 163(1) as Solatium authority,sub-Section \(1\) of Section 163,present
+7,motor-vehicles-act-aug2026.pdf,87,Policy saving attaches to its issue,a policy of Insurance issued before the commencement,present
+7,motor-vehicles-act-aug2026.pdf,87,Earlier terms preserved,continued on the existing terms under the contract,present
+8,motor-vehicles-act-aug2026.pdf,91,Deemed transfer at date of vehicle transfer,with effect from the date of its transfer,present
+8,motor-jan-vishwas-2026.pdf,72,Insurance transfer application period substituted,"fourteen days.{0,55}thirty days",present
+9,motor-vehicles-act-aug2026.pdf,87,Settlement and award clauses,150\. Duty of insurers to satisfy judgments and awards,present
+9,motor-vehicles-amendment-2019.pdf,32,Impleader provision corrected from section 149 to 150,"section 149.{0,70}section 150",present
+10,motor-vehicles-act-aug2026.pdf,93,Fixed no-fault amounts,five lakh rupees in case of death or of two and a half lakh rupees,present
+10,motor-vehicles-act-aug2026.pdf,97,Acceptance and lapse sequence,compensation under section 164 in accordance with the procedure provided under section 149,present
+11,motor-jan-vishwas-2026.pdf,72,Ex gratia exception from Fund refund,shall not be liable to be refunded to the Motor Vehicle Accident Fund,present
+11,motor-jan-vishwas-2026.pdf,73,Ex gratia exception from no-fault deduction,shall not be liable to be reduced,present
+12,motor-jan-vishwas-2026.pdf,72,Before and after scheme contravention penalty,liable to penalty which shall not be less than one lakh,present
+12,motor-hit-run-2026.pdf,9,Standing Committee recommendation cross-reference,sub-section \(4\) of section 161,present
+13,motor-ayiti-nov-2025.pdf,6,Pending-proceedings dismissal restriction,"during the pendency of these petitions, the tribunal or the High Courts shall not dismiss",present
+13,motor-ayiti-feb-2026-office-report.pdf,1,February continuation,shall continue until further orders,present
+14,motor-jan-vishwas-2026.pdf,73,Original six and further twelve months,within a further period not exceeding twelve months,present
+14,motor-jan-vishwas-2026.pdf,73,Sufficient-cause criterion,applicant was prevented by sufficient cause,present
+15,motor-vehicles-act-aug2026.pdf,98,Disposal target runs from receipt,within a period of twelve months from the date of receipt,present
+15,motor-jan-vishwas-2026.pdf,73,Written reasons when missed,Claims Tribunal shall record its reasons in writing,present
+16,motor-vehicles-act-aug2026.pdf,99,Payer appeal deposit,twenty.five thousand rupees or fifty per cent,present
+16,motor-vehicles-amendment-2019.pdf,32,Appeal threshold increased,the words .one lakh. shall be substituted,present
+17,motor-dar-rule-2022.pdf,17,Form I heading uses receipt of intimation,Within 48 hours of (?:the|me) receipt of intimation,present
+17,motor-gohar-mohammed-2022.pdf,32,Court describes the first report,First Accident Report,present
+18,motor-vehicles-act-aug2026.pdf,91,Section 159 text in months,within three months and containing such particulars,present
+18,motor-dar-rule-2022.pdf,13,Annexure reports ninety days,within ninety \(90\) days from the date of the accident,present
+19,motor-gohar-mohammed-2022.pdf,34,Detailed report is Form VII,Report \(DAR\) in Form.?VII,present
+19,motor-dar-rule-2022.pdf,13,Victim information in Form VI,copy of Form VI and VIA,present
+20,motor-vehicles-act-aug2026.pdf,97,Forwarded police report as claim,Claims Tribunal shall treat any report of accidents forwarded,present
+20,motor-ramkali-2026.pdf,3,High Court orders registration,register(?:ed)? the claim petition of the petitioner,present
+21,motor-delhi-tribunal-rules.pdf,5,Delhi rule 9 still uses section 158(6),Police Reports under sub-section \(6\) of section 158,present
+21,motor-delhi-tribunal-rules.pdf,15,Delhi form uses the prior subsection,sub-section \(6\) of section 158,present
+21,motor-vehicles-amendment-2019.pdf,32,Parent locator replaced by section 159,figures .section 159. shall be substituted,present
+22,motor-rashik-scr.pdf,9,Territorial choices in section 166,where the defendant resides,present
+22,motor-rashik-scr.pdf,9,Court resolves Chennai territorial issue,territorial jurisdiction,present
+23,motor-vehicles-act-aug2026.pdf,85,Reasonable efforts and unidentified vehicle,cannot be ascertained in spite of reasonable efforts,present
+23,motor-vehicles-act-aug2026.pdf,92,Fixed statutory amounts on hit-and-run route,fixed sum of fifty thousand rupees,present
+24,motor-rajaseekaran-2024.pdf,8,Solatium six months extendable to twelve,extendable up to 12 months,present
+24,motor-rajaseekaran-2024.pdf,8,Successor has no specified limitation,no specific limitation period is prescribed,present
+24,motor-hit-run-2026.pdf,10,Final application through the Sub-Division or Taluka,Claims Enquiry Officer of the Sub-Division or Taluka,present
+25,motor-hit-run-2026.pdf,10,Paragraph 22 names the Transport Commissioner,concerned Transport Commissioner,present
+25,motor-hit-run-2026.pdf,13,Final copy list ends with district committee,"Copy to:.*?4\. Member-Secretary, District Road Safety Committee",present
+25,motor-hit-run-2026.pdf,13,Transport Commissioner missing from English Form III,Transport Commissioner,absent
+26,motor-hit-run-draft-2025.pdf,10,Draft calls the Form I amendment item 16,"16\. In the said scheme, for Form I",present
+26,motor-hit-run-draft-2025.pdf,11,Draft calls the Form II amendment item 16 again,"16\. In the said scheme, in Form II",present
+26,motor-hit-run-2026.pdf,12,Enquiry report requires eDAR field,Electronic Detailed Accident Report \(eDAR\) Victim ID,present
+26,motor-hit-run-2026.pdf,13,Sanction form requires eDAR field,5\. eDAR Victim ID,present
+27,motor-hit-run-2026.pdf,9,Omitted clause used immediately as insertion anchor,clause \(d\) shall be omitted; \(d\) after clause \(d\),present
+28,motor-hit-run-2026.pdf,10,Expanded grievous-hurt payee rule,dies due to causes unrelated to the accident,present
+28,motor-hit-run-2026.pdf,11,Application form identifies unrelated death,For grievous hurt case \(through legal representative\),present
+29,motor-hit-run-2022.pdf,12,One month from receiving the application,one month from the date of receipt of application,present
+29,motor-hit-run-2022.pdf,13,Payout extension for written reasons,"within a further period of thirty days, for reasons to be recorded",present
+29,motor-hit-run-2026.pdf,10,Sanction measured from report,fifteen days from the date of receipt of such report,present
+29,motor-hit-run-2026.pdf,11,Missing particulars sought inside specified period,within the period specified in this sub-paragraph,present
+30,motor-hit-run-2022.pdf,13,Disbursement record points to the quarterly report,quarterly report under clause \(b\) of paragraph 13,present
+30,motor-hit-run-2026.pdf,9,Replacement supplies monthly statistics,maintain month-wise statistics,present
+31,motor-accident-fund-2022.pdf,9,Rule 3 calls the compensation account an Amount,\(c\) Hit and Run Compensation Amount,present
+31,motor-accident-fund-2025.pdf,5,May 2025 text is a draft,The following draft rules,present
+31,motor-accident-fund-2026.pdf,5,Published rule substitutes Account,"for the word .Amount., the word .Account.",present
+32,motor-accident-fund-2026.pdf,7,Listed uses now include section 164A,Section 161 and Section 164A,present
+32,motor-rajaseekaran-oct-2026.pdf,14,Distinct Gazette publication requirement,Official Gazette at the earliest,present
+33,motor-accident-fund-2026.pdf,8,Cashless reimbursement goes to treatment account,reimburse the approved claim amount,present
+33,motor-accident-fund-2026.pdf,8,Compensation return conditional on award,"has passed an award, the authorised insurer or owner shall return",present
+34,motor-hit-run-2022.pdf,13,Former sanction deducted hospital claim,shall deduct the claim raised by the hospital,present
+34,motor-hit-run-2026.pdf,10,Subparagraph (2) and provisos omitted,sub-paragraph \(2\) and the provisos thereto shall be omitted,present
+34,motor-vehicles-act-aug2026.pdf,94,Independent insurance claim deduction,shall be deductible from the claim received,present
+35,motor-cashless-2025.pdf,6,Seven-day coverage from accident date,seven days from the date of such accident,present
+35,motor-cashless-guidelines-2025.pdf,32,First hospitalisation limited to 24 hours,first hospitalisation takes place after the lapse of 24 hours,present
+36,motor-cashless-2025.pdf,5,2025 scheme commencement,"with effect from the 5th May, 2025",present
+36,motor-rahat-2026.pdf,2,Title replacement on publication,Hospitalisation and Assured Treatment \(PM-RAHAT\) Scheme,present
+37,motor-cashless-2025.pdf,6,Non-designated stabilisation,other than a designated hospital shall be for stabilisation,present
+37,motor-cashless-guidelines-2025.pdf,32,Non-designated hospital registration,Health Facility Registry \(HFR\) ID,present
+38,motor-cashless-2025.pdf,6,Immediate treatment,administer medical treatment to the victim immediately,present
+38,motor-cashless-guidelines-2025.pdf,36,Duty irrespective of pre-authorisation,irrespective of the pre-authorisation request,present
+39,motor-cashless-guidelines-2025.pdf,35,Three-hour routing window,within 3 hours of the request,present
+39,motor-cashless-guidelines-2025.pdf,35,No transfer to a further district,further transfer the accident information to yet another district,present
+40,motor-cashless-guidelines-2025.pdf,36,Qualified extended timeout,further period of 24 hours,present
+40,motor-cashless-guidelines-2025.pdf,37,General deemed discharge after 24 hours,no confirmation is received within the period of 24 hours,present
+41,motor-cashless-guidelines-2025.pdf,38,Victim pays voluntary departure costs,stabilization treatment shall have to be borne by the victim,present
+41,motor-cashless-guidelines-2025.pdf,38,Scheme covers stabilisation on police timeout,stabilisation treatment shall be paid to the hospital under this Scheme,present
+42,motor-cashless-guidelines-2025.pdf,37,Referral uses cumulative coverage,considered cumulatively across all hospitals,present
+42,motor-cashless-guidelines-2025.pdf,37,Earlier of the amount and time limits,"coverage period under the Scheme is exhausted, whichever is earlier",present
+43,motor-cashless-guidelines-2025.pdf,38,Destination is the treating hospital jurisdiction,State/UT in which the treating hospital is situated,present
+43,motor-cashless-guidelines-2025.pdf,38,Accident district supplies information,district in which the accident took place,present
+44,motor-rajaseekaran-oct-2026.pdf,12,Union reports February circulation,letter dated 23\.2\.2026,present
+44,motor-rajaseekaran-oct-2026.pdf,13,Instructions sought on uninsured vehicles,include non-insured vehicles or not,present
+44,motor-rajaseekaran-oct-2026.pdf,14,Court directs publication and operational plan,how they propose to make it operational,present
+45,motor-rajaseekaran-oct-2026.pdf,11,Response clock from DAR upload,thirty days from the date of uploading,present
+45,motor-rajaseekaran-oct-2026.pdf,11,Interest after subsequent acceptance,subsequently accepts liability,present
+45,motor-rajaseekaran-oct-2026.pdf,11,Payment clock from acceptance,days from the date of acceptance on the portal,present
+46,motor-rajaseekaran-oct-2026.pdf,12,Pending application lapse,application for interim compensation shall lapse,present
+46,motor-rajaseekaran-oct-2026.pdf,12,Adjustment against award,deducted from the final compensation,present
+46,motor-rajaseekaran-oct-2026.pdf,12,Adverse result requires recovery from claimant,competent to pass an order for recovery from the claimant,present

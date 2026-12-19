@@ -1,0 +1,9 @@
+source_id,section,check,reference,target,source_lines,target_lines
+a7152026e7152026,16,dup_label,(1),,452-458,
+a7152026e7152026,27,dup_label,(1),,573-590,
+a7152026e7152026,29,dup_label,(3),,595-607,
+a7152026e7152026,3,dup_label,(1),,61-195,
+a7152026e7152026,31,dup_label,(1),,630-700,
+a7152026e7152026,373,dup_label,(2),,5488-5504,
+a7152026e7152026,384,dup_label,(1),,5637-5644,
+a7152026e7152026,398,dup_label,(2),,5810-6063,

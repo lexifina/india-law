@@ -1,0 +1,62 @@
+finding,document,pdf_page,label,presence
+T01,income-tax-1961-2025-mirror.pdf,1,Principal Act number,present
+T01,income-tax-section48-notice-2014.pdf,2,English recital misnumbers the Act,present
+T02,section10-23ec-2023.pdf,2,Gazette calls 23EC a subsection,present
+T02,income-tax-1961-2025-mirror.pdf,113,Act calls 23EC a clause,present
+T02,income-tax-1961-2025-mirror.pdf,74,Commodity fund clause,present
+T03,income-tax-2025-original.pdf,491,Enacted connector,present
+T03,section10-kerala-abkari-2026.pdf,3,November Gazette repeats omitted connector,present
+T03,finance-act-2026.pdf,65,Savings opening reference changes to subsection 4,present
+T04,income-tax-2025-original.pdf,1,Act starts on 1 April 2026,present
+T04,income-tax-2025-original.pdf,491,Legacy proceeding year cutoff,present
+T05,income-tax-2025-original.pdf,492,Enacted refund trigger,present
+T05,finance-act-2026.pdf,65,Inclusive event timing and separate rate clock,present
+T06,income-tax-2025-original.pdf,492,Enacted condition-violation wording,present
+T06,finance-act-2026.pdf,65,Substituted alternative legacy reasons,present
+T06,finance-act-2026.pdf,66,Subsequent year income treatment,present
+T07,income-tax-2025-original.pdf,492,Continuation conditioned on consistency,present
+T08,finance-act-2025.pdf,34,Section 206AB omitted,present
+T08,finance-act-2025.pdf,35,Section 206CCA omitted,present
+T08,finance-act-2025.pdf,35,Section 206C(1H) ceases to apply,present
+T09,tax-filing-notice-2026.pdf,38,Legacy sections 139 and 295,present
+T09,tax-filing-notice-2026.pdf,38,31 March start and assessment year scope,present
+T10,sakhalin-notice-2026.pdf,2,Legacy exemption and savings citations,present
+T10,sakhalin-notice-2026.pdf,2,Deemed start and subsequent years,present
+T11,income-tax-2025-original.pdf,491,Assessment year and order deadline are separate,present
+T11,tolerance-order-2026.pdf,1,November order uses removal of difficulties authority,present
+T11,tolerance-order-2026.pdf,1,AY follows the financial year identified in the order,present
+T12,residence-rule-2026.pdf,9,Earlier investments use Form 41A,present
+T12,residence-rule-2026.pdf,9,On or after the date uses Form 41,present
+T12,residence-rule-2026.pdf,9,Other income also uses Form 41,present
+T13,income-tax-2026-transfer-pricing-rules.pdf,415,March Form 41,present
+T13,income-tax-2026-transfer-pricing-rules.pdf,417,Next numbered form in March is 42,present
+T13,residence-rule-2026.pdf,12,Amendment says substituted after Form 41,present
+T14,residence-order-2026.pdf,2,Legacy subsection and principal officer substitution,present
+T14,residence-order-2026.pdf,2,Separate remapping of Form 41A and Form 41,present
+T14,income-tax-2025-original.pdf,188,Two lettered limbs under new subsection 8,present
+T14,income-tax-1961-2025-mirror.pdf,405,Old section 90 uses standalone subsections,present
+T15,residence-rule-2026.pdf,14,Form 41A lists individual as a status,present
+T15,residence-rule-2026.pdf,14,Mandatory annexure text about management,present
+T16,treaty-assistance-notice-2026.pdf,2,Post-transition notice heading and old treaty authority,present
+T16,treaty-assistance-notice-2026.pdf,2,Memorandum was in force from July 2025,present
+T17,residence-order-2026.pdf,2,Reasonable period qualified by time remaining,present
+T03,section10-mussoorie-2026.pdf,3,Proceedings wording in Gazette PDF,present
+T04,section10-mussoorie-2026.pdf,4,Notified periods are given as assessment or financial years,present
+T03,section10-jind-2026.pdf,3,Proceedings wording in Gazette PDF,present
+T04,section10-jind-2026.pdf,4,Notified periods are given as assessment or financial years,present
+T03,section10-chhattisgarh-2026.pdf,3,Proceedings wording in Gazette PDF,present
+T04,section10-chhattisgarh-2026.pdf,4,Notified periods are given as assessment or financial years,present
+T03,section10-fees-2026.pdf,3,Proceedings wording in Gazette PDF,present
+T04,section10-fees-2026.pdf,4,Notified periods are given as assessment or financial years,present
+T03,section10-kerala-rera-2026.pdf,3,Proceedings wording in Gazette PDF,present
+T04,section10-kerala-rera-2026.pdf,4,Notified periods are given as assessment or financial years,present
+T03,section10-haryana-tech-2026.pdf,3,Proceedings wording in Gazette PDF,present
+T04,section10-haryana-tech-2026.pdf,4,Notified periods are given as assessment or financial years,present
+T03,section10-charkhi-dadri-2026.pdf,3,Proceedings wording in Gazette PDF,present
+T04,section10-charkhi-dadri-2026.pdf,4,Notified periods are given as assessment or financial years,present
+T03,section10-noida-2026.pdf,3,Proceedings wording in Gazette PDF,present
+T04,section10-noida-2026.pdf,4,Notified periods are given as assessment or financial years,present
+T03,section10-odisha-exam-2026.pdf,3,Proceedings wording in Gazette PDF,present
+T04,section10-odisha-exam-2026.pdf,4,Notified periods are given as assessment or financial years,present
+T03,section10-kerala-abkari-2026.pdf,3,Proceedings wording in Gazette PDF,present
+T04,section10-kerala-abkari-2026.pdf,4,Notified periods are given as assessment or financial years,present

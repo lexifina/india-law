@@ -1,0 +1,124 @@
+finding,document,pdf_page,label,pattern,expect
+1,bbau-act-official.pdf,13,English section 31(4),"Arbitration\s+Act\s*,\s*1940\s*\(2\s+of\s+1940\)",present
+1,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+2,arbitration-act-june2026.pdf,7,Act 26 of 1996,"Arbitration and Conciliation Act, 1996",present
+3,cau-act-official.pdf,12,English section 31(4),"Arbitration\s+Act\s*,\s*1940\s*\(2\s+of\s+1940\)",present
+3,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+4,cau-act-official.pdf,12,English text,"Arbitration\s+Act\s*,\s*1940\s*\(2\s+of\s+1940\)",present
+4,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+5,tezpur-act-official.pdf,12,English section 32(4),"Arbitration\s+Act\s*,\s*1940\s*\(2\s+of\s+1940\)",present
+5,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+6,ignou-act-official.pdf,11,English section 31(2),"Arbitration\s+Act\s*,\s*1940\s*\(2\s+of\s+1940\)",present
+6,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+7,jamia-act-official.pdf,12,India Code section 29(4),"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\)",present
+7,jamia-university-act.pdf,12,University section 29(4),"Arbitration\s+Act\s*,\s*1940",present
+7,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+8,pondicherry-uni-act-official.pdf,13,Section 31(2),"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\)",present
+8,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+9,jamia-catalogue.json,,Jamia catalogue bundle,"""name""\s*:\s*""h198854\.pdf""",present
+9,jamia-act-official.pdf,4,English Jamia Act identity,ACT NO. 58 OF 1988,present
+10,hindi-uni-1996-act-official.pdf,5,Act number and date,"ACT NO. 3 OF 1997.{0,40}8th January, 1997",present
+10,hindi-uni-1996-act-official.pdf,14,Section 32(4),"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\)",present
+10,arbitration-act-june2026.pdf,7,Commencement footnote,"22nd August, 1996, vide notification",present
+10,arbitration-act-june2026.pdf,39,Repeal and savings,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+11,urdu-uni-1996-act-official.pdf,4,Act number and date,"ACT NO. 2 OF 1997.{0,40}8th January, 1997",present
+11,urdu-uni-1996-act-official.pdf,12,Section 31(4),"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\)",present
+11,arbitration-act-june2026.pdf,7,Commencement footnote,"22nd August, 1996, vide notification",present
+11,arbitration-act-june2026.pdf,39,Repeal and savings,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+12,nehu-act-official.pdf,10,Section 30,"Arbitration\s+Act\s*,\s*1940\s*\(2\s+of\s+1940\)",present
+12,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+13,hyderabad-act-official.pdf,11,Section 30,"Arbitration\s+Act\s*,\s*1940\s*\(2\s+of\s+1940\)",present
+13,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+14,ycmou-act-official.pdf,18,Section 31(2),"Arbitration\s+Act\s*,\s*1940\s*\(2\s+of\s+1940\)",present
+14,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+15,mh-agri-uni-act-official.pdf,37,Section 57 and cross-referencing footnote,"Arbitration\s+Act\s*,\s*1940\s*\(X of 1940\).{0,1400}Arbitration and Conciliation Act, 1996",present
+16,up-krishi-act-official.pdf,16,Section 27,"Arbitration\s+Act\s*,\s*1940",present
+16,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+17,visva-bharati-act-official.pdf,18,Section 38(2),"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\)",present
+17,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+18,central-universities-enacted.pdf,12,Section 33(4),"Arbitration and Conciliation Act, 1996",present
+18,jamia-act-official.pdf,12,Jamia section 29(4),"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\)",present
+19,central-universities-enacted.pdf,12,Section 33(3) proviso,judicial remedies available under articles 32 and 226,present
+19,jamia-act-official.pdf,12,Section 29(3),"no suit shall lie in any civil court.{0,95}matters decided by the Tribunal",present
+19,jamia-act-official.pdf,12,Article list on the Jamia page,articles 32 and 226,absent
+20,ignou-act-official.pdf,11,IGNOU section 31(1),at the request of either party,present
+20,jamia-act-official.pdf,12,Jamia section 29(2),"at the request of the employee, be referred",present
+21,ignou-act-official.pdf,11,IGNOU exception,with the exception of section 2 thereof,present
+21,ycmou-act-official.pdf,18,Maharashtra exception,with the exception of section 2 thereof,present
+22,jamia-act-official.pdf,12,Jamia student cross-reference,"sub-sections \(2\), \(3\) and \(4\) of section 29",present
+22,pondicherry-uni-act-official.pdf,13,Pondicherry student cross-reference,sub-section \(2\) of section 31,present
+23,jamia-act-official.pdf,12,Jamia appeal threshold and time,"and who has been debarred.{0,125}more than one year, may, within ten days of the date of receipt",present
+23,pondicherry-uni-act-official.pdf,13,Pondicherry appeal threshold and time,"and who has been debarred.{0,125}more than one year, may, within ten days of the date of receipt",present
+24,jamia-act-official.pdf,12,Jamia Executive Council,"one member appointed by the .{0,45}Executive Council",present
+24,bbau-act-official.pdf,13,Ambedkar University Board of Management,one member appointed by (?:IndiaCode )?the Board of Management,present
+25,maharashtra-non-trading-act.pdf,17,Section 41(1) and footnote,"Arbitration\s+Act\s*,\s*19401?\s*\(X of 1940\).{0,340}Arbitration and Conciliation Act, 1996",present
+25,maharashtra-non-trading-act.pdf,18,Section 41(3) and footnote,"Arbitration\s+Act\s*,\s*19401?\s*\(X of 1940\).{0,5200}Arbitration and Conciliation Act, 1996",present
+26,maharashtra-non-trading-act.pdf,17,Written referral,may by written agreement refer to arbitration,present
+26,maharashtra-non-trading-act.pdf,18,Delegation condition,"lawfully settled or determined by the corporation itself, or by its Board",present
+27,delhi-development-act.pdf,24,Delhi Development Act section 39(7),"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,28}shall not apply",present
+27,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+28,mmrda-act-alternate.pdf,21,MMRDA Act section 28(8),"Arbitration\s+Act\s*,\s*1940\s*\(X of 1940\).{0,28}shall not apply",present
+28,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+29,coal-bearing-areas-act.pdf,9,Coal Bearing Areas Act section 14(7),"Nothing in the Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,28}shall apply",present
+29,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+30,brahma-act-official.pdf,9,Brahmaputra Board Act section 23(6),"Nothing in the Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\),? shall apply",present
+30,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+31,river-act-official.pdf,9,River Boards Act section 22(5),"Nothing in the Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\),? shall apply",present
+31,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+32,requisition-act-official.pdf,8,Requisitioning and Acquisition of Immovable Property Act section 8(1)(g),"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,28}shall apply",present
+32,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+33,antiquities-act-official.pdf,9,Antiquities and Art Treasures Act section 20(1)(g),"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,28}shall apply",present
+33,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+34,religious-endowments-act-official.pdf,7,Section 16 incorporation,"Chapter IV of the Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\)",present
+35,religious-endowments-act-official.pdf,7,Section 17 reference,"section 21 of the Arbitration\s+Act\s*,\s*1940",present
+36,special-court-act-official.pdf,7,India Code section 10,"Arbitration\s+Act\s*,\s*1940\s*\(19 of 1940\)",present
+36,special-court-publisher.pdf,16,Special Court section 10,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\)",present
+36,arbitration-act-june2026.pdf,39,Repeal provision,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,159}are hereby repealed",present
+37,special-court-act-official.pdf,7,Section 9B definition and section 10 appeal,"Arbitration\s+Act\s*,\s*1940\s*\(10\s+of\s+1940\).{0,180}10\. Appeal.{0,200}Arbitration\s+Act\s*,\s*1940\s*\(19 of 1940\)",present
+38,delhi-development-act.pdf,23,Delhi location and fraction distinctions,"equal to one-third.{0,150}not exceeding one\s*-third",present
+39,mmrda-act-alternate.pdf,20,Mumbai section 26(2) cap,not exceeding one-half of the amount,present
+39,delhi-development-act.pdf,23,Delhi section 37(2) fraction,equal to one-third,present
+40,delhi-development-act.pdf,23,Government ownership exemption and letting proviso,"no betterment charge shall be levied in respect of lands owned by Government within Delhi.{0,180}has been let out by Government",present
+41,mmrda-act-alternate.pdf,20,Public institution and continuing use,"public institution.{0,160}if, and so long as,.{0,110}public charitable or religious purpose",present
+42,delhi-development-act.pdf,23,Delhi section 38(2),within three months from the date of receipt of the notice in writing of such assessment,present
+42,mmrda-act-alternate.pdf,20,Mumbai section 27(2),within three months from the date of receipt of the notice in writing of such assessment,present
+43,delhi-development-act.pdf,23,Delhi section 38(3)–(4),"such assessment shall be final.{0,285}matter shall be determined by arbitrators",present
+43,mmrda-act-alternate.pdf,20,Mumbai section 27(3)–(4),"such assessment shall be final.{0,285}matter shall be determined by arbitrators",present
+44,delhi-development-act.pdf,23,Central appointments and valuation expertise,"Central Government shall appoint three arbitrators.{0,100}special knowledge of the valuation of land",present
+44,mmrda-act-alternate.pdf,20,State appointments,State Government shall appoint three,present
+44,mmrda-act-alternate.pdf,21,Judicial and technical qualifications,"one shall be a City Civil Court Judge or District Judge.{0,120}two others shall possess such technical qualifications",present
+45,delhi-development-act.pdf,24,Delhi list,"attendance of any person.{0,270}such interrogatories",present
+45,mmrda-act-alternate.pdf,21,Mumbai list,"attendance of any person.{0,360}issuing commissions for examination of witnesses",present
+46,delhi-development-act.pdf,24,Delhi majority award,decision of the majority shall prevail,present
+46,mmrda-act-alternate.pdf,21,Mumbai majority award,decision of the majority shall prevail,present
+47,delhi-development-act.pdf,24,Delhi removal and award powers,"misconducted himself.{0,120}may remove him.{0,155}award of the arbitrators has been improperly procured",present
+47,mmrda-act-alternate.pdf,21,Mumbai removal and award powers,"misconducted himself.{0,120}may remove him.{0,155}award of the arbitrators has been improperly procured",present
+48,coal-bearing-areas-act.pdf,9,Section 14(1)–(2),"can be fixed by agreement.{0,200}constitute a Tribunal consisting of a person",present
+49,coal-bearing-areas-act.pdf,9,Section 14(3),"expert knowledge in mining.{0,170}persons interested may also nominate",present
+50,coal-bearing-areas-act.pdf,9,Section 14(6),"dispute as to the person or persons entitled.{0,175}more persons than one are entitled",present
+51,coal-bearing-areas-act.pdf,11,Section 20(1) award,"thirty days from the date of such award, prefer an appeal to the High Court",present
+51,coal-bearing-areas-act.pdf,11,Section 20(2) order,"twenty-one days from the date of the order, prefer an appeal to the Central Government",present
+52,coal-bearing-areas-act.pdf,11,Section 20(4) stay provision,"appeal is preferred under sub-section \(2\), the Central Government may stay",present
+53,brahma-act-official.pdf,9,Board–State dispute,"the Board and any State Government.{0,130}referred to the Central Government",present
+53,river-act-official.pdf,8,Two or more interested Governments,between two or more Governments interested,present
+53,river-act-official.pdf,9,Reference by one Government,"any of the Governments interested may.{0,145}refer the matter in dispute",present
+54,brahma-act-official.pdf,9,Section 23(2)–(3) sequence,"whether before initiating action.{0,190}necessary or expedient",present
+55,river-act-official.pdf,9,Section 22 judicial qualifications,"who are, or have been, Judges of the Supreme Court or are Judges of a High Court",present
+56,arbitration-act-june2026.pdf,8,Section 2(4),"This Part except sub\s*-section \(1\) of section 40, sections 41 and 43.{0,390}inconsistent",present
+56,mp-rs-chevron-2025.pdf,27,Supreme Court statutory-arbitration discussion,"Section 46 of the Arbitration Act, 1940",present
+57,sci-contract-old-code-2018.pdf,4,2005 deed and earlier Act,1940 Act in the partnership deed dated 09\.11\.2005,present
+57,sci-contract-old-code-2018.pdf,14,Section 7 and commencement conditions,"requirements of Section 7 of 1996 Act.{0,245}completely governed",present
+57,sci-contract-old-code-2018.pdf,15,Applied Act,matter must be governed under provisions of 1996 Act,present
+57,arbitration-act-june2026.pdf,7,General commencement date,"22nd August, 1996, vide notification",present
+58,goa-extension-act-official.pdf,4,India Code commencement footnote,"15th,? June,? 1966.{0,66}1597\s*\(E\).{0,20}24th,? June,? 1966",present
+58,goa-extension-reprint-court.pdf,2,High Court reproduction,"15th,? June,? 1966.{0,66}1597\s*\(E\).{0,20}24th,? June,? 1966",present
+59,goa-extension-act-official.pdf,4,Section 4 consistency proviso,so far as they are consistent with the said Code,present
+60,goa-extension-act-official.pdf,5,Section 5(1)(a) fallback,"if there is no such corresponding functionary, the Lieutenant-Governor shall decide",present
+60,goa-extension-act-official.pdf,5,Section 5(2) adaptation limit,not affecting the substance,present
+61,puducherry-extension-act-official.pdf,4,Section 3(1)–(2),"Part I of the Schedule as they are generally in force.{0,175}1st day of August, 1966",present
+61,puducherry-extension-act-official.pdf,8,Schedule Act entry,"1940 10 The Arbitration Act, 1940",present
+62,puducherry-extension-act-official.pdf,4,Section 4(1) exception,except in so far as such law continues to be applicable to Renoncants,present
+63,merged-act-official.pdf,5,Section 3(1) competence condition,"Second Schedule as relates to matters.{0,56}the State Legislature has power to make laws",present
+63,merged-act-official.pdf,14,Second Schedule identity,"Arbitration Act, 1940 \(X of 1940\)",present
+64,jamia-act-official.pdf,12,India Code version,orders of resolution of the Shaikh,present
+64,jamia-university-act.pdf,12,University version,orders or resolution of,present

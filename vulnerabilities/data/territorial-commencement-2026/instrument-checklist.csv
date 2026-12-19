@@ -1,0 +1,7 @@
+document,kind,first_pdf_page,last_pdf_page,count,parent_document,form_profile,first_form_page,last_form_page
+excise-june-regulation.pdf,section,1,25,104,,,,
+fire-ddd-regulation.pdf,section,1,21,74,,,,
+fire-andaman-regulation.pdf,section,1,17,68,,,,
+fire-lakshadweep-regulation.pdf,section,1,22,74,,,,
+excise-lakshadweep-rules.pdf,rule,2,23,97,excise-june-regulation.pdf,excise,25,45
+fire-lakshadweep-rules.pdf,rule,2,14,21,fire-lakshadweep-regulation.pdf,fire,15,28

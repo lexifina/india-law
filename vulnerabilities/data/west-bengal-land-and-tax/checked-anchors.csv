@@ -1,0 +1,41 @@
+finding,document,pdf_page,label,presence
+WB01,land-rule-3186.pdf,1,extra text-layer date,present
+WB01,land-rule-3186.pdf,1,masthead date in searchable text,present
+WB01,land-notification-3613.pdf,1,later description of publication,present
+WB02,land-rule-3186.pdf,1,previous basis named in deletion,present
+WB02,land-rule-3186.pdf,1,replacement permits Gazette notices,present
+WB02,land-rule-3186.pdf,1,prepublication and response period,present
+WB02,land-notification-2221.pdf,1,earlier conversion date,present
+WB02,land-third-amendment-bill-2017.pdf,2,explanatory statement describes a one-time measure,present
+WB02,land-third-amendment-2017.pdf,2,proviso contains no express 2017 date,absent
+WB03,land-deadline-2024.pdf,1,previous receipt deadline,present
+WB03,land-deadline-2024.pdf,1,previous conversion date,present
+WB03,land-notification-3613.pdf,1,changed occurrence cutoff,present
+WB03,land-notification-3613.pdf,1,application receipt and bar,present
+WB03,land-notification-3613.pdf,2,immediate effect,present
+WB04,land-third-amendment-2017.pdf,2,public interest and an order,present
+WB04,land-third-amendment-2017.pdf,2,water body exclusion and other provisions,present
+WB04,land-third-amendment-2017.pdf,2,payment,present
+WB04,land-notification-2221.pdf,2,earlier case-by-case approval,present
+WB04,land-notification-3613.pdf,1,only partial modification,present
+WB05,land-notification-3613.pdf,2,first area band,present
+WB05,land-notification-3613.pdf,2,second area band,present
+WB05,land-notification-3613.pdf,2,rural homestead numbers in table extraction,present
+WB06,finance-final-schedule.pdf,2,two printed upper labels,present
+WB06,finance-final-schedule.pdf,2,upper monthly amounts,present
+WB07,finance-draft-schedule.pdf,4,draft start for Part C,present
+WB07,finance-final-schedule.pdf,4,final start for salaries and Part B,present
+WB07,finance-final-schedule.pdf,4,final start for Part C and other Part A entries,present
+WB08,finance-final-schedule.pdf,3,factory registration under the old Act,present
+WB08,osh-code.pdf,76,factories statute on repeal list,present
+WB08,osh-code.pdf,77,saved action and corresponding provisions,present
+WB08,osh-commencement.pdf,9,OSH commencement,present
+WB09,finance-2026-act.pdf,3,enacted notice number,present
+WB09,finance-final-schedule.pdf,1,cites enactment in Part I,present
+WB09,finance-2026-act.pdf,4,section 3(2A) inserted,present
+WB09,finance-final-schedule.pdf,1,invokes the Schedule power,present
+WB10,panchayat-february-bill.pdf,1,Bill publication,present
+WB10,panchayat-february-bill.pdf,2,appointment of a commencement date,present
+WB10,panchayat-february-bill.pdf,2,Gram Panchayat casual vacancy,present
+WB10,panchayat-february-bill.pdf,2,Panchayat Samiti casual vacancy,present
+WB10,panchayat-february-bill.pdf,2,Zilla Parishad casual vacancy,present

@@ -1,0 +1,24 @@
+finding,document,pdf_page,label,pattern,expect
+PA01,odisha-town-planning-act.pdf,1,Area-specific commencement power,"\(3\) It shall come into force in the whole or any part of any Municipality.*Notification, appoint",present
+PA01,odisha-bargarh-commencement.pdf,1,Gazette No. 1141 and the appointed date,"No\. 1141.*JULY 19, 2014.*appoint the 11th July 2014 to be the date on which the said Act shall come into force",present
+PA01,odisha-bargarh-commencement.pdf,2,Department notification No. 13862,13862.T\.P\.-Dev\.-83/2014-HUD,present
+PA02,odisha-town-planning-act.pdf,33,Declaration and consequent appointment,\(1\) The State Government may by Notification declare.*\(2\) The State Government shall thereupon appoint an officer,present
+PA02,odisha-bargarh-appointment.pdf,1,Gazette No. 1142 and appointment No. 13866,"No\. 1142.*JULY 19, 2014.*The 11th July 2014.*do hereby appoint.*No\. 13866",present
+PA02,odisha-bargarh-declaration.pdf,1,Gazette No. 1143 and declaration No. 13869,"No\. 1143.*JULY 19, 2014.*The 11th July 2014.*do hereby declare.*No\. 13869",present
+PA03,odisha-town-planning-act.pdf,10,Ordinary delegation and section 24 exception,"26 - Delegation of certain functions.*order in writing.*except those conferred or imposed upon or vested in him by Sections 15, 17, 21, 24, 105, 109, 111 and 134",present
+PA03,odisha-bargarh-adaptation.pdf,1,Gazette No. 1144 invokes section 80(4)(a),"No\. 1144.*JULY 19, 2014.*Clause \(a\) sub-section \(4\) of Section 80",present
+PA03,odisha-bargarh-adaptation.pdf,2,Adaptation removes the delegation exceptions,"In Section 26.*under him.*except those conferred or imposed upon or vested in him by Sections 15, 17, 21, 24, 105, 109, 111 and 134.*shall be omitted",present
+PA04,odisha-town-planning-act.pdf,28,Odisha acquisition and modification provisions,"63 - Power to acquire land under the Land Acquisition Act, 1894.*64 - Notification of the Land Acquisition Act, 1894",present
+PA04,meghalaya-transfer-of-land-act.pdf,2,Meghalaya compensation by reference to the 1894 Act,"4A\.Where.*compensation in accordance with the principle specified in the Land Acquisition.*Act, 1894",present
+PA04,land-acquisition-2013-current.pdf,8,Commencement of the 2013 Act,"1st January 2014, vide Notifn\. No\. 3729\(E\)",present
+PA04,land-acquisition-2013-current.pdf,47,Repeal and the General Clauses Act saving,"114\. Repeal and saving.*\(1\) The Land Acquisition Act, 1894 \(1 of 1894\) is hereby repealed.*\(2\).*section 6 of the General Clauses Act",present
+PA05,odisha-town-planning-act.pdf,44,Draft consideration and publication,127 - Procedure for making Rules.*being not earlier than fifteen days.*finally published in the Gazette,present
+PA05,odisha-town-planning-act.pdf,44,Assembly laying applies to section 125 rules,Rules made under Section 125 shall be laid as soon as possible before the Orissa Legislative Assembly for a period of fourteen days,present
+PA06,odisha-entry-tax-act.pdf,6,Original section 6 exemption power,6\. The State Government may by notification.*class of person.*oharity or racial services,present
+PA06,odisha-entry-tax-act.pdf,23,Act 2 of 2004 adds the public-interest goods exemption,Amendment of Section 6.*4\. In Section 6.*levy of tax.*any scheduled goods.*in the public interest,present
+PA07,kerala-single-window-amendment-2019.pdf,6,2019 substitution of section 5(4),Designated Authority of the industrial area concerned shall be the convener.*private park.*declared as Industrial Area by the Government.*District Industries Centre of the district concerned shall be the Convener,present
+PA07,kerala-single-window-act.pdf,36,2024 special-invitee provision,Chief Executive Officer of the private park concerned shall be a special invitee,present
+PA08,meghalaya-transfer-of-land-act.pdf,2,Written decisions and deemed sanction after six months,"Every order granting or refusing sanction shall be in writing.*If no order is passed by the Competent Authority.*within six months, it shall be deemed that sanction has been accorded",present
+PA08,meghalaya-transfer-of-land-rules.pdf,2,Rule 6(4) counts from receipt by the authority,period of six months shall be counted from the date from which the application is received by the Competent Authority,present
+PA09,meghalaya-transfer-of-land-act.pdf,4,Lender security exemption and onward-transfer proviso,\(a\) Any transfer of land as security.*notification.*not transfer any land to a non-tribal except with the previous sanction,present
+PA09,meghalaya-jowai-bank-notice-2025.pdf,32,Jowai bank designation in the 11 December 2025 Gazette,specify The Jowai Co-operative Urban Bank Ltd\. as a Banking Company for the purpose of Clause\(a\) of Section 11,present

@@ -1,0 +1,117 @@
+finding,document,pdf_page,label,pattern,expect
+0,succession-act-june2026.pdf,1,India Code consolidation date,"As on the 19th June, 2026",present
+1,succession-repeal-2025.pdf,7,Enacted deletion from section 3,"figures .[, ]*213. shall be omitted",present
+1,succession-act-june2026.pdf,17,Remaining printed reference in section 3,"212\s*6?\[, 213\] and 215",present
+1,succession-act-june2026.pdf,17,Footnote records removal,"figures .[, ]*213. omitted by Act 37 of 2025",present
+2,succession-repeal-2025.pdf,7,Section 370(2)(b) deletion,clause \(\s*b\) shall be omitted,present
+2,succession-act-june2026.pdf,91,Surviving section 212 letters restriction,"by section 212.{0,24}to be established by letters of administration",present
+2,succession-act-june2026.pdf,91,Indian Christian proviso,effects of a deceased Indian Christian,present
+3,succession-repeal-2025.pdf,7,Section 213 itself omitted,section 213 shall be omitted,present
+3,succession-act-june2026.pdf,67,Consolidation annotates amended commencement,w\.e\.f\. 20-12-2025,present
+3,succession-jk-chopra-2026.pdf,12,Former testamentary-right bar described,no right as executor or legatee can be established,present
+4,succession-jk-reorganisation-2019.pdf,39,The central Act extended as whole,"50\. The Indian Succession Act, 1925\. Extended as whole",present
+4,succession-act-june2026.pdf,17,Definition still names former State exclusion,territory of India excluding the State of Jammu and Kashmir,present
+5,succession-jk-chopra-2026.pdf,13,Act number in quoted earlier decision,Vide Act No\. 39 of 2025,present
+6,succession-jk-chopra-2026.pdf,18,Revision dismissed,"Civil Revision Petition is, accordingly, dismissed",present
+6,succession-jk-chopra-2026.pdf,18,Merits preserved for trial,uninfluenced by any observation made herein,present
+7,succession-act-june2026.pdf,68,Decree and execution,"proceed, upon an application.{0,105}to execute against such a debtor",present
+7,succession-act-june2026.pdf,68,Agricultural-land amounts excluded,"any debt except rent, revenue or profits",present
+8,succession-act-june2026.pdf,68,Former certificate section numbers,"section 31 or section 32 of the Administrator General.s Act, 1913",present
+8,succession-agra-1963-official.pdf,22,1963 Act repealed the 1913 Act,"Administrator-General.s Act, 1913, is hereby repealed",present
+8,succession-gca-1897-official.pdf,10,Successor-reference qualifying intention,unless a different intention appears,present
+9,succession-act-june2026.pdf,83,Commission ties the rate to the old Act,rate than that for the time being fixed in respect of the Administrator-General,present
+9,succession-act-june2026.pdf,96,Savings still names 1913 statute,"affect the Administrator General.s Act, 1913",present
+10,succession-act-june2026.pdf,18,Persons outside Part II,This Part shall not apply if the deceased was a Hindu,present
+10,succession-act-june2026.pdf,18,Movable property uses domicile,law of the country in which such person had his domicile,present
+11,succession-act-june2026.pdf,27,Schedule III selects applicable provisions,set out in Schedule III,present
+11,succession-act-june2026.pdf,28,Marriage proviso,marriage shall not revoke any such will or codicil,present
+11,succession-act-june2026.pdf,31,Power-of-appointment exception,except a will made in exercise of a power of appointment,present
+12,succession-act-june2026.pdf,29,Two or more attesting witnesses,attested by two or more witnesses,present
+12,succession-act-june2026.pdf,29,Separate attendance permitted,not be necessary that more than one witness be present at the same time,present
+13,succession-registration-dspace.pdf,28,Wills may be presented any time,at any time be presented for registration,present
+13,succession-evidence-bsa.pdf,31,Registered-document shortcut excludes wills,not being a will,present
+14,succession-evidence-bsa.pdf,31,Condition when witness cannot be found,no such attesting witness can be found,present
+14,succession-evidence-bsa.pdf,32,Witness denies or fails to recollect,denies or does not recollect,present
+15,succession-evidence-bsa.pdf,10,Commencement date,"1st day of July, 2024",present
+15,succession-evidence-bsa.pdf,51,Pending proceedings continue under old evidence Act,"if, immediately before the date on which this Adhiniyam comes into force",present
+16,succession-act-june2026.pdf,30,Oral privileged will,or may be made by word of mouth,present
+16,succession-act-june2026.pdf,30,One-month rule after entitlement ceases,expiration of one month after the testator,present
+17,succession-act-june2026.pdf,31,Revoking destruction requires intent,with the intention of revoking the same,present
+17,succession-act-june2026.pdf,31,Visible alteration needs like execution,unless such alteration has been executed in like manner,present
+18,succession-evidence-bsa.pdf,23,Final competent probate order,"final judgment, order or decree of a competent Court",present
+18,succession-evidence-bsa.pdf,23,Conclusive proof provision,conclusive proof,present
+19,succession-bombay-notice-2026.pdf,1,Testamentary notice for unknown heir whereabouts,whereabouts of the legal heirs,present
+19,succession-bombay-notice-2026.pdf,1,Publication alternative,publish Citation / Notice,present
+20,succession-act-june2026.pdf,83,Immovable property administrator restrictions,previous permission of the Court,present
+21,succession-act-june2026.pdf,70,Executor appointment required for probate,Probate shall be granted only to an executor appointed by the will,present
+21,succession-act-june2026.pdf,71,Letters to universal or residuary legatee,an universal or a residuary legatee may be admitted to prove the will,present
+22,succession-act-june2026.pdf,70,Letters relation back,moment after his death,present
+22,succession-act-june2026.pdf,70,Damage excluded from validation,diminution or damage of the intestate.s estate,present
+22,succession-act-june2026.pdf,70,Probate validates executor's intermediate acts,renders valid all intermediate acts of the executor,present
+23,succession-act-june2026.pdf,74,Just cause for revocation,revoked or annulled for just cause,present
+23,succession-act-june2026.pdf,74,Concealment of a material matter,concealing from the Court something material,present
+24,succession-act-june2026.pdf,70,Competent outside-State court,court of competent jurisdiction situated beyond the limits of the State,present
+24,succession-act-june2026.pdf,70,Authenticated copy needed,properly authenticated copy of the will,present
+25,succession-act-june2026.pdf,75,Section 57 exception and local limits,Except in cases to which section 57 applies,present
+25,succession-act-june2026.pdf,75,Government authorisation,authorised it so to do,present
+26,succession-act-june2026.pdf,84,Inventory deadline after grant,within six months from the grant,present
+26,succession-act-june2026.pdf,84,Account deadline after grant,within one year from the grant,present
+27,succession-act-june2026.pdf,81,Contentious matter takes suit form,"as nearly as may be, the form of a regular suit",present
+27,succession-act-june2026.pdf,81,Applicant as plaintiff,"petitioner for probate or letters of administration, as the case may be, shall be the plaintiff",present
+28,succession-act-june2026.pdf,92,Ordinarily resided at death,deceased ordinarily resided at the time of his death,present
+28,succession-act-june2026.pdf,92,Property location alternative,had no fixed place of residence,present
+29,succession-act-june2026.pdf,93,Prima facie best title,prima facie the best title,present
+29,succession-act-june2026.pdf,95,Later suit can try same question,shall be held to bar the trial of the same question,present
+30,succession-act-june2026.pdf,93,Extension to other debt or security,extend the certificate to any debt or security not originally specified,present
+30,succession-act-june2026.pdf,94,Good-faith protection actual certificate scope,"dealings had, in good faith in respect of such debts or securities",present
+31,succession-act-june2026.pdf,68,Prior certificate superseded,deemed to supersede any certificate,present
+31,succession-act-june2026.pdf,68,Substitution on application,on applying to the Court in which the suit or proceeding is pending,present
+32,succession-act-june2026.pdf,95,Appeal from District Judge,an appeal shall lie to the High Court,present
+32,succession-act-june2026.pdf,96,Invested inferior court's appeal,an appeal from an order of an inferior court,present
+33,hindu-succession-act-june2026.pdf,5,Scheduled Tribe excluded absent notification,nothing contained in this Act shall apply to the members of any Scheduled Tribe,present
+33,succession-tribal-ramcharan-2025.pdf,9,Accrued rights saved despite repeal,became crystallized and would not be affected,present
+34,succession-vineeta-sharma-2020.pdf,119,Father need not be living,father coparcener should be living as on 9\.9\.2005,present
+34,succession-vineeta-sharma-2020.pdf,119,Status on daughters born before or after,daughter born before or after,present
+35,hindu-succession-act-june2026.pdf,8,Before 20 December 2004 cutoff,"effected before the 20th day of December, 2004",present
+35,succession-vineeta-sharma-2020.pdf,120,Exceptional partition based on public documents,supported by public documents,present
+36,succession-may-2026-partition.pdf,26,Prior independent section 8 devolution,his property devolves under Section 8 on all Class I heirs,present
+36,succession-may-2026-partition.pdf,49,Previously accrued right independent of 2005 Amendment,independent of the 2005 Amendment,present
+37,hindu-succession-act-june2026.pdf,10,Widows together take one share,all the widows together,present
+37,hindu-succession-act-june2026.pdf,10,Predeceased parent's branch unit,shall take between them one share,present
+38,hindu-succession-act-june2026.pdf,11,Restricted estate under instrument,prescribe a restricted estate,present
+38,succession-tej-bhan-official-2024.pdf,20,Larger bench reference,constituting an appropriate larger bench,present
+39,hindu-succession-act-june2026.pdf,11,Second entry husband's heirs,"secondly, upon the heirs of the husband",present
+39,hindu-succession-act-june2026.pdf,11,Third entry parents,"thirdly, upon the mother and father",present
+40,hindu-succession-act-june2026.pdf,11,Parent-source inherits to father's heirs,but upon the heirs of the father,present
+40,hindu-succession-act-june2026.pdf,11,Husband and father-in-law source limit,from her husband or from her father-in-law,present
+41,hindu-succession-act-june2026.pdf,12,Kerala source-triggered clause,any property inherited by a female Hindu from her pre-deceased son,present
+41,hindu-succession-act-june2026.pdf,12,Recipient is that son's heirs,ceased son from whom she inherited the property,present
+42,hindu-succession-act-june2026.pdf,12,Rule 3 uses an immediate-after-death fiction,immediate\s*ly after the intestate\s*.s death,present
+43,hindu-succession-section15-nov2025.pdf,11,PIL merits left open,leave that question open,present
+43,hindu-succession-section15-apr2026.pdf,15,April settlement disposition,Writ Petition is disposed of in terms of the MOU,present
+43,hindu-succession-section15-apr2026.pdf,17,Savita petitioner death distinguished,she has died during the pendency,present
+44,hindu-succession-act-june2026.pdf,12,Absent express rule per capita applies,save as otherwise expressly provided,present
+44,hindu-succession-act-june2026.pdf,12,Tenants in common,tenants-in-common,present
+45,hindu-succession-act-june2026.pdf,13,Murder or abetment disqualification,commits murder or abets the commission of murder,present
+45,hindu-succession-act-june2026.pdf,13,Deemed prior death,as if such person had died before the intestate,present
+46,hindu-succession-act-june2026.pdf,13,Post-conversion birth,children born to him or her after such conversion,present
+46,hindu-succession-act-june2026.pdf,13,Status at opening exception,unless such children or descendants are Hindus,present
+47,hindu-succession-act-june2026.pdf,12,Gestation and live birth,in the womb at the time of the death of an intestate and who is subsequently born alive,present
+47,hindu-succession-act-june2026.pdf,12,Vesting date,effect from the date of the death of the intestate,present
+48,succession-jose-coutinho-2019.pdf,1,Outside Goa in India question,property of a Goan situate outside Goa in India,present
+48,succession-jose-coutinho-2019.pdf,30,Opinion that Goan Code governs succession,which shall govern the rights of succession,present
+49,succession-goa-amendment-2022.pdf,4,Spouse item inserted after descendants,"after item \(i\), the following item shall",present
+49,succession-goa-amendment-2023.pdf,12,Spouse expressly before ascendants,\(ii\) on the surviving spouse,present
+49,succession-goa-amendment-2023.pdf,12,Deemed commencement,"21st day of December, 2016",present
+49,succession-goa-amendment-2023.pdf,12,Crystallized rights saved,got crystallized before the enactment,present
+50,succession-goa-amendment-2024.pdf,2,Mandatory inventory bars notarial route,require that mandatory inventory,present
+50,succession-goa-amendment-2024.pdf,2,Specified failures in section 319,not comply with the provisions of,present
+50,succession-goa-commencement-2024.pdf,2,2024 amendment commencement,"15th day of October, 2024",present
+51,succession-goa-amendment-2024.pdf,4,Publication target,publish within 15 days,present
+51,succession-goa-amendment-2024.pdf,4,Thirty days from extract publication,within 30 days of the publication,present
+51,succession-goa-amendment-2024.pdf,4,Challenge within limitation retained,challenge the deed of declaration within,present
+52,succession-uttarakhand-commencement.pdf,2,Appointed commencement of Uttarakhand Code,"27.{0,4}[Jl]anuary,\s*2025",present
+54,succession-uttarakhand-rules-2025.pdf,82,Ordinary registration includes authorised person,testator or a person authorized to register a Will/Codicil,present
+54,succession-uttarakhand-rules-2025.pdf,82,Other online statements are testator-only,registered only by the testator,present
+55,succession-agra-1963-official.pdf,13,First threshold has ten lakhs,"exceed in the whole.{0,40}lakhs",present
+55,succession-agra-1963-official.pdf,13,Second threshold still has fifty thousand,value not exceeding in the whole fifty thousand rupees,present

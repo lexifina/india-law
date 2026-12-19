@@ -1,0 +1,56 @@
+finding,document,pdf_page,label,pattern,expect
+1,jk-panchayati-historical-1989.pdf,27,Earlier section 61 named the Samvat Code,"61\. Youthful.{0,150}section 562 of the Code of Criminal.{0,35}Samvat",present
+1,jk-state-fourth-2020.pdf,42,General substitution of the CrPC title,"Code of Criminal Procedure, Samvat 1989.{0,470}Code of Criminal Procedure, 1973",present
+1,crpc-1973.pdf,135,The 1973 Code locates probation or admonition in section 360,"360\..{0,60}Order to release on probation of good conduct or after admonition",present
+1,crpc-1973.pdf,166,Final numbered section of the named Code,484\.\s*Repeal and savings,present
+1,bnss-2023.pdf,124,The corresponding 2023 Sanhita provision is section 401,401\.\s*\(1\) When any person not under twenty-one years,present
+1,bnss-2023.pdf,156,New Sanhita repeals the 1973 Code,"531\.\s*\(1\) The Code of Criminal Procedure,\s*1973 is hereby repealed",present
+1,bnss-commencement.pdf,2,General commencement on 1 July 2024,"appoints the 1\s*st day of July,\s*2024",present
+2,ladakh-central-and-state-second-2020.pdf,7,Adaptation proceeds from section 3 directly to section 4,"Section\s+3\s*\.\s*-.{0,125}Section\s+4\s*\.\s*-",present
+2,ladakh-central-and-state-second-2020.pdf,8,Refusal route invokes section 3A,"section 3A, the Registrar shall refuse to register the change of name",present
+2,ladakh-central-and-state-second-2020.pdf,8,Direction after registration invokes the same target,"provisions of section 3A\), the Registrar may, after hearing",present
+3,jk-central-second-and-state-third-2020.pdf,15,English identifier gives 1996,"SALES PROMOTION EMPLOYEES ACT,\s*1976\s*\(11 of 1996\)",present
+3,jk-central-second-and-state-third-2020.pdf,8,Hindi identifier gives 1976,\(1976 का 11\),present
+3,ladakh-central-and-state-2020.pdf,71,Ladakh English identifier gives 1976,"SALES PROMOTION EMPLOYEES \(CONDITIONS OF SERVICE\) ACT,\s*1976\s*\(11 of 1976\)",present
+3,osh-code-enacted.pdf,74,Central repeal list records Act 11 of 1976,"Sales Promotion Employees \(Conditions of Service\) Act,\s*1976\s*\(11 of 1976\)",present
+4,jk-central-second-and-state-third-2020.pdf,10,Jammu and Kashmir English compounding trigger,"section 24 may, either before or after the institution of the persecution",present
+4,jk-central-second-and-state-third-2020.pdf,4,Hindi compounding trigger refers to prosecution,ऄजभयोजन संजस्ट्थत करने के पूिग या ईसके पश्चात्,present
+4,ladakh-central-and-state-2020.pdf,63,Ladakh English compounding trigger,"section 24 may, either before or after the institution of the persecution",present
+5,jk-central-second-and-state-third-2020.pdf,11,Older Contract Labour repeat rule has a more-than-three cutoff,offences of the same nature committed by the same offender for more than three occasions shall not be compoundable,present
+5,ladakh-central-and-state-2020.pdf,63,Counterpart repeat rule in the Ladakh adaptation,offences of the same nature committed by the same offender for more than three occasions shall not be compoundable,present
+5,osh-code-enacted.pdf,60,Later repeat rule tests the earlier outcome within three years,"second or subsequent time within a period of three years.{0,180}earlier compounded.{0,90}earlier convicted",present
+6,osh-commencement.pdf,1,The Code comes into force on 21 November 2025,"appoints the 21\s*st day of November,\s*2025",present
+6,osh-code-enacted.pdf,74,Contract Labour and Sales Promotion enactments are listed for repeal,"Contract Labour \(Regulation and Abolition\) Act,\s*1970.{0,175}Sales Promotion Employees \(Conditions of Service\) Act,\s*1976",present
+6,osh-code-enacted.pdf,75,Continuation is limited to compatible legacy instruments,shall remain in force to the extent they are not contrary to the provisions of this Code,present
+7,ladakh-central-and-state-2020.pdf,70,Ladakh clock starts in January 2020,"period of one year commencing from 1st day of the January,\s*2020",present
+7,jk-central-second-and-state-third-2020.pdf,14,Jammu and Kashmir clock starts on 31 October 2020,"period of one year commencing from the 31\s*st October,\s*2020",present
+8,jk-central-second-and-state-third-2020.pdf,14,Former register and qualification were both required,"Pharmacy Act,\s*2011\s*\(1955 A\.D\)\s*and possesses.{0,65}qualification prescribed",present
+8,pharmacy-amendment-2023.pdf,1,Parliament provides qualification as an alternative,"Pharmacy Act,\s*2011 or possesses qualification",present
+8,pharmacy-amendment-bill-2023.pdf,30,Bill explains the previously unregistered class,"notification created an ambiguity.{0,260}approved qualification",present
+9,jk-central-second-and-state-third-2020.pdf,14,Jammu and Kashmir inserted 32C after section 32,"After section 32, insert.{0,175}32C\. Notwithstanding",present
+9,ladakh-central-and-state-2020.pdf,70,Ladakh inserted 32C after section 32B,"After section 32B, insert.{0,180}32C\..{0,25}Notwithstanding",present
+9,pharmacy-amendment-2023.pdf,1,Parliament inserts 32C and supplies a fresh year,"After section 32B.{0,240}32C\. Notwithstanding.{0,1050}one year from the commencement",present
+10,jk-central-first-2020.pdf,37,Census construction clause omitted in Jammu and Kashmir,"CENSUS ACT,\s*1948.{0,40}Omit Section 2A",present
+10,ladakh-central-and-state-2020.pdf,51,Census construction clause omitted in Ladakh,"CENSUS ACT,\s*1948.{0,50}Section 2A\s*\..{0,9}Omit",present
+10,census-consolidation.pdf,2,National base and territorial amendments appear together,"2A\. Rule of construction.{0,640}Union Territory of Jammu and Kashmir.{0,30}Omit Section 2A",present
+10,census-consolidation.pdf,2,The same consolidation points to the Ladakh order,"Reorganisation \(Adaptation of Central Laws\) Order,\s*2020.{0,15}vide S\.O\. 3774\(E\)",present
+11,jk-central-second-and-state-third-2020.pdf,134,Metropolitan development text prints Central Act 10 of 1987,"General Clauses Act,\s*1897\s*\(10 of 1987\)",present
+11,jk-state-corrigenda-2021.pdf,4,Corrigendum gives Act 10 of 1897,"134\s+8.{0,10}\(10 of 1987\).{0,12}\(10 of 1897\)",present
+12,jk-central-second-and-state-third-2020.pdf,93,Municipal Corporation omission originally selects subsection 8,"in sub-section \(8\), omit.{0,12}or the Legislative Council",present
+12,jk-state-corrigenda-2021.pdf,4,Corrigendum changes subsection 8 to subsection 5,"93\s+17.{0,10}sub-section \(8\).{0,12}sub-section \(5\)",present
+13,jk-state-fourth-2020.pdf,55,Initial instruction puts the age substitution in section 62,"Section 62.{0,15}For.{0,8}fifteen years of age.{0,60}e\s*ighteen years of age",present
+13,jk-state-corrigenda-2021.pdf,5,Corrigendum changes section 62 to section 61,"55\s+28.{0,12}Section 62.{0,12}Section 61",present
+13,jk-panchayati-historical-1989.pdf,27,Earlier print confirms youthful offender and fine recovery addresses,"61\. Youthful.{0,950}62\. Recove.{1,4} of fines",present
+14,ladakh-societies-march-2025.pdf,3,First model notice dates bifurcation in 2010,"separate Union Territory on and from October 31,\s*2010",present
+14,ladakh-societies-second-2025.pdf,3,Republished model notice gives 2019,"separate Union Territory on and from October 31,\s*2019",present
+15,ladakh-societies-march-2025.pdf,1,The circular itself identifies the 2019 Act,"Reorganization Act,\s*2019",present
+15,ladakh-societies-march-2025.pdf,3,First model notice calls it the 2020 Act,Reorganization Act\s*2020,present
+15,ladakh-societies-second-2025.pdf,3,Republished model notice still calls it the 2020 Act,Reorganization Act\s*2020,present
+16,ladakh-central-and-state-second-2020.pdf,6,Existing registration is covered by continuation until supersession,"registration effected.{0,455}unless and until superseded",present
+16,ladakh-societies-march-2025.pdf,2,Circular specifies the December application date and describes cancellation,"December 31,\s*2025.{0,370}shall be deemed cancelled",present
+16,ladakh-societies-second-2025.pdf,4,Model notice expressly acknowledges the savings proviso,"registration effected.{0,445}unless and until superseded",present
+17,pharmacy-amendment-2023.pdf,1,Enacted number differs from Gazette issue number,"NO\. 29 OF 2023.{0,2120}No\. 31\]",present
+18,jk-state-first-2020.pdf,84,Tenancy section 30 gives Act 9 of 1882,"Section 30.{0,400}Indian Contract Act,\s*1872\s*\(9 of 1882\)",present
+18,ladakh-central-and-state-2020.pdf,155,Co-operative membership provision gives Act 21 of 1860,"Section 17.{0,250}Indian Contract Act,\s*1872\s*\(21 of 1860\)",present
+18,ladakh-central-and-state-second-2020.pdf,6,The Act with identifier 21 of 1860 is the Societies Registration Act,"THE SOCIETIES REGISTRATION ACT,\s*1860.{0,15}\(21 of 1860\)",present
+18,ladakh-central-and-state-2020.pdf,176,A separate co-operative entry uses Act 9 of 1872,"Indian Contract Act,\s*1872\s*\(9 of 1872\)",present

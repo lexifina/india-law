@@ -1,0 +1,48 @@
+finding,document,pdf_page,label,presence
+TP01,planning-act-original.pdf,48,Gazette first reference is section 26,present
+TP01,planning-act-cag.pdf,35,CAG first reference is section 36,present
+TP01,planning-act-cag.pdf,37,Section 36 concerns land needed for the plan,present
+TP01,planning-act-cag.pdf,33,Section 26 concerns public notice,present
+TP02,planning-act-original.pdf,49,Act as published references Tamil Nadu Act XXXV of 1958,present
+TP02,planning-act-cag.pdf,36,CAG text retains the 1958 Act,present
+TP02,panchayats-act-direct.pdf,149,Statutory substitution supplies 1994 Act,present
+TP02,panchayats-act-direct.pdf,149,Section 255 repeals 1958 Act,present
+TP03,act-38-commencement.pdf,1,Gazette masthead dated 29 October,present
+TP03,act-38-commencement.pdf,1,28 October is the appointed date,present
+TP03,act-38-commencement.pdf,1,Separate portal notification cites section 47-A(1),present
+TP03,act-30-commencement.pdf,1,2018 Act was appointed to commence December 2019,present
+TP04,act-38-2025.pdf,31,Previous chair is majority-district Collector,present
+TP04,act-38-2025.pdf,31,Member-Secretary rank threshold,present
+TP04,planning-bill-2026.pdf,3,Objects and Reasons lists two full-time posts,present
+TP04,act-14-2026.pdf,2,Act provides for a Government-appointed chair,present
+TP04,act-14-2026.pdf,2,Majority-district Collector remains a member,present
+TP04,act-14-2026.pdf,2,No full-time condition on the amending text page,absent
+TP05,act-38-2025.pdf,34,Statute conditions transition on establishment,present
+TP05,act-38-2025.pdf,34,Prior permission continues until superseded,present
+TP06,act-38-2025.pdf,33,Collector's prior concurrence in wetlands,present
+TP06,act-14-2026.pdf,2,Wet-land Collector proviso omitted,present
+TP06,act-14-commencement.pdf,1,Appointed date is 5 November 2026,present
+TP06,wet-land-rules-2026.pdf,2,Three wet-land no-objection issuers,present
+TP06,wet-land-rules-2026.pdf,2,Old rule 6 omitted,present
+TP07,dry-land-rules-2025.pdf,2,Earlier condition uses a 30-day deadline,present
+TP07,dry-land-rules-november-2025.pdf,2,Rule changes 30 to 21 days,present
+TP07,dry-land-rules-2026.pdf,1,Replacement calls for the Director's own decision,present
+TP07,dry-land-rules-2026.pdf,1,No previous automatic clock in the replacement,absent
+TP08,building-rules-2019.pdf,75,Old rules for an earlier demand letter,present
+TP08,building-rules-2019.pdf,75,Applicant choice while scrutiny is pending,present
+TP08,building-rules-2019.pdf,75,New rules from date of notification,present
+TP08,building-rules-2019.pdf,75,Separate savings for construction under valid plans,present
+TP09,building-rules-2026-october.pdf,1,Definition contains the 18.30 m limit,present
+TP09,building-rules-2026-october.pdf,2,Annexure XXVIII is the third-party route,present
+TP09,building-rules-2026-october.pdf,2,Annex eligibility specifies industrial FSI area,present
+TP09,building-rules-2026-october.pdf,2,Annex eligibility page omits 18.30 m,absent
+TP09,building-rules-2026-december.pdf,1,Self-certification route uses rule 6(1-A),present
+TP10,building-rules-2026-december.pdf,3,Two strict inequalities match the Gazette image,present
+TP11,planning-act-cag.pdf,73,Compilation prints 31 March 2002 in section 113-A,present
+TP12,planning-act-36-2012.pdf,16,Statute includes 1 July 2007,present
+TP12,regularisation-2017.pdf,1,Guidelines repeat the inclusive cutoff,present
+TP13,recital-2018-158.pdf,1,2018 rule amendment prints Act 35 of 1971,present
+TP13,recital-2019-36.pdf,2,First Hosur plan notice prints Act 35 of 1971,present
+TP13,recital-2020-9.pdf,4,Second Hosur plan notice prints Act 35 of 1971,present
+TP13,act-38-2025.pdf,31,Enactment identifies the planning Act as Act 35 of 1972,present
+TP13,recital-2020-9.pdf,5,Another notice in the same issue prints the correct Act year,present

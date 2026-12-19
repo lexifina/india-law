@@ -1,0 +1,17 @@
+notification,published,territory,kind,document,first_pdf_page,last_pdf_page
+1123,2020-03-18,Jammu and Kashmir,central,jk-central-first-2020.pdf,34,67
+1229,2020-03-31,Jammu and Kashmir,state,jk-state-first-2020.pdf,47,94
+1245,2020-04-03,Jammu and Kashmir,state,jk-state-second-2020.pdf,2,2
+3465,2020-10-05,Jammu and Kashmir,central,jk-central-second-and-state-third-2020.pdf,9,15
+3466,2020-10-05,Jammu and Kashmir,state,jk-central-second-and-state-third-2020.pdf,79,136
+3654,2020-10-17,Jammu and Kashmir,state,jk-state-fourth-2020.pdf,42,73
+3774,2020-10-23,Ladakh,central,ladakh-central-and-state-2020.pdf,47,87
+3775,2020-10-23,Ladakh,state,ladakh-central-and-state-2020.pdf,151,208
+3805,2020-10-26,Ladakh,central,ladakh-central-and-state-second-2020.pdf,5,8
+3806,2020-10-26,Ladakh,state,ladakh-central-and-state-second-2020.pdf,13,15
+3807,2020-10-26,Jammu and Kashmir,central,jk-central-third-and-state-fifth-2020.pdf,4,6
+3808,2020-10-26,Jammu and Kashmir,state,jk-central-third-and-state-fifth-2020.pdf,65,111
+2664,2021-07-01,Jammu and Kashmir,corrigendum,jk-state-corrigenda-2021.pdf,2,2
+2665,2021-07-01,Jammu and Kashmir,corrigendum,jk-state-corrigenda-2021.pdf,4,4
+2666,2021-07-01,Jammu and Kashmir,corrigendum,jk-state-corrigenda-2021.pdf,5,5
+2667,2021-07-01,Jammu and Kashmir,corrigendum,jk-state-corrigenda-2021.pdf,7,8

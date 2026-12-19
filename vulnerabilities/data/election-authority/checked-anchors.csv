@@ -1,0 +1,84 @@
+finding,document,pdf_page,label,presence
+EL01,e.1957.1013.pdf,1,Text layer contains the misread year,present
+EL01,e.1959.233.pdf,2,Text layer contains the misread year,present
+EL01,e.1971.498.pdf,1,Text layer contains the misread year,present
+EL01,e.1956.220.pdf,1,Text layer contains the misread year,present
+EL02,e.1971.617.pdf,1,Printed Act number gives 1051,present
+EL02,e.1956.208.pdf,1,Assam by-election recital gives the Act number as XLII,present
+EL02,e.1956.208.pdf,1,Companion returning officer notice gives XLIII,present
+EL02,representation-1951-legislative.pdf,8,Enacted identity is Act 43 of 1951,present
+EL03,goa-egaz-2324-12-sii.pdf,1,Section number and bracketed suffix,present
+EL03,goa-egaz-2324-26-sii.pdf,1,Section number and bracketed suffix,present
+EL03,goa-egaz-2324-30-sii.pdf,1,Section number and bracketed suffix,present
+EL03,goa-egaz-2324-38-sii.pdf,1,Section number and bracketed suffix,present
+EL03,tamilnadu-extraordinary-237-part-v-section-4.pdf,1,Section number and bracketed suffix,present
+EL03,tamilnadu-extraordinary-238-part-v-section-4.pdf,1,Section number and bracketed suffix,present
+EL03,tamilnadu-extraordinary-342-part-v-section-4.pdf,1,Section number and bracketed suffix,present
+EL03,tamilnadu-extraordinary-343-part-v-section-4.pdf,1,Section number and bracketed suffix,present
+EL03,tamilnadu-extraordinary-346-part-v-section-4.pdf,1,Section number and bracketed suffix,present
+EL03,tamilnadu-extraordinary-369-part-v-section-4.pdf,1,Section number and bracketed suffix,present
+EL03,tamilnadu-extraordinary-370-part-v-section-4.pdf,1,Section number and bracketed suffix,present
+EL03,tamilnadu-extraordinary-611-part-v-section-4.pdf,1,Section number and bracketed suffix,present
+EL03,tamilnadu-extraordinary-706-part-v-section-4.pdf,1,Section number and bracketed suffix,present
+EL03,tamilnadu-extraordinary-738-part-v-section-4.pdf,1,Section number and bracketed suffix,present
+EL03,tamilnadu-extraordinary-786-part-v-section-4.pdf,1,Section number and bracketed suffix,present
+EL03,tamilnadu-extraordinary-14-part-v-section-4.pdf,1,Section number and bracketed suffix,present
+EL04,goa-egaz-2324-26-sii.pdf,1,September URL prints October issue,present
+EL04,goa-egaz-2324-30-sii.pdf,1,October URL prints October issue,present
+EL04,retained-goa-september-archive.pdf,1,Archive copy has the same October issue heading,present
+EL05,e.1950.67.pdf,1,Section 22A concerns the first electoral rolls,present
+EL05,e.1956.220.pdf,1,Earlier subsection 22(1) was used to designate a registration officer,present
+EL05,representation-1950-legislative.pdf,14,Replacement section 22 concerns correction of roll entries,present
+EL05,representation-1950-legislative.pdf,14,The 1956 and 1958 changes are separately recorded,present
+EL06,e.1952.269.pdf,2,Tribunal reproduces appointment power,present
+EL06,representation-1951-legislative.pdf,15,1956 amendment substitutes the old sections 12 through 18,present
+EL07,e.1952.423.pdf,1,Original designation uses section 20,present
+EL07,in.gazette.e.1956.637.pdf,5,Enacted amendment shifts designation to section 21,present
+EL07,representation-1951-legislative.pdf,18,Current section 21 gives designation of returning officers,present
+EL07,representation-1951-legislative.pdf,18,Scrutiny restriction on assistant,present
+EL08,e.1951.205.pdf,1,Former subsection 153(1) mentioned,present
+EL08,e.1951.205.pdf,1,President acts under former subsection 153(2),present
+EL08,in.gazette.e.1956.637.pdf,30,Single replacement section 153,present
+EL08,e.1956.621.pdf,1,Amending Act starts on 28 August 1956,present
+EL09,delimitation-act-1952.pdf,7,Original Act gives amendment power in section 10,present
+EL09,delimitation-amendment-1954.pdf,1,Cutoff is attached to correction of census figures,present
+EL09,e.1956.244.pdf,1,April Gazette cites new section 9A,present
+EL10,form-6b-gazette.pdf,1,Gazette form points to rule 26A,present
+EL10,form-6b-eci.pdf,1,ECI form points to rule 26B,present
+EL10,registration-amendment-2022.pdf,29,Rule 26B expressly prescribes Form 6B,present
+EL11,registration-amendment-2022.pdf,29,Amendment rule 7 inserts sub-rule 1A in rule 26,present
+EL11,registration-amendment-2022.pdf,29,Unqualified cross-reference in new rule 26A,present
+EL12,election-laws-amendment-2021.pdf,2,Four qualifying dates,present
+EL12,representation-1950-legislative.pdf,15,Nomination date limits roll updates,present
+EL13,election-laws-amendment-2021.pdf,2,Protection for inability to furnish Aadhaar,present
+EL13,form-6b-eci.pdf,1,Form uses a no-Aadhaar option,present
+EL13,aadhaar-voluntary-order-2023.pdf,2,Court records that submission is not mandatory,present
+EL13,registration-amendment-2022.pdf,49,Initial intimation date,present
+EL13,CG-DL-E-21032023-244533.pdf,2,Extended date,present
+EL14,representation-1950-legislative.pdf,14,Existing roll continues during special revision,present
+EL14,election-rules-compendium.pdf,16,Rule 21A supplies deletion procedure before final publication,present
+EL14,bihar-roll-judgment-2026.pdf,102,Draft omission has no automatic final effect,present
+EL15,election-rules-compendium.pdf,220,Prior public-inspection wording,present
+EL15,election-inspection-rule-2024.pdf,2,Rule limits papers to those specified,present
+EL16,repealing-amending-2025.pdf,2,Savings preserve incorporated wording,present
+EL16,repealing-amending-2025.pdf,4,Repeal schedule lists the 2021 election amendment,present
+EL17,representation-1951-indiacode.pdf,15,Membership disqualification still prints IPC sections,present
+EL17,representation-1951-indiacode.pdf,18,Voting disqualification still prints IPC sections,present
+EL17,bns-2023.pdf,51,Successor numbering concerns bribery and undue influence,present
+EL17,criminal-code-reference-order-2024.pdf,2,Order directs reading corresponding new provisions,present
+EL18,representation-1951-indiacode.pdf,45,Election petition trial still names the former Evidence Act,present
+EL18,bsa-act-2023.pdf,45,Pending proceedings saved under the former evidence law,present
+EL18,bsa-commencement.pdf,2,New evidence law begins July 2024,present
+EL19,election-commissioners-enacted-2023.pdf,1,Assent on 28 December 2023,present
+EL19,CG-DL-E-02012024-251063.pdf,1,Operative date specified in notification,present
+EL20,representation-1951-legislative.pdf,18,Section 21 is followed by an unnumbered paragraph,present
+EL20,representation-1951-indiacode.pdf,21,Current India Code consolidation also has no number after the heading,present
+EL20,tamilnadu-extraordinary-7-part-v-section-4.pdf,1,Gazette cites subsection 1 of section 21,present
+EL20,tamilnadu-extraordinary-1-part-v-section-4.pdf,1,Gazette cites subsection 1 of section 21,present
+EL20,tamilnadu-extraordinary-116-part-v-section-4.pdf,1,Gazette cites subsection 1 of section 21,present
+EL20,tamilnadu-extraordinary-114-part-v-section-4.pdf,1,Gazette cites subsection 1 of section 21,present
+EL20,tamilnadu-extraordinary-868-part-v-section-4.pdf,1,Gazette cites subsection 1 of section 21,present
+EL20,tamilnadu-extraordinary-62-part-v-section-4.pdf,1,Gazette cites subsection 1 of section 21,present
+EL20,tamilnadu-extraordinary-1-part-v-section-4.pdf,1,Gazette reverses the Act number and year,present
+EL20,tamilnadu-extraordinary-116-part-v-section-4.pdf,1,Gazette reverses the Act number and year,present
+EL20,tamilnadu-extraordinary-868-part-v-section-4.pdf,1,Gazette reverses the Act number and year,present

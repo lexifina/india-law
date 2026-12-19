@@ -1,0 +1,21 @@
+document,source_url,sha256,pdf_pages,text_method
+delhi-act-egazette.pdf,https://egazette.gov.in/WriteReadData/2026/271875.pdf,eee51448321e2b7fd70b76abf9ed444884c1aa6771ac5a8ab93d23e05e77a99a,1-36,pypdf plain
+delhi-bill-egazette.pdf,https://egazette.gov.in/WriteReadData/2026/269273.pdf,d065b51668f7429743b762d601e8c43b3044b8abffa57e84f6e288005c16f446,32-53,pypdf plain
+delhi-presidential-assent.pdf,https://mha.gov.in/files/achievements_documents/MMAApril_01062026.pdf,63e3d5aad20b12f2c83ca8b03d7750123bcafd2ca8f85f351a1a885228032452,1,pypdf plain
+delhi-industrial-principal-department.pdf,https://industries.delhi.gov.in/sites/default/files/generic_multiple_files/act2010.pdf,c0fa5398330618d800d5ebdb2d8f8cf7f9757188bae8eec719221ada54bc705f,"2,32-34",pypdf plain
+delhi-industrial-commencement.pdf,https://industries.delhi.gov.in/sites/default/files/Industries/circulars-orders/notification1_0.pdf,4e3a7c14625c455f1143569befc0fca47124704fc7adc5d95ae4824bd09b4ff7,1,pypdf plain
+delhi-shops-principal-indiacode-content.pdf,https://indiacode.gov.in/server/api/core/bitstreams/956ac45e-8b35-4a9e-8934-28ceb1f8ae8e/content,d54f76c8e7b7418a51ec6c9eb406d8690acb326d722cc309f1cac3d708385564,"2,23-25",pypdf plain
+delhi-electricity-principal-department.pdf,https://power.delhi.gov.in/sites/default/files/inline-files/delhi_electricity_reform_act_2000.pdf,d617172a50d9bcad845805a32d12f388226e942de85eff14d76fd38c836182f8,"1,34-37",pypdf plain
+union-electricity-principal-department.pdf,https://power.delhi.gov.in/sites/default/files/inline-files/theelectricityact_2003.pdf,45c5c3dac88c4d3f17b8446c8e51d67a149ae1a8e673235be0d00190aef62aaf,82-84,pypdf plain
+union-jan-vishwas-2026-egazette.pdf,https://egazette.gov.in/WriteReadData/2026/271642.pdf,d38327aac56a1dd06d44caed79eba8c328c82d981f9060edb6f8232176fb3ea6,"1,123-125",pypdf plain
+union-electricity-jv-commencement.pdf,https://egazette.gov.in/WriteReadData/2026/272680.pdf,da209282f263c946246890fa091c1e8f6b79dc91f70f3c2fc9cea2109764617c,1-2,pypdf plain
+bharatiya-nyaya-sanhita-2023-egazette.pdf,https://egazette.gov.in/WriteReadData/2023/250883.pdf,67c92f7869420685e6cdc29b1bdde19fff91312b10241b3ed3e1163c5399600b,"1,4",pypdf plain
+bharatiya-nagarik-suraksha-sanhita-2023-egazette.pdf,https://egazette.gov.in/WriteReadData/2023/250884.pdf,5e60e2afe30d0fe7eca4f8126301146b76c86a444e690581f81eb564843517fe,"1,68,118",pypdf plain
+delhi-bed-and-breakfast-tourism-principal.pdf,https://tourism.delhi.gov.in/sites/default/files/tourism/generic_multiple_files/bed_breakfast_act_2007.pdf,f58d8447a72c0136038eab63cdeece79ef95074ba23bdde7c60427bbe057fe03,2-4,macOS Vision English OCR
+delhi-bed-and-breakfast-repeal.pdf,https://egazette.gov.in/WriteReadData/2026/275928.pdf,9631cca66d8d67ac49d57e7a6622dbd39fc6ac6160ee51a69a7b017d25f6e1f9,1-3,pypdf plain
+delhi-bed-and-breakfast-repeal-bill.pdf,https://egazette.gov.in/WriteReadData/2026/275529.pdf,a7d3aec2c0ffd2795fda1471b700b777ae96ed698a29bbe0c6fd0c2ce1c99443,5-6,pypdf plain
+delhi-agricultural-markets-principal-apmc.pdf,https://www.apmcazadpurdelhi.com/assets/uploads/acts/act_1998.pdf,b0389664b93a7da0b0da16a94ea904cf66e6b64b770735d13556ed061b154ce0,"7,47,50,54,57",macOS Vision English OCR
+delhi-water-principal-gazette.pdf,https://prsindia.org/files/bills_acts/acts_states/delhi/1998/1998Delhi4.pdf,7c6d00050ce06a30729f077437590a361d5c66ee6b94289c913a7cb96a6bb9ed,18-19,macOS Vision English OCR
+delhi-professional-colleges-principal.pdf,https://delhi.gov.in/sites/default/files/centralized-cos/dpci_act_2007_compressed.pdf,ab6487f79772e9017d8c3cb623c951f507cbcbaf6df89d8c960bfe2163f2ba4a,"1-2,7,10-11",pypdf plain
+delhi-diploma-level-principal.pdf,https://prsindia.org/files/bills_acts/acts_states/delhi/2007/Act%20No.%207%20of%202007%20Delhi.pdf,8a93536066a8b2542d7ad4a0b58d18f6ac4a407cb9b7ec125e4fcba14fe2ffb1,"2-3,7,11",macOS Vision English OCR
+delhi-act-dtte.pdf,https://tte.delhi.gov.in/sites/default/files/TTE/circulars-orders/document_btc_0.pdf,a519974832996c8565118e2216fc841ed3a3af9d86d71e2c7cef954a269fc511,35-37,pypdf plain

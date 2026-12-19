@@ -1,0 +1,44 @@
+finding,document,pdf_page,label,pattern,expect
+1,ladakh-jan-vishwas-2026.pdf,2,Ladakh uses maximum even where a minimum is specified,"\(a\) the maximum amount of penalty, where a minimum amount is specified",present
+1,ladakh-jan-vishwas-2026.pdf,2,Ladakh also uses maximum for a maximum-only penalty,"\(b\) the maximum amount of penalty, where no minimum amount is specified",present
+1,andaman-nicobar-jan-vishwas-2026.pdf,2,Andaman and Nicobar uses minimum for a range,"\(a\) the minimum amount of penalty, where a minimum amount is specified",present
+1,dadra-nagar-haveli-daman-diu-jan-vishwas-2026.pdf,2,Dadra and Nagar Haveli and Daman and Diu uses minimum for a range,"\(a\) the minimum amount of penalty, where a minimum amount is specified",present
+1,lakshadweep-jan-vishwas-2026.pdf,2,Lakshadweep uses minimum for a range,"\(a\) the minimum amount of penalty, where a minimum amount is specified",present
+1,union-jan-vishwas-act-2026.pdf,2,Parliament's comparator refers to the minimum,increased by ten per cent\. of the minimum amount,present
+1,lakshadweep-jan-vishwas-2026.pdf,9,Defacement entry contains a five thousand to twenty-five thousand range,penalty of not less than five thousand rupees but which may extend to twenty-five thousand rupees,present
+2,andaman-nicobar-jan-vishwas-2026.pdf,2,Administrator appoints the date in Andaman and Nicobar,"It shall come into force on such date as the Administrator.{0,130}different dates may be appointed",present
+2,dadra-nagar-haveli-daman-diu-jan-vishwas-2026.pdf,1,Administrator appoints the date in Dadra and Nagar Haveli and Daman and Diu,"It shall come into force on such date as the Administrator.{0,130}different dates may be appointed",present
+2,lakshadweep-jan-vishwas-2026.pdf,1,Administrator appoints the date in Lakshadweep,"It shall come into force on such date as the Administrator.{0,130}different dates may be appointed",present
+2,ladakh-jan-vishwas-2026.pdf,2,Administrator appoints the date in Ladakh,"It shall come into force on such date as the Administrator.{0,130}different dates may be appointed",present
+2,ladakh-jan-vishwas-2026.pdf,2,Revision refers to the commencement of the regulation,after the expiry of every three years from the date of commencement of this Regulation,present
+1,ladakh-jan-vishwas-2026.pdf,2,Special penalty revision provision applies in its own enactment,"if any enactment mentioned in the Schedule provides the manner of revision of penalties therein, only the said provision shall be applicable",present
+3,andaman-nicobar-jan-vishwas-2026.pdf,2,Andaman savings cover past acts and accrued rights,"anything already done or suffered, or any right, title, obligation or liability already acquired",present
+3,dadra-nagar-haveli-daman-diu-jan-vishwas-2026.pdf,2,Dadra and Nagar Haveli and Daman and Diu saves past matters,"anything already done or suffered, or any right, title, obligation or liability already acquired",present
+3,lakshadweep-jan-vishwas-2026.pdf,2,Lakshadweep saves past matters,"anything already done or suffered, or any right, title, obligation or liability already acquired",present
+3,ladakh-jan-vishwas-2026.pdf,2,Ladakh saves past matters and bars revival,"anything already done or suffered, or any right, title, obligation or liability already acquired",present
+4,ladakh-jan-vishwas-2026.pdf,27,Raw text extracts F and identifies new paragraph d,"In section 244, in sub-section \(1\), after clause \(F\).{0,125}\(d\) by an order of imposition of penalty under section 279A",present
+4,ladakh-jan-vishwas-2026.pdf,27,Recovery refers to clause d of section 244,under clause \(d\) of sub-section \(1\) of section 244,present
+5,ladakh-jan-vishwas-2026.pdf,19,Section 16(f) substitution names the substantive Sanhita,"In section 16, in sub-section \(1\), in clause \(f\).{0,245}Bharatiya Nyaya Sanhita",present
+5,bnss-2023.pdf,36,Security for good behaviour is a procedural chapter,CHAPTER IX SECURITY FOR KEEPING THE PEACE AND FOR GOOD BEHAVIOUR,present
+5,bnss-2023.pdf,37,The procedural Sanhita provides section 129,129\. When an Executive Magistrate receives information,present
+6,ladakh-jan-vishwas-2026.pdf,23,Section 162 substitutes two sections for three former addresses,"sections 82, 83 and 84 of the State Ranbir Penal Code.{0,155}sections 20 and 21 of the Bharatiya Nyaya Sanhita",present
+6,bns-2023.pdf,12,BNS section 22 is the unsoundness provision,"22\. Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness",present
+7,ladakh-jan-vishwas-2026.pdf,27,The municipal suspension section is expressly omitted,Section 245 shall be omitted,present
+8,andaman-nicobar-jan-vishwas-2026.pdf,4,"Forfeiture now begins with a contravention, attempt or abetment","Whoever contravenes or attempts to contravene, or abets the contravention of",present
+8,andaman-nicobar-jan-vishwas-2026.pdf,5,Adjudication remains a separately numbered provision,"13\. Adjudication of penalties.{0,44}For the purpose of adjudicating penalties under sections 3 to 6",present
+9,andaman-nicobar-jan-vishwas-2026.pdf,4,New return clause prints severely,person appearing to have been severely thereto entitled,present
+9,andaman-gambling-1951.pdf,7,Original OCR layer retains severally,been severally,present
+10,lakshadweep-jan-vishwas-2026.pdf,4,2026 land revenue entry omits section 120,\(I\) Section 120 shall be omitted,present
+10,andaman-cooperatives-1973.pdf,4,1969 publication's schedule identifies section 120,\(2\) Section 120,present
+11,andaman-cooperatives-1973.pdf,4,Independent monsoon limitation rule remains a separate provision,period of four months ending on the\s*\.?15th September,present
+11,lakshadweep-jan-vishwas-2026.pdf,4,The 1969 whole repeal row concerns plant diseases and pests,"3\. 1969 5 The Laccadive, Repealed\..{0,79}Plant Diseases and Pests Regulation",present
+12,lakshadweep-jan-vishwas-2026.pdf,6,Item 6 expressly uses cooperative section 120,"is not found guilty of any of the offences under.{0,75}section 120 of this Regulation",present
+12,lakshadweep-jan-vishwas-2026.pdf,7,The substituted cooperative penalty subsection also refers to section 120,commits a contravention or offence under section 120 shall,present
+13,lakshadweep-jan-vishwas-2026.pdf,9,The cooperative adjudicator has the specified civil clauses,"clauses \(a\), \(b\) and clauses \(d\) to \(f\), \(i\), \(j\) to \(q\), \(s\) to \(v\) and clause \(x\) of sub-section \(2\) of section 121",present
+13,lakshadweep-jan-vishwas-2026.pdf,8,The offence clause for r remains criminal,"if it is an offence under clause \(r\) of that section, be punished with imprisonment",present
+14,lakshadweep-jan-vishwas-2026.pdf,9,Substituted defacement burden concerns proceedings for a section 6 contravention,"proceeded against for contravention of section 6, the burden",present
+14,lakshadweep-jan-vishwas-2026.pdf,10,Defacement appeal uses new section 11,"adjudicating officer under section 11 may, within thirty days",present
+15,dadra-nagar-haveli-daman-diu-jan-vishwas-2026.pdf,45,Cooperative Tribunal provision inserts section 130A,"In section 136, in sub-section \(3\).{0,190}sections 87, 96, 99, 130A",present
+15,dadra-cooperatives-2024.pdf,68,Appeal period of two months begins on communication,shall be filed within two months of the date of the communication of the order or decision,present
+16,dadra-nagar-haveli-daman-diu-jan-vishwas-2026.pdf,42,Shops and establishments inserts a civil adjudicator and appeal,"32B\. Appeal\..{0,120}adjudicating officer under section 32A",present
+16,dadra-nagar-haveli-daman-diu-jan-vishwas-2026.pdf,41,Civil change inserts sections after 32,"After section 32, the following sections shall be inserted",present

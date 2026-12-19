@@ -1,0 +1,150 @@
+finding,document,pdf_page,label,pattern,expect
+0,mp-works-tribunal-act.pdf,3,Madhya Pradesh editions and commencement,Madhya Pradesh Madhyastham Adhikaran,present
+0,gujarat-works-act-current.pdf,1,Gujarat reprint's edition date,"30th September, 2007",present
+0,gujarat-works-tribunal-enacted.pdf,7,Original Gazette source date,23-3-1992,present
+0,cg-arbr-2026.pdf,1,Court and neutral citation,2026:CGHC:6014,present
+1,bihar-works-amendment-2020.pdf,2,English preamble's incomplete target,amendment in section 4 \(1\) and section \(3\) \(b\),present
+1,bihar-works-amendment-2020.pdf,3,Express operative target,Section 4\(1\) & section 4\(3\) \(b\),present
+2,bihar-works-amendment-2020.pdf,2,Printed heading,"Disputes Arbitration Tribunal \(Amendment\) Act, 2020",present
+2,bihar-works-amendment-2020.pdf,2,Short title without Tribunal,"Disputes Arbitration \(Amendment\) Act, 2020",present
+3,bihar-works-amendment-2020.pdf,2,Assent shown in Hindi recital,07 vxLr 2020,present
+3,bihar-works-amendment-2020.pdf,2,Gazette date,10 vxLr 2020,present
+3,bihar-works-amendment-2020.pdf,2,Publication commencement,come into force with effect from the date it is published,present
+4,bihar-works-amendment-2020.pdf,3,"Years, age and earlier limit","three years.{0,170}seventy years, whichever is earlier",present
+5,bihar-works-amendment-2020.pdf,3,Removal authority and hearing,"The state government may if it thinks so.{0,190}opportunity of hearing",present
+5,bihar-works-amendment-2020.pdf,3,Statutory reasons,"incompetence, laxity.{0,180}paid employment",present
+6,bihar-works-tribunal-sc-2022.pdf,7,Broad section 9 words,irrespective of whether such contract contains an arbitration clause or not,present
+6,bihar-works-tribunal-sc-2022.pdf,10,Court's section 22 reading,in the absence of an arbitration clause in the agreement,present
+7,bihar-works-tribunal-sc-2022.pdf,10,Priority to the extent of conflict,the latter shall prevail to the extent of the conflict,present
+7,bihar-works-tribunal-sc-2022.pdf,10,Application to the case before the Court,the reference to the Arbitration Tribunal will be governed by the 2008 Act,present
+8,bihar-works-tribunal-sc-2022.pdf,7,One-year reference period,within one year from the date on which the dispute has arisen,present
+8,bihar-works-tribunal-sc-2022.pdf,11,Different limitation article excluded,Article 137 of the schedule in the 1963 Act will not apply,present
+9,bihar-works-tribunal-sc-2022.pdf,11,Condonation power,"Under Section 18 of the 2008 Act, the Arbitration Tribunal has the power to condone",present
+9,bihar-works-tribunal-sc-2022.pdf,11,Case-specific sufficient cause,sufficient cause was made out by the respondent for the delay,present
+10,bihar-works-tribunal-sc-2022.pdf,9,Extension quotation points to section 8,in sub.sectio?n \(1\) of Section 8,present
+10,bihar-works-tribunal-sc-2022.pdf,10,Reasons use section 9,sub.sectio?n \(1\) of Section 9 of the 2008 Act,present
+11,bihar-works-tribunal-sc-2022.pdf,9,Extension quote names section 12 for revision,revision under sub.sectio?n \(1\) of Section 12,present
+11,bihar-works-tribunal-sc-2022.pdf,8,Quoted section 13 heading,13\. Revision,present
+12,bihar-works-tribunal-sc-2022.pdf,8,Admission-based award endeavour,within four months from the date on which the Tribunal had admitted,present
+13,bihar-works-tribunal-sc-2022.pdf,8,Interim awards and later orders,interim award as confirmed or varied,present
+13,bihar-works-tribunal-sc-2022.pdf,8,Principal court and local limits,principal Court of original jurisdiction within the local limits,present
+14,bihar-works-tribunal-sc-2022.pdf,8,Own-motion and party revision branches,"The High Court may, suo motu at any time",present
+14,bihar-works-tribunal-sc-2022.pdf,8,Revision deadline anchored at the award,three months from the date on which the award or interim award is made or reviewed,present
+15,bihar-dayanand-2025.pdf,18,Conflicting views and competing provisions,"co.ordinate benches.{0,350}Section 5 of the Limitation Act",present
+15,bihar-dayanand-2025.pdf,18,Direction to consider reference to larger bench,desirability of referring them to an appropriate larger bench,present
+16,bihar-tender-2025.pdf,3,Clause 25 selected Act,"Clause .25 Settlement.{0,230}Bihar Public Works Contracts Disputes Arbitration Tribunal Act 2008",present
+17,mp-works-tribunal-act.pdf,4,2014 definition with both Act numbers,"repealed Act.{0,45}Arbitration & Conciliation Act, 1996",present
+17,mp-works-tribunal-act.pdf,15,Named law in section 20,"Arbitration Act, 1940 \(No.10 of 1940\) or any other law",present
+17,arbitration-act-june2026.pdf,39,Central repeal identity,"Arbitration Act, 1940 \(10 of 1940\)",present
+18,mp-works-tribunal-act.pdf,4,Dispute value and type,"ascertained or ascertainable money valued at Rupees 50,000 or more",present
+18,mp-works-tribunal-act.pdf,4,2019 substitution note,18 of 2019,present
+19,mp-works-tribunal-act.pdf,5,Covered concession agreements,include all concession agreement,present
+19,mp-works-tribunal-act.pdf,5,State support wording,wherein a State support is involved or not,present
+20,mp-works-tribunal-act.pdf,5,Utility categories,"electric lines, water supply and sewerage/drainage system",present
+20,mp-works-tribunal-act.pdf,5,Notification date in note,4\.11\.1996,present
+21,mp-works-tribunal-act.pdf,7,Reference irrespective of clause,irrespective of the fact whether the agreement contains an arbitration clause or not,present
+21,mp-works-tribunal-act.pdf,7,Reference form and verifying affidavit,supported by an affidavit verifying the averments,present
+22,mp-works-tribunal-act.pdf,8,Complete accrued claim rule,whole of the claim which the party is entitled to make,present
+22,mp-works-tribunal-act.pdf,8,Bar for omission or relinquishment,portion of\s*claim so omitted or relinquished,present
+22,mp-works-tribunal-act.pdf,8,Later-arising exception,may arise after filing of the reference petition,present
+23,mp-works-tribunal-act.pdf,8,Prior reference,the dispute is first referred for the decision of the final authority,present
+23,mp-works-tribunal-act.pdf,8,Communication event,within one year from the date of communication of the decision,present
+24,mp-works-tribunal-act.pdf,8,Six-month silence condition,fails to decide the disputes within a period of six months,present
+24,mp-works-tribunal-act.pdf,8,One year from six-month expiry,within one year of the expiry of the said period of six months,present
+25,mp-works-tribunal-act.pdf,9,Three-year outer period,within three years from the date on which the works contract,present
+25,mp-works-tribunal-act.pdf,9,Thirty-year State Government proviso,"filed by the State Government, such period shall be thirty years",present
+26,mp-works-tribunal-act.pdf,12,Service-based award target,within four months from the da\s*te of service,present
+26,bihar-works-tribunal-sc-2022.pdf,8,Bihar admission-based award target,Tribunal had admitted the reference,present
+27,mp-works-tribunal-act.pdf,12,Rendered body of the further proviso,Provided further that the Tribunal shall give reasons in brief,present
+27,mp-works-tribunal-act.pdf,12,Second omission footnote,2 Omitted by M.P. Act No. 9 of 1990,present
+28,mp-works-tribunal-act.pdf,13,Named pre-award orders barred,"no interim order by way of injunction, stay or attachment before award shall be granted",present
+29,mp-works-tribunal-act.pdf,13,Review prohibition,no power to review the,present
+29,mp-works-tribunal-act.pdf,13,Accidental slip correction,any accidental slip or omission may at any time be corrected,present
+30,mp-works-tribunal-act.pdf,14,Own motion and three-month period,motu at any time or on an application for revision made to it within three months,present
+30,mp-works-tribunal-act.pdf,14,Late party application proviso,sufficient cause for not preferring the revision,present
+31,mp-works-tribunal-act.pdf,15,General cognizance bar,no Civil Court shall have jurisdiction to entertain or decide,present
+31,mp-works-tribunal-act.pdf,15,Indigent person exception,referred to it by a person in the capacity of indigent person,present
+32,mp-works-tribunal-act.pdf,15,Proceedings pending in listed forums,pending before any arbitrator or umpire or before any Court,present
+32,mp-works-tribunal-act.pdf,15,Continuation according to the earlier route,"such proceedings may be continued, heard and decided",present
+33,mp-works-tribunal-act.pdf,11,Production still uses both old numbers,Sections 123 and 124 of,present
+33,bsa-act-2023.pdf,45,Express repeal of the Indian Evidence Act,"The Indian Evidence Act, 1872 is hereby repealed",present
+34,mp-works-tribunal-act.pdf,16,Eight listed powers,"340, 342, 344, 345, 346, 348, 349 and 350",present
+34,civil-bnss-repeal-2023.pdf,156,Repeal of the 1973 Code,"The Code of Criminal Procedure, 1973 is hereby repealed",present
+35,mp-rs-chevron-2025.pdf,61,Ongoing and defence not filed,"proceedings are still underway, but no statement of defence has been filed",present
+35,mp-rs-chevron-2025.pdf,61,Transfer request under Article 227,Article 227 of the Constitution,present
+36,mp-rs-chevron-2025.pdf,62,No timely objection and no sole-ground annulment,such an award cannot be annulled only on the ground of lack of jurisdiction,present
+37,mp-rs-chevron-2025.pdf,62,Sections 34 and 37 for challenge,challenged or assailed in terms of Section 34 and thereafter Section 37,present
+37,mp-rs-chevron-2025.pdf,62,State statute for execution,"executed in terms of the MP Act, 1983",present
+38,mp-interplay-sc-2025.pdf,38,Rule 53 permission and its conditions,with liberty to institute a fresh reference,present
+38,mp-interplay-sc-2025.pdf,39,Bar reaches the same claims in alternative fora,same claims before alternative fora,present
+39,mp-interplay-sc-2025.pdf,39,Filing from receipt,within two weeks from the date of receipt,present
+39,mp-interplay-sc-2025.pdf,39,Two weeks for Tribunal consideration,within a further period of two weeks,present
+40,gujarat-works-act-current.pdf,3,Earlier Act in the definition,"Arbitration Act.{0,12}means the Arbitration Act, 1940",present
+40,gujarat-works-act-current.pdf,8,Section 21 use of the defined term,"The provisions of the Arbitration Act, shall in so far as they are inconsistent",present
+40,arbitration-act-june2026.pdf,39,Central repeal provision,"Arbitration Act, 1940 \(10 of 1940\)",present
+41,gujarat-gpc-2025.pdf,40,Narrative states subclause (iii),29\. Section 2\(1\)\(i\)\(iii\),present
+41,gujarat-gpc-2025.pdf,40,Block quotation prints subclause (ii),\(ii\) such class of local authorities,present
+41,gujarat-works-act-current.pdf,3,Official subclauses (ii) and (iii),\(iii\) such class of local authorities,present
+42,gujarat-gpc-2025.pdf,41,First locator in the reasons,Section 2\(26\) of the Bombay General Clauses Act,present
+42,gujarat-gpc-2025.pdf,41,Second locator and year,"Section 3\(26\) of the Bombay General Clauses Act, 1894",present
+42,maharashtra-general-clauses-1904.pdf,5,Former Bombay title and year,"the Bombay General clauses Act, 1904",present
+43,gujarat-gpc-2025.pdf,9,First Legal Department notification,"Dated the 16th December, 2024",present
+43,gujarat-gpc-2025.pdf,9,Second Legal Department notification,"Dated the 14th May, 2025",present
+43,gujarat-gpc-2025.pdf,10,Earlier stated effect,"with effect from 16th December, 2024",present
+44,gujarat-gpc-2025.pdf,41,Original notification's classes,"only class of local authorities specified.{0,90}Municipalities",present
+44,gujarat-gpc-2025.pdf,41,May addition in the reasons,"notification dated 14.05.2025, from which point of time",present
+44,gujarat-gpc-2025.pdf,42,Separate finding for the earlier period,prior to 14.05.2025,present
+45,gujarat-vapi-2026.pdf,2,Judgment date,JUDGMENT DATED: 04/12/2026,present
+45,gujarat-vapi-2026.pdf,2,Later year printed in opening,dated 16\.12\.2026,present
+45,gujarat-vapi-2026.pdf,4,Earlier year elsewhere in the judgment,Notifications dated 16\.12\.2024,present
+45,gujarat-gpc-2025.pdf,9,Earlier notification as reproduced independently,"Dated the 16th December, 2024",present
+46,gujarat-vapi-2026.pdf,48,Respondent named in earlier analysis,"the parties, that is the respondent",present
+46,gujarat-vapi-2026.pdf,49,Permission directed to respondent,open for the respondent to approach,present
+46,gujarat-vapi-2026.pdf,50,Condonation conditioned on petitioner approaching,In case the petitioner approach the arbitration tribunal,present
+47,gujarat-vapi-2026.pdf,50,Six weeks from upload,six weeks from the date the decision is uploaded,present
+47,gujarat-vapi-2026.pdf,50,Condition on filing in time,within the aforesaid period,present
+48,gujarat-works-act-current.pdf,5,Irrespective-of-clause rule,"irrespective of whether such works contract contains an.{0,45}arbitration clause or not",present
+48,gujarat-vapi-2026.pdf,47,"Operation, maintenance and management of the lake","operation, maintenance and management of a lake",present
+48,gujarat-vapi-2026.pdf,49,Statutory forum disposition,it has to be resolved as per the provisions of the Gujarat,present
+49,gujarat-works-act-current.pdf,5,One year from dispute,within one year from the date when the dispute has arisen,present
+49,mp-works-tribunal-act.pdf,8,Different final-authority event,from the date of communication of the decision of the final authority,present
+50,gujarat-works-act-current.pdf,6,Admission-based award target,four months from the date on which the Tribunal had admitted the reference,present
+50,mp-works-tribunal-act.pdf,12,Service-based comparison,date of service notice of reference on opposite party|da\s*te of service notice of reference on opposite party,present
+51,gujarat-works-act-current.pdf,7,Apparent error or other grounds,mistake or error apparent on the face of the record,present
+51,gujarat-works-act-current.pdf,7,Notice prior to variation or revision,unless notice has been given to the interested to appear and be heard,present
+52,gujarat-works-act-current.pdf,7,Ninety-day Tribunal review clock,within ninety days from the date of the award,present
+52,gujarat-works-act-current.pdf,7,Three-month High Court revision clock,within three months from the date on which the award or interim award is made or reviewed,present
+53,gujarat-works-tribunal-enacted.pdf,7,Enacted Gazette limitation cross-references,"In computing.{0,120}section 8",present
+53,gujarat-works-act-current.pdf,7,Reprint uses subsection (7) for both clocks,"sub.section \(7\) of section 8.{0,110}sub.section \(7\) of section 12",present
+53,gujarat-works-act-current.pdf,5,Operative reference limitation at section 8(1),8\. \(1\) Where any dispute arises,present
+53,gujarat-works-act-current.pdf,7,Operative High Court revision at section 12(1),12\. \(1\) The High Court may,present
+54,gujarat-works-tribunal-enacted.pdf,7,Original extension provision,"The Tribunal may admit a.{0,20}reference",present
+54,gujarat-works-act-current.pdf,7,Wrong review authorization locator,review under sub.section \(7\) of section 11,present
+54,gujarat-works-act-current.pdf,7,Two wrong period locators,"sub- section \(7\) of.{0,70}section 8.{0,140}sub-section \(7\) of section 12",present
+55,gujarat-works-tribunal-enacted.pdf,7,Enacted extension text naming the Tribunal,"The Tribunal may admit a.{0,20}reference",present
+55,gujarat-works-act-current.pdf,7,High Court revision,12\. \(1\) The High Court may,present
+55,gujarat-works-act-current.pdf,7,Tribunal named for proof of sufficient cause,the party satisfies the Tribunal,present
+56,gujarat-works-act-current.pdf,7,Jurisdiction and injunction bar,no injunction shall be granted by any Civil Court,present
+56,gujarat-amber-sc-2020.pdf,10,Interaction with the national Act,Section 2\(4\),present
+57,gujarat-works-act-current.pdf,8,Transfer from listed forums,"before an arbitrator, umpire, court or authority shall stand transferred",present
+57,gujarat-vapi-2026.pdf,46,Court's application to the later municipal class,would stand transferred to the arbitration tribunal,present
+58,gujarat-bhaven-sc-2021.pdf,11,Exceptional threshold,"exceptional rarity, wherein one party is left remediless",present
+58,gujarat-bhaven-sc-2021.pdf,11,Alternative bad faith,bad faith,present
+59,gujarat-works-act-current.pdf,7,Old judicial proceeding locators,"sections 193, 219 and 228 of the Indian Penal Code",present
+59,gujarat-works-act-current.pdf,7,Old public servant locator,section 21 of the Indian Penal,present
+60,cg-amendment-2019.pdf,4,English Gazette insertion targets,"after the word.{0,15}transformers.{0,48}or such other words",present
+60,cg-arbr-2026.pdf,11,Earlier parent wording in the case,"powerhouse, transformer or such other works",present
+61,cg-amendment-2019.pdf,4,Publication rule,come\s+into\s+force\s+from\s*the\s+date of its publication,present
+62,cg-amendment-2019.pdf,4,New pipe and pipeline wording,all types of pipe supply and pipeline laying work,present
+62,cg-arbr-2026.pdf,31,Optical-fibre description,Optical Fibre Cable Network,present
+63,cg-arbr-2026.pdf,40,Classification left to appointed arbitrator,whether the dispute involves works contract,present
+63,cg-arbr-2026.pdf,42,Appointment-stage scope,scrutiny of prima facie existence of the arbitration agreement,present
+64,cg-arbr-2026.pdf,40,Contractual panel,from each side and then appointment of third Arbitrator,present
+64,cg-arbr-2026.pdf,41,Operative appointment,appointed to act as the Sole Arbitrator,present
+65,bihar-works-tribunal-sc-2022.pdf,7,Year displayed before the quotations,"Sections 8, 9, 13 and 18 of the 2018 Act",present
+65,bihar-works-tribunal-sc-2022.pdf,10,Year applied in the reasons,governed by the 2008 Act,present
+66,bihar-brahmaputra-2018.pdf,3,Clause stipulates Central Act,appointment of an arbitrator as per provisions of the Central Act,present
+66,bihar-brahmaputra-2018.pdf,3,State regime for the alternative circumstances,in the absence of an agreement stipulating the applicability of the Central Act,present
+67,bihar-brahmaputra-2018.pdf,4,Former at-pleasure rule,hold the office at the pleasure of the Government,present
+67,bihar-brahmaputra-2018.pdf,5,Supreme Court disposition,declare the said provision unconstitutional,present
+67,bihar-works-amendment-2020.pdf,3,Replacement with hearing and grounds,opportunity of hearing,present

@@ -1,0 +1,65 @@
+finding,document,pdf_page,label,presence
+1,insurance-amendment-2025.pdf,1,enacted Gazette identifier,present
+1,insurance-bill-bundle-2025.pdf,1,earlier bill collection identifier,present
+1,insurance-amendment-2025.pdf,6,amended aggregate foreign capital ceiling,present
+1,commencement-february-2026.pdf,2,February commencement with exception,present
+1,dpiit-press-note-2026.pdf,4,policy date tied to FEMA,present
+1,fema-nondi-amendment-2021.pdf,3,former FEMA ceiling,present
+1,fema-nondi-amendment-2026.pdf,1,May publication identifier,present
+1,fema-nondi-amendment-2026.pdf,5,new company and LIC cap rows,present
+2,fema-nondi-amendment-2021.pdf,3,former director majority,present
+2,fema-nondi-amendment-2021.pdf,3,former manager majority,present
+2,foreign-investment-amendment-2025.pdf,3,December senior-officer test,present
+2,fema-nondi-amendment-2026.pdf,5,May senior-officer test,present
+3,insurance-amendment-2025.pdf,6,new statutory net owned funds threshold,present
+3,foreign-reinsurer-regulations-2024.pdf,20,regulatory funds floor,present
+3,registration-master-circular-2026.pdf,1,new registration circular excludes branches,present
+4,foreign-reinsurer-regulations-2024.pdf,22,strict R2 threshold,present
+4,foreign-reinsurer-regulations-2024.pdf,22,R2 affidavit cites section six,present
+5,insurance-amendment-2025.pdf,6,new statutory transferor threshold,present
+5,registration-regulations-2024.pdf,41,older regulatory transferor threshold,present
+5,registration-amendment-2026.pdf,23,amended regulatory transferor threshold,present
+5,registration-amendment-2026.pdf,1,revised regulations Gazette identifier,present
+6,registration-regulations-2024.pdf,41,subsequent transfer compares total capital,present
+6,registration-amendment-2026.pdf,23,new clause tests nominal value,present
+7,insurance-act-older-court-copy.pdf,38,former management anniversary tied to 1950 Act,present
+7,insurance-amendment-2025.pdf,12,replacement management date tied to 2025 Act,present
+8,insurance-amendment-2025.pdf,12,investment sections omitted,present
+8,actuarial-investment-regulations-2024.pdf,310,Form 6 listed under former income asset address,present
+8,actuarial-investment-regulations-2024.pdf,336,original Form 6 heading,present
+8,actuarial-investment-july-2026.pdf,96,updated Form 6 address,present
+9,adjudicator-rules-2016.pdf,3,previous rule addresses,present
+9,insurance-amendment-2025.pdf,16,reused section 42D subsection 8,present
+9,insurance-amendment-2025.pdf,19,new intermediary penalty address,present
+9,adjudicator-amendment-2026.pdf,3,new penalty address in procedural rule,present
+10,adjudicator-rules-2016.pdf,4,old evidence statute in rule,present
+10,evidence-act-2023.pdf,45,repeal of evidence statute,present
+10,evidence-commencement-2024.pdf,2,evidence statute commencement,present
+10,adjudicator-amendment-2026.pdf,3,evidence statute replacement citation,present
+11,intermediaries-amendment-2026.pdf,82,fee linked to the suspension schedule,present
+11,intermediaries-amendment-2026.pdf,83,fee linked to the cure schedule,present
+11,intermediaries-amendment-2026.pdf,83,new annual fee schedule,present
+12,intermediaries-amendment-2026.pdf,42,late application surcharge trigger,present
+12,intermediaries-amendment-2026.pdf,48,approval-date fee trigger,present
+12,intermediaries-amendment-2026.pdf,48,additional fee amount,present
+13,insurance-amendment-2025.pdf,15,intermediary registration continued subject to fee,present
+13,ifsca-intermediary-november-2026.pdf,1,former three-year IFSC term,present
+13,ifsca-intermediary-november-2026.pdf,1,legacy renewal application still triggered,present
+14,master-circular-policyholders-2024.pdf,135,regulator sets resolution at fourteen days,present
+14,bima-dashboard.html,,dashboard gives fourteen days,present
+14,bima-faq.html,,FAQ gives fifteen days,present
+15,bima-process.html,,portal directs referral after fifteen days,present
+15,ombudsman-rules-current.pdf,9,no-reply intake wait,present
+15,cio-complaint.html,,Council states a month for no reply,present
+16,ombudsman-rules-current.pdf,9,eligibility tied to actual receipt,present
+16,ombudsman-rules-current.pdf,9,limitation tied to dispatch,present
+17,cio-complaint.html,,checklist ties limitation to date of rejection,present
+17,ombudsman-rules-current.pdf,9,rule ties limitation to receipt of rejecting order,present
+18,cio-faq.html,,FAQ loss rather than award wording,present
+18,cio-complaint.html,,checklist asks for compensation sought,present
+18,ombudsman-rules-current.pdf,10,payments deducted from award,present
+18,ombudsman-rules-current.pdf,11,regulatory cap includes expenses,present
+19,master-circular-policyholders-2024.pdf,148,circular prescribes an appeal period,present
+19,master-circular-policyholders-2024.pdf,148,daily non-payment consequence,present
+19,ombudsman-rules-current.pdf,11,operative award binding effect,present
+19,ombudsman-draft-2025.pdf,18,proposed appellate authority,present

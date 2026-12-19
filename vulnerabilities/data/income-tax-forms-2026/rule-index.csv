@@ -1,0 +1,334 @@
+rule,line,heading
+1,17,Short title and commencement
+2,21,Definitions
+3,33,Arrangements for declaration and payment of dividends within India
+4,41,Conditions that a stock exchange is required to fulfil to be notified as a recognised stock exchange under section 2(92)
+5,55,Procedure for notification of a recognised stock exchange for the purposes of section 2(92)
+6,73,Method of determination of period of holding of capital assets in certain cases
+7,115,Procedure for notification of zero coupon bond
+8,171,"Computation of period of stay in India for an Indian citizen, being a member of the crew of a foreign bound ship"
+9,185,Determination of income in case of non-residents
+10,199,Definition of terms for rules 11 and 12
+11,251,Fair market value of assets in certain cases
+12,331,Determination of income attributable to assets in India
+13,343,Threshold for purposes of significant economic presence
+14,347,Method for determining amount of expenditure in relation to income not includible in total income
+15,355,Valuation of perquisites
+16,699,Annual accretion referred to in section 17(1)(i)
+17,721,Salary income for purposes of section 17(1)(c)(ii)
+18,723,Exemption of medical benefits from perquisite value in respect of medical treatment of prescribed diseases or ailments in hospitals approved by Chief Commissioner
+19,813,Gross total income for purposes of section 17(3)(b)
+20,815,Procedure for purposes of section 19 [Table: Sl.No.12] relating to voluntary retirement or voluntary separation
+21,861,Unrealised rent
+22,871,Computation of aggregate average advances for purposes of section 31(1) [Table: Sl. No.1] for deduction for provision of bad and doubtful debt
+23,881,Computation of pro rata amount of discount on a zero coupon bond for purpose of section 32(d)
+24,893,Notification of infrastructure facility for the purposes of section 32(e)
+25,907,Depreciation
+26,969,"Cases and circumstances in which a payment or aggregate of payments exceeding ten thousand rupees may be made to a person in a day, otherwise than by specified banking and online mode or through such other electronic mode as provided in rule 48"
+27,1031,Form of statement to be furnished regarding certain preliminary expenses eligible for deduction under section 44
+28,1035,Form of audit report for claiming deduction for certain preliminary expenses under section 44 and expenditure for prospecting certain minerals under section 51
+29,1037,Prescribed authority and process of approval for expenditure on scientific research under section 45(1)(a)(ii) and (2)
+30,1083,Prescribed authority and process of approval for expenditure on scientific research under section 45(3)(c)
+31,1129,Furnishing of statement of particulars in respect of donation and certificate to donor under section 45(4)(a)
+32,1145,"Procedure, form and manner in respect of approval under section 45(4) read with section 45(3)(a) for deduction for expenditure on scientific research by a research association"
+33,1183,Conditions subject to which approval is to be granted to a research association for deduction for expenditure on scientific research under section 45(4) read with section 45(3)(a)
+34,1219,"Conditions subject to which approval is to be granted to a University, college or other institution for deduction for expenditure on scientific research under section 45(4) read with section 45(3)(a)"
+35,1257,"Prescribed authority, procedure, form, manner and conditions for approval by a company for deduction for expenditure on scientific research under section 45(3)(b)"
+36,1333,Procedure for notification of an affordable housing project as a specified business under section 46(11)(d)(vii) and a semiconductor wafer fabrication manufacturing unit as a specified business under section 46(11)(d)(xiii)
+37,1439,Procedure for approval of agricultural extension project under section 47(1)(a)
+38,1491,Conditions for notification of agricultural extension projects under section 47(1)(a)
+39,1527,Procedure for approval of skill development projects under section 47(1)(b)
+40,1583,Conditions subject to which a skill development project is to be notified under section 47(1)(b)
+41,1697,Expenditure for obtaining right to use spectrum for telecommunication services
+42,1709,Special provision regarding interest on bad and doubtful debt of specified financial institution
+43,1789,Form of report of audit to be furnished under section 59(4) for computation of royalty and fee for technical services
+44,1791,"Conditions to be fulfilled by a non-resident, engaged in the business of operation of cruise ships under section 61(2) [Table: Sl. No. 2]"
+45,1801,Conditions to be fulfilled by a resident company for purposes of section 61(2) [Table: Sl. No. 6]
+46,1809,Maintenance of books of account under section 62
+47,1897,Report of audit of accounts to be furnished under section 63
+48,1909,Other electronic modes of payment
+49,1929,Computation of capital gains for purposes of section 67(5)
+50,1949,"Attribution of income taxable under section 67(10) to capital assets remaining with the specified entity, under section 72"
+51,1981,Other conditions required to be fulfilled by the original fund
+52,1985,Rate of exchange for conversion of rupees into foreign currency and reconversion of foreign currency into rupees for purpose of computation of capital gains under section 72
+53,2011,Computation of fair market value of capital assets for purposes of section 77
+54,2057,Form of report of an accountant in respect of slump sale
+55,2059,Conditions for reference to Valuation Officers under section 91(1)(b)
+56,2065,Meaning of expressions used in determination of fair market value
+57,2103,Determination of fair market value
+58,2173,Prescribed class of persons for the purpose of section 92(3)(i) and section 79
+59,2243,Computation of income chargeable to tax under section 92(2)(l)
+60,2267,Conditions for carrying forward or set-off of accumulated loss and unabsorbed depreciation allowance in case of amalgamation
+61,2281,"Certificate of a medical authority in respect of autism, cerebral palsy and multiple disabilities for the purposes of deduction under section 127 and section 154"
+62,2295,Issuance of prescription in respect of certain diseases and ailments for the purpose of deduction under section 128
+63,2371,Prescribed authority for approval of a University or any educational institution of national eminence for purposes of section 133
+64,2385,Procedure for specifying an association or institution for purposes of notification under section 133(1)(a)(xxiv)
+65,2399,Conditions for claim for deduction under section 134
+66,2401,Furnishing of audit report for claiming deduction under section 46 or 138 or 139 or 140 or 141 or 142 or 143 or 144
+67,2445,Form of particulars to be furnished along with return of income for claiming deduction under section 144
+68,2447,Furnishing of report under section 146
+69,2451,Report of accountant to be furnished under section 147(4)(a)
+70,2453,Form of certificate to be furnished under section 151(5)
+71,2457,Prescribed authority and form of certificate to be furnished under section 152(5)
+72,2463,The prescribed authority and form of certificate to be furnished under sections 151(6) and section 152(6)
+73,2469,"Relief under section 157(1), when salary is paid in arrears or in advance, gratuity, etc"
+74,2583,Taxation of income from retirement benefit account maintained in a notified country
+75,2615,Other documents and information to be provided for claiming double taxation relief under section 159(1) and (2)
+76,2623,Foreign tax credit
+77,2689,Meaning of expressions used in determination of arm's length price
+78,2703,Other method for determination of arm's length price
+79,2709,Determination of arm's length price under section 165
+80,2809,Most appropriate method
+81,2825,Determination of arm's length price in certain cases
+82,3075,Exercise of option for determination of arm's length price for multiple years in a single proceeding
+83,3125,Time period for repatriation of excess money under section 170(2) and computation of interest income under section 170(4) pursuant to secondary adjustments
+84,3179,Information and documents to be kept and maintained under section 171(1)
+85,3275,Report from an accountant to be furnished under section 172
+86,3279,Definitions for safe harbour rules for international transactions
+87,3489,Eligible assessee for safe harbour rules for international transactions
+88,3555,Eligible international transactions for safe harbour
+89,3585,Safe harbour for eligible international transactions
+90,3707,Procedure relating to transactions other than provision of information technology services
+91,3753,Procedure relating to transactions of provision of information technology services
+92,3793,Safe harbour rules for international transactions not to apply in certain cases
+93,3795,Mutual agreement procedure not to apply where safe harbour for international transactions is accepted
+94,3799,Definitions for safe harbour rules for specified domestic transaction
+95,3805,Eligible assessee for safe harbour rules for specified domestic transactions
+96,3811,Eligible specified domestic transaction for safe harbour
+97,3821,Safe harbour for eligible specified domestic transaction
+98,3863,Procedure governing safe harbour rules for specified domestic transactions
+99,3903,Definitions for safe harbour rules for income attribution in case of income from business and profession
+100,3967,Safe harbour for income attribution in case of income from business and profession
+101,4001,Procedure governing safe harbour rules for income attribution in case of income from business and profession
+102,4017,Mutual agreement procedure not to apply where safe harbour for income attribution in case of income from business and profession is exercised
+103,4019,Meaning of expressions used in matters in respect of advance pricing agreement
+104,4049,Persons eligible to apply
+105,4055,Pre-filing consultation
+106,4079,Application for advance pricing agreement
+107,4091,Withdrawal of application for agreement
+108,4095,Preliminary processing of application
+109,4115,Procedure
+110,4157,Terms of the agreement
+111,4187,Roll back of Agreement
+112,4211,Amendments to application
+113,4215,Furnishing of annual compliance report
+114,4223,Compliance audit of agreement
+115,4239,Revision of an agreement
+116,4259,Cancellation of an agreement
+117,4281,Procedure for giving effect to rollback provision of an Agreement
+118,4295,Relief in tax payable under section 206(1) due to operation of section 206(1)(i)
+119,4313,Renewing an agreement
+120,4315,Miscellaneous
+121,4319,Application seeking to give effect to terms of any agreement under section 533(2)(p) and procedure for giving effect to decision under agreement
+122,4351,Procedure to deal with requests for bilateral or multilateral advance pricing agreements
+123,4373,Maintenance and furnishing of information and document by constituent entity of an international group under section 171
+124,4449,Furnishing of report in respect of an international group under section 511
+125,4473,"Furnishing of authorisation and maintenance of documents, etc. for the purposes of section 176"
+126,4495,Conditions and activities for finance company located in any International Financial Services Centre for section 177
+127,4511,Determination of consequences of impermissible avoidance arrangement
+128,4513,Chapter XI relating to General Anti Avoidance Rule not to apply in certain cases
+129,4545,Notice and Forms for reference under section 274
+130,4575,Time limits
+131,4587,Procedure before Approving Panel
+132,4595,Remuneration
+133,4603,Modes of payment for the purpose of section 187
+134,4613,Exercise of option for taxation of royalty income from patent under section 194(1)[Table: Sl. No. 2]
+135,4617,Calculation of net winnings from online games for purpose of section 194(1)[Table: Sl. No. 5]
+136,4693,Exercise or withdrawal of option for new tax regime
+137,4711,Form of report for computation of book profit of companies
+138,4713,Form of report for computation of adjusted total income by certain persons other than a company
+139,4715,Computation of exempt income of specified fund attributable to units held by non-resident under Schedule VI [Table: Sl. Nos. 1 to 4] to Act
+140,4741,Determination of income of a specified fund attributable to units held by non-residents under section 210(2)
+141,4779,"Computation of exempt income of specified fund, attributable to investment division of an offshore banking unit under Schedule VI [Table: Sl. Nos. 1 to 4] to Act"
+142,4807,Conditions referred to in Schedule VI [Note 1(g)(ii)(B)] to Act required to be fulfilled by an investment division of an offshore banking unit
+143,4839,Determination of income of a specified fund attributable to investment division of an offshore banking unit under section 210(3)
+144,4873,Other conditions required to be fulfilled by a specified fund as referred to in Schedule VI [Note 1(g)(i)] to Act
+145,4901,"Statements under sections 221(4), 222(2), 223(5) and 224(9)"
+146,4953,Rules related to application for exercising the option for tonnage tax scheme and other matters related to it
+147,4985,Publication and circulation of orders of Board under section 239(3)(a)
+148,4995,Search and Seizure under section 247
+149,5069,Procedure to requisition services under section 247(5) and to make a reference under section 247(9)
+150,5089,Valuation under section 247(9)
+151,5103,"Requisition of books of account, etc. under section 248"
+152,5121,Release of remaining assets under section 250
+153,5123,Distraint and sale
+154,5125,Form of information under section 254(1)
+155,5127,Disclosure of information related to assessees under section 258(2)
+156,5135,Prescribed income-tax authority under section 259
+157,5137,Persons Exempt from obtaining Permanent Account Number under section 262
+158,5191,Application for allotment of a Permanent Account Number
+159,5533,Transactions in relation to which Permanent Account Number is to be quoted or applied for purposes of section 262(1)(f) and 262(10)(c) and (e)
+160,5737,Time and manner in which persons referred to in rule 159 shall furnish a statement containing particulars of Form No. 97
+161,5761,Transactions for purposes of section 262(9)(a)
+162,5823,When PAN becomes inoperative under section 262(6)
+163,5839,Conditions for furnishing return of income by persons other than a company or firm referred to in section 263(1)(a)(x)
+164,5857,"Forms, eligibility, verification etc. in respect of return of income"
+165,5999,Furnishing of updated return of income under section 263(6) read with sub-section (2) of said section
+166,6029,Conditions for treating a return as defective return under section 263(7)
+167,6041,Form of appeal to Joint Commissioner (Appeals) or Commissioner (Appeals) under section 358
+168,6057,Prescribed person for verification of return for purposes of section 265 [Table: Sl. Nos. 3 and 9]
+169,6061,Form of verification for furnishing information under section 268(1)(c)
+170,6065,Prescribed income-tax authority under section 268(3) for issue of notice under sub-section (1) thereof
+171,6069,Forms for report of audit or inventory valuation under section 268(5)
+172,6073,Procedure for purposes of determining expenses for audit or inventory valuation
+173,6093,Jurisdiction of Valuation Officers as per section 2(110) read with section 269
+174,6123,"Day and time for inspection by Valuation Officers, etc., as per section 269(3)"
+175,6133,Prescribed authority for issue of notice under section 270(8)
+176,6135,"Procedure for faceless assessment, reassessment or recomputation under section 273(1)"
+177,6325,Modified return of income in respect of business reorganisation under section 314
+178,6331,Application under section 288(1)[Table: Sl. No. 11] regarding credit of tax deduction at source
+179,6337,Notice of demand under section 289
+180,6341,Return of income in respect of block assessment under section 294(1)
+181,6367,Common application for registration of non-profit organisation or for approval for the purposes of deduction under section 133(1)(b)(ii)
+182,6487,"Manner of computation of gains of commercial activities under sections 335(e), 344, 345 and 346"
+183,6495,"Manner of computation of any portion of income applied by a registered non-profit organisation, directly or indirectly, for benefit of any related person"
+184,6521,Exercise of options by a registered non-profit organisation under section 341(7) for deemed application under section 341(5)
+185,6525,Furnishing of statement by registered non-profit organisation under section 342(1) for accumulating or setting apart any part of its regular income
+186,6529,Application under section 342(5) for change of purpose for which income has been accumulated or set apart
+187,6543,Books of account and other documents to be kept and maintained by a registered non-profit organisation
+188,6691,Report of audit in case of registered non-profit organisations under section 348
+189,6693,Method of valuation for the purposes of computing fair market value of assets and liabilities under section 352(2) for accreted income
+190,6815,Furnishing of statement of particulars in respect of donation and certificate to donor under section 354(1)
+191,6839,Mode of service of any order referred to in section 358(3)(b)
+192,6843,Production of additional evidence before Joint Commissioner (Appeals) and Commissioner (Appeals) under section 533(2)(x)
+193,6863,Form of appeal and memorandum of cross-objections to Appellate Tribunal under section 362
+194,6867,Declaration under section 375
+195,6877,Application under section 376 to defer filing of appeal before Appellate Tribunal or the jurisdictional High Court
+196,6879,Constitution of Dispute Resolution Committee under section 379
+197,6895,Application for resolution of dispute before the Dispute Resolution Committee under section 379
+198,6899,Power to reduce or waive penalty imposable or grant immunity from prosecution or both under section
+199,6911,Definitions
+200,6963,Application for obtaining an advance ruling under section 383
+201,7005,Certification of copies of advance rulings pronounced by Board for Advance Rulings under section 384(8)
+202,7007,Form and manner of filing appeal to High Court on ruling pronounced or order passed by Board for Advance Rulings under section 389(1)
+203,7009,Credit for tax deducted or collected at source
+204,7035,Furnishing of particulars for deduction of tax at source from income under head ―Salaries‖
+205,7055,Furnishing of evidence of claims by employee under section 392(5)(b) for deduction of tax from income under head ―Salaries‖
+206,7079,Rate of exchange for conversion into rupees of income expressed in foreign currency
+207,7133,Rate of exchange for purpose of deduction of tax at source on income payable in foreign currency
+208,7151,Furnishing of declaration and evidence of claims by specified senior citizen under section 393(1) [Table:
+209,7161,Application by payee for certificate authorising receipt of interest and other sums without deduction of tax
+210,7203,Condition for no deduction of tax at source from income in respect of units of non-residents referred to in section 393(2) [Table: Sl. No. 10] read with section 393(4) [Table: Sl. No. 15]
+211,7205,Declaration by person claiming receipt of certain incomes without deduction of tax under section 393(6)
+212,7219,Declaration by a buyer for no collection of tax at source under section 394(2)
+213,7227,"Application for grant of certificates for deduction or collection of income-tax at any lower rates, or no deduction of income-tax"
+214,7283,"Application by payer for grant of certificate under section 395(2) or section 400(3) for determination of appropriate proportion of sum (other than salary), payable to non-resident, chargeable in case of recipients"
+215,7307,Certificate of tax deducted or collected at source to be furnished under section 395(4)
+216,7353,Application for allotment of a tax deduction and collection account number
+217,7381,"Conditions under section 397(2)(c) for non-application of deduction of tax at higher rate, in case of nonresidents"
+218,7395,Time and mode of payment to Government account of tax deducted or collected at source or tax paid under section 392(2)(a)
+219,7473,Statement of deduction or collection of tax at source under section 397(3)(b):
+220,7549,"Furnishing of information for payment to a non-resident, not being a company, or to a foreign company"
+221,7661,Form for furnishing certificate of accountant under Section 398(2) for person responsible for deduction or collection of tax as per section 394(1)[Table: Sl. No. 1 to 5 and 9] not to be deemed to be an assessee in default:
+222,7669,Notice of demand under section 289
+223,7673,Estimate of advance tax under section 407(8)
+224,7675,Form of statement under section 413 or section 414
+225,7677,Procedure for recovery of tax for the purposes of sections 413 and 475
+226,8175,Tax recovery officer to exercise or perform certain powers and functions of an Assessing Officer under section 413
+227,8179,Prescribed authority for tax clearance certificates under section 420
+228,8185,Forms and certificates for the purposes of section 420
+229,8199,Production of certificate under section 420
+230,8201,Refund claim under section 434
+231,8203,Form of application under section 440
+232,8205,"Service of notice, summons, requisition, order and other communication under section 501"
+233,8245,Authentication of notices and other documents
+234,8267,Furnishing of annual statement by a non-resident having liaison office in India
+235,8271,Information or documents to be furnished under section 506
+236,8331,Form of statement to be furnished by producers of cinematograph films or persons engaged in specified activity
+237,8341,Furnishing of statement of financial transaction
+238,8577,Definitions
+239,9253,Information to be maintained and reported
+240,9391,Due diligence requirement
+241,9737,"Definitions for purposes of rules 242, 243 and 244"
+242,10045,Obligation for reporting transaction of crypto-asset under section 509
+243,10079,Reporting requirements for transaction of crypto-asset under section 509
+244,10231,Due diligence procedures under section 509
+245,10391,Annual Information Statement
+246,10409,Application for registration as valuer under section 514
+247,10423,Qualification of registered valuer for the purposes of section 514
+248,10601,Charging of fee and submission of valuation report under section 514
+249,10617,Removal from register of names of valuers and restoration
+250,10637,Definitions for the purposes of rules 251 to 268
+251,10651,Accountancy examinations recognised
+252,10665,Educational qualifications prescribed
+253,10673,Nature of business relationship
+254,10679,Appearance by Authorised Representative in certain cases
+255,10681,Register of income-tax practitioners
+256,10683,Application for registration
+257,10691,Certificate of registration
+258,10693,Cancellation of certificate
+259,10697,Cancellation of certificate obtained by misrepresentation
+260,10701,Removal of name of authorised income-tax practitioner who is insolvent or on whom penalty has been imposed
+261,10707,Prescribed authority to order an inquiry
+262,10709,Charge-sheet
+263,10713,Inquiry Officer
+264,10715,Proceedings before Inquiry Officer
+265,10725,Order of the prescribed authority
+266,10731,Procedure if no Inquiry Officer appointed
+267,10733,Change of Inquiry Officer
+268,10735,Powers of prescribed authority and Inquiry Officer
+269,10745,Procedure to be followed in calculating interest under section 533(2)(u)
+270,10753,"Determination of income, being partly from agricultural and partly from business"
+271,10773,"Income from manufacture of rubber, coffee and tea"
+272,10803,Deduction in respect of expenditure on production of feature films
+273,10875,Deduction in respect of expenditure on acquisition of distribution rights of feature films
+274,10935,Procedure for investment fund for availing benefit under section 9(12) read with Schedule I to Act
+275,10993,Approval of the investment fund at its option for purposes of section 9(12)
+276,11029,Statement to be furnished by eligible investment fund under section 9(12) read with Schedule I to the Act
+277,11033,"Calculation of taxable interest relating to contribution in a provident fund or recognised provident fund, exceeding specified limit"
+278,11061,Conditions for purposes of Schedule III [Table: Sl. No. 8] to the Act
+279,11087,Limits for the purposes of Schedule III [Table: Sl.No. 11] to the Act
+280,11121,Allowances for purposes of Schedule III [Table: Sl. Nos. 12 and 13] to the Act
+281,11547,Circumstances and conditions for purposes of Schedule III [Table: Sl. No 16] to the Act
+282,11569,Notification of pension fund and other conditions to be satisfied by the pension fund
+283,11597,Computation of minimum investment and exempt income for purposes of Schedule V [Table: Sl. No. 7] to Act
+284,11703,Conditions for the purpose of Schedule VI [Table: Sl. No. 5] to the Act
+285,11747,"Computation of exempt income in nature of capital gains in connection with relocation of original fund, etc"
+286,11773,Requirements for approval of a fund for welfare of employees and their dependents under Schedule VII
+287,11789,"Percentage of Government grant for considering any University, hospital, or any other institution, as substantially financed by the Government for purposes of Schedule VII [Table: Sl. Nos. 17 and 18] to Act"
+288,11793,Procedure for setting up an Infrastructure Debt Fund for purpose of exemption under Schedule VII
+289,11877,Rules for functioning of an electoral trust
+290,11961,"Report of audit of accounts to be furnished under Schedule IX read with section 48 for deduction for tea development account, coffee development account and rubber development account"
+291,11963,Report of audit of accounts to be furnished under Schedule X read with section 49 for deduction for site restoration fund
+292,11965,Investment of fund moneys
+293,12029,Nomination
+294,12049,Accounts
+295,12081,Assigning or creating a charge on beneficial interest in a recognized provident fund
+296,12083,Application for recognition
+297,12099,Order of recognition
+298,12103,Withdrawal of recognition
+299,12107,Exemption from tax when recognition withdrawn
+300,12109,Appeal under paragraph 13(1) of Part A of Schedule XI to the Act
+301,12111,Definitions for purposes of rules 302 to 315
+302,12121,Conditions regarding trust and trustees
+303,12127,Investment of fund moneys
+304,12137,Admission of directors to a fund
+305,12139,Ordinary annual contributions
+306,12141,Initial contributions
+307,12143,Scheme of insurance or annuity
+308,12171,Commutation of annuity
+309,12177,Beneficiary not to have any interest in insurance and employer not to have any interest in moneys of fund
+310,12181,"Penalty, where employee assigns or charges interest in fund"
+311,12183,"Arrangements on winding up, etc., of business"
+312,12185,"Arrangements for winding up, etc., of fund"
+313,12187,Application of approval
+314,12189,"Amendment of rules, etc., of fund"
+315,12191,Appeal under paragraph 9(1) of Part B of Schedule XI to the Act in case of superannuation fund
+316,12193,Definitions for purposes of rules 317 to 329
+317,12209,Conditions regarding trust and trustees
+318,12215,Investment of fund moneys
+319,12225,Nomination
+320,12245,Admission of directors to a fund
+321,12247,Ordinary annual contributions
+322,12249,Initial contributions
+323,12251,Assigning or creating a charge on beneficial interest in a gratuity fund
+324,12253,Employer not to have interest in fund moneys
+325,12255,"Arrangements for winding up, etc., of business"
+326,12257,Arrangements for winding up of the fund
+327,12259,Application for approval
+328,12261,"Amendment of rules, etc., of fund"
+329,12263,Appeal under Paragraph 9(1) of Part B of Schedule XI to the Act in case of gratuity fund
+330,12265,Limits of reserve for unexpired risks
+331,12281,Procedure for approval under Paragraph (1)(z)(i) and (ii) of Schedule XV to the Act
+332,12325,"Electronic furnishing of Forms, returns, statements, reports, orders, certificates, etc"
+333,12339,"Electronic payment of tax, interest, fee and penalty"

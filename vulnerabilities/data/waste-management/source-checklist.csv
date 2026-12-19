@@ -1,0 +1,92 @@
+finding,document,pdf_page,label,pattern,expect
+1,construction-waste-rules-2025.pdf,19,enacted commencement,"force with effect from the 1st April,\s*2026",present
+1,construction-waste-rules-2025.pdf,33,enacted reconstruction and demolition targets,2025-26 25% of the waste generated in year Y-1 25%,present
+1,construction-waste-draft-2024.pdf,21,proposed commencement,force with effect from 01st April 2025,present
+1,construction-waste-draft-2024.pdf,33,draft reconstruction and demolition targets,2025-26 50%\s+50%,present
+2,construction-waste-rules-2025.pdf,33,first post-commencement row and assessment,"2026-27 50% of the waste generated in year Y-1.{0,450}recyclable waste as assessed",present
+2,construction-waste-rules-2025.pdf,19,first operative fiscal year,"force with effect from the 1st April,\s*2026",present
+3,construction-waste-rules-2025.pdf,33,caption reference,See rule 3\(1\)\(y\) and 4\(2\),present
+3,construction-waste-rules-2025.pdf,21,substantive clause and registration clause,"meet the extended producer responsibility targets set out in the First Schedule\. \(2\).{0,180}following entities shall register",present
+4,construction-waste-rules-2016.pdf,17,predecessor tonnage and plan,"20 tons or more in one day or 300 tons per project in a month.{0,225}submit waste management plan",present
+4,construction-waste-rules-2025.pdf,20,producer area and building scope,occupier or in charge of a building or building complex project having a built-up area of 20000 square meters and above,present
+4,construction-waste-rules-2025.pdf,22,producer plan,Every producer shall prepare a waste management plan,present
+4,construction-waste-rules-2025.pdf,25,general waste-generator duties,the waste generators shall take following measures,present
+5,construction-waste-rules-2025.pdf,25,operative denominator,total virgin or fresh construction material requirement by weight or volume,present
+5,construction-waste-rules-2025.pdf,33,building denominator and highest target,"total construction material required.{0,135}2030-31 and onwards 25%",present
+5,construction-waste-rules-2025.pdf,34,road denominator,total road construction material required,present
+6,construction-waste-rules-2025.pdf,33,building plan-approval event,per year of the approval of the waste utilisation plan,present
+6,construction-waste-rules-2025.pdf,34,road commencement event,per year of the commencement of the road construction project,present
+6,construction-waste-rules-2025.pdf,34,specific road exemption,exemption for the same may be obtained,present
+7,construction-waste-rules-2025.pdf,23,two worked tonnages,"96 Tonnes.{0,85}80 Tonnes",present
+7,construction-waste-rules-2025.pdf,24,certificate denominations,"weight denominations of 100,\s*200,\s*500 and 1000 Tonnes",present
+8,construction-waste-rules-2025.pdf,22,purchase route,purchase of extended producer responsibility certificates from a registered recyclers,present
+8,construction-waste-rules-2025.pdf,24,cap and denominations,"100,\s*200,\s*500 and 1000 Tonnes.{0,310}plus five per cent of the current year.s liability",present
+9,construction-waste-rules-2025.pdf,22,cross-verification selects lowest figure,"case of any mismatch,\s*the lowest figure shall be considered",present
+10,construction-waste-rules-2025.pdf,27,construction portal notification clock,functionality of the portal within six months from the date of notification,present
+10,construction-waste-rules-2025.pdf,19,notification and commencement,"New Delhi,\s*the 2nd April,\s*2025.{0,3500}1st April,\s*2026",present
+10,solid-waste-rules-2026.pdf,93,solid waste commencement clock,annual returns of all obligated entities under these rules within six months of commencement,present
+11,construction-waste-rules-2025.pdf,1,Gazette heading date,"NEW DELHI,\s*FRIDAY,\s*APRIL 4,\s*2025",present
+11,construction-waste-rules-2025.pdf,19,notification date,"New Delhi,\s*the 2nd April,\s*2025",present
+11,construction-waste-rules-2025.pdf,28,State support clock,processing sites on local or regional or cluster basis within a a year of notification,present
+11,construction-waste-rules-2025.pdf,29,local facility clock,"cluster or regional basis,\s*within a year of notification",present
+12,construction-waste-rules-2025.pdf,31,local report date,online portal by April 30 each year,present
+12,construction-waste-rules-2025.pdf,31,annual entity data date,"receipt, storage, recycling and dispatch of waste during preceding year, by 15th May",present
+12,construction-waste-rules-2025.pdf,26,operator annual return date,on or before 30th May following the financial year,present
+13,construction-waste-rules-2025.pdf,26,intermediate operators and recyclers half-year reporting,"15th October and 15th April.{0,1800}15th October and 15th April",present
+13,construction-waste-rules-2025.pdf,19,commencement after the half year,"force with effect from the 1st April,\s*2026",present
+14,construction-waste-rules-2025.pdf,22,storage until recycling operates,Until a recycling facility becomes operational,present
+14,construction-waste-rules-2025.pdf,29,two storage triggers,"non-existence of a functional processing facility.{0,130}storage space constraints",present
+14,construction-waste-rules-2025.pdf,30,limited duration branch,"space constraints.{0,190}one hundred and twenty days.{0,145}one hundred and eighty days",present
+15,construction-waste-rules-2025.pdf,32,communication-based appeals and deposit,"thirty days from the date on which the order is communicated.{0,900}deposit of twenty per cent",present
+15,construction-waste-rules-2025.pdf,32,sufficient cause and disposal,"sufficient cause from filing the appeal in time.{0,125}sixty days from the date of its receipt",present
+16,construction-waste-rules-2025.pdf,30,three refund rates,"within one year,\s*85%.{0,180}60%.{0,155}30%.{0,130}after three years no environmental compensation",present
+16,construction-waste-rules-2025.pdf,30,false information bar,"false information resulting in over generation.{0,210}shall not be returned in any case",present
+17,construction-waste-rules-2016.pdf,27,predecessor Form IV items,"implementation of Schedule III.{0,160}implementation of Schedule IV",present
+17,construction-waste-rules-2016.pdf,22,last predecessor schedule,SCHEDULE III Timeframe for Planning and Implementation,present
+18,caqm-direction-97.pdf,7,plot threshold and declaration,"declaration of estimated quantity of demolition waste.{0,180}2[0O]{2} sq\. meters",present
+18,caqm-direction-97.pdf,8,receipt and commencement,"receipt of deposition.{0,490}1st April,\s*2026",present
+18,construction-waste-rules-2025.pdf,20,national built-up area threshold,20[0]{3} square meters and above,present
+19,construction-waste-rules-2025.pdf,19,construction savings,"supersession of the Construction and Demolition waste management Rules,\s*2016,\s*except as respect things done or omitted",present
+19,solid-waste-rules-2026.pdf,79,solid waste savings and commencement,"(?:suppression|supersession) of the Solid Waste Management Rules,\s*2016,\s*except as respect of things done or omitted.{0,430}1st day of April 2026",present
+20,solid-waste-rules-2016.pdf,52,original rule 2 scope,"every urban local body,\s*outgrowths in urban agglomerations",present
+20,solid-waste-amendment-2020.pdf,2,population limb added to rule 2,villages with population more than 3000,present
+20,solid-waste-rules-2026.pdf,79,successor rural scope,every urban body as well as rural local body,present
+21,solid-waste-rules-2016.pdf,52,older average-generation test,average waste generation rate exceeding 100\s*kg per day,present
+21,solid-waste-rules-2026.pdf,79,alternative area and consumption criteria,"at least one of the following criterion.{0,60}20,000 sq\.m\. or above.{0,60}40000 litres per day",present
+21,solid-waste-rules-2026.pdf,80,example of an expressly covered entity,hotels,present
+22,solid-waste-rules-2016.pdf,55,older number of streams and sanitary bin,"three separate streams.{0,660}bin meant for dry waste",present
+22,solid-waste-rules-2026.pdf,84,successor number of streams,"four separate streams at source namely wet waste,\s*dry waste,\s*sanitary waste and special care waste",present
+23,solid-waste-rules-2026.pdf,93,six-month commencement clock,registration as well as for filing annual returns of all obligated entities under these rules within six months of commencement,present
+23,solid-waste-rules-2026.pdf,95,annual online June date,"the centralised online portal.{0,275}by the 30th June every year",present
+24,solid-waste-rules-2026.pdf,91,deposit restriction for absent linkage,"linkage of the sanitary landfill operator with waste processing is not existing.{0,270}shall not be permitted to deposit",present
+24,solid-waste-rules-2026.pdf,115,schedule directs landfill while facilities pending,"Till the time waste processing facilities.{0,160}the waste shall be sent to the sanitary landfill",present
+25,solid-waste-rules-2026.pdf,91,rule 14(1) is for identification,"\(1\) Urban Development Department.{0,480}identify land for the establishment of Sanitary Landfill",present
+25,solid-waste-rules-2026.pdf,111,operative Form I and II clauses,"\(iii\) examine the proposal for authorization.{0,210}Form I.{0,950}\(v\) issue authorization within sixty days in Form II",present
+25,solid-waste-rules-2026.pdf,123,Form I printed reference,"Form-I.{0,85}14\(1\)\(iii\)",present
+25,solid-waste-rules-2026.pdf,124,Form II printed reference,"Form-\s*II.{0,85}14\(1\)\(v\)",present
+26,solid-waste-rules-2026.pdf,131,Form IV printed reference,"Form\s*[–-]\s*IV.{0,125}40\(2\)\(xv\)",present
+26,solid-waste-rules-2026.pdf,110,operative Form IV and grievance clauses,"\(xiv\) prepare and submit annual report in Form IV.{0,320}\(xv\) establish a grievance redressal mechanism",present
+27,solid-waste-rules-2026.pdf,114,three rural population bands,"20000 and above Eighteen months.{0,100}10000-20000 Twenty four months.{0,100}Up to 10000 Thirty six months",present
+28,solid-waste-rules-2026.pdf,114,three urban population bands,"Million plus cities Eighteen months.{0,130}5-10 lakh Twenty four months.{0,120}All urban areas Thirty six months",present
+29,solid-waste-rules-2026.pdf,91,printed rule 11 reference,High calorific waste covered in sub-rule \(1\) of rule 11,present
+29,solid-waste-rules-2026.pdf,89,rule 11(1) industrial use,The industrial units utilizing solid fuel shall use Refuse-Derived Fuel,present
+29,solid-waste-rules-2026.pdf,90,adjacent rule 13(1),13\. Criteria for waste to energy process,present
+30,solid-waste-rules-2026.pdf,80,strict calorific cutoff,calorific value exceeding 1500 kcal/kg,present
+30,solid-waste-rules-2026.pdf,89,strict cutoff in industrial table,> 1500 Kcal / kg,present
+30,solid-waste-rules-2026.pdf,90,inclusive landfill cutoff,1500 Kcal/kg or more shall not be disposed of on landfills,present
+31,solid-waste-rules-2026.pdf,115,stale e-waste reference,"E-waste \(Management\) Rules,\s*2016 as amended from time to time",present
+31,e-waste-rules-2022.pdf,21,e-waste replacement and commencement,"supersession of the E-waste \(Management\) Rules,\s*2016.{0,430}1st day of April,\s*2023",present
+32,solid-waste-rules-2026.pdf,114,rural schedule caption,rule 40\(2\)\(xix\),present
+32,solid-waste-rules-2026.pdf,110,adjacent collector and awareness clauses,"\(xviii\) shall integrate waste pickers.{0,410}Schedule I;\s*\(xix\).{0,160}public awareness",present
+33,solid-waste-rules-2026.pdf,85,existing-generator exemption path,"existing bulk waste generators.{0,180}get the exemption from the local body",present
+33,solid-waste-rules-2026.pdf,88,local registration and issuance report,"shall register themselves on the centralised online portal prior to generation.{0,875}only after the corresponding registered wet waste treatment or processing facilities",present
+34,supreme-court-solid-waste-judgment-2026-08-04.pdf,19,direction to formulate Rule 17(2) guidance,necessary guidelines to be issued under Rule 17\(2\),present
+34,supreme-court-solid-waste-order-2026-09-29.pdf,5,draft requested on the court record,learned A\.S\.G\. shall place draft guidelines on record,present
+34,supreme-court-solid-waste-order-2026-12-01.pdf,3,draft chronology,"five meetings on 05\.10\.2026,\s*09\.10\.2026,\s*15\.10\.2026,\s*22\.10\.2026 and 29\.10\.2026.{0,160}26\.11\.2026",present
+34,supreme-court-solid-waste-order-2026-12-01.pdf,3,completion before the next listing,"first week of February,\s*2027.{0,105}the process shall be completed and Guidelines shall be placed on record",present
+35,supreme-court-solid-waste-order-2026-09-29.pdf,5,affidavit outstanding at hearing,"affidavit has not been filed so far.{0,180}period of two weeks",present
+35,supreme-court-solid-waste-order-2026-12-01.pdf,4,Amravati deadline and reported State affidavit,"legacy waste by May,\s*2027.{0,225}said to have filed an affidavit yesterday",present
+36,solid-waste-rules-2026.pdf,94,penalty and implementation structure,"action under section 15 of the Environment \(Protection\) Act 1986,\s*may also be taken.{0,115}18\. Committee for Effective Implementation",present
+36,solid-waste-rules-2026.pdf,95,Monitoring Committee chair,"Central Monitoring Committee under the Chairpersonship of Secretary,\s*Ministry of Environment",present
+36,supreme-court-solid-waste-judgment-2026-08-04.pdf,13,compensation is a distinct remedy,compensation cannot be seen as a replacement for penalties,present
+36,supreme-court-solid-waste-judgment-2026-08-04.pdf,14,proportionality and rational nexus,must be proportional to the damage caused by the polluter and must have some rational nexus,present

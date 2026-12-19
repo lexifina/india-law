@@ -1,0 +1,40 @@
+document,pdf_page,subject,matched_text
+fee-annual-pass-amendment-2025.pdf,2,annual vehicle and tag conditions,"a mechanical vehicle registered for non-commercial purpose, having a valid and functional Fastag"
+fee-annual-pass-amendment-2025.pdf,2,annual geographic scope,any fee plaza on a national highway
+fee-annual-pass-amendment-2025.pdf,2,annual price-revision cross-reference,The amount of fee payable under sub-rule (3B) may be revised annually
+fee-exemptions-amendment-2026.pdf,3,replacement effective date,"come into force on the 15th day of April, 2026"
+fee-exemptions-amendment-2026.pdf,4,Gazette overload digital methods,including FASTag or Unified Payment Interface (UPI)
+fee-exemptions-amendment-2026.pdf,4,calculation cross-reference,provisions of sub rule (3) of Rule 6 shall also apply for calculation of fee rates
+fee-fifth-amendment-2026.pdf,3,"renumbered local, annual and revision clauses","existing sub-rule (3A), (3B) and (3C) shall be renumbered as sub-rule (3B), (3C) and (3D)"
+fee-fifth-amendment-2026.pdf,3,local residence criterion,resides within a distance of twenty kilometres from a fee plaza
+fee-gnss-amendment-2024.pdf,2,first GNSS locator,S.O. 3856(E)
+fee-gnss-gsr-2024.pdf,2,second GNSS locator,G.S.R. 556(E)
+fee-payment-amendment-2025.pdf,3,digital payment provision,The fee under these rules shall be paid through FASTag or any other device notified
+fee-payment-amendment-2025.pdf,3,November UPI rate,pay 1.25 times of the user fee
+fee-plaza-double-2026.pdf,6,January toll notice,A fee equal to two times of the fee payable to that category will be levied
+fee-plaza-tamsabad-2026.pdf,7,retained overloading address,sub-rule 1A of rule 10 of the said rules
+fee-recovery-amendment-2026.pdf,1,electronic Gazette date,CG-DL-E-18032026-271032
+fee-recovery-amendment-2026.pdf,3,recovery commencement clause,come into force on the date of their publication in the Official Gazette
+fee-recovery-amendment-2026.pdf,3,ordinary notice amount,equal to two times the user fee
+fee-recovery-amendment-2026.pdf,3,reduced payment clock,paid within seventy-two hours from the time of issuance
+fee-recovery-amendment-2026.pdf,3,permitted physical service,may also be served in physical form
+fee-recovery-amendment-2026.pdf,3,representation clock,within seventy-two hours from the time of issuance thereof
+fee-recovery-amendment-2026.pdf,3,decision and communication clock,communicate its decision to the registered owner by electronic means within five days
+fee-recovery-amendment-2026.pdf,3,disposal-only expiry trigger,representation not disposed of on the expiry of five days
+fee-recovery-amendment-2026.pdf,3,registry waiting period,within fifteen days from the date of the issuance of the e-notice and no representation
+fee-recovery-amendment-2026.pdf,4,VAHAN posting consequence,recoverable from the vehicle owner shall be posted onto the National Vehicle Registry
+fee-upi-amendment-2026.pdf,2,April UPI effective date,"come into force on the 10th day of April, 2026"
+fee-upi-amendment-2026.pdf,2,April UPI multiplier,pay 1.25 times of the user fee
+fee-upi-amendment-2026.pdf,2,unpaid toll recovery link,such vehicle shall be dealt in accordance with rule 14
+motor-vehicles-amendment-2026.pdf,4,no-objection certificate payment gate,shall not grant the no-objection certificate until unpaid user fee is paid
+motor-vehicles-amendment-2026.pdf,4,fitness certificate payment gate,certificate of fitness shall not be renewed or generated until unpaid user fee is paid
+motor-vehicles-amendment-2026.pdf,4,national permit payment gate,The vehicle shall not have any unpaid user fee
+pib-digital-payment-2026.html,,initial digital rollout exception,"not been implemented in the states of Tamil Nadu, Kerala, Assam and West Bengal"
+pib-overload-payment-2026.html,,ministry overload payment summary,Overloading fees shall be collected through FASTag only
+pib-recovery-2026.html,,ministry commencement account,come into effect from 17th March 2026
+rajmargyatra-public.js,,annual FAQ vehicle filter,only for non-commercial cars/jeeps/vans as verified by the VAHAN database
+rajmargyatra-public.js,,annual terms operator filter,valid only on NHAI-operated National Highway and Expressway toll plazas
+rajmargyatra-public.js,,annual application balance filter,A valid FASTag with a positive balance
+rajmargyatra-public.js,,local FAQ vehicle filter,"only to non-commercial vehicles (cars, jeeps, and vans)"
+rajmargyatra-public.js,,local address verification,registered Aadhaar address must fall within 20 kilometers of the selected toll plaza
+rajmargyatra-public.js,,pass terms forum clause,exclusive jurisdiction of the courts of Delhi/New Delhi

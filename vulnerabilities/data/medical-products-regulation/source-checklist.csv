@@ -1,0 +1,71 @@
+finding,document,pdf_page,label,pattern,expect
+1,jan-vishwas-act-2026.pdf,14,Disclosure branch is separately numbered,\(b\) contravenes section 24 as applied by,present
+1,jan-vishwas-act-2026.pdf,14,First repeat limb uses subsection for second conviction,clause \(a\) of sub-section \(2\) of section 33-I is again convicted of an offence under that sub-section,present
+1,jan-vishwas-act-2026.pdf,15,Second repeat limb also uses subsection,clause \(b\) of sub-section \(2\) of section 33-I is again convicted of an offence under that sub-section,present
+1,ayush-commencement-2026.pdf,2,AYUSH start date,"1st day of July, 2026",present
+1,drugs-and-cosmetics-act.pdf,35,Retained repeat provision uses that clause,is again convicted of an offence under that clause,present
+2,jan-vishwas-act-2023.pdf,11,2023 Act changes section 29 to a penalty,"In section 29, for the words.{0,150}liable to penalty",present
+2,drug-commencement-2024.pdf,1,Earlier penalty starts in December 2024,"31st December, 2024",present
+2,jan-vishwas-act-2026.pdf,13,Section 29 omitted,\(C\) Section 29 shall be omitted,present
+2,jan-vishwas-act-2026.pdf,13,New general adjudication provision,30A\. Adjudication of penalties,present
+2,drug-commencement-2027.pdf,2,Appointment starts on June 30 2027,"30(?:th|st) June, 2027",present
+3,jan-vishwas-act-2026.pdf,13,Incoming penalty values confiscated cosmetics,three times the value of the cosmetics confiscated,present
+3,drugs-and-cosmetics-act.pdf,27,Ordinary confiscation clause begins on conviction,Where any person has been convicted under this Chapter,present
+3,drugs-and-cosmetics-act.pdf,27,Separate confiscation route uses a court inquiry,"where the Court is satisfied.{0,155}inquiry as may be necessary",present
+4,drugs-and-cosmetics-act.pdf,39,Publication starts from conviction,If any person is convicted of an offence under this Act,present
+4,drugs-and-cosmetics-act.pdf,39,Court where conviction occurs acts on application,Court before which the conviction takes place shall,present
+4,jan-vishwas-act-2026.pdf,13,Incoming administrative penalty wording,holding an inquiry and imposing penalties,present
+5,jan-vishwas-act-2026.pdf,13,Appeal clock starts on receipt of penalty order,thirty days from the date of receipt of such order,present
+5,jan-vishwas-act-2026.pdf,14,Appeal disposal period runs from filing,disposed of within sixty days from the date of filing,present
+5,jan-vishwas-act-2026.pdf,14,Unpaid amounts recoverable as arrears,amount shall be recovered as an arrear of land revenue,present
+6,drugs-and-cosmetics-act.pdf,40,Bail cross-reference still names section 439,regarding bail under section 439 of the Code of Criminal Procedure,present
+6,jan-vishwas-act-2026.pdf,15,Amendment changes subsection one of section 36AC,"In section 36AC, in sub-section \(1\)",present
+7,drugs-and-cosmetics-act.pdf,26,Section 28 states a minimum fine,fine which shall not be less than twenty thousand rupees,present
+7,drugs-and-cosmetics-act.pdf,28,Compounding capped by maximum fine,exceed the maximum amount of the fine,present
+7,jan-vishwas-act-2026.pdf,14,2027 provision retains section 28 in the substitution,"word and figures.{0,8}section 28.{0,6}shall be substituted",present
+8,compounding-rules-2025.pdf,6,Rule 6 grants immunity,6\. Power of Compounding authority to grant immunity,present
+8,compounding-rules-2025.pdf,6,First withdrawal paragraph withdraws Rule 6 immunity,under rule 6 shall stand withdrawn,present
+8,compounding-rules-2025.pdf,6,Second withdrawal paragraph names preceding sub-rule as grant source,An immunity granted to a person under sub-rule\s*\(1\) above,present
+9,compounding-rules-2025.pdf,6,Payment clock uses receipt and thirty days,within a period of thirty days from the date of receipt of order,present
+9,compounding-rules-2025.pdf,6,Withdrawal uses time stated in the order,within the time specified in such order,present
+10,compounding-rules-2025.pdf,6,Reporting deadline starts from authority communication,date of receipt of communication from the compounding authority,present
+11,compounding-rules-2025.pdf,6,Rules have separate central and state appointment routes,"The State Government may, for the purposes of these rules",present
+12,drugs-debarment-2026.pdf,6,Debarment rule with no companion appeal paragraph,122 DBA\. Debarment of applicant,present
+12,drugs-debarment-2026.pdf,6,Following rule has both debarment and appeal,122Q\. Debarment of applicant,present
+13,drugs-debarment-2026.pdf,5,Debarment clause includes another person acting for an applicant,"66B\. Debarment of applicant.{0,110}any other person on his behalf",present
+13,drugs-debarment-2026.pdf,5,Appeal paragraph names an aggrieved applicant,Where an applicant is aggrieved by an order made by the Licensing Authority,present
+14,drugs-competent-person-2026.pdf,3,Final condition amendment names Form 20B,in Form 20B,present
+14,drugs-competent-person-2026.pdf,4,Final named changes include Forms 20G and 21B,"in Form 20G.{0,570}in Form 21B",present
+15,medical-devices-pib-2026.html,,Ministry announces no separate loan licence,no longer be required to obtain a separate loan licence,present
+15,medical-devices-original-2017.pdf,6,Rule 20 contains loan-licence route,application for grant of licence or loan licence,present
+15,medical-devices-original-2017.pdf,8,Rule 25 grants a loan licence,loan licence in Form MD-10,present
+15,medical-devices-second-2026.pdf,4,Amendment requires site identifier on label,license number of the sterilization site should be mentioned,present
+16,medical-devices-original-2017.pdf,14,Rule 44(o) concerns small devices,in case of small sized medical devices,present
+16,medical-devices-second-2026.pdf,4,Deferral names rule 44(p),compliance with clause \(p\) shall be mandatory with effect from six months,present
+16,medical-devices-second-2026.pdf,4,Deferral follows the 44(o) substitution,clause \(o\) of Rule 44,present
+17,medical-devices-second-2026.pdf,5,Device fees increase automatically annually,automatically increase by 5% annually,present
+17,drugs-testing-fees-2026.pdf,19,Schedule B also increases automatically annually,automatically increase by 5% annually,present
+17,drugs-testing-fees-2026.pdf,20,Schedule B(1) repeats the annual formula,automatically increase by 5% annually,present
+18,medical-devices-original-2017.pdf,11,EU exists in the original import-licence list,"Japan, European Union Countries",present
+18,medical-devices-original-2017.pdf,18,Earlier no-predicate rule names the different list,Australia or Canada or Japan and the said device,present
+18,medical-devices-original-2017.pdf,18,Existing no-predicate approval condition,marketed for at least two years,present
+18,medical-devices-third-2026.pdf,3,EU insertion tied to Rule 63(1) proviso (iv),"rule 63, in sub-rule \(1\), in Proviso \(iv\).{0,100}European Union countries",present
+19,medical-devices-original-2017.pdf,19,Decision clock runs from application,one hundred and twenty days or such extended period,present
+19,medical-devices-original-2017.pdf,19,Information clock runs from intimation,within ninety days from the date of intimation,present
+20,medical-devices-original-2017.pdf,19,No-predicate appeal decision due in sixty days,period of sixty days from the date of appeal,present
+20,medical-devices-original-2017.pdf,11,Separate import licence appeal filing period,appeal to the Central Government within a period of forty[- ]five days,present
+21,medical-devices-original-2017.pdf,6,Rule retains designation of any laboratory,may also designate any laboratory having facility,present
+21,medical-devices-third-2026.pdf,3,New heading says government laboratories,Government Medical Device Testing laboratories,present
+22,cosmetics-rules-pinned.md,,Refusal appeal runs from receipt,ninety days from the date of receipt,present
+22,cosmetics-amendment-2025.pdf,5,New suspension appeal runs from order date,ninety days from the date of the order,present
+23,cosmetics-rules-pinned.md,,Primary registration appeal period,"within thirty days of the receipt of the order, appeal to the Central Government",present
+23,cosmetics-rules-pinned.md,,Derivative import number can be suspended or cancelled,suspend or cancel the import registration number,present
+24,cosmetics-rules-pinned.md,,Derivative registration is for a product registered under rule 13,already registered under rule 13 for import and sale,present
+24,cosmetics-rules-pinned.md,,Three-year term for derivative number,import registration number granted under sub-rule \(2\) shall remain valid for a period of three years,present
+24,cosmetics-rules-pinned.md,,Importer reports deletion from the original certificate,deletion of product from the original Registration Certificate,present
+25,cosmetics-rules-pinned.md,,Primary import registration valid subject to retention,granted under rule 13 shall remain valid in perpetuity,present
+25,cosmetics-rules-pinned.md,,Primary certificate contains a from and to field,registration certificate shall be in force from_+ to _+unless it is sooner,present
+26,cosmetics-rules-pinned.md,,Pending fresh request preserves deemed validity,"existing registration shall be deemed to be valid till such time, fresh registration is issued or application is rejected",present
+26,cosmetics-rules-pinned.md,,Certificate caps duration after constitution change,valid for a maximum period of one hundred and eighty days from the date on which the change has taken place,present
+27,cosmetics-rules-pinned.md,,Rule 15 notification period is fifteen days,"of any change in respect of labelling or composition or testing.{0,260}within fifteen days",present
+27,cosmetics-rules-pinned.md,,Import certificate condition notification period is thirty days,"shall inform the Licensing Authority within thirty days, in writing, in the event of change in labelling",present

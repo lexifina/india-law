@@ -1,0 +1,62 @@
+finding,document,pdf_page,label,pattern,expect
+1,assam-education-amendment-2018-assembly.pdf,3,Section 2(x) refers to the 14th clause,"institution.{0,125}defined in clause \(xiv\)",present
+1,assam-education-amendment-2018-assembly.pdf,3,The 14th clause names the National Commission,"\(xiv\).{0,20}National Commission for Minority Educational Institutions",present
+1,assam-education-amendment-2018-assembly.pdf,3,The school definition appears in the 15th clause,"\(xv\).{0,15}non-government educational institutions.{0,20}means schools",present
+2,assam-education-act-2006-gazette-copy.pdf,12,Earlier admission recommendations came from the Director,poor families as recommended by Director,present
+2,assam-education-act-2006-gazette-copy.pdf,12,Earlier reserved-quota fees were fixed by the Director,fees as may be fixed by the Director,present
+2,assam-education-amendment-2018-assembly.pdf,6,Admissions role moves to Deputy Commissioner,Deputy Commissioner of the concerned district,present
+2,assam-education-amendment-2018-assembly.pdf,6,Fee role moves to appropriate Government authority,"appropriate authority of the Government.{0,60}shall be substituted",present
+2,assam-education-amendment-2018-assembly.pdf,6,Section 28A expressly names the Director’s order,aggrieved by the order of Director,present
+3,assam-education-amendment-2018-assembly.pdf,4,Former upper-school limits include five and three,"5\s*\(five\) Bighas.{0,78}rural areas and 3",present
+3,assam-education-amendment-2018-assembly.pdf,5,Former GMDA/GMC limit is two bighas,2 \(two\) Bighas of land in one plot in Guwahati,present
+3,assam-jan-vishwas-2026.pdf,4,New school minimum starts at three bighas for rural upper schools,at least 3 \(three\) bighas of land in one plot in case of rural areas,present
+3,assam-jan-vishwas-2026.pdf,4,Lower school passage continues with municipal one bigha,case of rural areas and 1 \(one\) Bigha of land,present
+4,assam-education-amendment-2018-assembly.pdf,4,Prior version lists the institution as clear title holder,clear title of the institution over it,present
+4,assam-jan-vishwas-2026.pdf,3,New version names sponsoring legal persons as title holders,clear title of the institution or of the Trust/ Society/ Organisation,present
+5,assam-education-amendment-2018-assembly.pdf,5,Prior savings mention the amendment Act and qualifying land,recognition with land requirement before coming into force of this Amendment Act,present
+5,assam-jan-vishwas-2026.pdf,4,New savings refer to permission and administrative recognition,received permission and administrative recognition prior to commencement of this Act shall continue,present
+6,assam-jan-vishwas-2026.pdf,4,New sharing separate section,"After section 11, the following new section",present
+6,assam-jan-vishwas-2026.pdf,4,Sharing uses government school facilities and prescribed charges,"government schools,.{0,40}payment of prescribed charges",present
+7,assam-private-universities-2007.pdf,7,Former letter stage called for twenty acres outside,own a minimum of 20 acres of land outside municipal area,present
+7,assam-jan-vishwas-2026.pdf,4,Establishment stage pairs 7.27 acres and twenty-two bighas,"7\.27 acres,.{0,30}22 \(twenty-two\) Bighas",present
+7,assam-jan-vishwas-2026.pdf,5,Letter stage names ten acres for outside municipality,own a minimum of 10 acres,present
+8,assam-private-universities-2007.pdf,9,Earlier ten acre equivalent was 30.25 bighas,"ten acres, i\.e\. 30\.25 Bighas",present
+8,assam-jan-vishwas-2026.pdf,5,Revised ten acre equivalent is 30 bighas,"10 acres, i\.e\. 30 \(thirty\) Bighas",present
+9,assam-private-universities-2007.pdf,7,"Principal Act originally specified 10,000 square metres","construct a minimum of 10,000 square",present
+9,assam-jan-vishwas-2026.pdf,5,"New built-up minimum is 8,000 square metres","8,000 \(eight thousand\) square metres",present
+9,assam-private-universities-2007.pdf,8,Letter-stage compliance period is two years,maximum period of two year[s]? from the date of issue of the letter of intent,present
+10,assam-universities-consolidation.pdf,28,Assam Act XXX of 2025 published on 20 June,"20th June, 2025.{0,590}ASSAM ACT NO\. XXX OF 2025",present
+10,assam-universities-consolidation.pdf,29,Course restrictions name 1 April 2025,effect from 01/04/2025,present
+11,assam-jan-vishwas-2026.pdf,5,Item changes planning designation,"the words .to be a. and .Planning Area., the word .Regional. shall be inserted",present
+11,assam-jan-vishwas-2026.pdf,7,Government separately notifies constitution of an authority,in the Official Gazette constitute,present
+12,assam-town-planning-consolidation.pdf,94,2022 statute names Master Plan or another plan,implementation of the Master Plan or any other Plan,present
+12,assam-jan-vishwas-2026.pdf,5,2026 substitutes Regional Plan within the two-plan expression,"or any other plan., the words .Regional Plan. shall be substituted",present
+13,assam-town-planning-consolidation.pdf,30,Earlier Master Plan submitted for Government approval,submitted to the State Government for examination and approval,present
+13,assam-town-planning-consolidation.pdf,31,Government adopts the finally prepared Master Plan,have the plan finally prepared by the Director and adopt the same,present
+13,assam-jan-vishwas-2026.pdf,8,Regional Authority finally prepares the plan,finally prepare the Regional Plan,present
+14,assam-jan-vishwas-2026.pdf,8,"Following section 14, insert extension provision 14A","After section 14, the following new section 14",present
+15,assam-jan-vishwas-2026.pdf,11,Land definition prints IX of 1959,Assam Act IX of 1959,present
+15,assam-town-planning-consolidation.pdf,2,Planning principle Act actual edition II of 1960,ASSAM ACT II OF 1960,present
+16,assam-reclassification-consolidation.pdf,18,The 2024 change instruction targets subsection 8,"for sub-section \(8\), the following shall be substituted",present
+16,assam-reclassification-consolidation.pdf,18,The 2024 replacement is headed subsection 2,\(2\) No person shall use agricultural land without,present
+17,assam-jan-vishwas-2026.pdf,13,Section-wide exclusion expressly refers to the clause v class,provisions of this section shall not apply to cases falling under clause \(v\) of section 3,present
+17,assam-jan-vishwas-2026.pdf,13,New subsection 1a covers this same class,"In cases falling under clause \(v\) of section 3, the owner or transferee",present
+18,assam-jan-vishwas-2026.pdf,13,Both payment and declaring precede statutory effect,Upon payment of the applicable premium and filing of a declaration,present
+18,assam-jan-vishwas-2026.pdf,13,Effect is dated to payment,from the date of payment of the remium,present
+19,assam-jan-vishwas-2026.pdf,15,Transition addresses pending section 4 matters,under section 4 of the principal Act at the commencement,present
+19,assam-jan-vishwas-2026.pdf,15,Transition has a sixty-day premium period,within sixty days from the date of commencement,present
+19,assam-reclassification-2015.pdf,5,Original application location in section 5,"sub-section .{0,12}of section 5.{0,140}shall be reclassified",present
+20,assam-jan-vishwas-2026.pdf,15,2026 edits ninth line and proviso periods,"In ninth line, for the words .a period of three years.",present
+20,assam-reclassification-2015.pdf,8,Former owner period runs from reclassification record entry,three years from the date of reclassification,present
+20,assam-reclassification-2015.pdf,8,Former transferee period runs from registration,three years from the date of registration of the Deed of Transfer,present
+21,assam-jan-vishwas-2026.pdf,15,Proviso substitutes seven years for five,"five years.{0,50}seven years",present
+21,assam-reclassification-2015.pdf,8,Transfer restriction's printed periods are 3 or 5,approved 3 or 5 years period,present
+22,assam-jan-vishwas-2026.pdf,14,Penal provision has an unfilled reference next to BNS,"under the or the Bharatiya Nyaya Sanhita, 2023",present
+23,assam-cinemas-annotated.pdf,6,Prior licence required previous Government approval,Licensing Authority except with the previous approval of the State Government,present
+23,assam-jan-vishwas-2026.pdf,15,New Act deletes section 4 proviso,"In section 4, the proviso shall be deleted",present
+23,assam-jan-vishwas-2026.pdf,15,New Act deletes the section 4 appeal exception,except an order passed under section 4,present
+23,assam-jan-vishwas-2026.pdf,15,Special reviews in subsections 3 and 4 were deleted,sub-sections \(3\) and \(4\) shall be deleted,present
+24,assam-jan-vishwas-2026.pdf,15,New ordinary appeal period is thirty,"within.{0,30}days.{0,80}thirty \(30\)",present
+24,assam-cinemas-annotated.pdf,13,Ordinary cinema appeal excludes time to get a copy,15 days from the date of the order excluding the period required in obtaining the copy,present
+24,assam-jan-vishwas-2025.pdf,12,Penalty appeal runs from receipt,thirty \(30\) days from the date of receipt of such order,present
+25,assam-jan-vishwas-2025.pdf,12,Penalty recovery clause names its first two subsections,adjudicating officer under sub-\s*sections \(1\) and \(2\),present

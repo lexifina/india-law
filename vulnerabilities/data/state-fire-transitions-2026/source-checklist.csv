@@ -1,0 +1,68 @@
+finding,document,pdf_page,label,pattern,expect
+1,delhi-deferral-2026.pdf,1,October masthead,"OCTOBER 16, 2026",present
+1,delhi-deferral-2026.pdf,2,Deferral order selects 24 August and the same package,"Rules 34,\s*35,\s*36,\s*37\s*38,.{0,200}with effect from 24/08/2026",present
+2,delhi-amendment-rules-2025.pdf,53,Ordinary initial delay says ninety days after publication,shall come into force after 90 days from the date of their publication,present
+2,delhi-deferral-2026.pdf,2,Deferral states 270 days and 20 May endpoint,270 days with effect from 24/08/2026 i\.e\. upto 20/05/2027,present
+3,delhi-amendment-act-2026.pdf,2,Act names a separately appointed date,"on such date as the Government may, by notification in the Official Gazette, appoint",present
+3,delhi-amendment-rules-2026.pdf,8,Rules require a Delhi Development Authority bye-laws notification,as and when the amended UBBL-2016 is notified under sub-section \(1\) of Section 57,present
+3,delhi-ubbl-august-2026.pdf,8,August Delhi Development Authority notice before the new fire rules,"19th August, 2026.{0,220}Modifications in the Unified Building Bye-Laws",present
+3,delhi-ubbl-august-2026.pdf,8,August Delhi Development Authority notice includes plinth inspections,Plinth Level Inspection,present
+4,bis-building-standards-2026.pdf,2,BIS establishes 2026 edition and withdraws the 2016 edition the same day,"SP 7\s*:\s*2026.{0,95}30 April 2026.{0,50}SP 7\s*:\s*2016.{0,95}30 April 2026",present
+4,delhi-amendment-rules-2025.pdf,53,The May definition retains the Code title,"National Building Code of India.{0,30}means the Code made by Bureau of Indian Standards",present
+4,delhi-amendment-rules-2026.pdf,8,The August rule omits the definition,rule 2\(viii\) shall be omitted,present
+5,delhi-amendment-rules-2025.pdf,66,The May Form J addresses the First Schedule,28\. Form .J. of the First Schedule is substituted,present
+5,delhi-amendment-rules-2026.pdf,9,First amendment numbered 6,"6\. In the Delhi Fire Service \(Amendment\) Rules, 2025,.{0,145}in rule 29",present
+5,delhi-amendment-rules-2026.pdf,10,Second amendment numbered 6 names its own year and Seventh Schedule,"6\. In the Delhi Fire Service \(Amendment\) Rules, 2026, the Form .J. of the Seventh Schedule",present
+5,delhi-amendment-rules-2025.pdf,95,May Seventh Schedule covers qualification and experience,SEVENTH SCHEDULE \(See Rule 35\) \(Qualification and Experience\),present
+6,delhi-rules-2010.pdf,15,The 2010 renewal provision names Form I,"37\. Renewal of Fire Safety Certificate.{0,300}Director in Form .I.",present
+6,delhi-rules-2010.pdf,15,The 2010 annual declaration provision names Form J,shall declare every year in Form .J. in First Schedule,present
+6,delhi-rules-2010.pdf,30,Old Form I is titled application for grant,FORM .I.: APPLICATION FOR GRANT OF FIRE SAFETY CERTIFICATE,present
+6,delhi-rules-2010.pdf,31,Old Form J is titled application for renewal,FORM .J.: APPLICATION FOR RENEWAL OF FIRE SAFETY CERTIFICATE,present
+6,delhi-rules-2010.pdf,32,Old Form K is the owner or occupier declaration,FORM .K.: DECLARATION BY OWNER/OCCUPIER,present
+7,delhi-amendment-rules-2025.pdf,53,Auditor definition references Seventh Schedule,"Fire Safety Auditor.{0,175}Seventh Schedule of these Rules",present
+7,delhi-amendment-rules-2025.pdf,58,Substituted rule 35 gives auditor the certificate role,issuance of the Fire Safety Certificate by a Fire Safety Auditor,present
+7,delhi-rules-2010.pdf,15,Earlier rule assigns issuance to the Director or authorised officer,authorized by him in this behalf by a general or special order shall issue a Fire Safety Certificate,present
+8,chandigarh-haryana-extension.pdf,48,Extension adds section 55A licence,55A\. Licensing and regulation of agencies for fire prevention and life safety measures,present
+8,chandigarh-november-2026-gazette.pdf,1,Rules 12 to 15 delayed separately,Rules 12 to 15 of this Notification shall come into force after the expiry of 90 days,present
+8,chandigarh-november-2026-gazette.pdf,6,Rule 12 provides the licence application process,12\. Application for empanelment as Licensed Agency,present
+9,chandigarh-haryana-extension.pdf,42,May extension notice relies on Gazette publication,"New Delhi, the 6th May, 2026.{0,520}date of publication of this notification",present
+9,chandigarh-haryana-extension.pdf,45,Yearly statutory certificate in July,issued by a licensed agency once in a year in the month of July,present
+9,chandigarh-november-2026-gazette.pdf,1,Final rules masthead is in November,"NO\. 132\].{0,92}NOVEMBER\s+16,\s+2026",present
+9,chandigarh-november-2026-gazette.pdf,4,Form F from a licensed agency in July,Form .F. of Schedule-II issued by a Licensed Agency in the month of July every year,present
+10,chandigarh-november-2026-gazette.pdf,4,Statutory fire certificate uses Form E,Fire Safety Certificate shall be issued in Form .E. of Schedule-II,present
+10,chandigarh-november-2026-gazette.pdf,8,Rule 14 distinguishes the two certificate classes,certificate issued by a Licensed Agency shall not constitute or be deemed to constitute a Fire Safety Certificate under Section 19 or Section 20,present
+11,chandigarh-november-2026-gazette.pdf,11,Rule 22 preserves prior certificate period if it was subsisting,"any Fire Safety Certificate validly issued under the repealed rules and subsisting immediately.{0,155}valid for the period for which it was issued",present
+11,chandigarh-november-2026-gazette.pdf,37,New Form E prints five years,remain valid for a period of five years from the date of its issuance,present
+12,delhi-amendment-rules-2025.pdf,53,Delhi May rules keep procedural version at filing,all applications pending on date of commencement shall be processed under the provisions in force on the date of application,present
+12,delhi-amendment-rules-2026.pdf,8,Delhi August rules repeat filing-date treatment,all applications pending on date of commencement shall be processed under the provisions in force on the date of application,present
+12,chandigarh-november-2026-gazette.pdf,11,Chandigarh applies rules to pending matters as practicable,"pending immediately before the commencement of these Rules shall, insofar as practicable, be dealt with in accordance with these Rules",present
+13,chandigarh-haryana-extension.pdf,45,Chandigarh substitutes the subsection reference in renewal duration,five years for buildings as mentioned under clauses \(a\) and \(b\) of sub-section \(1\),present
+13,chandigarh-haryana-extension.pdf,57,The base renewal text names subsection 2 of section 18,three years for buildings as mentioned under clauses \(a\) and \(b\) of sub-section \(2\) of section 18,present
+13,chandigarh-haryana-extension.pdf,44,Section 18 is substituted and has the new clause locations,"18\. Liability of owner or occupier for approval of firefighting scheme\. \(1\).{0,750}\(a\).{0,210}\(b\) special buildings",present
+14,mp-fire-act-gazette-reprint.pdf,16,Act permits separately appointed territorial and provision dates,"shall come into force on such date.{0,220}different provisions of this Act",present
+14,mp-fire-rules-gazette-reprint.pdf,2,Rules start on publication in the Madhya Pradesh Gazette,shall come into force with effect from the date of its publication in the Madhya Pradesh Gazette,present
+14,mp-fire-commencement-2026.pdf,1,Appointment extends statewide and points to original publication,"throughout the entire State of Madhya Pradesh, effective from the date of its publication",present
+14,mp-fire-act-gazette-reprint.pdf,16,Primary Act gives original 3 September publication,"first published.{0,170}3rd September.{0,15}2026",present
+15,mp-fire-rules-gazette-reprint.pdf,2,Existing building definition opens with completion of superstructure,"Existing buildings.{0,180}buildings having their.{0,85}completed prior to the",present
+15,mp-fire-rules-gazette-reprint.pdf,3,Existing buildings threshold points to rules commencement,"commencement of these rules.{0,100}proof of existence",present
+16,mp-fire-rules-gazette-reprint.pdf,34,Rule 48(2) describes applying through the portal,\(2\) A person or an association of persons intending to act as a qualified agency shall submit an application,present
+16,mp-fire-rules-gazette-reprint.pdf,35,Rule 48(4) provides the licence issuance step,"\(4\) The Director.{0,300}issue a licence through the official online portal",present
+16,mp-fire-rules-gazette-reprint.pdf,35,Validity cites sub-rule (2),"The licence issued under sub-rule \(2\) above, shall be valid for a period of five years",present
+17,mp-fire-act-gazette-reprint.pdf,24,Judicial Magistrate clause expressly names section 19,No court inferior to that of any Judicial Magistrate shall try an offence punishable under Section 19,present
+17,mp-fire-act-gazette-reprint.pdf,22,The preceding section 18 establishes separate offences,"18\. \(1\) Any person,.{0,120}give[s]? or causes to be given a false report",present
+18,mp-fire-act-gazette-reprint.pdf,24,Ordinary statutory appeal filing period runs from order,thirty days from the date of the order appealed against,present
+18,mp-fire-rules-gazette-reprint.pdf,38,Rule 52 ordinary decision deadline uses receipt,within thirty \(30\) days from the date of its receipt,present
+18,mp-fire-rules-gazette-reprint.pdf,39,Outer decision deadline uses filing,sixty \(60\) days from the date of filing thereof,present
+19,mp-fire-rules-gazette-reprint.pdf,29,Rule 42 application made before expiry,"not later than sixty \(60\) days, prior to the date of expiry",present
+19,mp-fire-rules-gazette-reprint.pdf,30,Pending renewal continues operational validity,"certificate shall continue to remain operational, till a decision is arrived at",present
+20,assam-jan-vishwas-2026.pdf,3,Assam amendment commences at once,It shall come into force at once,present
+20,assam-jan-vishwas-2026.pdf,3,Assam savings reach accrued obligations and liabilities,"obligation or liability already acquired, accrued or incurred",present
+21,assam-jan-vishwas-2026.pdf,9,Assam substitutes definition of National Building Construction Standards,National Building Construction Standards,present
+21,assam-fire-act-2025.pdf,32,Assam risk table names the older edition,"NBC[;, ]+2016 Part.?4",present
+22,assam-jan-vishwas-2026.pdf,10,Section 31 links expressly to section 20(2),"For section 31.{0,425}sub-section \(2\) of section 20",present
+22,assam-jan-vishwas-2026.pdf,9,The substituted second subsection describes the Government requirement,"\(2\) The Government may require the owner or occupiers, or both",present
+22,assam-fire-act-2025.pdf,18,Former section 31 directly names the National Building Code,"31\. Notwithstanding anything to the contrary contained in this.{0,260}Building Code of India",present
+23,assam-fire-act-2025.pdf,13,Earlier subsection directs document review and physical inspection,"within the stipulated period verify.{0,70}shall conduct physical inspection",present
+23,assam-jan-vishwas-2026.pdf,10,Amended site inspection is also qualified if so required,if so required,present
+24,assam-jan-vishwas-2026.pdf,14,New restriction is inserted after subsection 9,"after sub-section \(9\).{0,130}No person shall use agricultural land",present
+24,assam-jan-vishwas-2026.pdf,14,The new penalty points to subsection 9,contravention of\s*sub-section \(9\) of section 5,present
