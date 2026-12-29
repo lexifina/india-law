@@ -12,6 +12,12 @@
      "units": 500,
      "source_url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf",
      "sha256": "819ba7adc5e5ae4063f26c82472283ba682ddb662e5a7f864cf26984d99b26ed"
+    },
+    {
+     "from": "2026-12-12",
+     "units": 500,
+     "source_url": "https://egazette.gov.in/WriteReadData/2026/278682.pdf",
+     "sha256": "726a07b9133ff48480baa442e866fdbbfd527e8dc3b8a8f3b02fec37602f9e2c"
     }
    ]
   },

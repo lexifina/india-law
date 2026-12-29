@@ -1,6 +1,6 @@
 # The Constitution of India
 
-COI · 6 versions, from 2016-09-16 (latest in force: 2024-05-01) · <https://legislative.gov.in/constitution-of-india/>
+COI · 7 versions, from 2016-09-16 (latest in force: 2026-12-12) · <https://legislative.gov.in/constitution-of-india/>
 
 Checked on 10 December 2026 against the Constitution of India as on 1 May 2026 (Legislative
 Department, sha256 4c8e93689ec245e26db08e22b5ff3ad645c98736f0e5b7c8b6638acd7861f85b): its Preamble
@@ -16,7 +16,12 @@ Versions in this record, by the day each took effect (`tools/on.py`):
 - 2019-01-14 to 2019-10-30: the Constitution (One Hundred and Third Amendment) Act, 2019 (10e2cd11aeca)
 - 2020-01-26 to 2021-09-14: the edition as on 9 September 2020: the Jammu and Kashmir Reorganisation Act, 2019, the Constitution (One Hundred and Fourth Amendment) Act, 2019 and the Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019 (26be3db829c7)
 - 2021-09-15 to 2024-04-30: the Constitution (One Hundred and Fifth Amendment) Act, 2021 (e3a109a64f58)
-- from 2024-05-01: the edition as on 1 May 2024 (a0c2eb50e7ee, restored at the tip by 2167b58cdb04)
+- 2024-05-01 to 2026-12-11: the edition as on 1 May 2024 (a0c2eb50e7ee, restored at the tip by 2167b58cdb04)
+- from 2026-12-12: the Constitution (One Hundred and Seventh Amendment) Act, 2026 (e3a844444bf9): articles 54, 55, 81, 82, 170,
+  330, 332 and 334A, in the words of the Act as published in the Gazette of India, Extraordinary, Part II Section 1, No. 53
+  of 12 December 2026 (<https://egazette.gov.in/WriteReadData/2026/278682.pdf>), in force from 12 December 2026 under
+  notification S.O. 6787(E) of that day (<https://egazette.gov.in/WriteReadData/2026/278700.pdf>); the Act as enacted is
+  central/amending-acts/2026/constitution-one-hundred-and-seventh-amendment-act-2026.md (04e826c6fd86)
 
 The five versions before 2024-05-01 were found after the 2024 text was published: they are
 back-filled as labelled corrections (`Kind: correction`) for 2016-09-16..2024-04-30, built back from
@@ -26,7 +31,8 @@ April 2019, 9 September 2020, 9 December 2020, 26 November 2021 and May 2022. Th
 2020-01-25 (no edition between three laws that change the First Schedule) are not given. The One
 Hundred and Sixth Amendment, which the 2024 edition prints with "date yet to be notified", is in the
 text only from 2024-05-01. The back-filled versions hold the English text only; `hi/` is the Hindi
-text as on 1 May 2024. The table is for the text in force now and is unchanged.
+text as on 1 May 2024, and the One Hundred and Seventh Amendment is not applied to it. The table is for the text in force
+now; its Changes column counts the amending laws appended after the 2024 edition.
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -95,8 +101,8 @@ text as on 1 May 2024. The table is for the text in force now and is unchanged.
 | Art. 51A | [art-051-a.md](art-051-a.md) | 0 |  |
 | Art. 52 | [art-052.md](art-052.md) | 0 |  |
 | Art. 53 | [art-053.md](art-053.md) | 0 |  |
-| Art. 54 | [art-054.md](art-054.md) | 0 |  |
-| Art. 55 | [art-055.md](art-055.md) | 0 |  |
+| Art. 54 | [art-054.md](art-054.md) | 1 | 2026-12-12 |
+| Art. 55 | [art-055.md](art-055.md) | 1 | 2026-12-12 |
 | Art. 56 | [art-056.md](art-056.md) | 0 |  |
 | Art. 57 | [art-057.md](art-057.md) | 0 |  |
 | Art. 58 | [art-058.md](art-058.md) | 0 |  |
@@ -122,8 +128,8 @@ text as on 1 May 2024. The table is for the text in force now and is unchanged.
 | Art. 78 | [art-078.md](art-078.md) | 0 |  |
 | Art. 79 | [art-079.md](art-079.md) | 0 |  |
 | Art. 80 | [art-080.md](art-080.md) | 0 |  |
-| Art. 81 | [art-081.md](art-081.md) | 0 |  |
-| Art. 82 | [art-082.md](art-082.md) | 0 |  |
+| Art. 81 | [art-081.md](art-081.md) | 1 | 2026-12-12 |
+| Art. 82 | [art-082.md](art-082.md) | 1 | 2026-12-12 |
 | Art. 83 | [art-083.md](art-083.md) | 0 |  |
 | Art. 84 | [art-084.md](art-084.md) | 0 |  |
 | Art. 85 | [art-085.md](art-085.md) | 0 |  |
@@ -218,7 +224,7 @@ text as on 1 May 2024. The table is for the text in force now and is unchanged.
 | Art. 167 | [art-167.md](art-167.md) | 0 |  |
 | Art. 168 | [art-168.md](art-168.md) | 0 |  |
 | Art. 169 | [art-169.md](art-169.md) | 0 |  |
-| Art. 170 | [art-170.md](art-170.md) | 0 |  |
+| Art. 170 | [art-170.md](art-170.md) | 1 | 2026-12-12 |
 | Art. 171 | [art-171.md](art-171.md) | 0 |  |
 | Art. 172 | [art-172.md](art-172.md) | 0 |  |
 | Art. 173 | [art-173.md](art-173.md) | 0 |  |
@@ -444,14 +450,14 @@ text as on 1 May 2024. The table is for the text in force now and is unchanged.
 | Art. 328 | [art-328.md](art-328.md) | 0 |  |
 | Art. 329 | [art-329.md](art-329.md) | 0 |  |
 | Art. 329A | [art-329-a.md](art-329-a.md) | 0 |  |
-| Art. 330 | [art-330.md](art-330.md) | 0 |  |
+| Art. 330 | [art-330.md](art-330.md) | 1 | 2026-12-12 |
 | Art. 330A | [art-330-a.md](art-330-a.md) | 0 |  |
 | Art. 331 | [art-331.md](art-331.md) | 0 |  |
-| Art. 332 | [art-332.md](art-332.md) | 0 |  |
+| Art. 332 | [art-332.md](art-332.md) | 1 | 2026-12-12 |
 | Art. 332A | [art-332-a.md](art-332-a.md) | 0 |  |
 | Art. 333 | [art-333.md](art-333.md) | 0 |  |
 | Art. 334 | [art-334.md](art-334.md) | 0 |  |
-| Art. 334A | [art-334-a.md](art-334-a.md) | 0 |  |
+| Art. 334A | [art-334-a.md](art-334-a.md) | 1 | 2026-12-12 |
 | Art. 335 | [art-335.md](art-335.md) | 0 |  |
 | Art. 336 | [art-336.md](art-336.md) | 0 |  |
 | Art. 337 | [art-337.md](art-337.md) | 0 |  |
