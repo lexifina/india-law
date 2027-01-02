@@ -1,0 +1,43 @@
+bank_class,paragraph,purpose,cited_annex,annex_by_official_title,result
+Commercial banks,288,non-claiming heir disclaimer,VIII,VIII,matches
+Commercial banks,309,non-claiming heir disclaimer,VIII,VIII,matches
+Commercial banks,290,deposit surety,VII,VII,matches
+Commercial banks,307,safe custody inventory,XI,XI,matches
+Commercial banks,314,safe custody inventory,XI,XI,matches
+Commercial banks,313,locker or safe custody indemnity,XII,XII,matches
+Small finance banks,288,non-claiming heir disclaimer,VIII,VIII,matches
+Small finance banks,309,non-claiming heir disclaimer,VIII,VIII,matches
+Small finance banks,290,deposit surety,VII,VII,matches
+Small finance banks,307,safe custody inventory,XI,XI,matches
+Small finance banks,314,safe custody inventory,XI,XI,matches
+Small finance banks,313,locker or safe custody indemnity,XII,XII,matches
+Payments banks,224,non-claiming heir disclaimer,VII,VII,matches
+Payments banks,243,non-claiming heir disclaimer,VII,VII,matches
+Payments banks,226,deposit surety,VI,VI,matches
+Payments banks,241,safe custody inventory,X,X,matches
+Payments banks,248,safe custody inventory,X,X,matches
+Payments banks,247,locker or safe custody indemnity,XI,XI,matches
+Local area banks,132,non-claiming heir disclaimer,VI,VI,matches
+Local area banks,153,non-claiming heir disclaimer,VI,VI,matches
+Local area banks,134,deposit surety,V,V,matches
+Local area banks,151,safe custody inventory,IX,IX,matches
+Local area banks,158,safe custody inventory,IX,IX,matches
+Local area banks,157,locker or safe custody indemnity,X,X,matches
+Regional rural banks,329,non-claiming heir disclaimer,VIII,VIII,matches
+Regional rural banks,350,non-claiming heir disclaimer,VIII,VIII,matches
+Regional rural banks,331,deposit surety,VII,VII,matches
+Regional rural banks,348,safe custody inventory,XI,XI,matches
+Regional rural banks,355,safe custody inventory,XI,XI,matches
+Regional rural banks,354,locker or safe custody indemnity,XII,XII,matches
+Urban co-operative banks,218,non-claiming heir disclaimer,VIII,VIII,matches
+Urban co-operative banks,239,non-claiming heir disclaimer,VIII,VIII,matches
+Urban co-operative banks,220,deposit surety,VIII,VII,mismatch
+Urban co-operative banks,237,safe custody inventory,X,XI,mismatch
+Urban co-operative banks,244,safe custody inventory,X,XI,mismatch
+Urban co-operative banks,243,locker or safe custody indemnity,VII,XII,mismatch
+Rural co-operative banks,268,non-claiming heir disclaimer,IX,VIII,mismatch
+Rural co-operative banks,289,non-claiming heir disclaimer,IX,VIII,mismatch
+Rural co-operative banks,270,deposit surety,VII,VII,matches
+Rural co-operative banks,287,safe custody inventory,XI,XI,matches
+Rural co-operative banks,294,safe custody inventory,XI,XI,matches
+Rural co-operative banks,293,locker or safe custody indemnity,XII,XII,matches

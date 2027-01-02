@@ -1,0 +1,83 @@
+finding,document,pdf_page,label,pattern,expect
+1,jan-vishwas-act-2026.pdf,126,Section 39 sanction changed to a penalty,"In section 39, in the proviso.{0,150}liable to penalty",present
+1,fssai-jan-vishwas-appointment.pdf,2,Entry 62 commenced on October first,"appoints the 1st day of October, 2026",present
+1,fssai-adjudication-rules.pdf,16,Inquiry enumeration includes 61 and 63 after 58,"56, 57, 58,.{0,12}61,63,.{0,20}64, 65, 66",present
+1,ladakh-adjudicating-officers.pdf,1,Officers appointed for Chapter X,Chapter-X of the said Act within their respective territorial areas,present
+1,food-act.pdf,50,Statutory penalty power uses wider Act wording,contravention of provisions of this Act,present
+2,jan-vishwas-act-2023.pdf,64,Section 63 imprisonment and fine change to penalty,"In section 63,.{0,450}liable to penalty",present
+2,fssai-jan-vishwas-appointment-2023.pdf,1,Appointment directs commencement on publication,appoint the date of publication,present
+2,adjudication-amendment-2024.pdf,2,Rule amendment expressly inserts 61 and 63,"61, 63,.{0,10}shall be inserted",present
+2,food-act.pdf,39,Prosecution routing still names imprisonment and fine,punishable with imprisonment or fine only,present
+2,fssai-adjudication-rules.pdf,16,Adjudication intake still uses fine only,only with fine under the provisions of the Act,present
+3,fssai-adjudication-rules.pdf,16,Analyst report to be annexed to inquiry notice,report of the Food Analyst shall also be annexed,present
+3,food-act.pdf,47,Licensing sanction addresses business without licence,Punishment for carrying out a business without licence,present
+4,fssai-adjudication-rules.pdf,21,Appeal may be presented in the State language,English or the local language of the state,present
+4,fssai-adjudication-rules.pdf,23,General rule requires a true English translation,true copy of translation thereof in English,present
+5,food-act.pdf,41,Act assigns seal comparison to food analyst,Food Analyst shall compare the seal,present
+5,fssai-adjudication-rules.pdf,12,Rule includes authorised officer,Food Analyst or an officer authorized by him shall compare,present
+6,food-act.pdf,41,Section 40 report must also go to Designated Officer,such article of food with a copy to the Designated Officer,present
+6,fssai-adjudication-rules.pdf,13,Purchaser report rule conditions officer copy on an adverse result,"if the finding of the report is to the effect.{0,230}send his report in triplicate",present
+7,food-act.pdf,41,General appeal provision does not name a class,An appeal against the report of Food Analyst,present
+7,fssai-adjudication-rules.pdf,14,Rule specifies appeal by food business operator,preferred to the Designated Officer by the Food Business Operator,present
+7,fssai-adjudication-rules.pdf,14,Filing clock starts at receipt from Designated Officer,receipt of the copy of the analysis report from the Designated Officer,present
+7,fssai-adjudication-rules.pdf,13,Analyst sends report to purchaser under rule,Food Analyst shall send to the Purchaser his report,present
+8,food-act.pdf,41,Act gives broken or unfit sample procedure,requisition to him for sending second part of the sample,present
+8,fssai-adjudication-rules.pdf,12,Next-day dispatch refers to samples sent by Food Safety Officer,one part of the samples sent to him by the Food Safety Officer,present
+8,fssai-adjudication-rules.pdf,13,Purchaser holds a separate reserve with Designated Officer,purchaser will forward one part of the sample to the Food Analyst and the other to the Designated Officer,present
+9,fssai-adjudication-rules.pdf,12,Analyst report measured from receipt of sample,sent within fourteen days of the receipt of the sample,present
+9,fssai-adjudication-rules.pdf,12,Designated Officer owes a copy to operator,one copy to Food business Operator,present
+9,fssai-adjudication-rules.pdf,14,Appeal term begins on receipt of that copy,filed within 30 days from the date of the receipt of the copy,present
+10,food-act.pdf,42,On variance the officer shall refer,"at variance, then the Designated Officer shall send",present
+10,food-act.pdf,41,Review on appeal uses discretionary phrasing,"who shall, if he so decides, refer",present
+10,fssai-adjudication-rules.pdf,14,Thirty-day dispatch keyed to appeal,"if he so decides, within thirty days from the receipt of such appeal",present
+11,fssai-adjudication-rules.pdf,15,Current referral rule uses fourteen days,Referral Laboratory shall be forwarded within fourteen days,present
+11,fssai-appeal-laboratory-order.html,,Signed order transcription uses working days,within 14 working days of receipt of the samples,present
+11,sampling-2026-gazette.pdf,4,April 2027 rule also uses fourteen days,Director within fourteen days of receipt of sample,present
+12,lab-compendium-october-2026.pdf,3,Outgoing regulation names A and B,sender in Form A or Form B,present
+12,fssai-adjudication-rules.pdf,12,Analyst report form VII A,analysis report shall be as per Form VII A,present
+12,fssai-adjudication-rules.pdf,15,Rule uses Form XI for referral certificate,certificate of analysis in the Form XI,present
+12,sampling-2026-gazette.pdf,3,Alignment of report forms is prospective,"come into force on 1st April, 2027",present
+13,lab-compendium-october-2026.pdf,5,Omission entry in October compendium,Omission of FORMS A and B,present
+13,lab-compendium-october-2026.pdf,5,October date on compendium footer,V e r s i o n I V \( 2 6 \. 1 0 \. 2 0 2 6 \),present
+13,lab-compendium-august-2020.pdf,5,Earlier compendium reproduces Form A,FORM A,present
+13,lab-compendium-august-2020.pdf,6,Earlier compendium reproduces Form B,FORM B,present
+13,sampling-2026-gazette.pdf,4,Gazetted omission concerns both form bodies,FORMS A and B shall be omitted,present
+14,lab-validity-december-2026.pdf,21,December valid listing for the shared registration,42/S/FSSAI/2016 TC-9951,present
+14,lab-validity-december-2026.pdf,27,December other certificate for the shared registration,42/S/FSSAI/2016 TC-14591,present
+14,lab-validity-november-2026.pdf,20,November Chennai registration and certificate,42/S/FSSAI/2016 TC-9951,present
+14,lab-validity-november-2026.pdf,18,November Kerala registration and certificate,42/S/FSSAI/2016 TC-14591,present
+15,lab-validity-december-2026.pdf,1,Signed cover refers to December first,accreditation as of 01 December 2026,present
+15,lab-validity-december-2026.pdf,3,Annex heading refers to December fourth,Validity of Food Testing Labs as on 04\.12\.2026,present
+15,lab-validity-december-2026.pdf,25,Expired laboratory annex also refers to December fourth,"As on 04th December, 2026",present
+16,food-act.pdf,43,Import report period in section 47,report within a period of five days to the authorised officer,present
+16,food-import-compendium-2025.pdf,13,Delay reported in writing,state the reasons for the same in writing to the Authorised Officer,present
+16,sampling-2026-gazette.pdf,4,Future regulation retains written explanation,shall state the reasons for the same in writing to the Authorised Officer,present
+17,food-import-amendment-2025.pdf,3,Validated fallback when no method is available in manuals,"not available in these manuals, the Food Laboratory may adopt a validated method",present
+17,food-import-compendium-2025.pdf,14,Adjacent retained clause requires permission for a new method,unless so permitted by the Food Authority,present
+18,food-import-compendium-2025.pdf,13,Early route is discretionary on unsafe finding,"sample found to be unsafe.{0,105}sample may be forwarded",present
+18,food-import-compendium-2025.pdf,15,Appeal route expressly directs forwarding,"Upon appeal by the Food Importer, the Authorised Officer shall forward",present
+19,food-import-compendium-2025.pdf,15,Fifteen days for laboratory appeal,fifteen days of receipt of the non-conformance report,present
+19,food-import-compendium-2025.pdf,21,Fifteen working days for review,within fifteen working days from the date of receipt,present
+20,food-import-compendium-2025.pdf,23,Thirty-day retention and pending-review protection,"period of thirty days.{0,155}review application or any legal processing",present
+20,food-import-compendium-2025.pdf,23,Disposal language after review is disallowed,"if the review is disallowed, the Authorised Officer may dispose",present
+20,food-import-compendium-2025.pdf,22,Second appeal available for fifteen days,within fifteen days from the date on which the review order is received,present
+21,food-import-compendium-2025.pdf,22,Disposal wording names both filing and reply,"ten working days.{0,110}the reply of the Authorised Officer",present
+22,gujarat-dairy-order.pdf,2,Recital names regulation 2.1.1(10),"Regulation 2\.1\.1\(10\).{0,120}empowers the State",present
+22,prohibition-compendium-2025.pdf,2,Operative product clause deals with specified milk products,\(10\) milk or a milk product specified,present
+22,food-act.pdf,29,Act provides general prohibition power,"prohibit in the interest of public health, the manufacture, storage",present
+23,gujarat-dairy-order.pdf,1,Recital names Schedule 4 Part III,Part-III of Schedule-4,present
+23,licensing-compendium-2026.pdf,41,General receiving temperature has paragraph 5.1.7,5\.1\.7 Receiving temperature of potentially high risk food,present
+23,licensing-compendium-2026.pdf,45,Part III concerns dairy businesses,"PART-III.{0,220}Milk and Milk Products",present
+24,gujarat-dairy-order.pdf,3,State order expressly uses final notification as a sunset event,notifies final regulatory standards or regulations governing such products,present
+24,paneer-national-draft-2026.pdf,2,September proposal is still in draft form,following draft of certain regulations,present
+25,haryana-paneer-pinned.md,,Subject limits scope to representations as paneer,"represented, offered or sold as .Paneer.",present
+25,haryana-paneer-pinned.md,,Operative clause applies regardless of name,"\(by whatever name called or described\), is hereby prohibited",present
+25,haryana-paneer-update.html,,Independent October summary describes a broader prohibition,"prohibited the manufacture, processing, storage, distribution, transportation and sale",present
+26,haryana-paneer-pinned.md,,Paneer record metadata gives August 17,"published: ""2026-08-17""",present
+26,haryana-paneer-pinned.md,,Paneer record's issue cover gives August 21,"CHANDIGARH, FRIDAY, AUGUST 21, 2026",present
+26,haryana-paneer-pinned.md,,Paneer order uses one year from publication,come into force on the date of its publication in the Official Gazette,present
+26,haryana-ghee-pinned.md,,Ghee record metadata gives August 17,"published: ""2026-08-17""",present
+26,haryana-ghee-pinned.md,,Ghee record's cover gives August 21,"CHANDIGARH, FRIDAY, AUGUST 21, 2026",present
+26,haryana-ghee-pinned.md,,Ghee order references Gazette publication,come into force on the date of publication of this Order,present
+27,paneer-national-draft-2026.pdf,2,Explanatory language reaches existing licences and labels,already licensed or registered under .Analogue in Dairy Context. category shall discontinue,present
+27,paneer-national-draft-2026.pdf,3,Proposed operative addition identifies prohibited product,\(12\) paneer made of constituents not derived from milk,present

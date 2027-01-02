@@ -1,0 +1,116 @@
+finding,document,pdf_page,label,presence
+1,delhi-act-egazette.pdf,18,English title and commencement labels,present
+1,delhi-act-egazette.pdf,2,Hindi commencement numbered one,present
+1,delhi-bill-egazette.pdf,32,Bill title and commencement labels,present
+1,delhi-act-egazette.pdf,1,Gazette heading and electronic identifier,present
+1,delhi-presidential-assent.pdf,1,Assent and scope of eight Acts,present
+2,delhi-act-egazette.pdf,19,English laying label and order reference,present
+2,delhi-act-egazette.pdf,19,Order publication and two-year limit,present
+2,delhi-act-egazette.pdf,2,Hindi laying label and order reference,present
+2,delhi-bill-egazette.pdf,33,Bill laying label,present
+3,delhi-act-egazette.pdf,19,Adjustment base and interval,present
+3,delhi-act-egazette.pdf,19,Industry construction ceiling,present
+3,delhi-act-egazette.pdf,21,Shops express minimum,present
+4,delhi-act-egazette.pdf,19,Industry printed Act identifier,present
+4,delhi-industrial-principal-department.pdf,2,Industry principal Act identifier,present
+4,delhi-industrial-commencement.pdf,1,Industry commencement instrument repeats identifier,present
+5,delhi-act-egazette.pdf,20,Omission and insertion name the same section,present
+5,delhi-industrial-principal-department.pdf,32,Section 28 formerly dealt with prosecution,present
+5,delhi-act-egazette.pdf,21,New industry appeal,present
+6,delhi-industrial-principal-department.pdf,33,Prior conjunctive defence,present
+6,delhi-act-egazette.pdf,20,Substituted alternative defence,present
+6,delhi-act-egazette.pdf,20,"Other branch names consent, connivance and neglect",present
+7,delhi-shops-principal-indiacode-content.pdf,23,General shop penalty excludes section 41,present
+7,delhi-shops-principal-indiacode-content.pdf,25,Principal false entries section,present
+7,delhi-act-egazette.pdf,21,False-entry amendment sets a civil penalty,present
+7,delhi-act-egazette.pdf,22,English order clause expressly names section 40,present
+7,delhi-act-egazette.pdf,5,Hindi appointment also explicitly refers to section 40,present
+8,delhi-act-egazette.pdf,5,Hindi ordinary and late thresholds differ,present
+8,delhi-act-egazette.pdf,22,English filing runs sixty days from receipt,present
+8,delhi-act-egazette.pdf,22,English late admission uses sixty days,present
+9,delhi-shops-principal-indiacode-content.pdf,23,Old shop amount accrues per day,present
+9,delhi-act-egazette.pdf,21,Section 40(2) edits the amount phrase,present
+10,delhi-act-egazette.pdf,23,Electricity printed Act identifier,present
+10,delhi-electricity-principal-department.pdf,1,Electricity principal Act identifier,present
+10,union-electricity-principal-department.pdf,84,Central schedule confirms number and title year,present
+10,delhi-act-egazette.pdf,25,Markets schedule uses enactment year,present
+10,delhi-agricultural-markets-principal-apmc.pdf,7,Markets principal Act identifier,present
+11,delhi-act-egazette.pdf,23,English civil court limb combines Nyaya title and Act 46,present
+11,delhi-act-egazette.pdf,6,Hindi civil court limb names the procedure code,present
+11,bharatiya-nyaya-sanhita-2023-egazette.pdf,1,The Nyaya title carries Act number 45,present
+11,bharatiya-nagarik-suraksha-sanhita-2023-egazette.pdf,1,The procedure title carries Act number 46,present
+11,bharatiya-nagarik-suraksha-sanhita-2023-egazette.pdf,68,Central procedure section 215,present
+11,bharatiya-nagarik-suraksha-sanhita-2023-egazette.pdf,118,Procedure chapter XXVIII,present
+12,delhi-act-egazette.pdf,23,English public servant limb names Nagrik and Act 45,present
+12,delhi-act-egazette.pdf,6,Hindi replacement names Nyaya and clause 28,present
+12,bharatiya-nyaya-sanhita-2023-egazette.pdf,4,Nyaya public servant definition,present
+12,delhi-electricity-principal-department.pdf,37,Earlier public servant clause,present
+13,delhi-act-egazette.pdf,23,Delhi ceiling and separate penalty condition,present
+13,union-jan-vishwas-2026-egazette.pdf,124,Central general and continuing ranges,present
+13,union-electricity-jv-commencement.pdf,2,Central item 58 appointed for June,present
+13,union-electricity-principal-department.pdf,83,Central consistent-application condition,present
+14,delhi-electricity-principal-department.pdf,34,Delhi section 43 conduct refers to two older Acts,present
+14,delhi-electricity-principal-department.pdf,35,Delhi section 48 refers to the same Acts,present
+14,union-electricity-principal-department.pdf,82,Central repeal list,present
+15,delhi-act-egazette.pdf,25,Ordinary appeal is in subsection 1,present
+15,delhi-act-egazette.pdf,25,Late admission in 2 and disposal cites 2,present
+15,delhi-act-egazette.pdf,7,Hindi disposal also cites 2,present
+16,delhi-bed-and-breakfast-repeal.pdf,3,Separate appointed date required,present
+16,delhi-bed-and-breakfast-repeal-bill.pdf,6,Bill describes coordination with future policy,present
+17,delhi-bed-and-breakfast-repeal.pdf,3,Corresponding-provisions saving,present
+17,delhi-bed-and-breakfast-repeal.pdf,3,Separate saving and General Clauses Act,present
+17,delhi-bed-and-breakfast-tourism-principal.pdf,3,Earlier Act provides registration machinery,present
+18,delhi-act-egazette.pdf,25,English direction targets subsection 2,present
+18,delhi-act-egazette.pdf,8,Hindi direction targets subsection 2,present
+18,delhi-agricultural-markets-principal-apmc.pdf,47,Principal subsection 2 grants civil powers,present
+18,delhi-agricultural-markets-principal-apmc.pdf,47,Criminal procedure reference belongs to subsection 3,present
+19,delhi-act-egazette.pdf,8,Hindi Chapter XIV heading instruction,present
+19,delhi-act-egazette.pdf,25,English next direction is section 103,present
+20,delhi-act-egazette.pdf,27,English by-law penalty amounts,present
+20,delhi-act-egazette.pdf,10,Hindi by-law amounts,present
+21,delhi-act-egazette.pdf,27,Rule-breach penalty ceiling in section 116(4),present
+21,delhi-act-egazette.pdf,26,Adjudication list,present
+21,delhi-agricultural-markets-principal-apmc.pdf,50,Residual section depends on no other penalty,present
+21,delhi-agricultural-markets-principal-apmc.pdf,54,Rule-making subsection formerly named a criminal fine,present
+21,delhi-agricultural-markets-principal-apmc.pdf,57,Existing separate by-law appeal,present
+22,delhi-act-egazette.pdf,26,Ten-day minimum and missed notice,present
+22,delhi-act-egazette.pdf,26,Intentional false information remains criminal,present
+22,delhi-act-egazette.pdf,8,Hindi names materially incomplete information,present
+23,delhi-agricultural-markets-principal-apmc.pdf,50,Former standalone seizure obstruction,present
+23,delhi-act-egazette.pdf,25,Specific new obstruction clause concerns accounts or inquiry,present
+23,delhi-act-egazette.pdf,26,Refusal to deliver and section 107 omission,present
+24,delhi-act-egazette.pdf,27,English amount considered by the Board,present
+24,delhi-act-egazette.pdf,28,English notified appeal authority,present
+24,delhi-act-egazette.pdf,10,Hindi member with prior chief executive approval,present
+24,delhi-act-egazette.pdf,10,Hindi determination on Board application,present
+25,delhi-act-egazette.pdf,32,English appointment names 91 and 107,present
+25,delhi-act-egazette.pdf,32,English order names 91 and 10,present
+25,delhi-act-egazette.pdf,14,Hindi appointment and order both name 91 and 97,present
+25,delhi-water-principal-gazette.pdf,18,Old section 97 concerns appeals,present
+25,delhi-water-principal-gazette.pdf,19,Old section 107 concerns works obstruction,present
+26,delhi-act-egazette.pdf,29,Both sets of overlapping English tiers,present
+26,delhi-act-egazette.pdf,11,Hindi table lists both upper areas,present
+27,delhi-act-egazette.pdf,29,Two English section 19(1) rows and amounts,present
+27,delhi-act-egazette.pdf,28,Subject column is for reference,present
+28,delhi-act-egazette.pdf,12,First Hindi plumber subsection 4 and repeated section 35 row,present
+28,delhi-act-egazette.pdf,13,Page-top second subsection 4 label,present
+28,delhi-act-egazette.pdf,31,English combines the broad and negligent-work subject,present
+29,delhi-act-egazette.pdf,28,Repeat clause invokes column 4,present
+29,delhi-act-egazette.pdf,32,One sentence gives basic amount and repeat ceiling,present
+30,delhi-act-egazette.pdf,33,Board by rules may prescribe inquiry procedure,present
+30,delhi-water-principal-gazette.pdf,19,Principal Act general rules provision,present
+30,delhi-water-principal-gazette.pdf,19,Principal Act Board regulation power,present
+31,delhi-act-egazette.pdf,33,Degree edit quotes the number 43 twice,present
+31,delhi-act-egazette.pdf,35,Diploma edit quotes the number 43 twice,present
+31,delhi-professional-colleges-principal.pdf,7,Degree admissions clause prints number 45,present
+31,delhi-professional-colleges-principal.pdf,10,Degree fees clause continues an IPC citation,present
+31,delhi-professional-colleges-principal.pdf,11,Degree fees clause printed IPC number,present
+31,delhi-diploma-level-principal.pdf,7,Diploma admissions clause prints number 45,present
+31,delhi-diploma-level-principal.pdf,11,Diploma fees clause prints number 45,present
+32,delhi-act-egazette.pdf,34,Degree changes Government to State Government across clauses,present
+32,delhi-act-egazette.pdf,36,Diploma appeal forms refer to State Government,present
+32,delhi-professional-colleges-principal.pdf,2,Degree defines Government,present
+32,delhi-diploma-level-principal.pdf,3,Diploma defines Government,present
+33,delhi-act-egazette.pdf,34,Degree minimum rank names Higher Education,present
+33,delhi-act-egazette.pdf,35,Diploma minimum rank also names Higher Education,present
+33,delhi-act-dtte.pdf,35,Technical Education Directorate copy carries this wording,present

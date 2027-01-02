@@ -1,0 +1,45 @@
+document,kind,label,pdf_page,pattern
+arbitration-act-june2026.pdf,section,85,39,\b85\.\s+Repeal and savings
+bbau-act-official.pdf,section,31,13,\b31\.\s+Conditions of service of employees
+cau-act-official.pdf,section,31,12,\b31\.\s+Conditions of service of employees
+tezpur-act-official.pdf,section,32,12,\b32\.\s+Conditions of service of employees
+ignou-act-official.pdf,section,31,11,\b31\.\s+Tribunal of Arbitration
+jamia-act-official.pdf,section,29,12,\b29\.\s+Conditions of services of employees
+jamia-act-official.pdf,section,30,12,\b30\.\s+Procedure of appeal
+jamia-university-act.pdf,section,30,12,30\.\s*\(1\)\s*Any student
+pondicherry-uni-act-official.pdf,section,31,13,\b31\.\s+Conditions of service of employees
+pondicherry-uni-act-official.pdf,section,32,13,\b32\.\s+Procedure of appeal
+hindi-uni-1996-act-official.pdf,section,32,13,\b32\.\s+Conditions of service of employees
+urdu-uni-1996-act-official.pdf,section,31,12,\b31\.\s+Conditions of service of employees
+nehu-act-official.pdf,section,30,10,\b30\.\s+Conditions of service
+hyderabad-act-official.pdf,section,30,10,\b30\.\s+Conditions of service
+ycmou-act-official.pdf,section,31,18,\b31\.\s+Tribunal of Arbitration
+mh-agri-uni-act-official.pdf,section,57,37,57\.\s*Certain appointments to be under contract
+up-krishi-act-official.pdf,section,27,16,\b27\.\s+Any dispute arising out of contract
+visva-bharati-act-official.pdf,section,38,18,\b38\.\s+Tribunal of Arbitration
+central-universities-enacted.pdf,section,33,12,\b33\.\s+Conditions of service
+maharashtra-non-trading-act.pdf,section,41,17,\b41\.\s+Power for corporations to refer matters
+delhi-development-act.pdf,section,37,23,\b37\.\s+Power of Authority to levy betterment charges
+delhi-development-act.pdf,section,38,23,\b38\.\s+Assessment of betterment charge
+delhi-development-act.pdf,section,39,23,\b39\.\s+Settlement of betterment charge
+mmrda-act-alternate.pdf,section,26,20,\b26\.\s+Power of Metropolitan Authority to levy betterment charges
+mmrda-act-alternate.pdf,section,27,20,\b27\.\s+Assessment of betterment charge
+mmrda-act-alternate.pdf,section,28,20,\b28\.\s+Settlement of betterment charge
+coal-bearing-areas-act.pdf,section,14,9,\b14\.\s+Method of determining compensation
+coal-bearing-areas-act.pdf,section,20,11,\b20\.\s+Appeals
+brahma-act-official.pdf,section,23,9,\b23\.\s+Disputes between the Board
+river-act-official.pdf,section,22,8,\b22\.\s+Arbitration
+requisition-act-official.pdf,section,8,7,\b8\.\s+Principles and method of determining compensation
+antiquities-act-official.pdf,section,20,8,\b20\.\s+Payment of compensation
+religious-endowments-act-official.pdf,section,16,7,\b16\.\s+Reference to arbitrators
+religious-endowments-act-official.pdf,section,17,7,\b17\.\s+Reference under Act
+special-court-act-official.pdf,section,9B,6,\b9B\.\s+Powers of the Special Court in arbitration matters
+special-court-act-official.pdf,section,10,7,\b10\.\s+Appeal
+special-court-publisher.pdf,section,10,16,\b10\.\s+Appeal
+goa-extension-act-official.pdf,section,4,4,\b4\.\s+Repeal and saving
+goa-extension-act-official.pdf,section,5,5,\b5\.\s+Rules of construction
+puducherry-extension-act-official.pdf,section,3,4,\b3\.\s+Extension with amendments
+puducherry-extension-act-official.pdf,section,4,4,\b4\.\s+Repeal and saving
+puducherry-extension-act-official.pdf,schedule entry,1940 Act 10,8,"1940 10 The Arbitration Act, 1940"
+merged-act-official.pdf,section,3,5,\b3\.\s+Extension of laws
+merged-act-official.pdf,schedule entry,1940 Act 10,14,"The Arbitration Act, 1940 \(X of 1940\)"

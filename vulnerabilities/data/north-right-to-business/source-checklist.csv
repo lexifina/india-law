@@ -1,0 +1,106 @@
+finding,document,pdf_page,label,pattern,expect
+1,punjab-amendment-2025.pdf,3,Punjab cross-reference to the central general definition,defined in clause \(e\) of section 2,present
+1,msme-development-act-2006.pdf,2,The central clause defines enterprise,"\(e\) [""“]enterprise[""”] means an industrial undertaking",present
+1,msme-development-act-2006.pdf,5,Central classification section,7\. \(1\) Notwithstanding anything contained in section 11B,present
+1,msmed-amendment-2026.pdf,2,Central 2026 amendment substitutes section 7(1),"In section 7 of the principal Act, for sub-section \(1\)",present
+1,msmed-commencement-2026.pdf,2,Central sections 2 to 7 commence on 15 October,"15th October, 2026.{0,65}sections 2 to 7",present
+2,punjab-amendment-2025.pdf,3,Large-enterprise limb uses notified fixed-capital limit,"large enterprise with Fixed Capital Investment \(land, building and plant and machinery\) upto the limit",present
+2,msme-classification-2025.pdf,2,Central revised investment and turnover limits for medium enterprises,"one hundred twenty five crore.{0,135}five hundred crore",present
+2,punjab-industry-policy-2026.pdf,9,Policy summary refers to investment of 125 crore,investment of Up to INR 125 crore,present
+3,punjab-rules-2025.pdf,33,Deemed form ceases if the firm ceases to be an MSME,"if it ceases to be a Micro, Small or Medium enterprise",present
+3,punjab-rules-2025.pdf,30,Issued form limits cessation sentence to the entity,ceases to exist due to merger or split or demerger or acquisition,present
+4,punjab-amendment-2025.pdf,3,Exclusion of real estate projects,Eligible Enterprise shall not include Real Estate Projects,present
+4,punjab-amendment-2025.pdf,4,Location inside a project falls within first branch,in Approved Industrial Park\(s\) or Real Estate Project\(s\),present
+5,punjab-principal-and-amendments.pdf,12,Earlier three and five working day windows inside,within three working days to new Enterprise and within five working days to Existing Enterprise,present
+5,punjab-principal-and-amendments.pdf,12,Earlier fifteen and twenty working day windows outside,fifteen working days for new Enterprise and within twenty working days for Existing,present
+5,punjab-amendment-2025.pdf,4,New five-day location window and outside clocks,"within five working days to new and existing enterprise.{0,750}fifteen working days for new Enterprise and within eighteen working days",present
+6,punjab-rules-2025.pdf,2,General CRO report wording lists four forms,"with CRO Report.{0,230}Form – II\(E\)",present
+6,punjab-rules-2025.pdf,3,Route II list separately includes CRO report,"Form – II or Form II\(E\) along with land ownership.{0,150}CRO report",present
+6,punjab-rules-2025.pdf,6,Document list confines CRO report to Forms II and II(E),CRO report \[only for Form II and Form II\(E\)\],present
+7,punjab-rules-2025.pdf,3,Demand and payment clock for Forms I and I(E),"within thirty days of issue.{0,160}within sixty days from the date of demand notice",present
+7,punjab-rules-2025.pdf,33,Deemed form runs fifteen days from issuance,balance fee raised by the department within 15 days of the issuance of the Deemed Certificate,present
+8,punjab-rules-2025.pdf,3,Forms II and II(E) preissue notice and sixty days to pay,"before issue of the Certificate of In Principle Approval.{0,95}within sixty days from the date of demand notice",present
+8,punjab-rules-2025.pdf,4,Rule deems approval at elapsed decision time,decision to issue the Certificate of In Principle Approval is not taken within the stipulated period,present
+8,chandigarh-extension-2026.pdf,29,Principal Act requires a declaration complete in all respects,Declaration of Intent complete in all respects in the prescribed format,present
+8,chandigarh-extension-2026.pdf,36,Principal Act states preissue payment,at the time of filing of declaration of intent and before the issue,present
+9,chandigarh-extension-2026.pdf,29,Certificate works as approval for three years and six months,for a period of three years and six months from the date of its issuance,present
+9,chandigarh-extension-2026.pdf,30,Apply for regular approvals by three years,not later than three years from the date of issue of the Certificate,present
+9,punjab-rules-2025.pdf,5,Limit on the initial applicable norms,provided that such approvals are sought within the period stipulated under the Act,present
+9,punjab-rules-2025.pdf,33,Deemed certificate repeats three-year trigger,not later than three years from the date of issue of the Certificate,present
+10,chandigarh-extension-2026.pdf,31,Primary revocation hearing clause,Approval shall be revoked by the District Nodal Agency after giving an opportunity of being heard,present
+10,punjab-rules-2025.pdf,4,Rule sets a six-month period and express deemed revocation,"including the deemed approved Certificate.{0,120}within a period of six months",present
+11,punjab-rules-2025.pdf,6,Agency may consider the transfer of a project,"transfer of project.{0,125}approved at the level of District Nodal Agency",present
+11,punjab-rules-2025.pdf,30,Printed issued certificate voidness condition,ceases to exist due to merger or split or demerger or acquisition,present
+11,punjab-rules-2025.pdf,33,Same entity condition on deemed form,ceases to exist due to merger or split or demerger or acquisition,present
+12,punjab-photography-sop-2026.pdf,3,Photography procedure cites 2021 rules,"the Punjab Right to Business Rules, 2021",present
+12,punjab-rules-2020.pdf,1,Original set is 2020 rules,"the Punjab Right to Business Rules, 2020",present
+12,punjab-rules-amendment-2022.pdf,1,The 2022 rules amend the 2020 rules,"Punjab Right to Business Rules, 2020",present
+12,punjab-rules-2025.pdf,8,The replacement rules repeal the 2020 set,"The Punjab Right to Business Rules, 2020, are hereby repealed",present
+13,punjab-photography-sop-2026.pdf,1,The departmental procedure concerns photography,Photography Permission,present
+13,punjab-photography-sop-2026.pdf,3,The procedure pauses deeming where a proposed rejection is under review,proposed for rejection cannot be deemed approved while still being reviewed,present
+13,punjab-photography-sop-2026.pdf,3,The procedure counts time with the department,application is present with the department\) exceeds 7 days,present
+14,chandigarh-extension-2026.pdf,30,The district agency is the decision office,"District Nodal Agency, upon receipt of Declaration of Intent",present
+14,chandigarh-extension-2026.pdf,28,The parent supervisory clause refers to district orders,appeal filed under clause \(a\) of section 12 against the orders of District Nodal Agency,present
+14,chandigarh-extension-2026.pdf,32,Text of the appeal clause identifies competent authority,Approval has been rejected by the competent authority,present
+14,punjab-nodal-agency-2026.pdf,1,Punjab July notification activates section 5 agency,State Nodal Agency is hereby notified in accordance with Section 5,present
+15,punjab-amendment-2025.pdf,3,Definition of law includes Parliamentary laws,or enacted by the Parliament of India,present
+15,chandigarh-extension-2026.pdf,33,Central exemption predicates,"empowered to exempt.{0,175}subject to the provisions of such Central Act",present
+15,chandigarh-extension-2026.pdf,33,Override addresses other Punjab laws,contained in any other Punjab laws,present
+16,chandigarh-extension-2026.pdf,19,Publication trigger for adapted Act,with effect from the date of its publication in the Official Gazette,present
+16,chandigarh-extension-2026.pdf,20,Bureau created by specific Gazette notification,establish a Chandigarh Bureau of Enterprise and Investment by notification in the Official Gazette,present
+16,chandigarh-extension-2026.pdf,21,Territorial portal designation,single-window portal designated by the Chandigarh Administration,present
+17,chandigarh-extension-2026.pdf,19,English equivalent authority uses notified criterion,equivalent competent authority notified by the Chandigarh Administration,present
+17,chandigarh-extension-2026.pdf,2,Hindi equivalent authority phrase ends without notified,"या चण्डीगढ़ प्रिासन का समकक्ष सक्षम प्राजधकारी[""”]",present
+18,chandigarh-extension-2026.pdf,19,English replacement targets Punjab Board,"for the words [“""]Punjab Pollution Control Board",present
+18,chandigarh-extension-2026.pdf,2,Hindi replacement targets Punjab Committee,पंिाब प्रिूषण जनयंत्रण सजमजत,present
+18,chandigarh-extension-2026.pdf,18,Borrowed Hindi references the Board,प्रिूषण जनयंत्रण बोडग \(PPCB\),present
+19,punjab-amendment-2025.pdf,3,Punjab excludes miniplex,"Real Estate Projects, Multiplex, Miniplex",present
+19,chandigarh-extension-2026.pdf,19,Local exception uses commercial or entertainment designation,Miniplex established within a zone designated for commercial or entertainment use,present
+20,chandigarh-extension-2026.pdf,21,Only subsection 2 replaced and pollution row becomes 7,"15\. In section 18.{0,4100}7\. The Water \(Prevention and Control of Pollution\)",present
+20,chandigarh-extension-2026.pdf,22,Chandigarh rows 8 and 9 concern forest and electricity,"8\. Department of Forest and Wildlife.{0,290}9\. Chandigarh Power Distribution Limited",present
+20,chandigarh-extension-2026.pdf,34,Punjab row 8 begins the pollution Act and consent entry,8\. The Water \(Prevention and 1\. Consent to Establish,present
+20,chandigarh-extension-2026.pdf,35,Original text retains separate approval row numbers,Serial Nos\. 8\s*and 9 of sub-section \(2\),present
+21,chandigarh-extension-2026.pdf,35,Environmental clearance before site construction,get EC from the competent authority before the start of construction,present
+21,chandigarh-extension-2026.pdf,36,Forest clearance before site construction,get forest clearance approval from the competent authority before the start of construction,present
+21,chandigarh-extension-2026.pdf,22,New table service is no-forest-land NOC,No Objection Certificate \(NOC\) for no forest land,present
+22,chandigarh-extension-2026.pdf,21,Territorial portal issues deemed approvals automatically,visible to the applicant enterprise through the portal without any manual intervention,present
+22,haryana-act-2026.pdf,3,Haryana district body issues after deeming,issued by the District Nodal Agency within three days from the date of deemed approval,present
+23,chandigarh-extension-2026.pdf,20,Omission of the Punjab agency sections,Sections 5 and 6 of the said Act shall be omitted,present
+23,chandigarh-extension-2026.pdf,21,Appeal to notified authority,"State Nodal Agency.{0,55}notified Appellate Authority",present
+23,chandigarh-extension-2026.pdf,32,Borrowed grievance clause,"an application for redressal of grievances, if any, before the District Nodal Agency",present
+24,chandigarh-extension-2026.pdf,21,Omission of section 14(2),"In section 14 of the said Act, sub-section 2 shall be omitted",present
+24,chandigarh-extension-2026.pdf,32,Borrowed laying clause and period,"before the House of the State Legislature.{0,75}total period of ten days",present
+25,chandigarh-extension-2026.pdf,21,Factory row until OSH rules are notified,"Punjab Factory Rules, 1952, till Rules under Occupational Safety and Health Code are notified",present
+25,chandigarh-extension-2026.pdf,21,Factory licence threshold qualified by the Code,more than 10 workers \(or as defined under OSH Code\),present
+26,chandigarh-extension-2026.pdf,21,Construction worker row uses the 1996 Act,"Building and Other Construction Workers.{0,110}Service\) Act, 1996",present
+26,osh-code-enacted.pdf,74,Repeal list names factories and construction workers Acts,"The Factories Act, 1948.{0,1700}The Building and Other Construction Workers",present
+26,osh-code-enacted.pdf,74,Separate saving for past acts and action,anything done or any action taken under the enactments so repealed,present
+26,osh-commencement.pdf,1,Code effective 21 November 2025,"21st day of November, 2025",present
+27,haryana-act-2026.pdf,2,Haryana scope is manufacturing MSMEs registered on Udyam,"MSME\) which is a manufacturing unit.{0,145}registered on the Udyam portal",present
+28,haryana-act-2026.pdf,3,District may reject and the non-grant clause sends onward,"approve.{0,5} or reject the declaration of intent|issue a certificate of in-principle approval or reject the declaration of intent",present
+28,haryana-act-2026.pdf,3,Literal non-grant forwarding phrase,"certificate of in-principle approval is not granted within the stipulated period, the same shall be forwarded",present
+28,haryana-act-2026.pdf,4,District rejection also has appeal,order of rejection passed under sub-section \(1\) of section 9 may prefer an appeal,present
+29,haryana-act-2026.pdf,3,District working days and deputy days stated separately,"within fifteen working days.{0,490}within a period of ten days",present
+30,haryana-act-2026.pdf,3,Certificate issue clock follows deeming,"failing which, the same shall be deemed to be approved.{0,180}within three days from the date of deemed approval",present
+31,haryana-act-2026.pdf,2,Issuance starts the moratorium,thirty-six months from the date of issuance of the certificate,present
+31,haryana-act-2026.pdf,3,Deemed event precedes express issuance period,within three days from the date of deemed approval,present
+32,haryana-act-2026.pdf,4,Complaint inspections state rank and notice,"not below the rank of Joint Director.{0,125}prior intimation",present
+32,haryana-act-2026.pdf,4,Own-motion safeguards and listed topics,"suo motu for reasons to be recorded in writing.{0,145}public safety, structural integrity or fire safety",present
+33,haryana-act-2026.pdf,3,Section 5 gives the general appeal function,to take decision on the appeal filed under section 13,present
+33,haryana-act-2026.pdf,4,Deputy decision appeal goes to the Centre CEO,sub-section \(3\) of section 9 may prefer an appeal before the Chief Executive Officer,present
+33,haryana-enterprises-promotion-original.pdf,4,Committee is constituted separately,constitute the Empowered Executive Committee,present
+34,haryana-act-2026.pdf,4,Revocation after hearing,may revoke the certificate of in-principle approval after giving an opportunity,present
+34,haryana-act-2026.pdf,4,Grievance route refers to a valid certificate,eligible enterprise having a valid certificate of in-principle approval,present
+35,chandigarh-extension-2026.pdf,30,Punjab requires applying by three years,"not later than three years.{0,75}apply to (?:\d\s*)?\[obtain\]",present
+35,haryana-act-2026.pdf,4,Haryana requires obtaining by moratorium expiry,"last six months preceding the expiry.{0,70}all pending approvals have been obtained",present
+35,haryana-act-2026.pdf,4,Haryana consequences at expiry,"fails to obtain the requisite approval.{0,175}upon the expiry",present
+36,haryana-act-2026.pdf,6,Fire row uses h,Fire Department \(h\) Fire Fighting Scheme,present
+36,haryana-act-2026.pdf,6,Pollution row uses j,\(j\) Consent to operate,present
+37,haryana-act-2026.pdf,5,Override is limited to other State law,anything inconsistent therewith contained in any other State law,present
+37,haryana-act-2026.pdf,6,Schedule names the two central pollution Acts,"Central Act 6 of 1974.{0,160}Central Act 14 of 1981",present
+37,haryana-water-adoption-2026.pdf,3,Haryana adoption precedes statewide business Act,"applicable in the State of Haryana with effect from the 31st August, 2026",present
+38,punjab-amendment-2025.pdf,5,Original Punjab schedule names the Fire and Emergency Service Act,"The Punjab Fire and Emergency.{0,95}Service Act, 2024",present
+38,chandigarh-extension-2026.pdf,34,Attached table substitutes an inconsistent fire title,"3\. The Punjab Fire Prevention and Fire Safety Act, 2024",present
+38,chandigarh-extension-2026.pdf,34,Table service is a fire certificate application,Application for Fire No Objection Certificate,present
+38,punjab-fire-act-2024.pdf,2,Punjab Fire Act 12 of 2024,"THE PUNJAB FIRE AND EMERGENCY SERVICE ACT, 2024",present
+38,punjab-fire-act-2024.pdf,44,Fire approval applies alongside permissions under other laws,"by reason only of the fact that permission, approval or sanction required under such other law",present

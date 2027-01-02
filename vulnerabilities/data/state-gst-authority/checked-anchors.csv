@@ -1,0 +1,49 @@
+finding,document,pdf_page,label,presence
+SG01,haryana-enacted.pdf,2,Principal Act identity,present
+SG01,haryana-2019-act-number.pdf,2,Wrong number in Haryana recital,present
+SG02,rajasthan-act.pdf,4,Principal Act identity,present
+SG02,rajasthan-2025-act-number.pdf,1,Wrong number in the Rajasthan recital,present
+SG03,jharkhand-act.pdf,158,Printed Jharkhand Act number,present
+SG03,jharkhand-notice-397-2017.pdf,1,First June notice prints 11 of 2017,present
+SG03,jharkhand-notice-398-2017.pdf,1,Second June notice prints 11 of 2017,present
+SG03,jharkhand-notice-586-2017.pdf,1,August comparator prints 12 of 2017,present
+SG04,uttar-pradesh-limit-order-2020.pdf,2,2020 extension prints section 148A,present
+SG04,up-2020-amendments.pdf,24,Section 168A inserted as extension power,present
+SG04,up-2020-amendments.pdf,94,Later section 148A enacted for a different subject,present
+SG05,goa-2025-circular.pdf,1,The original body gives the complete Goa title,present
+SG06,delhi-2025-waiver.pdf,2,December date in Gazette notification,present
+SG06,delhi-2025-waiver.pdf,3,Earlier ordinary deadline and retroactive effect,present
+SG07,delhi-2025-waiver.pdf,3,Redetermination clock from date of issuance,present
+SG07,karnataka-2024-waiver.pdf,2,Karnataka redetermination comparator,present
+SG08,delhi-2021-act-amendment.pdf,4,2021 substituted unnumbered section 44,present
+SG08,delhi-2024-act-amendment.pdf,7,Later amendment renumbers section 44,present
+SG08,delhi-2025-return-exemption.pdf,2,Annual return exemption uses restored subsection,present
+SG09,karnataka-2025-return-exemption.pdf,1,First source copy and inclusive ceiling,present
+SG09,karnataka-2025-return-exemption-second-record.pdf,1,Second source copy and inclusive ceiling,present
+SG10,up-2023-account-sharing.pdf,2,Operative name in Uttar Pradesh,present
+SG11,jharkhand-2026-rule-amendments.pdf,24,2025 series appears with 2026 publication and start,present
+SG12,karnataka-2026-first-rules.pdf,1,First notification's short title and start,present
+SG12,karnataka-2026-second-rules.pdf,1,Second notification's same title and distinct start,present
+SG13,karnataka-2026-first-rules.pdf,8,Original alternative threshold and final return pathways,present
+SG13,karnataka-2026-second-rules.pdf,1,Replacement gives automatic route,present
+SG14,karnataka-2026-second-rules.pdf,1,Officer referral only specifies nonfurnishing or unpaid amount,present
+SG15,karnataka-2026-first-rules.pdf,9,Earlier effective date refers to subsection 29(3),present
+SG15,karnataka-act.pdf,20,Statute places retrospective date in subsection 2,present
+SG15,karnataka-act.pdf,20,Subsection 3 concerns continuing liability,present
+SG15,karnataka-2026-corrigendum.pdf,2,Correction changes the cross-reference on page 10,present
+SG16,karnataka-2026-first-rules.pdf,9,Rule 20(15) starts the reply period on receipt,present
+SG16,karnataka-2026-first-rules.pdf,10,Rule 20(18) uses issuance,present
+SG17,karnataka-2026-first-rules.pdf,10,October replacement rule 21 ends at e,present
+SG17,karnataka-2026-corrigendum.pdf,2,December correction inserts clauses f and g,present
+SG18,karnataka-2026-first-rules.pdf,11,Substantive rule says working days,present
+SG18,karnataka-2026-first-rules.pdf,56,Original form says seven days,present
+SG18,karnataka-2026-corrigendum.pdf,3,Form is corrected,present
+SG19,karnataka-2026-first-rules.pdf,19,Rule distinguishes refund sanction and payment forms,present
+SG19,karnataka-2026-corrigendum.pdf,2,December provisos give different revalidation rules,present
+SG20,karnataka-2026-first-rules.pdf,17,Printed explanation gives three-digit year,present
+SG20,karnataka-2026-first-rules.pdf,17,Nearby capital goods clauses print 2027,present
+SG21,karnataka-2026-first-rules.pdf,70,Refund form substitution starts December,present
+SG21,karnataka-2026-first-rules.pdf,72,Original declaration excludes capital goods credit,present
+SG21,karnataka-2026-corrigendum.pdf,4,Two form instructions change the capital goods declaration,present
+SG22,karnataka-2026-first-rules.pdf,18,Ten days without acknowledgement or deficiency notice,present
+SG22,karnataka-2026-first-rules.pdf,18,Deemed response retains filing date for statute,present

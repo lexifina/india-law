@@ -1,0 +1,127 @@
+finding,document,pdf_page,label,pattern,expect
+RG01,tn-registration-act-1-2026.pdf,2,Act introduces section 34-C,Insertion of new section 34-C,present
+RG01,tn-registration-dugars-2026.pdf,113,Common order strikes down the inserted section,"T\.N\. Act 1 of 2026\), is struck down",present
+RG02,registration-puducherry-copy.pdf,61,Kerala amendment renumbers section 78,"In its application to the State of Kerala, renumber",present
+RG02,registration-puducherry-copy.pdf,62,Kerala fee remission and amendment provenance,Kerala Act 7 of 1968,present
+RG02,kerala-registration-flood-2025.pdf,2,Kerala remission order invokes the State subsection,subsection \(2\) of section 78|sub-section \(2\) of section 78,present
+RG03,registration-current-copy.pdf,11,Central section 3 contains subsections (1) and (2),3\. Inspector General of Registration\.-\(1\).*?\(2\) Any Inspector-General,present
+RG03,registration-current-copy.pdf,11,Central section 3 lacks a subsection (3) marker,(?m)^\s*\(3\),absent
+RG03,up-registration-amendments.pdf,8,Uttar Pradesh extends the Inspector-General office list,sub-section \(3\).*?Assistant Inspector-General,present
+RG03,up-registration-office-2026-archive.pdf,5,Office designation cites subsection 3,sub-section\s*\(3\) of Section 3 of the Registration Act,present
+RG04,telangana-markets-act.pdf,11,Market area declaration follows proposal stage,\(3\) After the expiration of the period specified in the,present
+RG04,telangana-markets-act.pdf,14,Separate market committee composition rule,Every market committee shall consist,present
+RG04,telangana-market-committee-2021.pdf,1,Mancherial market committee notification,Mancherial,present
+RG05,telangana-markets-year-2021.pdf,1,Amangal committee notice prints 1996 and Act 16 of 1966,"Markets Act, 1996 \(Act 16 of 1966\)",present
+RG05,telangana-markets-year-2021.pdf,2,Kotagiri committee notice prints the same year mismatch,"Markets Act, 1996 \(Act 16 of 1966\)",present
+RG28,goa-coops-amendment-2026-gazette.pdf,9,Substitution in section 124 describes IPC as 46 of 1860,46 of 1860,present
+RG28,goa-coops-amendment-2026-gazette.pdf,6,The separate section 22 substitution describes IPC as 45 of 1860,"Indian Penal Code, 1860 \(45 of 1860\)",present
+RG28,goa-coops-consolidation-govpress-2025.pdf,103,Prior section 124 identifies IPC as Act XLV of 1860,"Indian Penal Code, 1860 \(XLV of\s+1860\)",present
+RG11,mh-2020-02-25-extra-ordinary-kokan-division-part-1.pdf,2,Lanja — MUN-1/Lanja N.P./Nominated Councillors Election/2020,section\ 20\(1\),present
+RG11,mh-2025-08-16-extra-ordinary-kokan-division-part-1-a.pdf,2,Mandangad — MUN-1/N.P. Mandangad/Nominated Councillors Elections/2025,section\ 20\(1\),present
+RG11,mh-2026-01-23-extra-ordinary-kokan-division-part-1-a.pdf,7,Lanja — MUN-1/Lanja N.P.G.E.2025/Nominated Councillors/2026,Section\ 20\(1\),present
+RG11,mh-2026-01-24-extra-ordinary-kokan-division-part-1-a.pdf,8,Devrukh — MUN-1/Devrukh N.P.G.E.2025/Nominated Councillors/2026,Section\ 20\(1\),present
+RG11,mh-2026-01-27-extra-ordinary-kokan-division-part-1-a.pdf,2,Khed — MUN-1/Khed M.C.G.E.2025/Nominated Councillors/2026,Section\ 20\(1\),present
+RG11,mh-2026-05-20-extra-ordinary-nasik-division-part-1-a.pdf,2,Sakri — Udb/Gen-1/W.b.No.-132/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-09-09-extra-ordinary-nasik-division-part-1-a.pdf,2,Jamner — NP/Collection-9/174/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-11-06-extra-ordinary-nasik-division-part-1-a.pdf,2,Pachora — NP/Collection-3/200/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,1,Dondaicha-Warwade — Ubd/Gen-1/W.B.No. 1227/2026,sub\-section\ \(1\)\ of\ the\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,3,Shindkheda — Ubd/Gen-1/W.B.No. 1228/2026,sub\-section\ \(1\)\ of\ the\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,4,NP/Collection-9/General Election/297/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,5,NP/Collection-9/General Election/298/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,6,NP/Collection-9/General Election/299/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,7,NP/Collection-9/General Election/300/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,9,NP/Collection-9/General Election/301/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,10,NP/Collection-9/General Election/302/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,11,NP/Collection-9/General Election/303/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,13,NP/Collection-9/General Election/304/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,14,NP/Collection-9/General Election/305/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,15,NP/Collection-9/General Election/306/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,17,NP/Collection-9/General Election/307/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,18,NP/Collection-9/General Election/308/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,19,NP/Collection-9/General Election/309/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,21,NP/Collection-9/General Election/310/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,22,NP/Collection-9/General Election/311/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,24,NP/Collection-9/General Election/312/2026,sub\-section\ \(1\)\ and\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,25,NP/Collection-9/General Election/313/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,26,NP/Collection-9/General Election/314/2026,sub\-section\ \(1\)\ of\ Section\ 20,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,143,Pimpalgaon Baswant,sub\-section\ 1\ \(a\)\ of\ Section\ 51,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,146,Igatpuri,sub\-section\ 1\ \(a\)\ of\ Section\ 51,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,149,Sinnar,sub\-section\ 1\ \(a\)\ of\ Section\ 51,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,152,Manmad,sub\-section\ 1\ \(a\)\ of\ Section\ 51,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,155,Nandgaon,sub\-section\ 1\ \(a\)\ of\ Section\ 51,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,158,Chandwad,sub\-section\ 1\ \(a\)\ of\ Section\ 51,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,161,Yeola,sub\-section\ 1\ \(a\)\ of\ Section\ 51,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,164,Trimbak,sub\-section\ 1\ \(a\)\ of\ Section\ 51,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,167,Bhagur,sub\-section\ 1\ \(a\)\ of\ Section\ 51,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,170,Satana,sub\-section\ 1\ \(a\)\ of\ Section\ 51,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,173,Ozar,sub\-section\ 1\ \(a\)\ of\ Section\ 51,present
+RG06,adoption-gazette-2022.pdf,175,Schedule I labels section 38 as part of the 2021 Amendment Act,"under section 38 of the Juvenile Justice \(Care and Protection of Children\) Amendment Act, 2021",present
+RG06,adoption-gazette-2022.pdf,138,Regulation 2 defines the Act as the 2015 principal Act,\(1\).*?Act.*?means the Juvenile Justice \(Care and Protection of Children\) 2015,present
+RG06,adoption-gazette-2022.pdf,138,Regulation 2(5) points to the defined Act,after making due inquiry under section 38 of the Act,present
+RG06,adoption-gazette-2022.pdf,247,"Schedule XXXIII attributes 56(4), 59 and 61 to the 2021 Amendment Act","section 56\(4\), 59, and 61 of the Juvenile Justice \(Care and protection of Children\)Amendment Act, 2021",present
+RG06,jj-amendment-2021.pdf,3,Section 12 amends principal section 38(5),"12\. In section 38 of the principal Act, in sub-section \(5\)",present
+RG06,jj-amendment-2021.pdf,4,Section 21 amends principal section 61,21\. In section 61 of the principal Act,present
+RG06,adoption-karnataka-2023.pdf,56,Karnataka republication carries the same section 38 citation,"under section 38 of the Juvenile Justice \(Care and Protection of Children\) Amendment Act, 2021",present
+RG06,jj-karnataka-2025.pdf,334,Karnataka State form cites the 2015 Act,"under section 38 of the Juvenile Justice \(Care and Protection of Children\) Act, 2015",present
+RG06,jj-karnataka-2025.pdf,1,Karnataka rules notice states retrospective withdrawal,Notification No\. WCD 171 SBB 2024 dated 21\.05\.2025 w\.e\.f\. 21\.05\.2025,present
+RG06,jj-karnataka-2025.pdf,2,Karnataka replacement text commences on its own publication,They shall come into force from the date of their publication in the Official Gazette,present
+RG07,rpwd-assam-draft-2019.pdf,1,Assam draft invokes section 100,sub-sections \(1\) and \(2\) of Section 100,present
+RG07,rpwd-assam-draft-2019.pdf,1,Draft Gazette masthead date,"Dispur, Monday, 18th February, 2019",present
+RG07,rpwd-assam-final-2019.pdf,1,Final rules identify draft and its notice date,"SWD 428/2017/184 dated 15th February, 2019",present
+RG07,rpwd-assam-final-2019.pdf,1,Final rules say copies were made available 16 February,"made available to the public on 16th February, 2019",present
+RG07,rpwd-assam-final-2019.pdf,1,Final operative clause cites section 101,sub-section \(1\) and \(2\) of section 101,present
+RG08,rpwd-2016-gazette.pdf,31,State Act power prints section 5(2),Committee for Research on Disablity under sub-section \(2\) of section 5,present
+RG08,rpwd-2016-gazette.pdf,5,Section 6 contains the research committee,\(ii\) prior permission of a Committee for Research on Disability,present
+RG08,rpwd-2016-gazette.pdf,30,Central paragraph points to section 6,Committee for Research on Disability under sub-section \(2\) of section 6,present
+RG08,rpwd-puducherry-rules-2018.pdf,4,Puducherry Rule 3 uses section 6(2),sub-section \(2\) of section \(6\) of the Act,present
+RG09,jj-tn-fund-2018.pdf,2,Fund rules print clause (iv),clause \(iv\) of sub-section \(2\) of Section 110 read with sub-section \(3\) of Section 105,present
+RG09,jj-tn-fund-2022.pdf,8,Fund amendment repeats clause (iv),clause \(iv\) of sub-section \(2\) of Section 110 read with sub-section \(3\) of Section 105,present
+RG09,jj-2015-gazette.pdf,40,Clause (iv) covers Board induction,\(iv\) induction training and sensitisation of all members of the Board,present
+RG09,jj-2015-gazette.pdf,43,Clause (lv) covers the fund,\(lv\) manner in which juvenile justice fund shall be administered,present
+RG10,jj-delhi-2016.pdf,1,Notice date and section 3,"Delhi, the 2nd December, 2016.*?section 3 of the Juvenile Justice",present
+RG10,jj-delhi-2016.pdf,1,Issue date,"DECEMBER 3, 2016",present
+RG10,jj-delhi-2016.pdf,1,Appointment as social worker member,Member Social Worker in Juvenile Justice Board-II,present
+RG11,mh-2026-01-27-extra-ordinary-kokan-division-part-1-a.pdf,2,Khed prints section 20(1),under Section 20\(1\) of the Maharashtra Municipal Councils,present
+RG11,mh-2026-01-24-extra-ordinary-nasik-division-part-1-a.pdf,24,Parola prints the malformed subsection and section conjunction,sub-section \(1\) and Section 20 of the Maharashtra Municipal Councils,present
+RG11,mh-municipal-councils-consolidation-2025-04-04.pdf,49,Whole section 20 moves directly from heading to publication rule,20\.\s*Publication of names of nominated Councillors\.—\s*The names of nominated Councillors,present
+RG11,mh-municipal-councils-consolidation-2025-04-04.pdf,49,Substitution footnote,"Section 20 was substituted by Mah\. 41 of 1994, s\. 124",present
+RG12,mh-2026-01-23-extra-ordinary-kokan-division-part-1-a.pdf,5,Lanja notice cites section 51A(4) and identifies a Nagar Panchayat,"Sub-section \(4\) of Section 51A.{0,380}Lanja Nagarpanchayat",present
+RG12,mh-2026-01-24-extra-ordinary-kokan-division-part-1-a.pdf,6,Devrukh notice cites section 51A(4) and identifies a Nagar Panchayat,"Sub-section \(4\) of Section 51A.{0,380}Devrukh Nagar Panchayat",present
+RG12,mh-municipal-councils-consolidation-2025-04-04.pdf,69,Municipal Council Vice-President notification provision,"51A\.\s*Election of Vice-President.{0,1500}\(4\) The name of the Vice-President so elected shall be notified by the Collector",present
+RG12,mh-municipal-councils-consolidation-2025-04-04.pdf,205,Nagar Panchayat Vice-President notification provision,"341B-2\.\s*Election of Vice-President of Nagar Panchayat.{0,1500}\(4\) The name of the Vice-President so elected shall be notified by the Collector",present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,143,First Nasik direct-President order cites section 51(1)(a),"sub-section 1 \(a\) of Section 51.{0,270}directly elected as a President",present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,173,Eleventh Nasik direct-President order cites section 51(1)(a),"sub-section 1 \(a\) of Section 51.{0,330}directly elected as a President of Municipal Council, Ozar",present
+RG13,mh-municipal-councils-consolidation-2025-04-04.pdf,66,Unlettered subsection 51(1) uses councillor election,"51\.\s*Election of President\.— \(1\).{0,150}elected Councillors from amongst themselves",present
+RG13,mh-municipal-councils-consolidation-2025-04-04.pdf,67,Distinct direct-election provision,51A-1A\.\s*Direct Election of President,present
+RG13,mh-municipal-councils-amendment-2026.pdf,2,Subsequent amendment deemed in force after the Gazette notices,deemed to have come into force on the 26th December 2025,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,143,Paired Marathi notice cites section 51A-1A,कलम १९ आिण ५१ अ-१-अ,present
+RG13,mh-2025-12-22-extra-ordinary-nasik-division-part-1-a.pdf,173,Last paired Marathi notice cites section 51A-1A,कलम १९ आिण ५१ अ-१-अ,present
+RG14,mh-2023-12-11-extra-ordinary-central-section-part-1-a.pdf,7,Godhani order cites paragraph (i) of clause (e) of subsection (2),paragraph \(i\) of clause \(e\) of sub-section \(2\) of section 340,present
+RG14,mh-2023-12-11-extra-ordinary-central-section-part-1-a.pdf,7,Godhani recital traces transitional-area constitution to section 341A,"sub-sections \(1\), \(1B\) and \(2\) of section 341A",present
+RG14,mh-2025-02-11-extra-ordinary-central-section-part-1-a.pdf,6,Yerkheda order cites paragraph (i) of clause (e) of subsection (2),paragraph \(i\) of clause \(e\) of sub-section \(2\) of section 340,present
+RG14,mh-municipal-councils-consolidation-2025-04-04.pdf,200,Section 340(2)(e) split and paragraph (i) triggers,"is split up into two more municipal areas.{0,290}in a case falling under clause \(a\), \(d\) or \(e\)",present
+RG14,mh-municipal-councils-consolidation-2025-04-04.pdf,202,Distinct transitional area specification authority,341A\.\s*Specification of a transitional area and incorporation of a Nagar Panchayat,present
+RG15,goa-coops-act-2001-gazette.pdf,7,Original section 9 prints the reference to subsection 8(3),sub-section \(3\) of section 8 of the Act shall be conclusive evidence,present
+RG15,goa-coops-consolidation-govpress-2025.pdf,22,Subsections 8(3) and 8(4) contain appeal and register respectively,"\(3\) An appeal against the order of refusal of registration.{0,220}\(4\) The Registrar shall maintain a register",present
+RG15,goa-coops-consolidation-govpress-2025.pdf,22,Consolidated section 9 carries the issued reference,register maintained under sub-section \(3\) of section 8,present
+RG16,goa-egaz-2324-41-sii.pdf,1,January issue prints section 19 and 13 December 2023,"Section 19 of the Goa Co-operative Societies Act.{0,760}Ponda, 13th December, 2023",present
+RG16,goa-egaz-2425-49-sii.pdf,25,March reproduction header date,ARCS/CZ/HSG/147/ADM/50/2471 Date: 13-Dec-2023,present
+RG16,goa-egaz-2425-49-sii.pdf,26,March reproduction section 19 recital and 11 December execution day,"section 19 of the Goa Cooperatives Societies Act.{0,710}11th December 2023",present
+RG16,goa-coops-consolidation-govpress-2025.pdf,28,Prior de-registration can support cancellation,de-registered under the provisions of sub-section \(1\) of section 20,present
+RG16,goa-coops-consolidation-govpress-2025.pdf,29,Section 20(1) covers unserved registered purpose,the purposes for which the society has been registered are not served,present
+RG17,goa-egaz-2425-49-sii.pdf,23,2 September 2024 appointment described under subsection 20(3),"Judgement and Order dated 02/09/2024.{0,100}appointed Official Assignee under section 20\(3\)",present
+RG17,goa-coops-consolidation-govpress-2025.pdf,29,Subsection 20(2) appointment and subsection 20(3) duties including time,including appointment of Official assignee as the circumstances may require\.\s*\(3\) The official assignee shall realise the assets and liquidate the liabilities,present
+RG18,goa-egaz-2425-52-sii.pdf,3,Order prints amendment Act 2001 and Goa Act 36 of 2021,"\(Amendment\) Act, 2001 \(Goa Act no\. 36 of 2021\)",present
+RG18,goa-coops-amendment-2021-gazette.pdf,13,Section 29 amends the subsection 91D(1) eligibility terms,"29\. Amendment of section 91D.{0,350}Federal Institution or Chief Executive",present
+RG18,goa-coops-amendment-2021-commencement.pdf,1,Named Act 34 of 2021 given force from 1 April 2023,"1st day of April, 2023.{0,145}\(Goa Act 34 of 2021\)",present
+RG19,goa-coops-amendment-2026-gazette.pdf,1,Enacted deemed commencement 6 July 2026,"deemed to have come into force on the 6th day of July, 2026",present
+RG19,goa-coops-amendment-2026-gazette.pdf,9,Ordinance 6 of 2026 expressly repealed,\(Ordinance No\. 6 of 2026\) is hereby repealed,present
+RG19,goa-coops-amendment-2026-gazette.pdf,9,Acts under the Ordinance deemed done under the Act,"amended by the said Ordinance, shall be deemed to have been done or taken under the principal Act, as amended by this Act",present
+RG20,e.1960.349.pdf,1,Short-title year 1873 and parenthetical year 1878,"Customs Act, 1873 \(8 of 1878\)",present
+RG21,e.1955.318.pdf,1,Section 28 cited for the imported paraffin wax exemption,"section 28 of the Sea Customs Act, 1878 \(VIII of 1878\).{0,130}hereby exempts paraffin wax imported",present
+RG22,e.1958.674.pdf,3,G.S.R. 421 prints section 48B(1),421\.—In exercise of the powers conferred by sub-section \(1\) of section 48B of the Sea Customs Act,present
+RG23,e.1958.674.pdf,3,G.S.R. 422 cites section 43B(1) and previous publication under subsection (3),"422\.—In eixercise of the powers conferred by sub-section \(1\) of section 43B.{0,320}required under the said sub-section \(3\)",present
+RG24,e.1958.467.pdf,1,G.S.R. 607 cites section 48B(3) and later cites section 43B(3),"607\.—In exercise of the powers conferred by sub-section \(3\) of section 48B.{0,410}sub-section \(3\) of the said section 43B",present
+RG25,e.1957.932.pdf,1,OCR layer reads 43B(5) in S.R.O. 4081. Printed image reads 43B(3),4081\.—In exercise of the powers conferred by sub-section \(5\) of section 43B,present
+RG26,customs-act-1962-indiacode-2.pdf,13,Customs Act commencement notification records 1 February 1963,"1st February, 1963, vide Notification No\. G\.S\.R\. 155",present
+RG27,finance-no2-act-2024.pdf,69,Section 160 substitutes section 147(3) and includes exemptions,"In section 147 of the Finance Act, 2002, for sub-section \(3\).{0,400}refunds, exemptions",present

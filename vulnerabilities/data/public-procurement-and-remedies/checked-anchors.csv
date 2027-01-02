@@ -1,0 +1,60 @@
+finding,document,pdf_page,label,presence
+0,doe-procurement-catalogue.html,,November 2026 bidding amendment listed,present
+0,doe-procurement-catalogue.html,,June 2026 Works Manual amendment listed,present
+0,gte-guidelines.pdf,1,Instructions use inclusive amount in title,present
+0,gte-guidelines.pdf,2,Research equipment has a named exemption route,present
+1,gfr-january-2026.pdf,38,GFR includes the exact amount in the ban,present
+1,gfr-january-2026.pdf,38,GFR case-specific exception uses below,present
+1,mii-order-july-2024.pdf,3,Make in India uses less than the GFR amount,present
+2,mii-order-july-2024.pdf,6,Tender self-certification,present
+2,mii-order-july-2024.pdf,6,Audit certificate threshold is strict,present
+2,mii-order-july-2024.pdf,6,Execution threshold is strict,present
+3,mii-order-july-2024.pdf,6,Certificate may follow completion,present
+3,mii-order-july-2024.pdf,6,Penalty ceiling and termination restriction,present
+4,mii-order-july-2024.pdf,6,Other buyer loses preference during debarment,present
+4,mii-order-july-2024.pdf,7,Effects from publication of the list,present
+5,goods-manual-2024.pdf,341,Goods illustration uses 37.5 per cent,present
+5,ncs-manual-2025.pdf,265,Non-consultancy formula,present
+5,consultancy-manual-2025.pdf,267,Consultancy formula,present
+6,goods-manual-2024.pdf,341,Goods fallback uses first place,present
+6,ncs-manual-2025.pdf,265,Non-consultancy fallback tests second place,present
+6,consultancy-manual-2025.pdf,267,Consultancy fallback tests second place,present
+7,goods-manual-2024.pdf,340,Goods branch uses eligible MSEs,present
+7,ncs-manual-2025.pdf,265,Non-consultancy names an MSE outside Class I,present
+7,consultancy-manual-2025.pdf,267,Consultancy names an MSE outside Class I,present
+8,goods-manual-2024.pdf,41,Overview names 2018 and 2021,present
+8,goods-manual-2024.pdf,340,Reserved list default in the annex,present
+8,mse-order-december-2022.pdf,2,Case-specific exception for the reserved list,present
+9,mse-supreme-court-2025.pdf,32,Court ties annual procurement and reserved items,present
+9,mse-supreme-court-2025.pdf,33,Court directs limits on minimum turnover,present
+9,mse-recent-delhi-high-court.pdf,23,High Court directs a further period,present
+9,mse-recent-delhi-high-court.pdf,23,High Court records the original expiry month,present
+10,goods-manual-2024.pdf,84,Goods model requires participation,present
+10,works-manual-2025.pdf,223,Works model requires participation,present
+11,consultancy-manual-2025.pdf,69,Consultancy tender can specify a different period,present
+11,ncs-manual-2025.pdf,70,Non-consultancy tender can specify a different period,present
+11,works-manual-2025.pdf,223,Works model five days from decision,present
+12,goods-manual-2024.pdf,84,Goods reply waits until award,present
+12,consultancy-manual-2025.pdf,70,Consultancy reply waits until award,present
+12,ncs-manual-2025.pdf,71,Post-award grievance clock,present
+13,works-manual-2025.pdf,231,Works note points to the two-year track,present
+13,works-manual-2025.pdf,232,Works target heading is a single Ministry,present
+13,ncs-manual-2025.pdf,76,Non-consultancy repeats the Works numbering,present
+13,consultancy-manual-2025.pdf,75,Consultancy repeats the Works numbering,present
+13,gfr-january-2026.pdf,35,Consolidated national cap is three years,present
+13,gfr-january-2026.pdf,36,Local cap is two years,present
+16,osh-code.pdf,44,Statutory missed payment or short payment triggers principal liability,present
+17,works-manual-2025.pdf,232,Works points to the measures subrule,present
+17,ncs-manual-2025.pdf,76,Non-consultancy points to the measures subrule,present
+17,consultancy-manual-2025.pdf,76,Consultancy points to the measures subrule,present
+17,gfr-january-2026.pdf,46,Integrity obligations are in subrule 1,present
+17,gfr-january-2026.pdf,47,Measures after opportunity in subrule 2,present
+19,low-bid-november-2026.pdf,1,Threshold explanatory summary,present
+19,low-bid-november-2026.pdf,3,Amendment names all four manuals,present
+20,mse-order-2018-amendment.pdf,2,Substitute 25 for 20 throughout original order,present
+20,goods-manual-2024.pdf,42,Manual describes up to 25 per cent of value,present
+20,goods-manual-2024.pdf,342,Example assigns 26 units across the two firms,present
+20,goods-manual-2024.pdf,342,Remaining quantity is 74,present
+21,mii-order-july-2024.pdf,6,Nodal ministries may prescribe complaint fees,present
+21,mii-order-gazette-2024.pdf,14,Advance telecom fee floor and rate,present
+21,mii-order-gazette-2024.pdf,14,Capped fee and forfeiture,present

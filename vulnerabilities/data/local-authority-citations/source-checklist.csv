@@ -1,0 +1,34 @@
+finding,document,pdf_page,label,pattern,expect
+LT01,bbmp-principal-act-2020.pdf,54,Original section 148 governs demand and recovery,148\. Demand for the payment of tax and recovery of taxes,present
+LT01,bbmp-principal-act-2020.pdf,141,Act 17 of 2024 was published on 7 March and commenced at once,"KARNATAKA ACT NO\. 17 OF 2024.*7th day of March, 2024.*come into force at once",present
+LT01,bbmp-principal-act-2020.pdf,144,Amendment omits section 148,Amendment of section 148.*section 148 shall be omitted,present
+LT01,bbmp-principal-act-2020.pdf,145,Amendment moves the recovery language into section 156,Amendment of section 156.*\(4\).*Chief Commissioner may recover by distraint.*\(5\).*may attach the bank account,present
+LT02,bbmp-recovery-2024.pdf,77,Draft movable-property warrant refers to Rules 2023,"156 of the BBMP Act, 2020.*Rules 2023, order the seizure of following movable",present
+LT02,bbmp-recovery-2024.pdf,82,Draft immovable-property form refers to Rules 2023,"Rules 2023, order the attachment of following immovable properties",present
+LT02,bbmp-recovery-rules-2024.pdf,1,August Gazette recites the March draft and makes Rules 2024,"draft of the Bruhat Bengaluru.*Rules, 2024 was published.*dated:19\.03\.2024",present
+LT02,bbmp-recovery-rules-2024.pdf,45,Final movable-property warrant says Rules 2024,"Rules 2024, order the seizure of following movable",present
+LT02,bbmp-recovery-rules-2024.pdf,53,Final immovable-property form says Rules 2024,"Rules 2024, order the attachment of following immovable",present
+LT03,bbmp-recovery-rules-2024.pdf,9,Rule 8 requires affixture after electronic service,"messenger application, including WhatsApp/SMS/email.*followed by service by affixture",present
+LT03,bbmp-recovery-rules-2024.pdf,9,Rule 9 measures thirty days from service,within thirty days from the service of such notice.*absence of any stay,present
+LT04,goa-municipalities-1968.pdf,10,Consolidated edition prints the original number,LD/2/37-68/69-N-6.*Act No\. 16 of 1968,present
+LT04,goa-municipalities-corrigendum-1969.pdf,1,Series I No. 15 dated 10 July 1969,"Goa, 10th July, 1969.*SERIES I No\. 15",present
+LT04,goa-municipalities-corrigendum-1969.pdf,5,Corrigendum No. LD/2/27/N-22-69,"LD/2/27/N-22-69.*Series I No\.7, dated 16th May, 1969",present
+LT04,goa-municipalities-corrigendum-1969.pdf,6,Corrected Act number on the next page,Act No\. 16 of 1968.*No\.7 of 19.9.*shall be substituted,present
+LT04,goa-municipalities-officer-2026.pdf,51,November 2026 section 298 recital uses Act 7 of 1969,"Clause \(d\) of sub-section \(1\) of Section 298 of the Goa Municipalities Act, 1968 \(Act 7 of 1969\)",present
+LT05,goa-single-window-act.pdf,15,Declaration and local-authority provisions,42\. Declaration of Investment Promotion Area.*cease to apply.*not be less than five years,present
+LT05,goa-single-window-act.pdf,16,Newspaper publication and objection period,"at least one newspaper published in a language other than English.*within one month.*objections, if any, so submitted are in its opinion insufficient or invalid",present
+LT06,chhattisgarh-excise-act.pdf,38,Previous publication and the immediate-force proviso,"\(3\) The power conferred by this section.*\(a\), \(b\), \(c\), \(e\), \(f\), \(i\).*Provided that any such rules may be made without previous publication",present
+LT06,chhattisgarh-excise-notice-2024.pdf,2,November 2024 notice invokes the proviso,"clause \(f\), \(g\), \(h\) of sub-section \(2\) of Section 62 read with proviso to sub-section \(3\)",present
+LT07,maharashtra-land-revenue-code.pdf,19,City of Bombay exceptions in section 1(2),"XVI \(except sections 327, 329, 330,.*330A.*335, 336, and 337\) shall not apply to the City of Bombay",present
+LT07,maharashtra-land-revenue-code.pdf,100,Section 328 general rulemaking,328\. Rules\..*State Government may make rules,present
+LT07,maharashtra-land-revenue-code.pdf,104,Section 330A delegation by notification,"330A\. Delegation of powers and duties.*Commissioner or Collector may, by notification",present
+LT08,telangana-panchayat-raj-2018.pdf,20,Notified-area exclusion points to section 389A,"\(c\) a Notified area declared under section 389A of the Telangana Municipalities Act, 1965",present
+LT08,telangana-municipalities-act-2019.pdf,218,Section 299 repeals both predecessor Acts,"299\. \(1\) On and from the commencement of this Act.*Telangana Municipalities Act, 1965 and the Telangana Municipal Corporations Act, 1994 are repealed",present
+LT08,telangana-municipalities-act-2019.pdf,219,Saving for consistent instruments,"not inconsistent with the provisions of this Act, shall continue in force.*unless it is lapsed or superseded",present
+LT09,odisha-vat-act.pdf,17,VAT appointments to assist the Commissioner,\(2\) The Goucnln~r~ll inay appoint such othcr pcrsons.*Commissioner and ihcy sliall,present
+LT09,odisha-gst-act-2017.pdf,16,GST appointment and power provisions,"3\. The Government shall, by notification, appoint.*officers appointed under the Odisha Value Added Tax Act, 2004 shall be deemed",present
+LT09,odisha-vat-gst-appointment-2019.pdf,1,November 2019 dual appointment cites both Acts,Section 3 read with Section 5 of Odisha Goods and Services Tax Act.*Section 3 of the Odisha Value Added Tax Act.*with effect from the date they assume charges,present
+LT10,punjab-shops-act.pdf,15,Factory-linked proviso and independent power to fix the close day,"in this behalf in the Factories Act, 1948.*Provided further that Government may by notification fix any other day",present
+LT10,osh-code-enacted.pdf,74,Safety Code repeal includes the Factories Act,"143\. Repeal and Savings.*\(1\) The following enactments shall stand repealed.*\(a\) The Factories Act, 1948 \(63 of 1948\)",present
+LT10,osh-commencement.pdf,1,November 2025 appointed date for the Safety Code,"21st day of November, 2025.*provisions of the said Code, shall come into force",present
+LT09,odisha-gst-act-2017.pdf,17,State-tax officer powers and delegation,5\. \(1\) Subject to such conditions and limitations as the Commissioner,present

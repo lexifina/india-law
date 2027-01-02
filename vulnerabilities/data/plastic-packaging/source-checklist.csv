@@ -1,0 +1,118 @@
+finding,document,pdf_page,label,pattern,expect
+1,plastic-waste-rules-2016.pdf,1,2016 Gazette,"\(1\) These rules shall be called the Plastic Waste Management.{0,75}\(1\) Save as otherwise provided",present
+1,plastic-waste-cpcb-consolidation-2018.pdf,1,CPCB consolidated text,\(2\) They shall come into force on the date of their publication,present
+2,plastic-waste-rules-2016.pdf,7,Original Rule 15,15\. Explicit pricing of carry bags,present
+2,plastic-waste-amendment-2018-03-27.pdf,3,Omission direction,rule 15 shall be omitted,present
+2,plastic-waste-amendment-2024-03-14.pdf,31,Schedule II certificate pricing,\(8\.8\).*?fix the highest and the lowest price,present
+3,plastic-waste-rules-2016.pdf,5,Principal phase-out clause,should be phased out in Two years time,present
+3,plastic-waste-amendment-2018-03-27.pdf,3,2018 replacement phrase,non-recyclable or non-energy recoverable or with no alternate use,present
+4,plastic-waste-rules-2016.pdf,3,Original rule 4(1)(c),less than fifty microns in thickness,present
+4,plastic-waste-amendment-2021-08-12.pdf,4,Amended stepped dates,"seventy five microns in thickness.{0,220}31st December,\s*2022",present
+5,plastic-waste-amendment-2021-08-12.pdf,5,Nonwoven bag weight and banner thickness,"60 Gram Per Square Meter.{0,1050}banners less than 100 micron",present
+6,plastic-waste-amendment-2021-08-12.pdf,5,Single-use lists and scope of the exception,"prohibited with effect from the 1st July,\s*2022.{0,920}provisions of sub-rule \(2\) \(b\)",present
+6,plastic-waste-amendment-2022-07-06.pdf,10,Biodegradable addition,"in sub-rule \(3\), after the words .compostable plastic.{0,105}and biodegradable plastics",present
+6,plastic-waste-amendment-2024-03-14.pdf,26,Marketing certificate provision,shall obtain a certificate from the Central Pollution Control Board before marketing or selling,present
+7,plastic-waste-amendment-2021-08-12.pdf,5,Rule 4(2) start and rule 4(4) clock,"issued after this notification, shall come into force after the expiry of ten years",present
+8,plastic-waste-amendment-2021-09-17.pdf,3,Revised food-use clause,subject to the notification of appropriate standards and regulation under the Food Safety,present
+8,food-packaging-regulations-2025-03-28.pdf,2,FSSAI recycled PET clause,Products made of recycled polyethylene terephthalate \(PET\) may be used,present
+8,food-packaging-recycled-pet-guidelines-2025.pdf,8,Approval scope,applies only to recycling technology approved by FSSAI,present
+9,plastic-waste-rules-2016.pdf,8,End of principal rules and schedule transition,"17\. Annual reports.{0,1660}SCHEDULE",present
+9,plastic-waste-amendment-2022-07-06.pdf,11,Insertion of rule 18,"After rule 17 of the said rules.{0,125}18\. Imposition of Environmental Compensation",present
+9,plastic-waste-amendment-2024-03-14.pdf,28,Guarantee uses rule 18,leviable under rule 18,present
+9,plastic-waste-amendment-2024-03-14.pdf,31,Price range uses rule 18,under rule 18 of these rules,present
+9,plastic-waste-amendment-2025-01-23.pdf,3,Separate rule 19,19\. Action for contravention,present
+10,plastic-waste-amendment-2022-07-06.pdf,10,Both original conditions,"valid till 30th June 2023.{0,125}31st day of March,\s*2023",present
+10,plastic-waste-amendment-2023-04-27.pdf,3,Both year substitutions,"2023. occurring at both places.{0,75}2024",present
+11,plastic-waste-amendment-2023-10-30.pdf,7,Rule 13(2) territorial wording,"operating in one or two States or Union territories.{0,160}more than two States or Union territories",present
+11,plastic-waste-amendment-2022-02-16.pdf,30,Schedule II paragraph 12.1,operating in more than two states and plastic waste processors,present
+12,plastic-waste-amendment-2023-10-30.pdf,7,Rule 13(3) actor,registration make an application to the concerned State Pollution Control Board,present
+12,plastic-waste-amendment-2022-02-16.pdf,23,Schedule II paragraph 6.1(b),plastic Waste processors shall be done by State Pollution Control Board,present
+12,plastic-waste-amendment-2022-02-16.pdf,30,Paragraphs 11.1 and 12.1,"All plastic waste processors shall have to register with concerned State Pollution Control Board.{0,3300}more than two states and plastic waste processors",present
+13,plastic-waste-amendment-2022-02-16.pdf,23,Former paragraph 6.6,and Aadhar Number and PAN Number of authorized person,present
+13,plastic-waste-amendment-2023-04-27.pdf,3,New paragraph 6.6,"entities may provide Aadhar Number, and shall provide PAN Number",present
+14,plastic-waste-amendment-2023-04-27.pdf,3,Old one-year and three-year terms,"valid for a period of one year.{0,150}granted for three years",present
+14,plastic-waste-amendment-2023-10-30.pdf,7,One-time wording and omission,"one.tim[eE] registration.{0,1900}Sub-rule \(9\) shall be omitted",present
+15,plastic-waste-amendment-2023-04-27.pdf,3,Two earlier dates,"31st October 2023.{0,260}31st July 2023",present
+15,plastic-waste-amendment-2024-03-14.pdf,31,Later 31 March permission,"may be filed on or before 31st March 2024.{0,250}31st March 2024",present
+16,plastic-waste-amendment-2023-10-30.pdf,9,Special route and sunset,"15A Purchase of extended producer responsibility certificate.{0,1220}cease to apply at the end of 2025-2026",present
+16,plastic-waste-amendment-2022-02-16.pdf,28,Default same-category rule,Surplus in one category can only be used for off-setting,present
+17,plastic-waste-amendment-2023-10-30.pdf,6,Both marking references,"clause \(h\) of sub-rule \(4\).{0,280}clause \(h\) of sub-rule 4",present
+17,plastic-waste-amendment-2024-03-14.pdf,26,Current marketing certificate,"\(ha\).{0,600}shall obtain a certificate from the Central Pollution Control Board",present
+18,plastic-waste-amendment-2025-01-23.pdf,2,Rule 11(1A) subject and start,"with effect from the 1st July,\s*2025",present
+18,plastic-waste-amendment-2025-01-23.pdf,3,Disclosure and quarterly list,"inform the details of publishing.{0,440}update the same every quarter",present
+18,plastic-waste-amendment-2026-03-31.pdf,10,Separate rule 11(2) standard,"for sub-rule \(2\), the following sub-rule shall be substituted",present
+19,plastic-waste-amendment-2023-10-30.pdf,6,Export clause and pre-consumer exception,"Sub-rule \(1\) of rule 9 shall not apply.{0,530}pre-consumer plastic packaging waste",present
+19,plastic-waste-amendment-2022-07-06.pdf,10,Earlier Schedule II wording,shall fulfil Extended Producers Responsibility for Plastic Packaging as per guidelines specified in Schedule,present
+19,plastic-waste-amendment-2024-03-14.pdf,27,New collection and Schedule II addresses,"responsible for collection of such plastic packaging.{0,330}\(2A\)",present
+20,plastic-waste-amendment-2024-03-14.pdf,29,Brand owners now at paragraph 4(c),\(c\) Brand Owners including online platforms,present
+20,plastic-waste-amendment-2026-03-31.pdf,12,Producer formula correction,"4 \(iii\).{0,80}4 \(c\)",present
+20,plastic-waste-amendment-2026-03-31.pdf,13,Importer formula correction,"4 \(iii\).{0,80}4 \(c\)",present
+20,plastic-waste-amendment-2022-02-16.pdf,29,Reporting clauses retain old references,\(10\.3\) Brand Owner covered under clause 4 \(iii\),present
+21,plastic-waste-amendment-2024-03-14.pdf,30,Small-producer registration and residual duty,"Producer \(P\) including micro and small enterprises.{0,2000}target for use of recycled plastic content shall be fulfilled by such producers",present
+22,plastic-waste-amendment-2024-03-14.pdf,30,Invoice and resulting exclusion,"sale invoice is authenticated.{0,340}excluding the sale made by such micro and small producers",present
+23,plastic-waste-amendment-2024-03-14.pdf,29,Category V insertion,\(v\) Category V,present
+23,plastic-waste-amendment-2024-03-14.pdf,31,Separate local certificate route,"\(15\.4\).{0,220}generated by local authorities",present
+23,plastic-waste-amendment-2026-03-31.pdf,12,2026 content table,Category I 30 40 50 60 Category II 10 10 20 20 Category III 5 5 10 10,present
+24,plastic-waste-amendment-2024-03-14.pdf,28,Distinct marking clauses,"compostable only under industrial composting.{0,470}specify recipient environment",present
+25,plastic-waste-amendment-2022-07-06.pdf,9,First (ua) insertion,"\(ua\).{0,26}Reuse",present
+25,plastic-waste-amendment-2024-03-14.pdf,26,Second (ua) insertion,"\(ua\).{0,26}seller",present
+25,plastic-waste-amendment-2026-03-31.pdf,10,Three labels in 2026,"\(ua\).{0,27}registered environment auditor.{0,430}\(ub\).{0,22}reuse.{0,240}\(uc\).{0,22}seller",present
+26,plastic-waste-amendment-2026-03-31.pdf,11,Both local rural assignments,"\(3B\) The concerned Gram Panchayat.{0,560}\(3C\) The concerned Panchayat at District Level",present
+26,plastic-waste-amendment-2023-10-30.pdf,7,Separate State rural authority,Panchayati Raj Institutions shall be the authority for enforcement,present
+27,plastic-waste-amendment-2026-03-31.pdf,11,Priority and peri-urban wording,"overlapping jurisdictions, the urban local body shall be the authority.{0,290}local authority shall be the authority",present
+28,plastic-waste-amendment-2023-10-30.pdf,7,Rule 12(4) list,"authorities referred to in sub-rule \(1\), \(2\) and \(3\)",present
+28,plastic-waste-amendment-2026-03-31.pdf,11,New district and village enforcement clauses,"\(3B\) The concerned Gram Panchayat.{0,560}\(3C\) The concerned Panchayat at District Level",present
+29,plastic-waste-amendment-2023-10-30.pdf,8,Original amended chair,responsible for municipal administration Chairman,present
+29,plastic-waste-amendment-2026-03-31.pdf,11,Chief Secretary and one-million inclusion,"Chief Secretary of State Government.{0,1840}population of one million or more",present
+30,plastic-waste-amendment-2026-03-31.pdf,12,Annual-report audit amendment,"Rule 17.{0,210}Registered Environment Auditor",present
+30,plastic-waste-amendment-2026-03-31.pdf,16,Schedule audit amendments,"\(12\.4\).{0,285}\(13\.1\).{0,195}Environment Auditor",present
+30,environment-audit-rules-2025.pdf,10,Registration definition,"Registered Environment Auditor.{0,130}certified environment auditor",present
+31,food-packaging-regulations-2026.pdf,3,FSSAI pan-masala entry and cross-reference,provisions of clauses \(f\) and \(i\) of sub-rule 1 of rule 4,present
+31,plastic-waste-rules-2016.pdf,3,Original sachet and other plastic packaging clauses,"sachets using plastic material.{0,160}pan masala.{0,1420}shall not be used in any package for packaging gutkha",present
+32,plastic-waste-amendment-2026-03-31.pdf,12,Producer manufactured basis,plastic packaging manufactured for the year,present
+32,plastic-waste-amendment-2026-03-31.pdf,13,Importer imported basis,imported plastic packaging for the year,present
+32,plastic-waste-amendment-2026-03-31.pdf,15,Brand owner used basis,plastic packaging used in the year,present
+33,plastic-waste-amendment-2022-02-16.pdf,23,Mixed-layer category definition,at least one layer of plastic and at least one layer of material other than plastic,present
+33,plastic-waste-amendment-2026-03-31.pdf,12,Plastic-layer-only content note,limited to the weight of plastic layers present in the multi-layered plastic packaging,present
+34,plastic-waste-amendment-2026-03-31.pdf,9,Effective on Gazette publication,come into force on the date of their publication,present
+34,plastic-waste-amendment-2026-03-31.pdf,12,Restated first-year rates,"2025-26 2026-27 2027-28.{0,140}Category I 30",present
+34,plastic-waste-amendment-2022-02-16.pdf,25,Earlier first-year target table,"2025-26 2026-27 2027-28.{0,135}Category I 30",present
+35,plastic-waste-amendment-2026-03-31.pdf,9,Availability recital,said Gazette were made available to the public on the 3rd June 2025,present
+35,plastic-waste-draft-2025-06-03.pdf,1,Printed issue and electronic record,"JUNE 4,\s*2025.{0,133}CG-DL-E-05062025-263615",present
+36,plastic-waste-draft-2025-06-03.pdf,6,Proposed statutory or technical grounds,on account of statutory or technical requirements,present
+36,plastic-waste-amendment-2026-03-31.pdf,12,Enacted test and annual-return evidence,"where use of recycled plastic in plastic packaging is not permitted.{0,875}submit the applicable law",present
+37,plastic-waste-amendment-2026-03-31.pdf,13,Net credit condition and exchange,"Any recycled plastic used in imported material shall not be counted.{0,440}develop mechanism for such exchange",present
+37,plastic-waste-amendment-2022-02-16.pdf,26,Earlier same imported-content rule,Any recycled plastic used in imported material shall not be counted,present
+38,plastic-waste-amendment-2026-03-31.pdf,12,Producer food-contact carry-forward,"food contact applications for the year 2025-26.{0,280}minimum of one third",present
+38,plastic-waste-amendment-2026-03-31.pdf,13,Importer food-contact carry-forward,importer is permitted to carry forward,present
+38,plastic-waste-amendment-2026-03-31.pdf,15,Brand-owner food-contact carry-forward,brand owner is permitted to carry forward,present
+39,plastic-waste-amendment-2026-03-31.pdf,14,Reuse carry-forward for Category I,"unfulfilled target of minimum obligation to reuse for Category I \(rigid plastic packaging\), for the year 2025-26",present
+39,plastic-waste-amendment-2026-03-31.pdf,15,Content branch uses food-contact applications,in plastic packaging used in food contact applications,present
+40,plastic-waste-amendment-2026-03-31.pdf,14,Three reuse rates and size bands,"0\.9 litre or kg but less than 4\.9 litres or kg.{0,850}2026 – 27 10",present
+40,plastic-waste-amendment-2022-02-16.pdf,27,Earlier large-size common rate,"more than 4\.9 litres or kg\..{0,195}2026 – 27 75",present
+41,plastic-waste-amendment-2022-02-16.pdf,27,Former calculation and separate deduction,"calculated by reducing virgin plastic.{0,295}\(IV\)",present
+41,plastic-waste-amendment-2026-03-31.pdf,15,New reporting language,"furnish information on the total sales, use of virgin plastic content and recycled plastic content",present
+42,plastic-waste-amendment-2022-02-16.pdf,27,Original sibling paragraph,\(e\) Obligation for use of recycled plastic content,present
+42,plastic-waste-amendment-2026-03-31.pdf,14,Parent in the replacement instructions,"in sub-paragraph 7\.4, in clause \(b\)",present
+42,plastic-waste-amendment-2026-03-31.pdf,15,Item (D) addresses (e),"\(D\) for sub-clause \(e\), the following sub-clause shall be substituted",present
+43,plastic-waste-amendment-2026-03-31.pdf,12,Six-month guidance mandate,prescribed by the Central Pollution Control Board within a period of six months,present
+43,plastic-waste-amendment-2022-02-16.pdf,30,Ordinary producer-side filing date,by the 30th June of the next financial year,present
+44,food-packaging-draft-2026-11.pdf,1,November issue date,"NOVEMBER 3,\s*2026",present
+44,food-packaging-draft-2026-11.pdf,3,Draft status and consultation,after the expiry of the period of sixty days,present
+44,food-packaging-regulations-2026.pdf,3,August final rule amends Schedule IV,In schedule IV relating to the list of suggestive packaging materials,present
+45,plastic-waste-characterisation-sop.pdf,6,SOP’s Village Panchayat wording,"Form V B.{0,100}Annual Report by Village Panchayats",present
+45,plastic-waste-amendment-2024-03-14.pdf,39,Gazette form names the district tier,THE PANCHAYAT AT THE DISTRICT LEVEL,present
+46,plastic-annual-returns-memorandum-2026.pdf,1,Dated memorandum and distinct extensions,"28.{0,7} August 2026.{0,790}31\.10\.2026 and 31\.12\.2026",present
+46,plastic-waste-amendment-2022-02-16.pdf,30,Both ordinary annual dates,"30th June of the next financial year.{0,1950}30th April of the next financial year",present
+46,plastic-waste-amendment-2023-10-30.pdf,9,Recorded extension power,period not exceeding nine months for the reasons to be recorded in writing,present
+47,plastic-common-epr-registration-notice-2026.pdf,1,CPCB common-portal seller instruction,"Date: 27\.08\.2026.{0,1600}Seller \(S\)",present
+47,plastic-waste-amendment-2024-03-14.pdf,29,Separate seller registration application,\(4B\) Every person engaged in sale of plastic raw material,present
+47,plastic-waste-amendment-2024-03-14.pdf,30,Schedule registration categories,Manufacturers and importers of plastic raw material; \(vi\),present
+48,plastic-waste-amendment-2024-03-14.pdf,28,Rule 13(4A)(iv),submit Quarterly Report to the Central Pollution Board and State Pollution Control Board,present
+48,plastic-waste-amendment-2024-03-14.pdf,29,Rule 17(2) and Form VII,quarterly report in Form VII to the State Pollution Control Board,present
+49,plastic-waste-amendment-2022-02-16.pdf,30,Paragraph 12.3 processing deadline,registration shall be done within two weeks from the submission of a complete application online,present
+49,plastic-waste-amendment-2024-03-14.pdf,29,Rule 13(8) deeming event,period of thirty days after the receipt of application complete in all respect,present
+9,plastic-waste-compensation-guidelines.pdf,24,approved compensation guidance repeats the retesting cross-reference,guarantee equal to the amount of Environment Compensation leviable under rule 18,present
+50,plastic-waste-amendment-2024-03-14.pdf,39,nonconsecutive urban-form entries,"\(vii\) Details of Entities producing Alternatives.{0,360}\(ix\).{0,180}\(xi\) Shops for Eco alternatives",present
+51,plastic-common-epr-registration-notice-2026.pdf,1,notice limits discontinuation,"with unregistered entities shall be discontinued.{0,185}Brand Owners \(micro & small\) and PWPs related transactions",present
+51,plastic-waste-amendment-2022-02-16.pdf,23,ordinary registered counterparties,"\(6\.3\).{0,135}shall not deal with any entity not registered",present

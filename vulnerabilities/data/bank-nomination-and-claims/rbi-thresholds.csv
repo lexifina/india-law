@@ -1,0 +1,8 @@
+bank_class,default_threshold_rupees,strict_opening_paragraph,inclusive_document_paragraph,above_limit_paragraph
+Commercial banks,1500000,287,288,290
+Small finance banks,1500000,287,288,290
+Payments banks,1500000,223,224,226
+Local area banks,1500000,131,132,134
+Regional rural banks,1500000,328,329,331
+Urban co-operative banks,500000,217,218,220
+Rural co-operative banks,500000,267,268,270

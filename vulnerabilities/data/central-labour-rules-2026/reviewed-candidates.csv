@@ -1,0 +1,18 @@
+document,pdf_page,source,check,target,disposition,evidence
+wages,50,rule 47,unindexed_form,S,chapter heading,The plural FORMS belongs to the next chapter heading.
+wages,61,Form IX,form_backlink,rules 22,annexure boundary,The reference is in the annexure after Form IX.
+wages,62,Form IX,form_backlink,rule 24,annexure boundary,The reference is in the annexure after Form IX.
+wages,65,Form IX,form_backlink,rule 25,annexure boundary,The reference is in the annexure after Form IX.
+wages,67,Form IX,form_backlink,rule 26,annexure boundary,The reference is in the annexure after Form IX.
+social-security,166,rule 25,repeated_subrule_label,2,continued citation,The second match names sub-rule (2) of rule 22 in the text of rule 25(5).
+social-security,180,rule 39,unindexed_form,XIII,suffixed form,Rule 39(1)(a) names Form XIII-A and rule 39(2)(b) names Form XIII-B.
+social-security,202,rule 64,parent_address,sub-section (1) of section 115,other Act,The cross-reference identifies the fund under the Occupational Safety Code by title.
+social-security,219,Form XIII-A,form_backlink,rule 39(1),suffixed form,Rule 39(1)(a) names Form XIII-A.
+social-security,220,Form XIII-B,form_backlink,rule 39 (2),suffixed form,Rule 39(2)(b) names Form XIII-B.
+occupational-safety,140,rule 2,unindexed_form,S,defined term,The plural FORMS is part of the publication's convention for prescribed forms.
+occupational-safety,146,rule 8,repeated_subrule_label,1,nested list,The second match begins the list of details in the disease report.
+occupational-safety,146,rule 8,repeated_subrule_label,2,nested list,One match labels a field in the disease report and the other begins rule 8(2).
+occupational-safety,180,rule 55,parent_address,sub -section (3) of section 13,repealed external Act,The reference belongs to the Indian Medical Council Act of 1956 and is discussed under the qualification finding.
+occupational-safety,193,rule 72,repeated_subrule_label,5,continued citation,The second match is the continuation of the reference to sub-rule (5) in rule 72(6).
+occupational-safety,273,Form XI,rule_address,rule 7(2),extraction spacing,Rule 7(2) is printed as (2)Where without an intervening space on PDF page 143.
+occupational-safety,303,Form XVIII,form_backlink,rule 72(5),listed form and scope issue,Rule 72(5) mentions both forms with a single FORM prefix. The distinct annual and half-yearly filing instructions are discussed in the report.

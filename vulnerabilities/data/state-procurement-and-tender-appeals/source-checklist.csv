@@ -1,0 +1,62 @@
+finding,document,pdf_page,label,pattern,expect
+0,rajasthan-rules-january-2026.pdf,1,Date of working Rajasthan rules compilation,Compiled upto 01\.01\.2026,present
+0,rajasthan-act-reproduction.pdf,1,Date of working Rajasthan Act compilation,Compiled upto 01\.01\.2026,present
+0,tamil-nadu-catalogue-2025.html,,2025 proposal listed as Assembly Bill 33,Bill No\. 33 of 2025\.?(?:--|—)The Tamil Nadu Transparency in Tenders,present
+0,tamil-nadu-catalogue-2026.html,,2026 rule amendment entry,Notification No\. SRO A-13\(b\)/2026,present
+0,tamil-nadu-catalogue-2026.html,,Adjacent October notifications catalogued together,"842\(b\)/2026.{0,650}842\(a\)/2026",present
+0,rajasthan-pdcor-october-2026.pdf,1,Later Rajasthan amendment identifies different item 58,existing serial number 58 and entries,present
+0,punjab-rules-december2-2025.pdf,1,Separate December amendment identified by page range,"amendment in the Punjab Transparency in Public Procurement Rules, 2022\..{0,10}1597-1606",present
+1,rajasthan-act-reproduction.pdf,30,Ten days or alternate tender period,ten days or such other period as may be specified,present
+1,rajasthan-rules-january-2026.pdf,245,Model annex prints ten days,within a period of ten days from the date of such decision,present
+2,rajasthan-act-reproduction.pdf,30,First authority endeavours to decide in thirty days,endeavour to dispose it of within thirty days from the date of filing,present
+2,rajasthan-act-reproduction.pdf,30,Fifteen days from expiry under the silence route,within fifteen days from the expiry of the,present
+2,rajasthan-act-reproduction.pdf,31,Receipt of order is the other starting event,date of receipt of the order passed under sub-section,present
+3,rajasthan-act-reproduction.pdf,31,Rajasthan discretionary stay on application,"hearing the appeal may, on an application made in this behalf",present
+3,rajasthan-act-reproduction.pdf,31,Stay threshold is a likely miscarriage of justice,failure to do so is likely to lead to miscarriage of justice,present
+4,punjab-act-prs.pdf,33,Punjab expressly bars choice of method,selection of a procurement method in terms of chapter VI,present
+4,rajasthan-act-reproduction.pdf,32,Rajasthan closes its list at confidentiality,cancellation of a procurement process in terms of section 26; \(e\) applicability of the provisions of confidentiality,present
+5,rajasthan-rules-january-2026.pdf,62,First and second fee amounts and refund language,"first appeal shall be rupees two thousand five hundred and for second appeal shall be rupees ten thousand, which shall be non-refundable",present
+6,rajasthan-rules-january-2026.pdf,102,Earlier medium-enterprise allocation,shall be procured from the local medium enterprises,present
+6,rajasthan-mse-gazette-2026.pdf,1,New instrument applies to schedule,apply for procurement of items mentioned in schedule,present
+6,rajasthan-mse-gazette-2026.pdf,1,The old clause 4 is deleted,existing clause 4 and entries thereto shall be deleted,present
+7,rajasthan-mii-gazette-2026.pdf,2,Outside Class-I lowest bidder branch,"Class-I Local Supplier from outside Rajasthan.{0,220}80% quantity",present
+7,rajasthan-mii-gazette-2026.pdf,3,Procedure iterates eligible counteroffers to fill share,next lowest bidder among the eligible bidders,present
+8,rajasthan-mii-gazette-2026.pdf,3,Non-divisible case uses original lowest bidder,"non-divisible in nature, the contract shall be awarded to the original lowest bidder",present
+9,rajasthan-act-reproduction.pdf,12,Act approval before initiation,approval of the authority which has the necessary financial powers before initiating a procurement process,present
+9,rajasthan-nhm-march-2026.pdf,1,Gazette confines waiver to Rule 11 and dates it,"rule 11 of the Rajasthan Transparency in Public Procurement Rules, 2013 upto 31\.03\.2027",present
+9,rajasthan-nhm-march-2026.pdf,1,Final commitment remains conditional,"no work order, supply order, or purchase commitment shall be issued unless budget",present
+10,rajasthan-rules-january-2026.pdf,98,Former fifty-lakh limit,"Procurement upto rupees 50\.00 lac.{0,60}on each case",present
+10,rajasthan-limit-may-2026.pdf,1,Gazette substitutes one crore,Procurement upto rupees 1\.00 Crore on each case,present
+12,gfr-january-2026.pdf,34,GeM SPV certifies supplier credentials,credentials of suppliers on GeM shall be certified by GeM SPV,present
+13,tamil-nadu-rules-2023.pdf,38,Old vehicle amount,less than rupees twenty lakhs in value for vehicles,present
+13,tamil-nadu-july-rule-2026.pdf,1,New construction and vehicle amount,less than rupees fifty lakh in value for construction and vehicles,present
+13,tamil-nadu-july-rule-2026.pdf,1,Startup goods inclusive amount,"goods manufactured by it, not exceeding rupees fifty lakh",present
+14,tamil-nadu-tnidb-act.pdf,15,Appeal based on an order under section 10,Tender Accepting Authority under section 10 may appeal,present
+14,tamil-nadu-tnidb-act.pdf,16,Sections 9 and 10 switched off in exempt cases,provisions of sections 9 and 10 shall not apply to procurement,present
+14,tamil-nadu-october-224-2026.pdf,1,Specific 2026 research project,"estimated cost of Rs\.43,00,000",present
+15,tamil-nadu-tnidb-act.pdf,13,Combined cap text limits the above two provisos,under the above two provisos shall not exceed forty,present
+15,tamil-nadu-tnidb-act.pdf,14,Later five percent preference,extent of five percent of the total requirement,present
+16,tamil-nadu-tnidb-act.pdf,10,Nominee must use a tender,no procurement shall be made by the nominated agency except by tender,present
+16,tamil-nadu-act-prs.pdf,22,Amended service category excludes supply of manpower,"supervision, supply of manpower, outsourcing of tasks",present
+16,tamil-nadu-october-225-2026.pdf,1,October nomination cites section 3(3),sub-section \(3\) of section 3,present
+17,tamil-nadu-january-9-2026.pdf,1,GeM notice cites clause bb,clause \(bb\) of Section 16,present
+17,tamil-nadu-january-9-2026.pdf,1,Vehicle goods direction,procurement of vehicles by any procuring entity through online bidding,present
+17,tamil-nadu-act-prs.pdf,22,Amended section 16 requires relevant organisations and prior approval,"non-commercial organisations.{0,175}prior approval of the Committee",present
+17,tamil-nadu-tnidb-act.pdf,21,Printed separate GeM clause,\(m\) from the Government e-Marketplace \(GeM\),present
+17,tamil-nadu-2025-gem-bill.pdf,1,Bill proposes omitting the GeM clause,clause \(m\) shall be omitted,present
+18,karnataka-police-corp-rules.html,,Old published text gives ordinary thirty days,may appeal to the prescribed authority within thirty days,present
+18,karnataka-police-corp-rules.html,,Old published extension ceiling,allow further time not exceeding thirty days,present
+18,karnataka-prs-act.pdf,25,2019 substitution of both periods,"for the word .thirty. in two places where they occur, the word .fifteen. shall be substituted",present
+19,karnataka-reverse-auction-issue.pdf,2,At least three qualified bidders and fallback,"three or more qualified bidders.{0,210}following the procedure provided in rule 25 and 26",present
+19,karnataka-reverse-auction-issue.pdf,2,Auction advertised before prices are opened,shall invite the tender notifying that the tender is the subject to Electronic Reverse Auction,present
+19,karnataka-reverse-auction-issue.pdf,3,Construction exception at financial opening,"if L1 price is lower than the Estimated Cost, it shall not be subjected to Electronic Reverse Auction",present
+20,karnataka-reverse-auction-issue.pdf,3,Auction eligibility uses a 75 per cent pool,75% of the tenderers on the basis of,present
+20,karnataka-reverse-auction-issue.pdf,3,Includes the price preference range,including the bidders in the price preference range,present
+21,punjab-act-prs.pdf,32,Act delegates the ordinary filing period,"within such period, as may be prescribed",present
+22,punjab-act-prs.pdf,32,Act includes omissions in ordinary appeal,"decision, action or omission of the procuring entity",present
+24,punjab-rules-december2-2025.pdf,4,2025 rules start upon Gazette publication,Governor of Punjab is pleased to make the following rules further to amend,present
+25,punjab-tender-2026.pdf,3,Municipal bidder instructions reproduce the MSE and startup security route,recognized Micro and Small enterprises \(MSEs\) and Startups are exempted,present
+26,rajasthan-rules-january-2026.pdf,12,International bidding restriction uses upto,Government Bids upto Rs\. 200 crores shall not be allowed,present
+26,rajasthan-rules-january-2026.pdf,12,Prior approval language uses below,"Government Bids below Rs\. 200 crores, then prior approval",present
+26,rajasthan-rules-january-2026.pdf,12,Recorded-reasons language uses above,Government bids above Rs\. 200 crores,present
+26,rajasthan-rules-january-2026.pdf,12,January 2021 publication note,"dated 01\.01\.2021, published in Rajasthan Gazette",present

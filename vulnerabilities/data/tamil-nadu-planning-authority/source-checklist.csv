@@ -1,0 +1,48 @@
+finding,document,pdf_page,label,pattern,expect
+TP01,planning-act-original.pdf,48,Gazette first reference is section 26,"provisions of sections 26, 28 and 30",present
+TP01,planning-act-cag.pdf,35,CAG first reference is section 36,"provisions of section 36, 28 and 30",present
+TP01,planning-act-cag.pdf,37,Section 36 concerns land needed for the plan,36\. Power to acquire land under the Land Acquisition Act,present
+TP01,planning-act-cag.pdf,33,Section 26 concerns public notice,26\. Notice of the preparation,present
+TP02,planning-act-original.pdf,49,Act as published references Tamil Nadu Act XXXV of 1958,"or the Tamil Nadu Panchayats Act, 195[38] \(Tamil Nadu Act XXXV of 1958\)",present
+TP02,planning-act-cag.pdf,36,CAG text retains the 1958 Act,"or the Tamil Nadu Panchayats Act, 1958",present
+TP02,panchayats-act-direct.pdf,149,Statutory substitution supplies 1994 Act,"1958 \(Tamil Nadu Act XXXV of 1958\), shall be deemed to be a reference to the Tamil Nadu Panchayats Act, 1994",present
+TP02,panchayats-act-direct.pdf,149,Section 255 repeals 1958 Act,255\. Repeal and savings.*?1958.*?is hereby repealed,present
+TP03,act-38-commencement.pdf,1,Gazette masthead dated 29 October,"667\] CHENNAI, WEDNESDAY, OCTOBER 29, 2025",present
+TP03,act-38-commencement.pdf,1,28 October is the appointed date,appoints the 28th day of October 2025,present
+TP03,act-38-commencement.pdf,1,Separate portal notification cites section 47-A(1),1182\(a-2\)/2025.*?sub-section \(1\) of section 47-A,present
+TP03,act-30-commencement.pdf,1,2018 Act was appointed to commence December 2019,appoints the 24th December 2019,present
+TP04,act-38-2025.pdf,31,Previous chair is majority-district Collector,"majority of the Urban Planning Area lies, as the Chairman",present
+TP04,act-38-2025.pdf,31,Member-Secretary rank threshold,not below the rank of Additional Collector,present
+TP04,planning-bill-2026.pdf,3,Objects and Reasons lists two full-time posts,a full-time Chairman and a full-time Member Secretary,present
+TP04,act-14-2026.pdf,2,Act provides for a Government-appointed chair,a Chairman to be appointed by the Government,present
+TP04,act-14-2026.pdf,2,Majority-district Collector remains a member,\(aaa\) the Collector of the District within whose limits,present
+TP04,act-14-2026.pdf,2,No full-time condition on the amending text page,full.time,absent
+TP05,act-38-2025.pdf,34,Statute conditions transition on establishment,with effect from the date on which the Urban Development Authority is established,present
+TP05,act-38-2025.pdf,34,Prior permission continues until superseded,permission granted by the local planning authority.*?continue to be in force until it is superseded,present
+TP06,act-38-2025.pdf,33,Collector's prior concurrence in wetlands,"case of wet lands, the prior concurrence of the District Collector",present
+TP06,act-14-2026.pdf,2,Wet-land Collector proviso omitted,the proviso to sub-section \(2\) shall be omitted,present
+TP06,act-14-commencement.pdf,1,Appointed date is 5 November 2026,appoints the Fifth day of November 2026,present
+TP06,wet-land-rules-2026.pdf,2,Three wet-land no-objection issuers,"Revenue Divisional Officer concerned, the Joint Director of Agriculture concerned and the Executive Engineer, Water Resources Department",present
+TP06,wet-land-rules-2026.pdf,2,Old rule 6 omitted,rule 6 shall be omitted,present
+TP07,dry-land-rules-2025.pdf,2,Earlier condition uses a 30-day deadline,within a period of thirty days,present
+TP07,dry-land-rules-november-2025.pdf,2,Rule changes 30 to 21 days,for the expression .thirty days. the expression .twenty one days.,present
+TP07,dry-land-rules-2026.pdf,1,Replacement calls for the Director's own decision,the Director shall take a decision himself to issue prior concurrence,present
+TP07,dry-land-rules-2026.pdf,1,No previous automatic clock in the replacement,thirty days|twenty one days|automatic,absent
+TP08,building-rules-2019.pdf,75,Old rules for an earlier demand letter,demand letter has been sent prior to the date of notification.*?existing \(old\) rules,present
+TP08,building-rules-2019.pdf,75,Applicant choice while scrutiny is pending,Applications under scrutiny stage .*?applicant,present
+TP08,building-rules-2019.pdf,75,New rules from date of notification,Applications received from the date of notification .*?new rules,present
+TP08,building-rules-2019.pdf,75,Separate savings for construction under valid plans,constructions in progress as per the valid,present
+TP09,building-rules-2026-october.pdf,1,Definition contains the 18.30 m limit,height of 18\.30 meters,present
+TP09,building-rules-2026-october.pdf,2,Annexure XXVIII is the third-party route,Third Party certified buildings shall be in accordance with Annexure XXVIII,present
+TP09,building-rules-2026-october.pdf,2,Annex eligibility specifies industrial FSI area,Floor Space Index \(FSI\) area upto 2500 sq\.m in industrial layout,present
+TP09,building-rules-2026-october.pdf,2,Annex eligibility page omits 18.30 m,18\.30,absent
+TP09,building-rules-2026-december.pdf,1,Self-certification route uses rule 6(1-A),"in rule 6, for sub-rule \(1-A\)",present
+TP10,building-rules-2026-december.pdf,3,Two strict inequalities match the Gazette image,Channel Width <\s*1m 1m >\s*1m 3m,present
+TP11,planning-act-cag.pdf,73,Compilation prints 31 March 2002 in section 113-A,developed on or before 31st day of March 2002,present
+TP12,planning-act-36-2012.pdf,16,Statute includes 1 July 2007,on or before the 1st day of July 2007,present
+TP12,regularisation-2017.pdf,1,Guidelines repeat the inclusive cutoff,on or before the 1st day of July 2007,present
+TP13,recital-2018-158.pdf,1,2018 rule amendment prints Act 35 of 1971,SRO A-24\(a\)/2018.*?Tamil Nadu Act 35 of 1971,present
+TP13,recital-2019-36.pdf,2,First Hosur plan notice prints Act 35 of 1971,429/2019.*?Tamil Nadu Act 35 of 1971,present
+TP13,recital-2020-9.pdf,4,Second Hosur plan notice prints Act 35 of 1971,97/2020.*?Tamil Nadu Act 35 of 1971,present
+TP13,act-38-2025.pdf,31,Enactment identifies the planning Act as Act 35 of 1972,Tamil Nadu Act 35 of 1972,present
+TP13,recital-2020-9.pdf,5,Another notice in the same issue prints the correct Act year,Tamil Nadu Act 35 of 1972,present

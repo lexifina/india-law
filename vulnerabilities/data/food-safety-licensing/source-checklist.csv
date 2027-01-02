@@ -1,0 +1,70 @@
+finding,document,pdf_page,label,pattern,expect
+1,licensing-march-2026.pdf,4,English names revocation of the suspended licence,License so suspended shall be revoked,present
+1,licensing-compendium-2026.pdf,7,December consolidation repeats the English revocation,License so suspended shall be revoked,present
+2,licensing-march-2026.pdf,4,English names the return due date,submit the return on or before the due date,present
+3,licensing-march-2026.pdf,4,Either default triggers deemed suspension,fee as specified by the Food Authority or fails to submit,present
+3,licensing-march-2026.pdf,4,The cure sentence also uses an alternative,annual fee or submission of the return,present
+4,licensing-march-2026.pdf,4,The default has an automatic status consequence,license or registration shall be deemed suspended,present
+4,food-act.pdf,32,Serving notice starts the ordinary appeal clock,fifteen days from the date on which notice of the decision was served,present
+4,licensing-compendium-2026.pdf,7,Copy of the ordinary suspension reasons,A copy of such statement shall be furnished,present
+4,licensing-compendium-2026.pdf,9,Regulatory appeal refers to an authority order,aggrieved by an order of the Registering Authority,present
+5,food-act.pdf,31,Subsection one authorizes an improvement notice,"by a notice served on that food business operator.{0,100}improvement notice",present
+5,food-act.pdf,32,Statutory right includes appeals against an improvement notice,"Any person who is aggrieved by.{0,45}an improvement notice",present
+5,food-act.pdf,32,Shorter clock cross-references the notice power,in the case of an appeal under sub-section \(1\),present
+6,food-act.pdf,32,Statute gives immediate suspension power,Designated Officer may suspend any licence forthwith,present
+6,licensing-compendium-2026.pdf,7,Regulation expressly adds immediate cancellation,may suspend or cancel any registration or license forthwith,present
+7,licensing-march-2026.pdf,1,Gazette's digital issue number gives the March 12 date,CG-DL-E-12032026-270872,present
+7,licensing-march-2026.pdf,3,Amendment commences on publication,come into force on the date of their publication,present
+7,licensing-turnover-order.pdf,1,Thresholds start in April,come into effect from 01\.04\.2026,present
+7,licensing-faq-march-2026.pdf,3,Perpetuity question uses April grant date,issued on or after 01\.04\.2026 will have perpetual,present
+8,licensing-faq-march-2026.pdf,2,New thresholds keyed to application,applied for new licenses/registrations on or after this date,present
+8,licensing-faq-march-2026.pdf,3,Question raises pending cases,application is under process,present
+8,licensing-faq-march-2026.pdf,3,Answer specifies issuance and duration,issued on or after 01\.04\.2026 will have perpetual,present
+9,food-act.pdf,30,Two-month statutory commencement measure,licence is not issued within two months,present
+9,licensing-compendium-2026.pdf,6,Sixty-day regulatory commencement measure,license is not issued within 60 days,present
+10,food-act.pdf,31,Statute gives three months,the period of three months beginning with his death,present
+10,licensing-compendium-2026.pdf,8,Regulation gives ninety days,period of 90 days from the date of death,present
+10,licensing-compendium-2026.pdf,9,Pending application preserves the licence,Upon filing of application for transfer and pending the decision,present
+11,licensing-compendium-2026.pdf,6,Ordinary licence issuance uses Format C,issue a License in Format C,present
+11,licensing-compendium-2026.pdf,22,Form C retains the renewal and term fields,"Validation and Renewal.{0,75}Period of validity",present
+11,licensing-faq-march-2026.pdf,2,Covered businesses need no renewal,not required to renew their Licenses/ Registrations,present
+12,licensing-march-2026.pdf,4,English sequence after the caterer exception,except a caterer or such other food business including small scale or cottage,present
+12,food-act.pdf,30,Statute includes cottage industries,or small scale or cottage or such other industries,present
+13,licensing-compendium-2026.pdf,5,Schedule 1 assigns the licensing authority,shall be granted by the Central Licensing Authority,present
+13,licensing-compendium-2026.pdf,11,Dairy Schedule 1 capacity threshold,"more than 50,000 litres of liquid milk/day",present
+13,licensing-turnover-order.pdf,1,Order supersedes earlier classification criteria,This supersedes all other earlier orders and regulations,present
+13,foscos-eligibility-april.pdf,1,Dairy State turnover band,1\.5 Cr to 50 Cr State License,present
+14,foscos-eligibility-april.pdf,2,State row includes every mill without a turnover cap,Pulses Milling units without any limit on turnover threshold,present
+14,foscos-eligibility-april.pdf,2,Registration row has a general turnover cap,Annual Turnover up to Rs\. 1\.5Cr Registration,present
+15,licensing-compendium-2026.pdf,31,"State food-service providers listed at ₹2,000",food vendors like dabba wallas etc Rs\. 2000,present
+15,foscos-eligibility-april.pdf,7,"State licence row under restaurants is ₹5,000","Restaurants.{0,650}1\.5 Cr to 50 Cr State License Rs\. 5000",present
+16,licensing-compendium-2026.pdf,31,Manufacturing upper capacity band,\(i\) Above 1MT per day,present
+16,licensing-compendium-2026.pdf,31,Manufacturing lower capacity band,\(ii\) Below 1 MT of Production,present
+17,licensing-march-2026.pdf,4,Food registration arises by deeming,shall be deemed registered under the Food Safety and Standards Act,present
+17,licensing-compendium-2026.pdf,3,Ordinary registration and photo card display,registration certificate and a photo identity card,present
+17,street-vendors-act.pdf,5,Certificate holders receive a separate vending identity card,issued identity cards in such form,present
+18,street-vendors-act.pdf,5,Local certificate validity follows the scheme,Every certificate of vending shall be valid for such period as may be specified in the scheme,present
+18,licensing-march-2026.pdf,4,The food-rule validity exceptions,"unless otherwise suspended, cancelled or surrendered",present
+19,licensing-compendium-2026.pdf,3,Annual registered premises inspection floor,inspection of the registered establishments at least once in a year,present
+19,licensing-march-2026.pdf,4,New inspection frequency is risk-based,Frequency and nature of inspections shall be determined through a dynamic risk-based mechanism,present
+20,licensing-compendium-2026.pdf,9,December compilation retains the dairy form frequency,shall file half yearly returns,present
+20,licensing-compendium-2026.pdf,24,December compilation retains D-2 itself,FORM D-2,present
+20,licensing-march-2026.pdf,4,Missed returns can trigger 2026 suspension,fails to submit the return on or before the due date,present
+21,licensing-compendium-2026.pdf,9,Consolidated rule includes a physical channel,submit a return electronically or in physical form,present
+22,licensing-compendium-2026.pdf,9,Adjacent warranty form references disagree,warranty in Form E\. \(Refer Form A for form of Guarantee\),present
+22,licensing-compendium-2026.pdf,12,Form A is a registration application,Application for Registration / Renewal of Registration,present
+22,licensing-compendium-2026.pdf,30,Form E prints a guarantee,"FORM E.{0,45}Form of Guarantee",present
+23,licensing-june-2026.pdf,3,Record condition exempts non-manufacturers,shall not be applicable to non-manufacturing food businesses,present
+23,licensing-june-2026.pdf,3,Stock-rotation condition exempts retailers,shall not be applicable to retailers,present
+23,pib-licensing-june.html,,Ministry summary limits both to manufacturing,requirements will now be applicable only to food manufacturing businesses,present
+24,licensing-june-2026.pdf,3,Stock clause lists the two orderings,"First in First out, First Expire First Out",present
+25,food-act.pdf,47,Original section heading names obstructing,62\. Punishment for obstructing or impersonating,present
+25,jan-vishwas-act-2026.pdf,126,Act replaces the conduct list only,"assault.{0,6}the words .impersonates, threatens, intimidates or assaults",present
+25,fssai-jan-vishwas-appointment.pdf,2,Commencement on 1 October,"appoints the 1st day of October, 2026",present
+26,state-trade-licensing-chhattisgarh.pdf,4,State rule attributes classification to 27 March,dated 27\.03\.2026,present
+26,licensing-turnover-order.pdf,1,Threshold decision was signed on 13 March,"Dated, 13th March, 2026",present
+26,licensing-faq-march-2026.pdf,1,FAQ cover identifies the separate operative order,Order dated 13\.03\.2026 regarding revision,present
+27,state-trade-licensing-chhattisgarh.pdf,4,General municipal test permits either credential,valid licence or registration under any of the following,present
+27,state-trade-licensing-chhattisgarh.pdf,4,Bakery row names licence,Bakeries FSSAI License,present
+27,foscos-eligibility-april.pdf,2,General manufacturing registration ceiling,Annual Turnover up to Rs\. 1\.5Cr Registration,present
+27,foscos-eligibility-april.pdf,3,Bakery wares belong to general manufacturing,07 - Bakery wares,present

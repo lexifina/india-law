@@ -1,0 +1,49 @@
+finding,document,pdf_page,label,pattern,expect
+SG01,haryana-enacted.pdf,2,Principal Act identity,HARYANA ACT NO\. 19 OF 2017,present
+SG01,haryana-2019-act-number.pdf,2,Wrong number in Haryana recital,"Haryana Goods and Services Tax Act, 2017 \(12 of 2017\)",present
+SG02,rajasthan-act.pdf,4,Principal Act identity,Act No\. 9 of 2017,present
+SG02,rajasthan-2025-act-number.pdf,1,Wrong number in the Rajasthan recital,"Rajasthan Goods and Services Tax Act,\s*2017 \(12 of 2017\)",present
+SG03,jharkhand-act.pdf,158,Printed Jharkhand Act number,"JHARKHAND ACT,\s*NO-12,\s*2017",present
+SG03,jharkhand-notice-397-2017.pdf,1,First June notice prints 11 of 2017,"State Goods and Services Tax Act, 2017 \(11 of 2017\)",present
+SG03,jharkhand-notice-398-2017.pdf,1,Second June notice prints 11 of 2017,"Goods and Services Tax Act, 2017 \(11 of 2017\)",present
+SG03,jharkhand-notice-586-2017.pdf,1,August comparator prints 12 of 2017,\(12 of 2017\),present
+SG04,uttar-pradesh-limit-order-2020.pdf,2,2020 extension prints section 148A,"August 7, 2020.*?section 148A",present
+SG04,up-2020-amendments.pdf,24,Section 168A inserted as extension power,168A\. \(1\) Notwithstanding anything contained in this Act,present
+SG04,up-2020-amendments.pdf,94,Later section 148A enacted for a different subject,148A\.\s*\(1\) The Government may,present
+SG05,goa-2025-circular.pdf,1,The original body gives the complete Goa title,"Section 168 of the Goa Goods and Services Tax Act, 2017",present
+SG06,delhi-2025-waiver.pdf,2,December date in Gazette notification,"1st December, 2025",present
+SG06,delhi-2025-waiver.pdf,3,Earlier ordinary deadline and retroactive effect,"31\.03\.2025.*?1st day of November, 2024",present
+SG07,delhi-2025-waiver.pdf,3,Redetermination clock from date of issuance,completion of six months from the date of issuance,present
+SG07,karnataka-2024-waiver.pdf,2,Karnataka redetermination comparator,completion of six months from the date of issuance,present
+SG08,delhi-2021-act-amendment.pdf,4,2021 substituted unnumbered section 44,"44\. Every registered person, other than an Input Service Distributor",present
+SG08,delhi-2024-act-amendment.pdf,7,Later amendment renumbers section 44,Section 44shall be renumbered as sub-?section \(1\),present
+SG08,delhi-2025-return-exemption.pdf,2,Annual return exemption uses restored subsection,first proviso to sub-section \(1\) of section 44,present
+SG09,karnataka-2025-return-exemption.pdf,1,First source copy and inclusive ceiling,turnover in any financial year is up to two crore rupees,present
+SG09,karnataka-2025-return-exemption-second-record.pdf,1,Second source copy and inclusive ceiling,turnover in any financial year is up to two crore rupees,present
+SG10,up-2023-account-sharing.pdf,2,Operative name in Uttar Pradesh,"notifies [“\""]Account Aggregator",present
+SG11,jharkhand-2026-rule-amendments.pdf,24,2025 series appears with 2026 publication and start,"20/2025.*?55.*?March, 2026.*?1st day of February, 2026",present
+SG12,karnataka-2026-first-rules.pdf,1,First notification's short title and start,"Second Amendment\) Rules, 2026.*?1st day of November, 2026",present
+SG12,karnataka-2026-second-rules.pdf,1,Second notification's same title and distinct start,"Second Amendment\) Rules, 2026.*?1st day of December, 2026",present
+SG13,karnataka-2026-first-rules.pdf,8,Original alternative threshold and final return pathways,does not exceed two lakh fifty thousand rupees.*?FORM GSTR-10,present
+SG13,karnataka-2026-second-rules.pdf,1,Replacement gives automatic route,have been furnished within the time specified therein.*?cancelled electronically by the common portal,present
+SG14,karnataka-2026-second-rules.pdf,1,Officer referral only specifies nonfurnishing or unpaid amount,"have not been furnished or tax.*?has not been paid, the application shall be forwarded",present
+SG15,karnataka-2026-first-rules.pdf,9,Earlier effective date refers to subsection 29(3),earlier date in terms of the provisions of sub-section \(3\) of section 29,present
+SG15,karnataka-act.pdf,20,Statute places retrospective date in subsection 2,\(2\) The proper officer may cancel.*?including any retrospective date,present
+SG15,karnataka-act.pdf,20,Subsection 3 concerns continuing liability,\(3\) The cancellation of registration under this section shall not affect the liability,present
+SG15,karnataka-2026-corrigendum.pdf,2,Correction changes the cross-reference on page 10,"in page 10.*?line 36, for [“\""]\(3\)[”\""], read [“\""]\(2\)",present
+SG16,karnataka-2026-first-rules.pdf,9,Rule 20(15) starts the reply period on receipt,thirty days from the date of receipt of the said notice,present
+SG16,karnataka-2026-first-rules.pdf,10,Rule 20(18) uses issuance,thirty days from the date of issuance of such notice,present
+SG17,karnataka-2026-first-rules.pdf,10,October replacement rule 21 ends at e,\(e\) violates the provisions of rule 10A,present
+SG17,karnataka-2026-corrigendum.pdf,2,December correction inserts clauses f and g,\(f\) does not conduct any business.*?\(g\) issues invoice or bill without supply,present
+SG18,karnataka-2026-first-rules.pdf,11,Substantive rule says working days,seven working days from the date of the service,present
+SG18,karnataka-2026-first-rules.pdf,56,Original form says seven days,reply to this notice within seven days,present
+SG18,karnataka-2026-corrigendum.pdf,3,Form is corrected,"in page 56, line 23, for [“\""]seven days[”\""], read [“\""]seven working days",present
+SG19,karnataka-2026-first-rules.pdf,19,Rule distinguishes refund sanction and payment forms,order shall be made in FORM GST RFD-06 and a payment order in FORM GST RFD-05,present
+SG19,karnataka-2026-corrigendum.pdf,2,December provisos give different revalidation rules,RFD-06 shall not be required to be revalidated.*?RFD-05 shall be required to be revalidated where the refund has not been disbursed within the same financial year,present
+SG20,karnataka-2026-first-rules.pdf,17,Printed explanation gives three-digit year,"day of April, 202, namely",present
+SG20,karnataka-2026-first-rules.pdf,17,Nearby capital goods clauses print 2027,"day of April, 2027",present
+SG21,karnataka-2026-first-rules.pdf,70,Refund form substitution starts December,"RFD-01.*?1st day of December, 2026",present
+SG21,karnataka-2026-first-rules.pdf,72,Original declaration excludes capital goods credit,does not include \(1\) ITC availed on capital goods,present
+SG21,karnataka-2026-corrigendum.pdf,4,Two form instructions change the capital goods declaration,in page 72.*?ITC availed on capital goods,present
+SG22,karnataka-2026-first-rules.pdf,18,Ten days without acknowledgement or deficiency notice,neither an acknowledgement.*?nor the deficiencies.*?within a period of ten days,present
+SG22,karnataka-2026-first-rules.pdf,18,Deemed response retains filing date for statute,section 54 shall be counted from such date of filing,present

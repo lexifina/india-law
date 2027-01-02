@@ -1,0 +1,70 @@
+finding,document,pdf_page,label,pattern,expect
+1,act-consolidated.pdf,15,original standstill,standstill|two hundred and ten days,present
+1,act-consolidated.pdf,15,order as second trigger,passed orders under section 31,present
+1,amendment-act.pdf,11,deeming without an order,no separate order,present
+2,general-faq.html,,former cap,expiry of 210 days,present
+2,amendment-act.pdf,5,amended standstill cap,one hundred and fifty days,present
+2,amendment-act.pdf,12,amended review cap,hundred and fifty days,present
+2,combinations-commencement.pdf,2,appointed date,"10th day of September, 2024",present
+2,combinations.pdf,34,savings for earlier notices,notice\(s\) given under sub-section \(2\),present
+3,general-faq.html,,working-day phase one clock,30 working days,present
+3,amendment-act.pdf,10,statutory phase one clock,within thirty days of receipt,present
+3,combinations.pdf,31,successor regulation 19,19\. Calling for a report,present
+4,general-faq.html,,former show-cause reply time,respond within 30 days,present
+4,amendment-act.pdf,10,new show-cause reply time,words .within fifteen days.,present
+4,amendment-act.pdf,10,later objections statement reply time,twenty-five days of receipt,present
+5,general-faq.html,,former public form,published by the parties in Form IV,present
+5,general-faq.html,,former objection period,written objections within 15 working days,present
+5,combinations.pdf,32,new publication form,parties in Form III,present
+5,combinations.pdf,32,new publication period,within seven days of such direction,present
+5,amendment-act.pdf,10,new objection period,within ten days,present
+6,combinations.pdf,44,public form's printed locator,column 1 of Form II,present
+6,combinations.pdf,37,Form I summary,"8\.6[\s\S]{0,100}Summary of the combination",present
+6,combinations.pdf,43,Form II summary,"7\.6[\s\S]{0,430}Summary of the combination",present
+6,filing-form-iii.pdf,1,downloadable public form's locator,column 1 of Form II,present
+7,combinations.pdf,31,working days measured from acknowledgement,10 working days from the date of issuance of acknowledgement,present
+8,amendment-act.pdf,6,statutory stock exchange instrument scope,shares or securities,present
+8,amendment-act.pdf,7,convertible instrument scope,convertible into other securities,present
+8,act-consolidated.pdf,8,definition extends to securities entitling holder to voting shares,entitles the holder to receive shares with voting rights,present
+8,combinations.pdf,27,prescribed first-share trigger,first acquisition of shares,present
+9,advocacy-2026.pdf,59,public minimum-value explanation,"₹450 crores in India or turnover of not more than ₹1,250 crores",present
+9,amendment-act.pdf,4,deal-value amount,rupees two thousand crore,present
+9,amendment-act.pdf,4,specific scope of de minimis override,clause \(a\) or clause \(b\) or clause \(c\),present
+9,minimum-value.pdf,2,prescribed thresholds,"four hundred and fifty crore; and \(b\)[\s\S]{0,45}one thousand two hundred and fifty crore",present
+10,general-faq.html,,former fee amounts,"20,00,000[\s\S]{0,90}65,00,000",present
+10,combinations.pdf,29,current first-form fee,rupees thirty lakh only,present
+10,combinations.pdf,29,current second-form fee,rupees ninety lakh only,present
+11,filing-notes-i.pdf,14,minimum in notes,not be less than 1000 words,present
+11,combinations.pdf,29,maximum in rule,not more than 1000 words,present
+12,general-faq.html,,former withdrawal credit period,three months from the date of withdrawal,present
+12,combinations.pdf,31,withdrawal credit period in force,forty-five days from the date of withdrawal,present
+13,filing-notes-intro.pdf,1,former ordinary notice period,within thirty days of,present
+13,amendment-act.pdf,5,notice before consummation,before consummation of the combination,present
+13,regulation-of-combination.html,,current ordinary notice explanation,prior to consummation,present
+13,filing-forms.html,,forms page still offers introductory notes,Introductory notes to Forms,present
+14,filing-procedure.html,,confidentiality locator in guidance,sub-regulation \(1\) of regulation 30,present
+14,combinations.pdf,28,current confidentiality locator,7\. Request for confidentiality,present
+14,combinations.pdf,34,new subject at regulation 30,30\. Cooperation with other agencies,present
+15,settlement.pdf,14,earlier confidentiality and inspection locators,regulation 37 and regulation 50,present
+15,settlement.pdf,15,earlier confidentiality locator,regulation 35,present
+15,general-regulations.pdf,47,replacement confidentiality locator,36\. Confidentiality,present
+15,general-regulations.pdf,50,replacement inspection locator,38\. Inspection and certified copies,present
+15,general-regulations.pdf,56,replacement fees locator,51\. Inspection and copying fees,present
+15,general-regulations.pdf,57,references deemed to point to corresponding provisions,deemed to be a reference,present
+15,commitment-amendment-2026.pdf,4,updated commitment counterparts,regulation 38 and regulation 51,present
+16,commitment.pdf,8,investigation receipt cutoff,prior to receipt by the party,present
+16,commitment-amendment-2026.pdf,4,amended filing period,60 \(sixty\),present
+16,commitment-amendment-2026.pdf,4,cure period on refiling,within ten \(10\) working days,present
+16,commitment-amendment-2026.pdf,4,original fee credited,fee paid for the original application,present
+17,commitment.pdf,9,resumption in original main clause,failing which the inquiry,present
+17,commitment-amendment-2026.pdf,4,new review period,180 \(one hundred and eighty\),present
+17,commitment-amendment-2026.pdf,4,resumption after the exclusion,after excluding such time,present
+18,general-faq.html,,FAQ cites the earlier notice,2561\(E\),present
+18,rural-bank-2017.pdf,2,earlier five-year term,period of five years,present
+18,rural-bank-2023.pdf,1,later publication date,CG-DL-E-19072023-247458,present
+18,rural-bank-2023.pdf,1,later five-year term,period of five years,present
+18,advocacy-2026.pdf,59,current notice in the advocacy booklet,3238\(E\),present
+19,general-faq.html,,former turnover financial-year reference,value of turnover is also determined by applying the same principle,present
+19,amendment-act.pdf,4,current turnover financial-year reference,financial year in which the notice is filed,present
+19,advocacy-2026.pdf,58,current turnover financial-year guidance,financial year in which the notice is filed,present
+18,general-faq.html,,later notice absent from general FAQ,3238\s*\(E\),absent

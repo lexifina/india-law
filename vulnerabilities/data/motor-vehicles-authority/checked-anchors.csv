@@ -1,0 +1,60 @@
+finding,document,pdf_page,label,presence
+MV01,motor-vehicles-act-aug2026.pdf,1,Correct Act number,present
+MV01,mva-international-categories-2021.pdf,3,Original number and year after section 41,present
+MV02,mva-delhi-auto-fare-2023.pdf,2,Auto and taxi fare Act number,present
+MV02,motor-vehicles-act-aug2026.pdf,13,Administrator definition in clause 41,present
+MV03,mva-haryana-fare-before-2019.pdf,2,"Before substitution, Haryana uses the former fare clause",present
+MV03,mva-haryana-fare-after-2019.pdf,2,November repeats the former fare clause,present
+MV03,motor-vehicles-amendment-2019.pdf,12,Section 31 replaces subsection 67(1),present
+MV03,mva-commencement-2019.pdf,2,September commencement date,present
+MV03,mva-commencement-2019.pdf,3,Appointment covers amending section 31,present
+MV04,mva-telangana-fare-2022.pdf,1,Nested fare address in the heading,present
+MV04,motor-vehicles-act-aug2026.pdf,49,Factor (d) followed by the direction power,present
+MV05,mva-punjab-timetables-2025.pdf,1,Timetable directions under subsection 1,present
+MV05,mva-kerala-routes-2026.pdf,2,Scheme cites subsection 3,present
+MV05,motor-vehicles-act-aug2026.pdf,49,Notification of State transport schemes,present
+MV06,mva-delhi-compounding-2025.pdf,3,Notice attributes Rs 2000 to section 194,present
+MV06,mva-delhi-compounding-2025.pdf,3,Separate amount notified for compounding,present
+MV06,motor-vehicles-amendment-2019.pdf,37,Section 78 raises the base,present
+MV06,mva-commencement-2019.pdf,3,Appointment covers amending section 78,present
+MV06,motor-vehicles-act-aug2026.pdf,106,Amended section expressly includes section 115,present
+MV07,mva-jan-vishwas-2023.pdf,49,Prior substitution includes sections 194 and 194E,present
+MV07,motor-jan-vishwas-2026.pdf,79,2026 amendment replaces the list,present
+MV07,motor-vehicles-act-aug2026.pdf,110,Limited 194E entry in the new list,present
+MV07,motor-2026-commencement.pdf,2,Motor Vehicles amendments take effect,present
+MV08,mva-delhi-compounding-2025.pdf,2,Notice identifies the issuing Delhi Administrator,present
+MV08,mva-delhi-compounding-2025.pdf,2,Same road description names a Haryana terminal,present
+MV09,motor-vehicles-act-aug2026.pdf,110,Annual revision retains old base terminology,present
+MV09,motor-vehicles-act-aug2026.pdf,115,State multiplier expressly includes a fine or penalty,present
+MV10,motor-vehicles-act-aug2026.pdf,100,Fallback rule states no other amount and first warning,present
+MV10,motor-vehicles-act-aug2026.pdf,115,New warning rulemaking address,present
+MV11,mva-goa-signs-2018.pdf,2,Goa Gazette keeps both nested labels,present
+MV11,motor-vehicles-act-aug2026.pdf,77,Traffic sign authority has subsection 1 clause a,present
+MV11,motor-vehicles-act-aug2026.pdf,50,Express stage-carriage route clause 68(3)(ca),present
+MV12,mva-challan-final-2026.pdf,5,Physical versus electronic delivery windows,present
+MV12,mva-challan-final-2026.pdf,5,Contest deadline starts at issuance,present
+MV13,mva-challan-final-2026.pdf,5,Resolution window starts from contest-period expiry,present
+MV13,mva-challan-final-2026.pdf,5,Unresolved or quashed challan ceases to have effect,present
+MV14,mva-challan-final-2026.pdf,5,Rejection wording names receipt and upload,present
+MV14,mva-challan-final-2026.pdf,5,Court application and deposit,present
+MV15,mva-challan-draft-2025.pdf,5,Draft daily reminders precede payment expiry,present
+MV15,mva-challan-final-2026.pdf,5,Final daily reminders start at expiry,present
+MV16,mva-challan-final-2026.pdf,5,First default depends on no contest,present
+MV16,mva-challan-final-2026.pdf,5,Rejection route has later default and fifteen days,present
+MV16,mva-challan-final-2026.pdf,5,Transaction clause joins both paths,present
+MV16,mva-challan-final-2026.pdf,6,Transaction flag,present
+MV17,mva-challan-draft-2025.pdf,4,Draft counts as substantiated by challan history,present
+MV17,mva-challan-final-2026.pdf,4,Final threshold and calendar base,present
+MV17,mva-challan-final-2026.pdf,4,Previous years excluded from later count,present
+MV17,mva-challan-final-2026.pdf,1,Gazette date,present
+MV18,mva-challan-final-2026.pdf,6,Initial challan names registered owner,present
+MV18,mva-camera-original-2021.pdf,12,Existing procedure allows dispute of the driver's identity,present
+MV18,mva-challan-final-2026.pdf,6,Final amendment changes the dispute destination,present
+MV19,mva-licensing-rule-2021.pdf,34,Recital calls q a subsection,present
+MV19,motor-vehicles-act-aug2026.pdf,26,Section 27 opens an unnumbered list,present
+MV19,motor-vehicles-act-aug2026.pdf,27,Final clause in the same list is q,present
+MV20,mva-camera-original-2021.pdf,12,Traffic camera certificate cites former Evidence Act,present
+MV20,bsa-commencement.pdf,2,Evidence Act transition date,present
+MV20,bsa-act-2023.pdf,23,New evidence certificate signature wording,present
+MV20,bsa-act-2023.pdf,45,Repeal and pending-proceeding saving,present
+MV20,mva-old-law-reference-notice-2024.pdf,2,References to corresponding new provisions,present

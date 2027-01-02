@@ -1,0 +1,88 @@
+finding,document,pdf_page,label,pattern,expect
+1,insurance-act-april2026.pdf,89,Court powers and section 213,"powers which a Court has under.{0,45}section 213",present
+1,insurance-act-april2026.pdf,90,Restoration High Court,High Court within whose jurisdiction the registered office,present
+1,companies-act-2013-current.pdf,143,Tribunal investigation order,"213\. Investigation into company.{0,42}The Tribunal may",present
+1,insurance-amendment-2025.pdf,20,Amendment substitutes the number,"section 237.{0,80}section 213",present
+2,insurance-law-amendment-2015.pdf,1,General corporate-title substitutions,"Indian Companies Act,\s*1913.{0,220}Companies Act,\s*2013",present
+2,insurance-act-april2026.pdf,89,Separate dates in section 106 notes,"for .{0,5}section 237.{0,275}for .{0,5}the Indian Companies Act",present
+2,companies-act-2013-current.pdf,158,2013 section 237 title,provide for amalgamation of companies in public interest,present
+3,indian-companies-act-1913-archive.pdf,221,1913 prosecution in winding up,"237\.\s*\(1\).{0,180}winding up",present
+3,companies-act-1956-nclt.pdf,125,1956 section 237 investigation,237\. INVESTIGATION OF COMPANY.S AFFAIRS,present
+3,companies-act-2013-current.pdf,158,2013 section 237 amalgamation,amalgamation of companies in public interest,present
+3,companies-act-2013-current.pdf,143,2013 section 213 investigation,213\. Investigation into company,present
+4,commencement-february-2026.pdf,2,February commencement and the one exception,"5th day of February,\s*2026.{0,90}except section 25",present
+4,insurance-amendment-2025.pdf,20,Section 64 also omits subsection 12,"64\. In section 106.{0,360}sub-\s*section \(12\) shall be omitted",present
+5,companies-act-2013-current.pdf,143,Application thresholds,"one hundred members.{0,245}one\s*-\s*fifth",present
+5,companies-act-2013-current.pdf,143,Hearing and Government appointment,"reasonable opportunity of being heard.{0,350}Central\s+Government",present
+6,insurance-act-april2026.pdf,28,Declared share and listed holding,"trust or for the.{0,100}safe custody.{0,360}Companies\s+Act,\s*2013",present
+7,insurance-act-april2026.pdf,29,Current company Act and safeguards,"Act,\s*2013.{0,700}diminution of the liability",present
+7,insurance-act-april2026.pdf,29,Ninety-day Securities Appellate Tribunal route,"ninety\s+days.{0,95}Securities Appellate Tribunal",present
+8,insurance-act-april2026.pdf,34,Omitted exemption and its effective date,"17\.\s+\[Exemption.{0,140}Omitted.{0,90}26\s*-\s*12\s*-\s*2014",present
+9,insurance-act-april2026.pdf,40,Successor clause Act number,"Companies Act,\s*2013\s*\(8 of 2013\)",present
+9,insurance-act-april2026.pdf,39,Adjacent correct number,"Companies Act,\s*2013\s*\(18 of 2013\)",present
+9,companies-act-2013-current.pdf,1,Companies Act identity,ACT NO\.\s*18 OF 2013,present
+10,insurance-amendment-2025.pdf,12,Substituted management trigger,"after expiry of one year from the date of.{0,165}directed or managed",present
+10,insurance-act-april2026.pdf,40,Proviso exceptions,nothing in this sub-section shall be deemed to prohibit,present
+11,insurance-act-april2026.pdf,70,Confirmation and future policyholder rights,"confirmation of the.{0,310}assets and liabilities.{0,315}future rights",present
+11,insurance-act-april2026.pdf,70,Company winding-up subject,"Companies Act,\s*2013.{0,65}winding up of companies",present
+12,insurance-law-amendment-2015.pdf,28,Enacted memorandum cross-references,"confirmed under section 4.{0,170}provisions of sections 7 and 17",present
+12,insurance-act-april2026.pdf,70,Current memorandum cross-references,"confirmed under section 4.{0,160}provisions of sections 7 and 17",present
+12,companies-act-2013-current.pdf,29,Memorandum contents,"4\. Memorandum.{0,35}memorandum of a company shall state",present
+12,companies-act-2013-current.pdf,31,Incorporation,7\. Incorporation of company,present
+12,companies-act-2013-current.pdf,36,Alteration of memorandum,13\. Alteration of memorandum,present
+12,companies-act-2013-current.pdf,38,Copies furnished to members,"17\. Copies of memorandum, articles",present
+13,insurance-act-april2026.pdf,99,Company duty subject to the Insurance Act,"117\. Saving.{0,55}otherwise provided.{0,120}being a company to comply.{0,56}Companies Act,\s*2013",present
+14,repealing-and-amending-2019.pdf,3,Express preservation of enacted amendments,shall not affect any other enactment in which the repealed enactment has been applied,present
+14,repealing-and-amending-2019.pdf,5,2015 insurance amender in 2019 schedule,2015\s+5\s+The Insurance Laws \(Amendment\) Act,present
+14,civil-general-clauses-1897.pdf,10,Textual amendment rule,"Repeal of Act making textual amendment.{0,430}unless a different intention appears",present
+15,companies-act-1956-nclt.pdf,264,Section 644 repeal mechanism,644\. REPEAL OF ACTS SPECIFIED IN SCHEDULE XII,present
+15,companies-act-1956-nclt.pdf,322,Scheduled Act 7 of 1913,"1913\s+VII\s+The Indian Companies Act,\s*1913",present
+16,companies-act-1956-nclt.pdf,265,Earlier prosecution and court costs,"prosecution instituted or ordered by the Court.{0,220}costs",present
+17,companies-act-1956-nclt.pdf,265,Conversion including existing law,"law in force immediately before the commencement.{0,115}reference to a special resolution",present
+18,companies-act-2013-current.pdf,25,Previous company law cohort,"previous company law.{0,500}Companies Act,\s*1956",present
+19,companies-act-2013-current.pdf,196,Registration proviso exclusions,"Indian Companies Act,\s*1882.{0,155}1913.{0,140}1956.{0,85}shall\s+not\s+register",present
+20,companies-act-2013-current.pdf,246,Two enactments in the parent repeal,"465\. Repeal.{0,150}Registration of Companies \(Sikkim\) Act",present
+20,companies-repeal-notification-2019.pdf,1,The Gazette scope and exception,"30th January,\s*2019.{0,400}Registration of Companies \(Sikkim\) Act",present
+21,sikkim-companies-committee-2024.pdf,1,Committee to review both Acts,"Committee is hereby constituted.{0,250}Registration of Companies \(Sikkim\) Act",present
+21,sikkim-chanmari-gazette-2026.pdf,1,Named dissolution and effective date,"Chanmari Workshop and Automobile Limited.{0,240}dissolved with effect from 13\.8\.2025",present
+22,companies-amendment-2020.pdf,10,Producer Companies chapter,378A\.\s+In this Chapter,present
+22,companies-act-2013-current.pdf,246,Former proviso omitted under section 66,first proviso omitted by Act 29 of 2020,present
+22,producer-companies-notification-2021.pdf,1,Both amendment sections commenced,"February,\s*2021.{0,120}section 52 and section 66",present
+23,companies-act-2013-current.pdf,246,Consistency and in-force tests,"not inconsistent with the provisions of this Act.{0,700}if in force at the commencement",present
+24,companies-act-2013-current.pdf,247,Prosecution retained by the same court,"prosecution instituted.{0,325}disposed of by the said Court",present
+24,companies-act-2013-current.pdf,247,Investigation and filing routes,"inspection, investigation or inquiry.{0,380}any matter filed.{0,110}Regional Director",present
+25,civil-general-clauses-1897.pdf,10,Re-enactment and different intention,"Construction of references to repealed enactments.{0,550}unless a different intention appears",present
+25,general-clauses-incorporation-sci-2024.pdf,44,Reference and incorporation yield separate outcomes,"mere reference.{0,530}incorporated.{0,280}total repeal",present
+26,industries-act-nov2025.pdf,7,Fallback definitions in the 1956 Act,"words and expressions.{0,115}Companies Act,\s*1956",present
+26,industries-act-nov2025.pdf,17,Takeover company defined in the 1913 Act,"company as defined in the Indian Companies Act,\s*1913",present
+27,industries-act-nov2025.pdf,16,Managing-agent deeming and prior Government consent,"managing agent.{0,150}1913.{0,350}previous consent of the Central Government",present
+27,companies-amendment-1969.pdf,102,General company appointment cutoff,"No company shall appoint or re-appoint.{0,155}April.{0,8}1970",present
+28,industries-act-nov2025.pdf,16,Directors of a covered undertaking,"undertaking which is a company.{0,230}shall alone be entitled",present
+29,industries-act-nov2025.pdf,17,Three takeover rules,"nominate.{0,730}for the appointment of a receiver.{0,135}consent of the Central Government",present
+30,industries-act-nov2025.pdf,17,Prior application and Gazette limits,"exceptions, restrictions and limitations.{0,350}applied thereto before",present
+31,industries-act-nov2025.pdf,15,Application by urgent takeover,"18B to\s+18E.{0,72}as far as may be",present
+32,companies-national-funds-1951.pdf,4,Definition and extraordinary-resolution address,"Indian Companies Act,\s*1913.{0,840}extraordinary resolution.{0,140}section 81",present
+32,companies-act-1956-nclt.pdf,265,Transition bridge,651\. CONSTRUCTION OF REFERENCES TO EXTRAORDINARY RESOLUTION,present
+32,national-funds-law-commission.pdf,208,Repeal recommendation discussion,"Companies \(Donation to National Funds\) Act.{0,210}Act,\s*2013",present
+33,indian-companies-act-1913-archive.pdf,138,Original three-fourths voting rule,"three-fourths of such members entitled to.{0,110}present",present
+33,companies-act-2013-current.pdf,79,Current three-times voting rule,not less than three times the number of the votes,present
+34,companies-act-2013-current.pdf,123,Charitable five-per-cent threshold,"prior permission.{0,235}five per cent",present
+34,companies-act-2013-current.pdf,123,Defence-fund Board and authorised people,"183\. Power of Board.{0,170}person or authority",present
+34,companies-act-2013-current.pdf,124,Defence-fund contribution disclosure,"National Defence Fund.{0,335}shall disclose in its profits and loss account",present
+35,meghalaya-cooperatives-2015-gazette.pdf,56,Adjacent co-operative read-across,"Indian Co-operative Societies Act,\s*1912",present
+35,meghalaya-cooperatives-2015-gazette.pdf,56,Companies Act exclusion,"Indian Companies Act,\s*1913 shall not apply to registered co-operative societies",present
+36,telangana-non-trading-companies-1962.pdf,2,Non-trading and Entry 32 scope,"non-trading corporation with objects confined.{0,110}entry 32",present
+37,telangana-non-trading-companies-1962.pdf,2,1956 application text and 2013 note,"Companies Act,\s*1956 is repealed.{0,125}Companies Act,\s*2013",present
+37,telangana-non-trading-companies-1962.pdf,3,State exercise of the powers,"Central Government.{0,110}State Government",present
+38,telangana-non-trading-companies-1962.pdf,2,Deemed commencement and original assent,"deemed to have come into force on the.{0,90}April,\s*1956.{0,1450}5th February,\s*1962",present
+38,telangana-non-trading-companies-1962.pdf,4,Scope and two old Acts,"Indian Companies Act,\s*1913.{0,180}Hyderabad Companies.{0,135}1320 Fasli",present
+39,up-refugee-loans-1948.pdf,2,Legacy company definition,"company.{0,65}defined in the Indian Companies Act,\s*1913",present
+39,up-refugee-loans-1948.pdf,3,"Individual, company and unincorporated forms","individual or by a company,.{0,130}whether incorporated or not",present
+40,up-aerial-ropeways-english.pdf,2,Promoter definition location,"Promoter.{0,75}State Government",present
+41,richardson-cruddas-1972.pdf,5,Old and new company definitions,"new company.{0,170}Companies Act,\s*1956.{0,410}Indian Companies Act,\s*1913",present
+42,accounts-act-1949.pdf,25,Section 33 description and repeal,"33\.\s+\[Amendment of section 144.{0,85}1913.{0,125}1952",present
+43,architects-act-1972.pdf,6,Two nominees and registration history,"two persons nominated.{0,450}1920.{0,190}Royal Charter in 1935",present
+44,national-cooperative-development-1962.pdf,4,NCDC central financing institution definition,"Industrial Credit and Investment Corporation of India.{0,125}Indian Companies Act,\s*1913",present
+44,financial-institutions-fidelity-1983.pdf,4,Fidelity Act public financial institution definition,"Industrial Credit and Investment Corporation of India.{0,140}Indian Companies Act,\s*1913",present
+44,rbi-financial-exposure-2011.pdf,9,RBI account of bank succession,ICICI Ltd\. have been taken over by ICICI Bank Ltd,present
+45,enemy-property-act-1968.pdf,9,The named corporate proceeding and written consent,"no proceeding,\s+civil or criminal.{0,275}consent in writing of the Custodian",present

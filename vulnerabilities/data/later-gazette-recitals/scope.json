@@ -1,0 +1,22 @@
+{
+  "coverage": {
+    "first formula or citation outside legacy text window": 164,
+    "later power formula": 16292
+  },
+  "file_and_row_counts": {
+    "additional_citations": 16456,
+    "candidate_files": 75,
+    "files": 65332,
+    "files_with_additional_citations": 4660,
+    "files_with_multiple_power_formulas": 6744,
+    "files_with_power_formula": 37235,
+    "structural_candidates": 112
+  },
+  "status_counts": {
+    "parent_outside_index": 14630,
+    "section_absent_in_snapshot": 106,
+    "section_present": 1028,
+    "section_present_subsection_marker_present": 686,
+    "subsection_label_not_found_in_snapshot": 6
+  }
+}

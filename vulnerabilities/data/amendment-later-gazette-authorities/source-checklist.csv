@@ -1,0 +1,41 @@
+finding,document,pdf_page,label,pattern,expect
+AD01,karnataka-state-civil-services-act.pdf,3,Act number and title,"KARNATAKA ACT No\. 14 OF 1990.{0,160}THE KARNATAKA STATE CIVIL SERVICES ACT, 1978",present
+AD01,ka-civil-act-year-march-2023.pdf,6,March 2023 notice,"Civil Services Act, 1978 \(Karnataka Act 14 of 1980\)",present
+AD01,ka-civil-act-year-may-2023.pdf,2,May 2023 notice,"Civil Services Act, 1978 \(Karnataka Act 14 of 1980\)",present
+AD01,ka-civil-act-year-january-2024.pdf,311,January 2024 notice,"Civil Services Act, 1978 \(Karnataka Act 14 of 1980\)",present
+AD01,ka-civil-act-year-february-2024.pdf,323,Two February 2024 recitals,"14 of 1980.{0,1600}14 of 1980",present
+AD02,ka-civil-act-year-january-2024.pdf,311,Draft in the January Gazette,"Draft.{0,280}Karnataka Co.{0,15}operative Service",present
+AD02,ka-civil-act-year-february-2024.pdf,323,Final notification and dated recitals,"dated: 02\.02\.2024.{0,2000}available to the public on 12\.01\.2024.{0,540}dated: 12\.01\.2024",present
+AD03,ap-reorganisation-act.pdf,30,Two-year adaptation provision,"before the expiration of two years from that day, by order",present
+AD03,ap-reorganisation-appointed-day.pdf,1,Union appointed-day notification,"appoints the 2nd day of June, 2014, as the appointed day",present
+AD03,ap-adaptation-agricultural-2016.pdf,1,Date of order and Gazette masthead,"JUNE 3, 2016.{0,1000}1st June, 2016",present
+AD03,ap-adaptation-agricultural-2016.pdf,2,Deemed date in the order,deemed to have come into force with effect from 02-06-2014,present
+AD04,goa-tcp-amendment-2024.pdf,2,Printed proviso,change of zone shall not be in respect if any eco sensitive land,present
+AD05,goa-tcp-amendment-2024.pdf,1,Backdated omission and separate insertion,"except section 2.{0,75}3rd day of October, 2018.{0,380}3\. Insertion of new section 39A",present
+AD06,goa-tcp-change-of-zone-rules-2024.pdf,7,Public-comment step,suggestions from the public within a period of thirty days,present
+AD06,goa-tcp-change-of-zone-rules-2024.pdf,8,Decision and alteration steps,"recommendation/approval/.{0,90}Government for its decision.{0,30}\(5\) Where the Government approves",present
+AD06,goa-tcp-final-change-october-2026.pdf,35,October 2026 final notice,"Section 39A of the Goa Town and Country Planning Act.{0,90}sub-rule \(5\) of Rule 4",present
+AD07,haryana-scheduled-roads-2025-ordinance.pdf,1,Ordinance publication,HARYANA ORDINANCE NO\. 5 OF 2025,present
+AD07,haryana-scheduled-roads-act-older.pdf,36,Act and deemed commencement,"HARYANA ACT NO\.15 OF 2026.{0,790}13th November, 2025",present
+AD07,haryana-scheduled-roads-act-older.pdf,36,Ordinance savings,anything done or any action taken under the said Ordinance shall be deemed to have been done,present
+AD08,haryana-scheduled-roads-act-older.pdf,36,Industrial self-certification provisions,"permission for an industrial purpose.{0,200}sub-section \(7\) of section 5",present
+AD08,haryana-scheduled-roads-act.pdf,7,Draft and final plan provisions,"inviting objections.{0,980}\(7\) After considering the objections",present
+AD09,finance-act-2021-original.pdf,34,Original cross-reference,"Special Economic Zone Act, 2005",present
+AD09,finance-act-2021.pdf,194,April 6 corrigenda,34 31 “Zone” “Zones”,present
+AD10,finance-act-2021-original.pdf,69,Original director qualification,who shall be a who-time director,present
+AD10,finance-act-2021.pdf,194,April 6 corrigenda,“who-time” “whole-time”,present
+AD11,finance-act-2021-original.pdf,102,Original commencement formula,"151\. The provisions of this Part shall come into force.{0,100}be notification in the official Gazette",present
+AD11,finance-act-2021.pdf,194,April 6 corrigenda,“be notification” “by notification”,present
+AD12,finance-act-2021-original.pdf,94,Original auditor paragraph,comments mentioned in there port of the auditor,present
+AD12,finance-act-2021.pdf,195,April 15 corrigendum,“there port” “the report”,present
+AD13,odisha-special-courts-act.pdf,6,Confiscation provision,"money or property.{0,100}shall.{0,45}stand confiscated",present
+AD13,odisha-special-courts-act.pdf,7,Appeal provision,17\. \(1\) Any person aggrieved,present
+AD13,odisha-special-courts-act.pdf,8,Return and price provisions,"acquitted by the Special Court, the money or property or both shall be returned",present
+AD14,tamil-nadu-urban-local-bodies-act.pdf,137,Beginning of the repeal list,"200\. Repeal and saving.{0,9}\(1\) The following Acts are hereby repealed",present
+AD14,tamil-nadu-urban-local-bodies-act.pdf,138,Further municipal Acts in the repeal list,"Madurai City Municipal Corporation Act, 1971.{0,125}Coimbatore City Municipal Corporation Act, 1981",present
+AD14,tamil-nadu-urban-local-bodies-act.pdf,139,Savings for existing instruments,"so far as they are not inconsistent with the provisions of this Act.{0,132}until they are superseded or modified or reissued",present
+AD15,tn-market-act.pdf,5,Proposed and final area provisions,"3\. Notification of intention.{0,2800}4\. Declaration of notified area",present
+AD15,tn-market-act.pdf,6,Declaration of the established market area,"The Government shall, as soon as may be, after the establishment of a market",present
+AD15,tn-market-act.pdf,9,Alteration provision,9\. Alteration of notified area,present
+AD16,telangana-municipalities-act-2019.pdf,218,Act repeal and savings,"299\. \(1\) On and from.{0,195}Telangana Municipalities Act, 1965 and the Telangana Municipal Corporations Act, 1994",present
+AD17,odisha-special-courts-act.pdf,8,Savings clause for description errors,"20\. No notice issued or served.{0,265}error in the description",present

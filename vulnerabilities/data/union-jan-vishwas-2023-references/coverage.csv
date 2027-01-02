@@ -1,0 +1,43 @@
+item,act_year,act_number,title,gazette_entry_page,appointed_date,targets,snapshot_folder,india_code_item,snapshot_texts,india_code_texts
+1,1867,25,"The Press and Registration of Books Act, 1867",2,2023-09-01,6,,,0,0
+2,1898,6,"The Indian Post Office Act, 1898",5,2023-12-29,23,,,0,0
+3,1923,5,"The Boilers Act, 1923",5,2023-09-22,3,,,0,0
+4,1927,16,"The Indian Forest Act, 1927",7,2023-11-15,5,,37dca006-38b2-4bce-aa46-7bfedd805224,0,88
+5,1937,1,"The Agricultural Produce (Grading and Marking) Act, 1937",9,2024-07-31,0,,a1c865db-ac64-4a9d-88c5-20db7348d184,0,0
+6,1940,23,"The Drugs and Cosmetics Act, 1940",11,2024-12-31,0,drugs-and-cosmetics-act-1940,8725a8a7-45a4-42e3-9046-e2a6383cd049,0,0
+7,1944,18,"The Public Debt Act, 1944",11,2024-08-01,1,,076fcb1a-cd96-42e6-9e90-d3aabd52391d,0,34
+8,1947,24,"The Rubber Act, 1947",11,2024-08-09,1,,d58cab82-5012-41c9-a288-5af3a78b7121,0,40
+9,1948,8,"The Pharmacy Act, 1948",12,2024-12-31,0,pharmacy-act-1948,ead36a50-3aa7-4b8d-b6b1-799b1e7228c9,0,0
+10,1951,65,"The Industries (Development and Regulation) Act, 1951",14,2023-12-12,3,,01aed63c-89f3-4ff2-87c9-b6cc9e27a573,0,57
+11,1952,37,"The Cinematograph Act, 1952",15,2023-09-01,0,cinematograph-act-1952,197469c7-9956-436d-89ab-b57f6d510d59,0,0
+12,1953,29,"The Tea Act, 1953",18,2024-08-09,3,,b427a2e8-c50a-4a6c-aae6-6b53aeab61b9,0,66
+13,1957,14,"The Copyright Act, 1957",20,2024-08-01,1,copyright-act-1957,6b893162-631a-453b-a7b9-89685716889b,118,104
+14,1958,44,"The Merchant Shipping Act, 1958",20,2024-09-10,0,,,0,0
+15,1961,47,"The Deposit Insurance and Credit Guarantee Corporation Act, 1961",24,2024-01-22,0,deposit-insurance-and-credit-guarantee-corporation-act-1961,14165bf0-a7a5-45a4-b35d-821ab362122c,0,0
+16,1962,58,"The Warehousing Corporations Act, 1962",25,2024-08-01,1,warehousing-corporations-act-1962,cda1ed14-6bf9-4f1a-b6b0-8a016acc9fa8,50,44
+17,1964,37,"The Food Corporations Act, 1964",25,2024-05-07,1,,34200925-cabc-465e-92df-d0e9345ca7ca,0,46
+18,1970,39,"The Patents Act, 1970",26,2024-08-01,1,,a49ad42b-f2dc-4ee2-9884-11ef0839798d,0,172
+19,1972,13,"The Marine Products Export Development Authority Act, 1972",28,2024-08-16,0,,1bf0151d-0092-4024-a719-ebb883658529,0,0
+20,1978,11,"The High Denomination Bank Notes (Demonetisation) Act, 1978",29,2024-09-09,0,,,0,0
+21,1981,14,"The Air (Prevention and Control of Pollution) Act, 1981",30,2024-04-01,0,air-prevention-and-control-of-pollution-act-1981,269a874d-1f40-4bd5-af17-d9cf30f58d51,0,0
+22,1981,61,"The National Bank for Agriculture and Rural Development Act, 1981",35,2024-01-22,0,,8b1293d6-9144-4e40-aca5-b7aa96e748ca,0,0
+23,1986,10,"The Spices Board Act, 1986",36,2024-08-09,1,spices-board-act-1986,52eb2930-b224-42b3-afc0-88d7fd15bbc5,50,42
+24,1986,29,"The Environment (Protection) Act, 1986",38,2024-04-01,0,,10eea11f-bfda-41d0-b8dc-58176e704613,0,0
+25,1987,53,"The National Housing Bank Act, 1987",45,2024-01-22,4,national-housing-bank-act-1987,10b83141-6321-4d22-bd81-0065bf7b174d,108,101
+26,1988,59,"The Motor Vehicles Act, 1988",48,2025-01-13,1,,2bbbcc40-38f1-4b15-ae94-646b85db4ee7,0,257
+27,1989,24,"The Railways Act, 1989",49,2024-03-01,0,railways-act-1989,594fe49d-409b-46a2-950c-9ff5471d28a7,0,0
+28,1991,6,"The Public Liability Insurance Act, 1991",49,2024-04-01,2,public-liability-insurance-act-1991,d51b1eb9-a3f8-4920-bcd1-00997c19c220,27,27
+29,1995,7,"The Cable Television Networks (Regulation) Act, 1995",56,2023-10-03,0,,9d689ed7-abb8-4d14-ae6c-5540a2383d1c,0,0
+30,1999,47,"The Trade Marks Act, 1999",57,2024-08-01,3,,62219d21-0553-405b-9ccb-a11b4d9c41c2,0,165
+31,1999,48,"The Geographical Indications of Goods (Registration and Protection) Act, 1999",59,2024-08-01,2,,1905d861-7dcd-46d6-a03b-4fe6009dea5b,0,87
+32,2000,21,"The Information Technology Act, 2000",60,2023-11-30,1,information-technology-act-2000,d41fe391-b9c0-40b1-afdc-ad034c7ac62f,137,124
+33,2002,60,"The Metro Railways (Operation and Maintenance) Act, 2002",62,2023-10-06,1,,9616d898-1f3f-4d55-964e-6b16a641a096,0,104
+34,2003,15,"The Prevention of Money-Laundering Act, 2002",63,2024-08-13,2,prevention-of-moneylaundering-act-2002,3babfe62-c9c8-49b3-8247-052834d2dfa4,92,81
+35,2006,34,"The Food Safety and Standards Act, 2006",64,2023-11-08,0,food-safety-and-standards-act-2006,901412c2-ea41-4afb-b6d2-8686b27623e6,0,0
+36,2006,38,"The Government Securities Act, 2006",64,2023-12-01,1,government-securities-act-2006,3ff7b206-0eda-406f-b45d-cd14f9c21091,36,36
+37,2006,41,"The Cantonments Act, 2006",64,2023-11-02,3,cantonments-act-2006,9398cc83-b9d0-4cfc-bf79-d58c2a22b071,381,359
+38,2007,51,"The Payment and Settlement Systems Act, 2007",66,2024-01-22,0,payment-and-settlement-systems-act-2007,0c440dd4-d439-42ba-bced-6945512eb9b0,0,0
+39,2009,7,"The Collection of Statistics Act, 2008",67,2024-12-10,0,,b8ee8f02-e4aa-4ecd-bfe1-34ac16999b5e,0,0
+40,2010,1,"The Legal Metrology Act, 2009",69,2023-10-01,0,legal-metrology-act-2009,0ad0a862-c909-4033-8dd5-f45ddff817e0,0,0
+41,2012,12,"The Factoring Regulation Act, 2011",70,2024-01-22,0,factoring-regulation-act-2011,9332780c-2b2c-4c02-af89-f94ecfe9c860,0,0
+42,2016,18,"The Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016.",72,2023-11-30,0,,fcd3b406-8eae-4130-950f-b94cfb11d2d0,0,0

@@ -1,0 +1,56 @@
+finding,document,pdf_page,label,presence
+1,ecommerce-rules-2020.pdf,7,original English enabling address,present
+1,consumer-act-2019.pdf,37,statute has specific ecommerce clause,present
+1,ecommerce-amendment-2021.pdf,2,later preamble cites subsection 2,present
+1,ecommerce-amendment-2026.pdf,5,new preamble cites subsection 2,present
+2,ecommerce-rules-2020.pdf,8,same clause label used twice,present
+2,ecommerce-corrigendum-2020.pdf,1,correction of other labels,present
+2,ecommerce-amendment-2021.pdf,2,entire subrule replaced,present
+3,ecommerce-rules-2020.pdf,8,original English outside-India description,present
+3,ecommerce-rules-2020.pdf,8,original citation to iii,present
+3,ecommerce-amendment-2021.pdf,1,revised Hindi cites iv,present
+3,ecommerce-amendment-2021.pdf,2,outside-India English description and revised iv citation,present
+4,ecommerce-amendment-2026.pdf,5,ranking definition includes services,present
+4,ecommerce-amendment-2026.pdf,6,disclosure clause expressly names goods and sellers,present
+5,ecommerce-amendment-2026.pdf,5,copy duty between timed duties,present
+6,nch-convergence.html,,current programme described as voluntary,present
+6,ecommerce-rules-2020.pdf,9,existing best endeavours rule,present
+6,ecommerce-amendment-2026.pdf,5,new mandatory wording,present
+7,ecommerce-amendment-2026.pdf,6,prior-price rule's wording,present
+7,pib-ecommerce-amendment.html,,Department describes the preceding window,present
+8,ecommerce-amendment-2026.pdf,6,trigger and required prior price,present
+8,pib-ecommerce-amendment.html,,Department uses previously offered prices,present
+9,ecommerce-amendment-2026.pdf,6,announcing actors,present
+10,ecommerce-amendment-2026.pdf,6,own-brand limb,present
+10,ecommerce-amendment-2026.pdf,6,consent wording follows second limb,present
+10,pib-ecommerce-amendment.html,,consent applied to described purposes together,present
+11,ecommerce-amendment-2026.pdf,6,invoice named for entity,present
+11,gst-invoice-rules.pdf,56,tax invoice identifies the supplier,present
+12,dca-achievements.html,,Department describes declaration submission as mandatory,present
+12,pib-dark-patterns-declarations.html,,earlier release describes declarations as voluntary,present
+12,ecommerce-amendment-2026.pdf,6,new display duty,present
+13,ecommerce-amendment-2026.pdf,6,yearly audit wording,present
+14,lm-filter-february-2026.pdf,2,original filter commencement,present
+14,lm-filter-april-2026.pdf,2,replacement instrument's commencement,present
+14,lm-filter-april-2026.pdf,2,later subrule independently dated July 2027,present
+14,lm-fourth-september-2026.pdf,2,subsequent amendment addresses a different subrule,present
+15,pib-legal-metrology.html,,broader official description of the delayed date,present
+15,ecommerce-rules-2020.pdf,1,original Gazette publication date,present
+15,ecommerce-rules-2020.pdf,10,original seller origin disclosure,present
+15,pib-ecommerce-amendment.html,,separate January start,present
+16,lm-declarations-2017.pdf,10,packaging alternatives,present
+16,ecommerce-amendment-2026.pdf,5,full origin name from platform,present
+17,lm-registration-may-2026.pdf,3,annual update,present
+17,lm-registration-may-2026.pdf,3,wording on prior-year quantities,present
+18,lm-registration-may-2026.pdf,3,added labelling permission in certified warehouses,present
+19,fssai-labelling-original-2020.pdf,28,base commencement the day of publication,present
+19,fssai-labelling-september-2025.pdf,1,previous compilation notes compliance from July 2022,present
+19,fssai-labelling-march-2026.pdf,5,July 2027 applies to specific March amendment,present
+19,fssai-milk-logo-november-2026.pdf,3,separate July 2028 milk-logo commencement,present
+20,ecommerce-amendment-2026.pdf,6,marketplace food-date qualification,present
+20,ecommerce-amendment-2026.pdf,7,seller and inventory provisions qualify food dates,present
+20,pib-ecommerce-amendment.html,,the general summary lists both food dates,present
+20,fssai-labelling-original-2020.pdf,29,food label online exception includes both dates,present
+21,ecommerce-rules-2020.pdf,10,seller information heading requires display,present
+21,ecommerce-amendment-2026.pdf,7,seller identification clause,present
+21,aadhaar-act-consolidated.pdf,16,statute restricts public display,present

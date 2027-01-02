@@ -1,0 +1,62 @@
+finding,document,pdf_page,label,pattern,expect
+T01,income-tax-1961-2025-mirror.pdf,1,Principal Act number,\[43 OF 1961\],present
+T01,income-tax-section48-notice-2014.pdf,2,English recital misnumbers the Act,"section 48 of the Income-tax Act, 1961 \(42 of 1961\)",present
+T02,section10-23ec-2023.pdf,2,Gazette calls 23EC a subsection,sub-section \(23EC\) of section 10,present
+T02,income-tax-1961-2025-mirror.pdf,113,Act calls 23EC a clause,clause \(23EC\),present
+T02,income-tax-1961-2025-mirror.pdf,74,Commodity fund clause,"\(23EC\) any income, by way of contributions received",present
+T03,income-tax-2025-original.pdf,491,Enacted connector,"proceedings initiated on after the 1st April, 2026",present
+T03,section10-kerala-abkari-2026.pdf,3,November Gazette repeats omitted connector,"proceedings initiated on after the 1st April, 2026",present
+T03,finance-act-2026.pdf,65,Savings opening reference changes to subsection 4,in the opening portion.*?sub-section \(3\).*?sub-section \(4\).*?shall be substituted,present
+T04,income-tax-2025-original.pdf,1,Act starts on 1 April 2026,"come into force on the 1st April, 2026",present
+T04,income-tax-2025-original.pdf,491,Legacy proceeding year cutoff,"any tax year beginning before the 1st April, 2026",present
+T05,income-tax-2025-original.pdf,492,Enacted refund trigger,a refund falls due after commencement,present
+T05,finance-act-2026.pdf,65,Inclusive event timing and separate rate clock,a refund falls due on or after such date.*?from the date on which such rate has been modified,present
+T06,income-tax-2025-original.pdf,492,Enacted condition-violation wording,in case of violation of such conditions,present
+T06,finance-act-2026.pdf,65,Substituted alternative legacy reasons,on account of violation of such conditions or for any other reason,present
+T06,finance-act-2026.pdf,66,Subsequent year income treatment,deemed to be the income of such subsequent tax year,present
+T07,income-tax-2025-original.pdf,492,Continuation conditioned on consistency,so far as it is not inconsistent with the corresponding provisions,present
+T08,finance-act-2025.pdf,34,Section 206AB omitted,Section 206AB of the Income-tax Act shall be omitted,present
+T08,finance-act-2025.pdf,35,Section 206CCA omitted,Section 206CCA of the Income-tax Act shall be omitted,present
+T08,finance-act-2025.pdf,35,Section 206C(1H) ceases to apply,"in sub-section \(1H\).*?shall apply from the 1st day of April, 2025",present
+T09,tax-filing-notice-2026.pdf,38,Legacy sections 139 and 295,"section 139 read with section 295 of the Income-tax Act, 1961",present
+T09,tax-filing-notice-2026.pdf,38,31 March start and assessment year scope,"31st day of March, 2026.*?returns filed for A\.Y\. 2026-27",present
+T10,sakhalin-notice-2026.pdf,2,Legacy exemption and savings citations,clause \(xx\) of section 47.*?section 536\(2\)\(c\),present
+T10,sakhalin-notice-2026.pdf,2,Deemed start and subsequent years,"1st April, 2023.*?assessment year 2023-24 and subsequent assessment years",present
+T11,income-tax-2025-original.pdf,491,Assessment year and order deadline are separate,"31st March, 2026, or any earlier tax year.*?expiration of three years from the 1st April, 2026",present
+T11,tolerance-order-2026.pdf,1,November order uses removal of difficulties authority,exercise of the powers conferred by sub-sections \(1\) and \(2\) of section 535,present
+T11,tolerance-order-2026.pdf,1,AY follows the financial year identified in the order,"31st March, 2026.*?assessment year 2026-2027",present
+T12,residence-rule-2026.pdf,9,Earlier investments use Form 41A,"prior to the 1st April, 2017.*?Form No\. 41A",present
+T12,residence-rule-2026.pdf,9,On or after the date uses Form 41,"on or after the 1st April, 2017.*?Form No\. 41\.",present
+T12,residence-rule-2026.pdf,9,Other income also uses Form 41,In cases of income other than.*?Form No\. 41\.,present
+T13,income-tax-2026-transfer-pricing-rules.pdf,415,March Form 41,FORM NO\. 41 \[See rule 75\(1\)\],present
+T13,income-tax-2026-transfer-pricing-rules.pdf,417,Next numbered form in March is 42,FORM NO\. 42 \[See rule 75\(3\)\],present
+T13,residence-rule-2026.pdf,12,Amendment says substituted after Form 41,"after Form No\. 41, the following Form shall be substituted",present
+T14,residence-order-2026.pdf,2,Legacy subsection and principal officer substitution,to sub-section \(8\) of section 159 and to clause \(85\) of section 2.*?to sub-section \(5\) of section 90 and to clause \(35\) of section 2,present
+T14,residence-order-2026.pdf,2,Separate remapping of Form 41A and Form 41,Form No\. 41A.*?Form No\. 10F.*?Form No\. 41.*?information therein,present
+T14,income-tax-2025-original.pdf,188,Two lettered limbs under new subsection 8,"\(8\) An assessee, not being a resident.*?\(a\) a certificate.*?\(b\) he provides such other documents",present
+T14,income-tax-1961-2025-mirror.pdf,405,Old section 90 uses standalone subsections,"\(4\) An assessee, not being a resident.*?unless a certificate.*?\(5\) The assessee referred to in sub-section \(4\) shall also provide such other documents and information, as may be prescribed\. Explanation",present
+T15,residence-rule-2026.pdf,14,Form 41A lists individual as a status,"Fill person status as below.{0,20}\(I\) Individual",present
+T15,residence-rule-2026.pdf,14,Mandatory annexure text about management,following details shall be provided as annexures.*?at least two of its directors or persons managing its affairs,present
+T16,treaty-assistance-notice-2026.pdf,2,Post-transition notice heading and old treaty authority,"2nd April, 2026.*?sub-section \(1\) of section 90 of the Income-tax Act",present
+T16,treaty-assistance-notice-2026.pdf,2,Memorandum was in force from July 2025,"entry into force of the said Memorandum.*?8th July, 2025",present
+T17,residence-order-2026.pdf,2,Reasonable period qualified by time remaining,"subject to the time available for the completion of the assessment, allow the assessee a reasonable period",present
+T03,section10-mussoorie-2026.pdf,3,Proceedings wording in Gazette PDF,"proceedings initiated on or after the 1(?:st)? April,? 2026",present
+T04,section10-mussoorie-2026.pdf,4,Notified periods are given as assessment or financial years,financial years?,present
+T03,section10-jind-2026.pdf,3,Proceedings wording in Gazette PDF,"proceedings initiated on or after the 1(?:st)? April,? 2026",present
+T04,section10-jind-2026.pdf,4,Notified periods are given as assessment or financial years,financial years?,present
+T03,section10-chhattisgarh-2026.pdf,3,Proceedings wording in Gazette PDF,"proceedings initiated on or after the 1(?:st)? April,? 2026",present
+T04,section10-chhattisgarh-2026.pdf,4,Notified periods are given as assessment or financial years,financial years?,present
+T03,section10-fees-2026.pdf,3,Proceedings wording in Gazette PDF,"proceedings initiated on or after the 1(?:st)? April,? 2026",present
+T04,section10-fees-2026.pdf,4,Notified periods are given as assessment or financial years,financial years?,present
+T03,section10-kerala-rera-2026.pdf,3,Proceedings wording in Gazette PDF,"proceedings initiated on or after the 1(?:st)? April,? 2026",present
+T04,section10-kerala-rera-2026.pdf,4,Notified periods are given as assessment or financial years,financial years?,present
+T03,section10-haryana-tech-2026.pdf,3,Proceedings wording in Gazette PDF,"proceedings initiated on or after the 1(?:st)? April,? 2026",present
+T04,section10-haryana-tech-2026.pdf,4,Notified periods are given as assessment or financial years,financial years?,present
+T03,section10-charkhi-dadri-2026.pdf,3,Proceedings wording in Gazette PDF,"proceedings initiated on or after the 1(?:st)? April,? 2026",present
+T04,section10-charkhi-dadri-2026.pdf,4,Notified periods are given as assessment or financial years,financial years?,present
+T03,section10-noida-2026.pdf,3,Proceedings wording in Gazette PDF,"proceedings initiated on or after the 1(?:st)? April,? 2026",present
+T04,section10-noida-2026.pdf,4,Notified periods are given as assessment or financial years,financial years?,present
+T03,section10-odisha-exam-2026.pdf,3,Proceedings wording in Gazette PDF,"proceedings initiated on or after the 1(?:st)? April,? 2026",present
+T04,section10-odisha-exam-2026.pdf,4,Notified periods are given as assessment or financial years,financial years?,present
+T03,section10-kerala-abkari-2026.pdf,3,Proceedings wording in Gazette PDF,"proceedings initiated on after the 1(?:st)? April,? 2026",present
+T04,section10-kerala-abkari-2026.pdf,4,Notified periods are given as assessment or financial years,financial years?,present

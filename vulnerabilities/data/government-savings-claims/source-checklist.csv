@@ -1,0 +1,86 @@
+finding,document,pdf_page,label,pattern,expect
+0,post-cbs-manual-2026-main.pdf,2,Official manual corrected through 31 March 2026,Corrected up to 31\.03\.2026,present
+0,post-order-13-2026.pdf,1,Replacement manual November circulation date,Dated:\s*17\.11\.2026,present
+0,post-current-forms.html,,Current forms list includes the deceased claim form,Application for settlement of deceased claim case,present
+0,post-current-forms.html,,Current forms list includes the nomination change form,Application for change of nomination,present
+0,post-guidelines.html,,Published main manual present in guidelines,"POSB CBS Manual, 2026 Part-I\b",present
+0,post-cbs-manual-2026-main.pdf,306,Routine claims clocks distinguished,one working day where nomination exists and seven working days,present
+1,general-fee-amendment-2025.pdf,1,Official Gazette publication date,"APRIL 2, 2025",present
+1,general-fee-amendment-2025.pdf,2,Gazette amendment effective on publication,come into force on the date of its publication,present
+1,general-fee-amendment-2025.pdf,2,Schedule II charge deleted,"Cancellation or change of nomination.{0,18}50.{0,16}shall be deleted",present
+1,post-order-05-2025.pdf,1,Circulation a day later,Dated:\s*03\.04\.2025,present
+1,post-cbs-manual-2026-main.pdf,44,Manual no-fee effective date,No fee is chargeable for change of nomination w\.e\.f\. 03\.04\.2025,present
+2,finance-act-2018.pdf,43,Minor's section 4 nomination made by guardian,"if the depositor is a minor or a person of unsound mind, the nominee shall be designated by the guardian",present
+2,general-rules-2018.pdf,5,Rule 14 also applies guardian condition to self-opened minor account,"account opened by a minor or on behalf of a minor.{0,140}nomination shall be made by the guardian",present
+2,post-cbs-manual-2026-main.pdf,43,Manual adds minor as designator,nomination shall be made by the guardian or minor,present
+3,general-rules-2018.pdf,1,Defined maturity by completed term,"Matured account.{0,35}account, which has completed its term or extended term",present
+3,general-rules-2018.pdf,5,Variation is before maturity,"fresh application in Form 10.{0,105}before the maturity of the account",present
+3,post-cbs-manual-2026-main.pdf,43,Manual wording permit variation after opening,"apply for registration of nomination or its variation.{0,125}at any time, after opening",present
+3,ppf-nsi-rule.pdf,4,PPF can remain after maturity without deposits,after maturity without making any further deposits,present
+4,savings-promotion-act.pdf,3,Appointment for minor nominee is permissive in the Act,it shall be lawful for the depositor to appoint,present
+4,savings-promotion-act.pdf,3,Payment to guardian if no appointment,"where there is no such person, to the guardian of the minor",present
+4,general-rules-2018.pdf,5,Rule 14 mandates named appointee,"Where the nominee is a minor.{0,140}shall appoint an individual",present
+4,general-rules-2018.pdf,6,Rule 15 applies guardian fallback,"if no such person has been appointed, to the guardian of the minor",present
+5,post-current-nomination-change-form.pdf,1,Current official form's title promises cancellation,Application for cancellation and variation of nomination,present
+5,post-current-nomination-change-form.pdf,1,Form offers replacement or first nomination,"This nomination supersedes the previous nomination.{0,210}No nomination has been previously made",present
+5,post-current-nomination-change-form.pdf,1,No separately stated cancellation-only effect,"I/We.{0,20}cancel the existing nomination|cancel without replacement",absent
+6,general-delegated-legislation-2023-april.pdf,18,Rule 6 text still cites 1962 form 60,"Permanent Account Number or Form 60 as defined in the Income Tax Rules,1962",present
+6,general-second-amendment-2023-post.pdf,13,Surviving nominee identity provision imports rule 6,Surviving nominees will have to submit any of the identity documents prescribed in rule 6,present
+6,post-orders-2026.pdf,3,Operational order identifies replaced forms,Form 60 has been replaced with Form No\.97 & 98,present
+6,post-orders-2026.pdf,3,Declarant form for depositor without PAN,"where a depositor does not possess a PAN, Form No\.97 shall be obtained",present
+7,general-second-amendment-2023-post.pdf,13,Above-limit rule specifies revenue-authority heir certificate,"above Rupees five lakh.{0,550}legal heir certificate issued by the revenue authority not below the rank of Tahsildar",present
+7,post-cbs-manual-2026-main.pdf,298,Current manual recognizes the revenue certificate,legal heir certificate issued by the revenue authority not below the rank of Tahsildar,present
+7,post-current-death-claim-form.pdf,1,Public form's main evidence field requires court,"probated will of the deceased depositor issued by.{0,35}competent court",present
+7,post-current-death-claim-form.pdf,1,No legal-heir certificate in form,(?:legal heir certificate|Tahsildar),absent
+8,general-second-amendment-2023-post.pdf,12,Lower-value no-evidence route permitted,if the eligible amount in the account does not exceed Rupees five lakh,present
+8,post-current-death-claim-form.pdf,1,Only express strike note for the court-evidence field is valid nomination,\(\*\*\) Strike off if there is a valid nomination,present
+8,post-current-death-claim-form.pdf,1,Separate lower-value list appears as a starred note,in the absence of nomination for claims upto Rs\.5 lakh,present
+9,general-rules-2018.pdf,21,Gazette singles out thumb-impression attestation,Thumb impression should be attested by a person known to the Accounts office,present
+9,general-rules-2018.pdf,21,Gazette claim form no routine Witness (1) and (2) block,Witness \([12]\),absent
+9,post-current-death-claim-form.pdf,1,Published form has both witness blocks,"Witness \(1\).{0,410}Witness \(2\)",present
+9,post-cbs-manual-2026-main.pdf,306,Manual permits remote identification of signed witness evidence,Physical presence of witnesses is not required,present
+10,general-second-amendment-2023-post.pdf,12,Trigger includes a will probate not supplied within six months,"probate of his will.{0,420}not produced within six months",present
+10,general-second-amendment-2023-post.pdf,13,Lower-value forms 13 and 14 in document list,"Affidavit in Form-13.{0,50}Letter of disclaimer in Form-14",present
+10,general-rules-2018.pdf,23,Form 13 stipulates no will,did not leave any will,present
+10,general-rules-2018.pdf,23,Form 14 stipulates intestacy,died intestate,present
+11,post-cbs-manual-2026-main.pdf,297,Exception calls a collection authorization a disclaimer,"they may authorize nominee\(s\).{0,160}submit disclaimer from other nominees in Form 14",present
+11,general-rules-2018.pdf,23,Form 14 purports to relinquish claims,do hereby relinquish our claims,present
+12,savings-promotion-act.pdf,3,Section 4A directs payment to a valid nominee,"nomination in favour of any person, the deposit shall be paid to the nominee",present
+12,post-cbs-manual-2026-main.pdf,298,Manual begins with precedence of nominee,required to give precedence to the nominee\(s\),present
+12,post-cbs-manual-2026-main.pdf,298,Manual preferred probate presented before sanction,"before sanctioning of claim in favour of nominee, claim shall be settled in favour of Succession Certificate/Probate of Will",present
+13,post-cbs-manual-2026-main.pdf,43,Manual allows late registration if omission is the office's,it can be registered at a later stage even after the death of the depositor,present
+13,post-cbs-manual-2026-main.pdf,44,Normal effective event is electronic entry,takes effect from the date on which it is entered,present
+13,post-cbs-manual-2026-main.pdf,295,Payment route measures validity at date of death,in force at the time of death of the depositor,present
+14,post-cbs-manual-2026-main.pdf,299,Delegation reference printed as rule 4 (B),in rule 4 \(B\) of this chapter,present
+14,post-cbs-manual-2026-main.pdf,301,Actual authority table begins with branch (4)(B),\(B\) \(i\)\. The authorities mentioned below are competent,present
+14,post-cbs-manual-2026-main.pdf,301,Above-limit branch sends to Note below 172(3),as prescribed in Note below Rule 172 \(3\),present
+14,post-cbs-manual-2026-main.pdf,298,Actual above-limit evidence prescription in operative text,"\(b\)\. If a depositor dies and there is no nomination.{0,130}eligible amount in a deceased account is above",present
+14,post-cbs-manual-2026-main.pdf,300,Notes below 172(3) concern copies and interoffice handling,"Note 1: In case the claimant is unable to produce the original legal evidence.{0,1000}Note 2: If claim is received from other post office",present
+15,finance-act-2018.pdf,43,Statute distinguishes nominated owner and trustee,"receive the sum due, as an owner or a trustee",present
+15,post-cbs-manual-2026-main.pdf,296,Last nominee's legal heir named as recipient,legal heir of the last deceased nominee,present
+16,post-cbs-manual-2026-main.pdf,323,Manual names Evidence Act sections 107 and 108,Section 107/108 of the Indian Evidence Act,present
+16,bsa.pdf,33,Re-enacted evidence rules include 110 and 111,"110\.\s+When the question.{0,435}111\.\s+When the question",present
+16,bsa.pdf,45,Indian Evidence Act repealed,"The Indian Evidence Act, 1872 is hereby repealed",present
+16,bsa-commencement.pdf,2,Evidence statute commencement date,"appoints the 1st day of July, 2024",present
+17,post-cbs-manual-2026-main.pdf,323,Narrative requires court presumption,If the court presumes that he/she is dead,present
+17,post-cbs-manual-2026-main.pdf,323,List offers non-traceable report as alternate document,Non-traceable report issued by the Police Authorities or Certificate of Legal Death,present
+18,post-cbs-manual-2026-main.pdf,307,Instructions make consular treatment depend on reciprocal arrangements,HAGUE APOSTITLE CONVENTION do not exist between India,present
+18,post-cbs-manual-2026-main.pdf,308,Manual lists China as a Convention origin,\bChile Estonia Ireland Malta New Zealand Austria China Fiji\b,present
+18,post-cbs-manual-2026-main.pdf,308,Manual lists Kosovo as a Convention origin,Guatemala Guyana Indonesia Kosovo,present
+18,hcch-convention-status.html,,India's objection to China's accession,"the Republic of India objects to the accession of.{0,40}People.s Republic of China",present
+18,hcch-convention-status.html,,Convention does not enter into force with Kosovo for listed States including India,"Convention will not enter into force between Kosovo and the following Contracting States:.{0,380}\bIndia\b",present
+19,post-current-death-claim-form.pdf,1,Form claims the entire amount,apply for withdrawal of entire amount/transfer,present
+19,general-rules-2018.pdf,6,Surviving nominees' interests allocated by proportion,eligible balance shall be paid in the proportion as specified,present
+19,post-cbs-manual-2026-main.pdf,297,Postal instructions pay surviving nominees as per shares,payment should be made to all the nominee\(s\) as per their share,present
+20,general-rules-2018.pdf,1,Definition of eligible balance includes accrued interest,"Eligible Balance.{0,75}including interest accrued thereon",present
+20,post-cbs-manual-2026-main.pdf,295,Manual date-of-death balance note is expressly for sanction authority,"purpose of determining the sanctioning authority.{0,100}on the date of death",present
+20,ppf-nsi-rule.pdf,5,PPF can accrue after death until preceding month of payment,balance in the account of the deceased account holder shall earn interest till the end of the month preceeding,present
+21,savings-schemes-amendments-2023-nov.pdf,3,SCSS admits qualified retired persons from age 55,age of fifty-five years or more but less than sixty years,present
+21,savings-schemes-amendments-2023-nov.pdf,4,SCSS widow or surviving spouse eligibility tested at death,the spouse meets eligibility conditions under the Scheme on the date of death,present
+21,post-cbs-manual-2026-main.pdf,311,Summary substitutes age 60 for eligibility,eligibility conditions under the scheme \(i\.e\. 60 years of age\),present
+22,sukanya-scheme-2019.pdf,3,Gazetted death period runs until closure,period between the date of death of the account holder and date of closure,present
+22,post-cbs-manual-2026-main.pdf,311,Table stops at day before payment,"SSA interest rate will be paid.{0,145}preceding date of payment",present
+23,savings-promotion-act.pdf,4,Act still cites IPC section 193 for false statement on oath,offence under section 193 of the Indian Penal Code,present
+23,bns-full.pdf,64,Re-enacted section 229 punishes intentional false evidence,229\.\s*\(1\) Whoever intentionally gives false evidence,present
+23,bns-full.pdf,102,BNS expressly repeals IPC,358\.\s*\(1\) The Indian Penal Code is hereby repealed,present
+23,bns-commencement.pdf,2,Replacement penal code commencement date,"appoints the 1st day of July, 2024",present

@@ -1,0 +1,83 @@
+finding,document,pdf_page,label,pattern,expect
+1,kerala-building-tax-commencement-2026.pdf,1,Order date,"7th November,\s*2026",present
+1,kerala-building-tax-commencement-2026.pdf,1,Appointed day and Gazette date,"appoint the 7th day of June, 2024.{0,900}17th November 2026",present
+2,kerala-building-tax-commencement-2026.pdf,1,Date printed in the notice,"appoint the 7th day of June, 2024",present
+3,kerala-building-tax-act-and-amendments.pdf,20,Assent and parent Gazette date,"2nd day of April, 2024.{0,810}07th June 2024",present
+3,kerala-building-tax-commencement-2026.pdf,1,Date appointed in 2026,"appoint the 7th day of June, 2024",present
+4,kerala-building-tax-act-and-amendments.pdf,21,Enacted short title and number,"ACT 11 OF 2024\s+THE KERALA BUILDING TAX \(AMENDMENT\) ACT, 2023",present
+4,kerala-building-tax-commencement-2026.pdf,2,Notice's explanatory note,"Kerala Building Tax \(Amendment\) Act, 2024",present
+5,kerala-building-tax-act-and-amendments.pdf,2,Principal deemed start,"deemed to have come into force on the 1st day of April, 1973",present
+5,kerala-building-tax-act-and-amendments.pdf,21,Amendment's appointment wording,"such date as the Government may, by notification in the Gazette, appoint",present
+6,kerala-building-tax-act-and-amendments.pdf,21,English aggregate-area wording,the aggregate plinth area in respect of the flats,present
+6,kerala-building-tax-act-and-amendments.pdf,26,Malayalam retained-area clause,"ഏറവും.{0,85}വിസ്തീര്",present
+7,kerala-building-tax-act-and-amendments.pdf,22,English annual wording,additional tax annually at the rate specified,present
+7,kerala-building-tax-act-and-amendments.pdf,26,Malayalam charge and threshold,"278\.7.{0,340}II",present
+7,kerala-building-tax-act-and-amendments.pdf,6,Separate advance-payment date,paid in advance on or before the 31st day of March,present
+8,kerala-building-tax-act-and-amendments.pdf,3,Older joint-construction condition,cost of construction of the building was met by all such persons jointly,present
+8,kerala-building-tax-act-and-amendments.pdf,21,Replacement ownership condition,"owned by different persons.{0,230}deemed to be a separate building",present
+9,kerala-building-tax-bill-2023.pdf,3,Draft threshold,above 278\.7 square metres,present
+9,kerala-building-tax-act-and-amendments.pdf,22,Enacted threshold wording,plinth area of and above 278\.7 square metres,present
+10,kerala-building-tax-act-and-amendments.pdf,22,Completion boundary,"completed on or after the 1st day of April,\s*1999",present
+11,kerala-building-tax-act-and-amendments.pdf,6,Rate in the older text reproduced by PRS,luxury tax of two thousand rupees annually,present
+11,kerala-building-tax-act-and-amendments.pdf,22,Rate reference in Act 11 of 2024,at the rate specified in the Schedule II,present
+12,kerala-building-tax-act-and-amendments.pdf,6,Earlier plan and verification,"plan approved by the local authority.{0,130}verified by the assessing authority",present
+12,kerala-building-tax-act-and-amendments.pdf,22,Replacement record types,as may be specified in the software/occupancy certificate/tax assessment details,present
+13,kerala-building-tax-act-and-amendments.pdf,6,Older determination proviso,"garage.{0,165}shall not be taken into account",present
+13,kerala-building-tax-act-and-amendments.pdf,22,Complete section 6 substitution,"approved by Local Self Government Institutions.{0,80}6\. Amendment of section 13",present
+13,kerala-building-tax-act-and-amendments.pdf,5,Section 5 separate exclusion,shall not be added on the plinth area of that building,present
+14,kerala-building-tax-act-and-amendments.pdf,21,Retained flat charge and later-sale reassessment,"building tax and additional tax.{0,520}additional tax only",present
+15,kerala-building-tax-act-and-amendments.pdf,22,Connected and separate cases,"interconnected with each other.{0,550}assessed separately",present
+16,kerala-building-tax-act-and-amendments.pdf,9,Earlier own-motion and party clocks,"more than three months previously.{0,240}expiry of thirty days",present
+16,kerala-building-tax-act-and-amendments.pdf,22,Substituted own-motion window,passed more than one year previously,present
+17,kerala-building-tax-act-and-amendments.pdf,7,Appeal prepayment language,no such appeal shall lie unless the building tax has been paid,present
+17,kerala-building-tax-act-and-amendments.pdf,10,Party revision prepayment,unless fifty per cent of the building tax has been paid,present
+18,kerala-building-tax-act-and-amendments.pdf,10,Government revision source and deadline,"District Collector suo motu under section 13.{0,410}expiry of sixty days",present
+19,kerala-building-tax-act-and-amendments.pdf,10,Rectification period and hearing,"within three years.{0,1200}reasonable opportunity of being heard",present
+19,kerala-building-tax-act-and-amendments.pdf,22,Revision amendment,Amendment of section 13,present
+20,kerala-building-tax-act-and-amendments.pdf,12,Old declarations and IPC reference,"section 7 or sub-section \(2\) of section 11.{0,330}section 177",present
+20,kerala-building-tax-act-and-amendments.pdf,23,New returned-info condition and fine,"return under section 7 or amended return under section 8.{0,175}fifty per cent",present
+21,kerala-building-tax-act-and-amendments.pdf,12,Prosecution clause addresses,offence under section 21 or section 23,present
+21,kerala-building-tax-act-and-amendments.pdf,23,Replacement section 21,fifty per cent of the building tax shall be levied as fine,present
+22,kerala-building-tax-act-and-amendments.pdf,12,Two referenced provisions,offence under section 21 or section 23,present
+22,kerala-building-tax-act-and-amendments.pdf,13,Exception to compounding,compound any such offence other than an offence under section 23,present
+23,kerala-building-tax-act-and-amendments.pdf,12,Late return and daily cap,five rupees for every day during which the default continues,present
+23,kerala-building-tax-act-and-amendments.pdf,23,False-return amount,fifty per cent of the building tax,present
+24,kerala-building-tax-act-and-amendments.pdf,11,Instalment payment,paid in such number of instalments,present
+24,kerala-building-tax-act-and-amendments.pdf,11,Certificate or number and entire payment,"Issue of completion certificate.{0,220}entire amount of building tax",present
+25,kerala-building-tax-act-and-amendments.pdf,5,Retained Board of Revenue wording,instructions and directions of the Board of Revenue,present
+25,kerala-board-of-revenue-abolition-1997.pdf,3,Abolition and transfer provision,The Board of Revenue shall stand abolished,present
+25,kerala-board-of-revenue-abolition-1997.pdf,4,Reading the old Board references,appropriate authority specified in the notification,present
+26,kerala-board-of-revenue-abolition-1997.pdf,4,Continuing order name,"shall.{0,75}be called.{0,30}Revenue",present
+26,kerala-board-of-revenue-abolition-1997.pdf,5,Duration of the continuing orders,"Standing Orders.{0,130}altered, amended or rescinded",present
+26,kerala-board-of-revenue-abolition-1997.pdf,6,Pending proceedings transferred,"pending before the Board of Revenue.{0,230}shall be transferred",present
+27,kerala-repealing-saving-2022.pdf,3,Repeal of certain enactments,Repeal of certain enactments,present
+27,kerala-repealing-saving-2022.pdf,4,Early schedule and instrument class,Travancore Acts,present
+27,kerala-repealing-saving-2022.pdf,9,Last printed ordinal,\b103\s+104\s+105\b,present
+28,kerala-repealing-saving-2024.pdf,4,Separate heading and first row,Amendment Acts\s+1 2008 25,present
+28,kerala-repealing-saving-2024.pdf,8,Last row,110 2020 3 The Kerala Municipality,present
+29,kerala-repealing-saving-2026-gazette.pdf,6,Five enacted repeal rows,"1 2009 29.{0,590}5 2018 29",present
+30,kerala-repealing-saving-bill-2026.pdf,4,Objects and reasons on 218 and five,"repeal 218 Acts.{0,610}five Amendment Acts",present
+30,kerala-repealing-saving-2022.pdf,9,2022 last entry,\b105\b,present
+30,kerala-repealing-saving-2024.pdf,8,2024 last entry,110 2020 3,present
+30,kerala-repealing-saving-2026-gazette.pdf,6,2026 last entry,5 2018 29,present
+31,kerala-repealing-saving-bill-2026.pdf,3,Proposed schedule,"1 2009 29.{0,590}5 2018 29",present
+31,kerala-repealing-saving-2026-gazette.pdf,6,Enacted schedule,"1 2009 29.{0,590}5 2018 29",present
+32,kerala-repealing-saving-2026-gazette.pdf,5,Incorporation and non-revival wording,"incorporated or referred to.{0,1640}revive or restore",present
+32,kerala-repealing-saving-2026-gazette.pdf,6,General Clauses Act cross-reference,section 4 of the Kerala Interpretation and General Clauses,present
+33,kerala-land-conservancy-amendment-2009.pdf,1,2009 Gazette date,7th October 2009,present
+33,kerala-land-conservancy-amendment-2009.pdf,2,Stated prior commencement,"come into force on the 8th day of November, 2008",present
+33,kerala-land-conservancy-amendment-2009.pdf,4,Ordinance addressed by the 2009 Act,"Ordinance,\s*2009 \(18 of 2009\) is hereby repealed",present
+33,kerala-repealing-saving-2026-gazette.pdf,6,2009 Act listed in 2026,1 2009 29 The Kerala Land Conservancy,present
+34,kerala-land-conservancy-amendment-2009.pdf,2,Printed principal title and number,"Land Conservancy Act, 1957 \(8 of 1958\)",present
+34,kerala-repealing-saving-2026-gazette.pdf,6,Printed schedule entry,1 2009 29 The Kerala Land Conservancy,present
+35,kerala-paddy-wetland-principal-2008.pdf,2,Principal Act identifier,ACT 28 OF 2008\s+THE KERALA CONSERVATION,present
+35,kerala-repealing-saving-2026-gazette.pdf,6,Amendment identifier on the schedule,5 2018 29 The Kerala Conservation,present
+36,kerala-repealing-saving-bill-2026.pdf,1,Secretariat's Bill publication and date,"REPEALING AND SAVING BILL, 2026.{0,250}rule 69\(5\)",present
+36,kerala-repealing-saving-2026-gazette.pdf,5,Enacted at-once provision,It shall come into force at once,present
+37,kerala-electricity-duty-1963.pdf,3,Earlier duty amount and threshold,"6 naye Paise per unit.{0,100}12 naye Paise per unit",present
+37,kerala-finance-2024.pdf,9,Express substitution to ten paise,"6 Naye Paise.{0,95}10 paise",present
+38,kerala-fiscal-responsibility-act-and-amendments.pdf,19,Earlier final-year target,2024-2025 respectively and reducing it to 3 per cent in 2025-2026,present
+38,kerala-fiscal-responsibility-bill-2026.pdf,1,Date of Bill publication,29th November 2026,present
+38,kerala-fiscal-responsibility-bill-2026.pdf,2,Deeming date and revised year bounds,"1st day of April, 2021.{0,530}ending on 31st March, 2026",present
+39,kerala-fiscal-responsibility-act-and-amendments.pdf,20,Earlier power-sector interval,performance in power sector during 2021-2022 to 2024-2025,present
+39,kerala-fiscal-responsibility-bill-2026.pdf,2,Separate proposed borrowing components,"financial year 2021-2022.{0,230}power sector during 2021-2022 to 2025-2026",present

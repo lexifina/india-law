@@ -1,0 +1,5 @@
+example,ownership_percent,consumption_percent,meets_collective_thresholds
+1,30,70,True
+2,30,51,True
+3,50,97,True
+4,32,70,True

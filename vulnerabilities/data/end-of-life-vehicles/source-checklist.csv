@@ -1,0 +1,115 @@
+finding,document,pdf_page,label,pattern,expect
+1,end-of-life-vehicles-rules-2025.pdf,30,Non-transport table,"2032-33 Minimum 13%.{0,110}2023-34 Minimum 13%.{0,110}2034-35",present
+1,end-of-life-vehicles-rules-2025.pdf,31,Transport table,"2032-33 Min 13%.{0,105}2023-34 Min 13%.{0,105}2034-35",present
+1,end-of-life-vehicles-draft-2026-03-27.pdf,16,Draft repeats the non-transport label,2023-34 Minimum 13% of the steel,present
+1,end-of-life-vehicles-amendment-2026-11-20.pdf,3,Enacted amendment scope,"rule 9, in sub-rule \(2\)",present
+1,end-of-life-vehicles-draft-2026-03-27.pdf,17,Draft repeats the transport label,2023-34 Min(?:imum)?\.?\s+13% of the steel,present
+2,end-of-life-vehicles-rules-2025.pdf,30,Enacted incomplete base,2031-32 Minimum 13% of the steel used in vehicles in 2011-\s*2032-33,present
+2,end-of-life-vehicles-draft-2026-03-27.pdf,16,Draft base ends in 12,2031-32 Minimum 13% of the steel used in vehicles in 2011-12,present
+2,end-of-life-vehicles-amendment-2026-11-20.pdf,3,November amendment without a schedule substitution,"in rule 9, in sub-rule \(2\)",present
+3,end-of-life-vehicles-rules-2025.pdf,30,Non-transport first row,2025-26 Minimum 8% of the steel used in vehicles in 2005-06,present
+3,end-of-life-vehicles-rules-2025.pdf,31,Transport first row,2025-26 Min 8% of the steel used in vehicles in 2010-11,present
+4,end-of-life-vehicles-rules-2025.pdf,30,Non-transport carry-forward note,"30% of the Extended Producer Responsibility targets.{0,85}subsequent four years",present
+4,end-of-life-vehicles-rules-2025.pdf,31,Transport carry-forward note,"30% of the Extended Producer Responsibility targets.{0,85}subsequent four years",present
+5,end-of-life-vehicles-rules-2025.pdf,30,Schedule paragraph 7,"non-availability of Extended Producer Responsibility certificates.{0,120}responsibility of collection as well",present
+6,end-of-life-vehicles-rules-2025.pdf,23,Current declaration and prior return dates,"30th June for the previous financial year.{0,630}30th April of the same year",present
+6,end-of-life-vehicles-amendment-2026-11-20.pdf,3,Final changes concern rules 4(6) and 9(2),"in rule 4, in sub-rule \(6\)",present
+7,end-of-life-vehicles-rules-2025.pdf,21,2025 commencement,"come into force from 1st day of April,\s*2025",present
+7,end-of-life-vehicles-rules-2025.pdf,23,Online return by June,furnish annual returns in Form 1 on centralised online portal to Central Board by 30th June,present
+7,end-of-life-vehicles-rules-2025.pdf,29,Portal window from publication,establish a centralised online portal within six months of publication,present
+8,end-of-life-vehicles-rules-2025.pdf,25,Rule 8(3) quarterly date,by 30th day of the next month of the previous quarter,present
+9,end-of-life-vehicles-rules-2025.pdf,33,Form 3 heading and count period,"QUARTERLY RETURNS.{0,820}received and scrapped during the financial year",present
+9,end-of-life-vehicles-rules-2025.pdf,25,Quarterly statutory return,shall file quarterly returns,present
+10,end-of-life-vehicles-rules-2025.pdf,28,State report date,submit an annual report to Central Board by 30th August,present
+10,end-of-life-vehicles-rules-2025.pdf,27,Central report and publication clocks,"within a period of sixty days from the receipt.{0,1600}through the centralised online portal by 31st August",present
+11,end-of-life-vehicles-rules-2025.pdf,21,Count and institutional branch,"more than one hundred vehicles.{0,105}State transport undertakings",present
+11,end-of-life-vehicles-rules-2025.pdf,24,Bulk registration and annual return,"A bulk consumer must obtain registration.{0,265}annual return in Form 2",present
+12,end-of-life-vehicles-rules-2025.pdf,21,Included and excluded categories,"includes an electric vehicle.{0,180}agricultural tractor.{0,135}power tiller",present
+12,vehicle-scrapping-facility-rules-2021.pdf,21,Separate facility-rule scope,all categories of vehicles and their last registered owners,present
+13,end-of-life-vehicles-rules-2025.pdf,24,Deposit and possession clauses,"one hundred and eighty days from the date the vehicle becomes.{0,180}beyond the period specified",present
+14,end-of-life-vehicles-rules-2025.pdf,33,Form 2 age and condition fields,"completed age of ten years in case of diesel and fifteen years.{0,190}Number of unfit or End-of-Life vehicles",present
+14,end-of-life-vehicles-rules-2025.pdf,24,Rule 5(2) status trigger,When a vehicle becomes an End-of-Life vehicle,present
+15,end-of-life-vehicles-rules-2025.pdf,21,Separate streams in rule 2,"waste batteries covered under.{0,380}E-waste as covered",present
+15,end-of-life-vehicles-rules-2025.pdf,29,"Steel, battery, tyre and oil treatment","scrapping of End-of-Life vehicles means scrapping of steel.{0,420}waste tyres and used oil",present
+16,end-of-life-vehicles-rules-2025.pdf,35,Form 5 item 10,"Hazardous Wastes \(Management and Handling\) Rules,\s*2016",present
+16,end-of-life-vehicles-rules-2025.pdf,22,Definitional instrument,"Hazardous and Other Wastes \(Management and Transboundary Movement\) Rules,\s*2016",present
+17,end-of-life-vehicles-rules-2025.pdf,26,Rule 10 registration forms and 15 days,Form 7 and Form 8 within fifteen days,present
+17,end-of-life-vehicles-rules-2025.pdf,27,Producer deeming,deemed to have been done if not objected to by the Central Board within fifteen days,present
+17,end-of-life-vehicles-rules-2025.pdf,28,State-level deeming,deemed to be have done if not objected by the State Board within fifteen days,present
+18,end-of-life-vehicles-rules-2025.pdf,26,Environmental appeals,"within forty-five days of such suspension or cancellation.{0,530}forty-five days from the date of its receipt",present
+18,vehicle-scrapping-facility-rules-2021.pdf,28,Facility appeals,"within thirty days of the date of receipt.{0,540}thirty working days",present
+19,end-of-life-vehicles-rules-2025.pdf,28,Causal harm and hearing,"thereby causing loss, damage or injury to environment or public health.{0,280}without giving",present
+20,end-of-life-vehicles-rules-2025.pdf,28,Authority and refund schedule,"imposed by the Central Board in respect of obligations of producer.{0,720}within three years,\s*40%",present
+21,end-of-life-vehicles-rules-2025.pdf,27,Printed floor and ceiling,"one hundred percent\. and thirty per cent\., respectively of the Environmental Compensation",present
+22,end-of-life-vehicles-rules-2025.pdf,26,Environmental certificate term,valid for a period of five years,present
+22,vehicle-scrapping-facility-amendment-2022.pdf,14,Former deposit validity,two years from the date of issuance,present
+22,vehicle-scrapping-facility-amendment-2024.pdf,3,Three-year substitution,for the words .two years. the words .three years. shall be substituted,present
+23,end-of-life-vehicles-rules-2025.pdf,26,Producer credit transfer bar,purchased by the producer is not transferrable to any other producer,present
+23,vehicle-scrapping-facility-amendment-2024.pdf,4,Ordinary Deposit Certificate trading rule,Certificate of Deposit shall be electronically tradeable,present
+24,end-of-life-vehicles-rules-2025.pdf,26,Purchase ceiling and priority,limited to its Extended Producer Responsibility obligation of current year plus any leftover obligation of preceding years,present
+25,end-of-life-vehicles-rules-2025.pdf,25,Steel formula and accounting proviso,"certificate \(in kg\) = weight of the steel scrap generated.{0,305}subject to the accounting",present
+26,end-of-life-vehicles-rules-2025.pdf,25,Previously eligible wording,or other steel scrap materials related to automobile sector processed at Registered Vehicle Scrapping Facility,present
+26,end-of-life-vehicles-amendment-2026-11-20.pdf,3,Operative omission,words .or other steel scrap materials related to automobile sector processed at Registered Vehicle Scrapping Facility. shall be omitted,present
+26,end-of-life-vehicles-rules-2025.pdf,32,Form 1 item 7(b) names other automotive scrap,b\.\s*Weight of steel from End-of-Life vehicles/\s*other steel scrap materials related to automobile sector,present
+26,end-of-life-vehicles-amendment-2026-11-20.pdf,3,Final amendment supplies no Form 1 replacement,\bForm\s*[-–]?\s*1\b,absent
+27,end-of-life-vehicles-rules-2025.pdf,24,Former cessation wording,In case the producer stops its operations,present
+27,end-of-life-vehicles-amendment-2026-11-20.pdf,3,Permanent cessation proviso,"only upon permanent cessation of operations by the producers.{0,70}continue to operate",present
+28,end-of-life-vehicles-amendment-2026-11-20.pdf,3,History and determination wording,"preceding fifteen years for transport vehicles or twenty years.{0,640}as on the date of cessation of operations",present
+29,end-of-life-vehicles-draft-2026-03-27.pdf,14,March declaration proposal,"June,\s*2026, on Extended Producer Responsibility portal in the format as given in Form 9",present
+29,end-of-life-vehicles-draft-2026-03-27.pdf,23,Proposed Form 9,"After Form 8 of the said rules.{0,145}FORM 9",present
+29,end-of-life-vehicles-amendment-2026-11-20.pdf,1,Electronic Gazette marker,CG-DL-E-24112026-278144,present
+29,end-of-life-vehicles-amendment-2026-11-20.pdf,3,Final changes,"New Delhi, the 20th November,\s*2026.{0,3950}In the said rules, in rule 9",present
+30,end-of-life-vehicles-draft-2026-03-27.pdf,15,Draft rule 9A and 10% table,"9A\. Use of recycled content.{0,970}All Vehicles 10 10 10 10",present
+30,end-of-life-vehicles-amendment-2026-11-20.pdf,3,Enacted change to rule 9(2),"3\. In the said rules, in rule 9, in sub-rule \(2\)",present
+31,end-of-life-vehicles-draft-2026-03-27.pdf,15,Draft insurer and regulator rules,"8A\. Responsibilities of insurance.{0,1000}8B\. Responsibilities of Insurance Regulatory",present
+31,end-of-life-vehicles-amendment-2026-11-20.pdf,3,Final Gazette instruction list,"2\. In the Environment Protection \(End-of-Life Vehicles\) Rules.{0,1500}3\. In the said rules",present
+32,end-of-life-vehicles-rules-2025.pdf,30,Principal continuing rate,2039-40 and onwards Minimum 18%,present
+32,end-of-life-vehicles-draft-2026-03-27.pdf,16,Proposed 2045–46 rate,2045-46 Minimum 50%,present
+32,end-of-life-vehicles-amendment-2026-11-20.pdf,3,November changes,"in rule 9, in sub-rule \(2\)",present
+33,vehicle-scrapping-facility-rules-2021.pdf,23,Operating approval Form 1 and 60 days,"Form-1, addressed to the Registration Authority.{0,760}within a period of sixty days",present
+33,end-of-life-vehicles-rules-2025.pdf,26,Environmental Form 5 and 15 days,"shall make an application in Form 5.{0,295}within fifteen days",present
+34,vehicle-scrapping-facility-rules-2021.pdf,24,Operating term,"valid for an initial period of ten years.{0,100}renewable for another ten years",present
+34,end-of-life-vehicles-rules-2025.pdf,26,Environmental certificate term,shall be valid until it is suspended or cancelled,present
+35,vehicle-scrapping-facility-amendment-2022.pdf,13,Receipt in clause (viii),"\(viii\).{0,460}obtain a receipt",present
+35,vehicle-scrapping-facility-draft-2024.pdf,3,Draft (viii) instruction,"Clause \(viii\) of sub-rule \(1\) of rule \(10\).{0,85}obtain a receipt",present
+35,vehicle-scrapping-facility-amendment-2024.pdf,3,Enacted (vii) instruction,"in clause \(vii\) of sub-rule \(1\), after the words .obtain a receipt",present
+36,vehicle-scrapping-facility-rules-2021.pdf,28,Existing Form 3 reference,mass flow statement as maintained in Form-3,present
+36,vehicle-scrapping-facility-rules-2021.pdf,34,Form 3 mass-flow heading,"FORM-3.{0,590}MASS FLOW KGS",present
+36,vehicle-scrapping-facility-draft-2024.pdf,3,Draft names Form 3,mass flow statement as maintained in Form-3,present
+36,vehicle-scrapping-facility-amendment-2024.pdf,4,Final leaves the number blank,mass flow statement as maintained in Form- by,present
+37,vehicle-scrapping-facility-rules-2021.pdf,24,Original bar,\(5\) The registration issued under this rule shall not be transferable,present
+37,vehicle-scrapping-facility-amendment-2022.pdf,13,2022 addition to (5),"under this rule.{0,110}and rule 6",present
+37,vehicle-scrapping-facility-amendment-2024.pdf,3,Omission,"sub rule \(5\) of rule 7 of the said rules, shall be omitted",present
+38,vehicle-scrapping-facility-rules-2021.pdf,23,Former after-commencement undertaking,consent to operate from State Pollution Control Board within a period of six months from commencement,present
+38,vehicle-scrapping-facility-amendment-2024.pdf,3,Revised consent timing and establishment approval,"approval for consent to establish.{0,450}at least 60 days prior",present
+39,vehicle-scrapping-facility-draft-2025.pdf,2,Proposed recycler inclusion,"including recyclers for ship breaking and recycling, plastic recycling and others",present
+39,vehicle-scrapping-facility-amendment-2025.pdf,2,Enacted recycler inclusion,"including recyclers for ship breaking and recycling, plastic recycling and others",present
+39,vehicle-scrapping-lok-sabha-answer-2026.pdf,4,Separate facility grant,after receiving a Registration Certificate from the respective State/UT Government,present
+40,vehicle-scrapping-facility-amendment-2024.pdf,4,Government and enforcement carve-outs,"no incentives on Certificate of Deposit.{0,220}shall not be electronically tradeable",present
+41,cmvr-deposit-tax-concession-2021.pdf,3,Ordinary cap and duration,"upto twenty five per cent.{0,440}after fifteen years",present
+41,cmvr-deposit-tax-amendment-2025.pdf,3,Later 50% clause,up to fifty per cent,present
+41,vehicle-scrapping-lok-sabha-answer-2026.pdf,3,Parliamentary description of both routes,up to fifty percent,present
+42,vehicle-scrapping-lok-sabha-answer-2026.pdf,2,MoRTH’s reported February operating figures,"As of 02\.02\.2026, there are 129 RVSFs operational in the country.{0,140}2 operational RVSFs.{0,110}Bengaluru",present
+43,caqm-direction-89-july-amendment-2025.pdf,5,Revised July direction,"in the NCT of Delhi and 5 high vehicle density.{0,160}in the rest of NCR",present
+43,caqm-october-abeyance-pib.html,,Date of Commission meeting,meeting of the full Commission was held on 17\.10\.2025,present
+43,caqm-october-abeyance-pib.html,,October release confirms abeyance of Direction 89,keep implementation of Direction No\. 89 in abeyance until further orders,present
+44,supreme-court-ncr-vehicles-order-2025-12-17.pdf,21,"December order, paragraph 8","BS-IV and later emission versions on the ground that they are 10 years old.{0,115}15 years old",present
+45,supreme-court-ncr-vehicles-order-2026-01-21.pdf,16,Fifteen long-term measures,recommended 15 long,present
+45,supreme-court-ncr-vehicles-order-2026-01-21.pdf,18,Four weeks for plans,Let the needful in this regard be done within 4 weeks,present
+45,supreme-court-ncr-vehicles-order-2026-01-21.pdf,19,October in the separate recommendation,all 126 toll collection points by October 2026,present
+46,supreme-court-ncr-vehicles-order-2026-11-06.pdf,4,November order topic list,"steps taken to prevent the entry and operation of over- age, end-of-life",present
+46,supreme-court-ncr-vehicles-order-2026-11-06.pdf,5,Separate vehicular-emissions listing,"Vehicular Emissions and Pollution.{0,36}23\.11\.2026",present
+47,end-of-life-vehicles-rules-2025.pdf,36,Form 6 foundation documents,"State Transport Undertaking.{0,240}Companies Act,\s*2013,\s*as applicable",present
+47,end-of-life-vehicles-rules-2025.pdf,21,General ownership threshold,more than one hundred vehicles,present
+48,vehicle-scrapping-facility-rules-2021.pdf,28,Original timing wording,31st May \(within two months of completion of financial year\) of that financial year,present
+48,vehicle-scrapping-facility-amendment-2024.pdf,4,Renumbering of the audit clause,"sub-rules \(3\), \(4\), \(5\) and \(6\).{0,110}sub-rules \(2\), \(3\), \(4\) and \(5\)",present
+49,end-of-life-vehicles-rules-2025.pdf,24,Environmental upload reference,"vehicles declared unfit.{0,90}rule 182",present
+49,cmvr-automated-testing-amendment-2024.pdf,9,2024 retest classification,"\(1A\) However, if the vehicle is not tested within 180 days",present
+49,cmvr-automated-testing-amendment-2024.pdf,10,2024 parallel note,\(b\) if The vehicle is not tested within 180 days,present
+49,cmvr-automated-testing-amendment-2026.pdf,11,Omitted retest clause,sub-rule \(1A\) shall be omitted,present
+49,cmvr-automated-testing-amendment-2026.pdf,11,Substituted status note,"for Note \(b\), the following Note shall be substituted",present
+50,cmvr-automated-testing-amendment-2024.pdf,10,Previous start and exceptional extension,"180 days from the last test date.{0,350}under exceptional circumstances",present
+50,cmvr-automated-testing-amendment-2026.pdf,11,New start and exceptional extension,"180 days from the first date of vehicle being declared.{0,470}under exceptional circumstances",present
+51,cmvr-automated-testing-amendment-2026.pdf,8,Renewal Form 38 route,"certificate of fitness, in Form 38 from that authority or authorised testing station",present
+51,cmvr-automated-testing-amendment-2026.pdf,8,New and renewal terms,"new non-transport vehicle fifteen years.{0,120}non-\s*transport vehicles five years",present
+51,cmvr-automated-testing-amendment-2026.pdf,10,New fully built qualification,"new non-transport vehicle sold as fully built vehicle.{0,125}fifteen years",present

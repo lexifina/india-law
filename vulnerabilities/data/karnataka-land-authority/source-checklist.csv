@@ -1,0 +1,109 @@
+finding,document,pdf_page,label,pattern,expect
+KL01,karnataka-d-4926.pdf,16,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-4926.pdf,17,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-4926.pdf,18,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-4926.pdf,19,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-4926.pdf,20,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-4953.pdf,34,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-4953.pdf,35,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-5005.pdf,5,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-5005.pdf,6,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-5213.pdf,33,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-5213.pdf,34,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-5213.pdf,35,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-5213.pdf,37,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-5213.pdf,38,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-5213.pdf,39,The English habitation recital names the Revenue Act with the 1961 year,"under section 38A of the Karnataka Land Revenue Act,?\s*1961",present
+KL01,karnataka-d-6611.pdf,10,Original English notice gives Land Reforms and Act 10 of 1962,"section 38A of the Karnataka Land Reforms Act,?\s*1961 \(Karnataka Act 10 of 1962\)",present
+KL01,land-reforms-indiacode.pdf,44,The parent habitation provision is section 38A,38A\. Grant of certificate of ownership,present
+KL02,karnataka-d-4981.pdf,71,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-6892.pdf,3,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-6941.pdf,1,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-7009.pdf,33,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-7076.pdf,1,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-7314.pdf,8,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-7387.pdf,11,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-7480.pdf,8,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-7687.pdf,5,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-8094.pdf,9,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-8629.pdf,1,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-8839.pdf,1,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-8889.pdf,8,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-8980.pdf,1,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-9033.pdf,1,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-9042.pdf,17,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-9073.pdf,126,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-9156.pdf,1,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-9211.pdf,5,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-9292.pdf,1,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-9310.pdf,14,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-9378.pdf,2,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-9485.pdf,1,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-10332.pdf,1,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL02,karnataka-d-10383.pdf,1,Gazette prints the letter in brackets after 38,under section 38\s*\(A\) of the Karnataka Land Reforms Act,present
+KL03,land-reforms-indiacode.pdf,43,Ordinary dwelling-house application has a fixed 1983 date,"31st day of.*?March, 1983",present
+KL03,land-reforms-indiacode.pdf,44,Unrecorded-habitation application has a notification-relative clock,completion of one year.*?date of notification by the Deputy Commissioner,present
+KL03,land-reforms-indiacode.pdf,44,The 2016 amendment date tests residence,ordinarily residing.*?on the date of commencement of the Karnataka Land Reforms,present
+KL04,land-revenue-indiacode.pdf,35,Separate naming power carries references to renamed areas,may name and alter the name.*?all references in any law or instrument or other document,present
+KL04,karnataka-eo-301.pdf,1,The May Gazette cites section 4(4A),section 4\s*\(4A\) of Karnataka Land Revenue Act,present
+KL04,karnataka-eo-301.pdf,1,May change substitutes Bengaluru South for Ramanagara,Ramanagara.*?Bengaluru South,present
+KL05,land-revenue-indiacode.pdf,35,Section 6 governs prior notification,6\. Procedure.*?Before the publication of any notification under section 4 or 5,present
+KL05,land-revenue-indiacode.pdf,36,Section 6 states the objection requirement,notice of the proposal inviting objections,present
+KL05,karnataka-eo-548.pdf,1,Solur draft identifies section 6,notice is hereby published as required by section 6,present
+KL05,karnataka-eo-670.pdf,1,Final Solur recital identifies section 4 as the publication provision,published as required by Section 4,present
+KL06,karnataka-eo-776.pdf,1,Draft says consideration follows expiry of thirty days,after the expiry of thirty days,present
+KL06,karnataka-eo-9639.pdf,1,Final notice gives public availability as 2 December,made available to the public on 02\.12\.2025,present
+KL06,karnataka-eo-9639.pdf,1,Final notice is dated 31 December,Dated:\s*31-12-2025,present
+KL06,land-revenue-rules-reprint.pdf,8,Rule 4(2) gives a minimum of one month,"specified, and such date shall not be less than one month",present
+KL07,karnataka-eo-776.pdf,2,Draft row 3 is Basasapur,3\. Basasapur,present
+KL07,karnataka-eo-9639.pdf,2,Final row 3 is Basapur,3\. Basapur,present
+KL08,karnataka-d-189.pdf,1,The grant-rule issue has a single printed Gazette identity,No\.\s*189,present
+KL08,karnataka-eo-189.pdf,1,The extraordinary citation has the same issue identity,No\.\s*189,present
+KL08,karnataka-d-301.pdf,1,The copy repeats the same Gazette text,Ramanagara.*?Bengaluru South,present
+KL08,karnataka-eo-301.pdf,1,The copy repeats the same Gazette text,Ramanagara.*?Bengaluru South,present
+KL08,karnataka-d-548.pdf,1,The copy repeats the same Gazette text,68 villages of soluru,present
+KL08,karnataka-eo-548.pdf,1,The copy repeats the same Gazette text,68 villages of soluru,present
+KL08,karnataka-eo-9092.pdf,1,The copy repeats the same Gazette text,68 villages of soluru,present
+KL08,karnataka-d-597.pdf,1,The copy repeats the same Gazette text,DRAFT RULES|following rules further to amend the Karnataka Land Revenue Rules,present
+KL08,karnataka-eo-597.pdf,1,The copy repeats the same Gazette text,DRAFT RULES|following rules further to amend the Karnataka Land Revenue Rules,present
+KL08,karnataka-eo-9154.pdf,1,The copy repeats the same Gazette text,DRAFT RULES|following rules further to amend the Karnataka Land Revenue Rules,present
+KL08,karnataka-d-670.pdf,1,The copy repeats the same Gazette text,68 villages of Soluru Hobli,present
+KL08,karnataka-eo-670.pdf,1,The copy repeats the same Gazette text,68 villages of Soluru Hobli,present
+KL08,karnataka-eo-9294.pdf,1,The copy repeats the same Gazette text,68 villages of Soluru Hobli,present
+KL08,karnataka-d-776.pdf,1,The copy repeats the same Gazette text,the villages of Hosur Siddapur,present
+KL08,karnataka-eo-776.pdf,1,The copy repeats the same Gazette text,the villages of Hosur Siddapur,present
+KL08,karnataka-eo-9483.pdf,1,The copy repeats the same Gazette text,the villages of Hosur Siddapur,present
+KL09,land-revenue-indiacode.pdf,124,"Act 02's short-title clause names the Second Amendment Act, 2022","This Act may be called the Karnataka Land Revenue \(Second Amendment\) Act, 2022",present
+KL09,karnataka-d-9797.pdf,1,Commencement notice uses the different short title,"Karnataka Land Revenue \(Amendment\) Act, 2023 \(Karnataka Act 02 of 2023\)",present
+KL10,karnataka-d-9797.pdf,1,First appointment gives 23 December 2025,"appoints the 23rd December, 2025",present
+KL10,karnataka-d-9797.pdf,2,Second appointment also gives 23 December 2025,"appoints the 23rd December, 2025",present
+KL10,karnataka-d-9797.pdf,1,Gazette date is 21 January 2026,"21, JANUARY, 2026",present
+KL11,land-revenue-indiacode.pdf,143,Act 56 inserts an industrial third proviso,"after the second proviso, the following shall be inserted",present
+KL11,land-revenue-indiacode.pdf,142,Act 56 was first published on 10 September and starts at once,"10th day of September, 2025.*?It shall come into force at once",present
+KL11,land-revenue-act25-gazette.pdf,4,Act 25 substitutes clauses i and ii,for clauses \(i\) and \(ii\).*?shall be substituted,present
+KL11,land-revenue-act25-gazette.pdf,4,Second proviso starts with failure to decide within thirty days,"Provided further that, in case the Deputy Commissioner fails to give his decision",present
+KL11,land-revenue-act25-gazette.pdf,5,Signed Act ends clause ii after the fee language,payment of fee as prescribed under sub-section \(7\).*?By Order,present
+KL12,land-revenue-indiacode.pdf,126,Act 02 omits subsections 3 through 6,"sub-sections \(3\), \(4\), \(5\) and \(6\) shall be omitted",present
+KL12,land-revenue-indiacode.pdf,78,Section 96(1) retains the old clock reference,before the expiry of the period prescribed in sub-section \(5\) of section 95,present
+KL12,land-revenue-amendment-2026.pdf,2,Act 41 targets subsection 4,"section 96,\s*in\s*sub-?\s*section \(4\)",present
+KL13,karnataka-eo-9154.pdf,17,Draft deemed an order issued after thirty days,within thirty days.*?deemed.*?conversion order,present
+KL13,karnataka-eo-9616.pdf,22,Final rule gives provisional approval and automatic demand,deemed to be provisionally approved by Deputy Commissioner and Automatic payment demand,present
+KL13,karnataka-eo-9616.pdf,22,Order follows payment after the demand,citizen makes valid payment within thirty days.*?conversion order,present
+KL14,karnataka-d-9875.pdf,3,Four hectares is the local approval limit,approve or reject such applications for the lands up to four hectares,present
+KL14,karnataka-d-9875.pdf,3,Bengaluru districts and larger other proposals are referred,all such proposals of Deputy Commissioner of Bengaluru Urban District and Bengaluru Rural District and proposals of other districts involving lands exceeding four hectares,present
+KL14,karnataka-eo-9740.pdf,1,Earlier proposal is described as draft rules,DRAFT RULES,present
+KL15,land-revenue-amendment-2026.pdf,2,The amendment identifies the removed section 95(5) limb,before the expiry of the period prescribed in sub-section \(5\) of section 95,present
+KL15,land-revenue-amendment-2026.pdf,3,The replacement omits a separator before contravention,prescribed officer in contravention of an order passed or of a condition imposed,present
+KL16,land-revenue-amendment-2026.pdf,3,English refers to an officer or a group of officers,"assign by an order, any officer or a group of officers subordinate to it",present
+KL16,land-revenue-amendment-2026.pdf,6,Section 195 appears on the authoritative Kannada page,195,present
+KL17,karnataka-eo-11270.pdf,4,On-cutoff rural B Khata and strictly earlier no-khata registered deed,on or before 07\.04\.2025.*?registered deed prior to 07\.04\.2025,present
+KL17,karnataka-eo-11270.pdf,4,On-cutoff urban B Khata and strictly earlier existence,issued on or before 10\.09\.2024.*?existence prior to 10\.09\.2024,present
+KL18,karnataka-eo-11270.pdf,3,Officer order starts from Gazette publication,shall come into force.*?date of.*?publication in the Official Gazette,present
+KL18,karnataka-eo-11270.pdf,4,Area and end-date limits,"does not exceed 1,000 square meters.*?31\.12\.2027",present
+KL18,officers-kannada-edition-2026.pdf,39,Later Kannada printing refers to section 96(4),96\(4\),present
+KL18,officers-kannada-edition-2026.pdf,42,Kannada printing retains the end date,31\.12\.2027,present
+KL19,land-revenue-indiacode.pdf,144,Section 192-A table proviso requires regularisation by formulated scheme,regularized by the Government by formulating a special scheme,present
+KL19,land-revenue-amendment-2026.pdf,3,Act 41 adds a procedural rulemaking head for prosecuting offences,\(pp\) Prescribing powers and procedures for identification and prosecution,present
+KL20,land-grabbing-act-2011.pdf,2,Short title and Act number are distinct,38 OF 2014|38 of 2014,present
+KL20,karnataka-eo-10028.pdf,1,Appointment rules name the Act 38 identifier and section 18,sub-section \(1\) of section 18.*?Karnataka Act No\. 38 of 2014,present
+KL20,karnataka-eo-10028.pdf,2,Final rules take effect from publication,shall come into force from the date of their final publication,present

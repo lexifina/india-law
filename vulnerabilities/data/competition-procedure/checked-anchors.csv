@@ -1,0 +1,70 @@
+finding,document,pdf_page,label,presence
+1,act-consolidated.pdf,15,original standstill,present
+1,act-consolidated.pdf,15,order as second trigger,present
+1,amendment-act.pdf,11,deeming without an order,present
+2,general-faq.html,,former cap,present
+2,amendment-act.pdf,5,amended standstill cap,present
+2,amendment-act.pdf,12,amended review cap,present
+2,combinations-commencement.pdf,2,appointed date,present
+2,combinations.pdf,34,savings for earlier notices,present
+3,general-faq.html,,working-day phase one clock,present
+3,amendment-act.pdf,10,statutory phase one clock,present
+3,combinations.pdf,31,successor regulation 19,present
+4,general-faq.html,,former show-cause reply time,present
+4,amendment-act.pdf,10,new show-cause reply time,present
+4,amendment-act.pdf,10,later objections statement reply time,present
+5,general-faq.html,,former public form,present
+5,general-faq.html,,former objection period,present
+5,combinations.pdf,32,new publication form,present
+5,combinations.pdf,32,new publication period,present
+5,amendment-act.pdf,10,new objection period,present
+6,combinations.pdf,44,public form's printed locator,present
+6,combinations.pdf,37,Form I summary,present
+6,combinations.pdf,43,Form II summary,present
+6,filing-form-iii.pdf,1,downloadable public form's locator,present
+7,combinations.pdf,31,working days measured from acknowledgement,present
+8,amendment-act.pdf,6,statutory stock exchange instrument scope,present
+8,amendment-act.pdf,7,convertible instrument scope,present
+8,act-consolidated.pdf,8,definition extends to securities entitling holder to voting shares,present
+8,combinations.pdf,27,prescribed first-share trigger,present
+9,advocacy-2026.pdf,59,public minimum-value explanation,present
+9,amendment-act.pdf,4,deal-value amount,present
+9,amendment-act.pdf,4,specific scope of de minimis override,present
+9,minimum-value.pdf,2,prescribed thresholds,present
+10,general-faq.html,,former fee amounts,present
+10,combinations.pdf,29,current first-form fee,present
+10,combinations.pdf,29,current second-form fee,present
+11,filing-notes-i.pdf,14,minimum in notes,present
+11,combinations.pdf,29,maximum in rule,present
+12,general-faq.html,,former withdrawal credit period,present
+12,combinations.pdf,31,withdrawal credit period in force,present
+13,filing-notes-intro.pdf,1,former ordinary notice period,present
+13,amendment-act.pdf,5,notice before consummation,present
+13,regulation-of-combination.html,,current ordinary notice explanation,present
+13,filing-forms.html,,forms page still offers introductory notes,present
+14,filing-procedure.html,,confidentiality locator in guidance,present
+14,combinations.pdf,28,current confidentiality locator,present
+14,combinations.pdf,34,new subject at regulation 30,present
+15,settlement.pdf,14,earlier confidentiality and inspection locators,present
+15,settlement.pdf,15,earlier confidentiality locator,present
+15,general-regulations.pdf,47,replacement confidentiality locator,present
+15,general-regulations.pdf,50,replacement inspection locator,present
+15,general-regulations.pdf,56,replacement fees locator,present
+15,general-regulations.pdf,57,references deemed to point to corresponding provisions,present
+15,commitment-amendment-2026.pdf,4,updated commitment counterparts,present
+16,commitment.pdf,8,investigation receipt cutoff,present
+16,commitment-amendment-2026.pdf,4,amended filing period,present
+16,commitment-amendment-2026.pdf,4,cure period on refiling,present
+16,commitment-amendment-2026.pdf,4,original fee credited,present
+17,commitment.pdf,9,resumption in original main clause,present
+17,commitment-amendment-2026.pdf,4,new review period,present
+17,commitment-amendment-2026.pdf,4,resumption after the exclusion,present
+18,general-faq.html,,FAQ cites the earlier notice,present
+18,rural-bank-2017.pdf,2,earlier five-year term,present
+18,rural-bank-2023.pdf,1,later publication date,present
+18,rural-bank-2023.pdf,1,later five-year term,present
+18,advocacy-2026.pdf,59,current notice in the advocacy booklet,present
+19,general-faq.html,,former turnover financial-year reference,present
+19,amendment-act.pdf,4,current turnover financial-year reference,present
+19,advocacy-2026.pdf,58,current turnover financial-year guidance,present
+18,general-faq.html,,later notice absent from general FAQ,absent

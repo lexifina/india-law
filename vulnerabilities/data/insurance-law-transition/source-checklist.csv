@@ -1,0 +1,65 @@
+finding,document,pdf_page,label,pattern,expect
+1,insurance-amendment-2025.pdf,1,enacted Gazette identifier,CG-DL-E-21122025-268698,present
+1,insurance-bill-bundle-2025.pdf,1,earlier bill collection identifier,PART II — Section 2,present
+1,insurance-amendment-2025.pdf,6,amended aggregate foreign capital ceiling,up to one hundred per cent,present
+1,commencement-february-2026.pdf,2,February commencement with exception,"5th day of February, 2026[\s\S]{0,100}except section 25",present
+1,dpiit-press-note-2026.pdf,4,policy date tied to FEMA,take effect from the date of FEMA notification,present
+1,fema-nondi-amendment-2021.pdf,3,former FEMA ceiling,74%,present
+1,fema-nondi-amendment-2026.pdf,1,May publication identifier,CG-DL-E-02052026-272206,present
+1,fema-nondi-amendment-2026.pdf,5,new company and LIC cap rows,Insurance Company 100% Automatic F\.8\.2 Life Insurance Corporation of India 20%,present
+2,fema-nondi-amendment-2021.pdf,3,former director majority,a majority of its directors,present
+2,fema-nondi-amendment-2021.pdf,3,former manager majority,a majority of its Key Management Persons,present
+2,foreign-investment-amendment-2025.pdf,3,December senior-officer test,at least one amongst the Chief Executive Officer,present
+2,fema-nondi-amendment-2026.pdf,5,May senior-officer test,at least one among the Chairperson,present
+3,insurance-amendment-2025.pdf,6,new statutory net owned funds threshold,than one thousand crore rupees,present
+3,foreign-reinsurer-regulations-2024.pdf,20,regulatory funds floor,"not be less than[\s\S]{0,52}five thousand crore",present
+3,registration-master-circular-2026.pdf,1,new registration circular excludes branches,excluding Foreign Reinsurer.s Branches,present
+4,foreign-reinsurer-regulations-2024.pdf,22,strict R2 threshold,above rupees five thousand crore,present
+4,foreign-reinsurer-regulations-2024.pdf,22,R2 affidavit cites section six,requirements of section 6\(2\),present
+5,insurance-amendment-2025.pdf,6,new statutory transferor threshold,the words .five per cent\.. shall be substituted,present
+5,registration-regulations-2024.pdf,41,older regulatory transferor threshold,exceeds one percent,present
+5,registration-amendment-2026.pdf,23,amended regulatory transferor threshold,severally exceeds five percent,present
+5,registration-amendment-2026.pdf,1,revised regulations Gazette identifier,CG-TL-E-31072026-275002,present
+6,registration-regulations-2024.pdf,41,subsequent transfer compares total capital,paid-up equity capital of the insurer exceeds 1%,present
+6,registration-amendment-2026.pdf,23,new clause tests nominal value,nominal value of shares intended to be transferred,present
+7,insurance-act-older-court-copy.pdf,38,former management anniversary tied to 1950 Act,"expiry of one year from the commencement of the Insurance \(Amendment\) Act, 1950",present
+7,insurance-amendment-2025.pdf,12,replacement management date tied to 2025 Act,expiry of one year from the date of commencement of the Sabka Bima Sabki Raksha,present
+8,insurance-amendment-2025.pdf,12,investment sections omitted,"27A, 27B, 27C and 27D of the principal Act shall be omitted",present
+8,actuarial-investment-regulations-2024.pdf,310,Form 6 listed under former income asset address,Form 6 Certificate under Sec 27A \(5\),present
+8,actuarial-investment-regulations-2024.pdf,336,original Form 6 heading,Certificate under Section 27A \(5\),present
+8,actuarial-investment-july-2026.pdf,96,updated Form 6 address,proviso to Section 27\(2\),present
+9,adjudicator-rules-2016.pdf,3,previous rule addresses,sub-sections \(8\) and \(9\) of section 42D,present
+9,insurance-amendment-2025.pdf,16,reused section 42D subsection 8,duplicate certificate of registration,present
+9,insurance-amendment-2025.pdf,19,new intermediary penalty address,section 105B and section 105BA,present
+9,adjudicator-amendment-2026.pdf,3,new penalty address in procedural rule,or section 105BA,present
+10,adjudicator-rules-2016.pdf,4,old evidence statute in rule,"Evidence Act, 1872",present
+10,evidence-act-2023.pdf,45,repeal of evidence statute,"Indian Evidence Act, 1872 is hereby repealed",present
+10,evidence-commencement-2024.pdf,2,evidence statute commencement,"1st day of July, 2024",present
+10,adjudicator-amendment-2026.pdf,3,evidence statute replacement citation,"Bharatiya Sakshya Adhiniyam, 2023",present
+11,intermediaries-amendment-2026.pdf,82,fee linked to the suspension schedule,time period specified in Schedule VI,present
+11,intermediaries-amendment-2026.pdf,83,fee linked to the cure schedule,pays the annual fee specified in Schedule VIII,present
+11,intermediaries-amendment-2026.pdf,83,new annual fee schedule,Schedule VIII \[See Regulation 5\.1 and 6\.1\],present
+12,intermediaries-amendment-2026.pdf,42,late application surcharge trigger,fails to submit the application before 31st January 2027,present
+12,intermediaries-amendment-2026.pdf,48,approval-date fee trigger,registration is obtained during the period from 31st January 2027 to 31st March 2027,present
+12,intermediaries-amendment-2026.pdf,48,additional fee amount,additional fee of seven hundred and fifty rupees,present
+13,insurance-amendment-2025.pdf,15,intermediary registration continued subject to fee,A registration made under this section shall remain in force,present
+13,ifsca-intermediary-november-2026.pdf,1,former three-year IFSC term,three \(03\) years,present
+13,ifsca-intermediary-november-2026.pdf,1,legacy renewal application still triggered,whose CoR is due for renewal shall file an application,present
+14,master-circular-policyholders-2024.pdf,135,regulator sets resolution at fourteen days,complaint within 14 days,present
+14,bima-dashboard.html,,dashboard gives fourteen days,attended to within 14 days,present
+14,bima-faq.html,,FAQ gives fifteen days,resolve your complaint within 15 days,present
+15,bima-process.html,,portal directs referral after fifteen days,within 15 days of registration of complaint,present
+15,ombudsman-rules-current.pdf,9,no-reply intake wait,not received any reply within a period of one month,present
+15,cio-complaint.html,,Council states a month for no reply,within a period of one month of your complaint,present
+16,ombudsman-rules-current.pdf,9,eligibility tied to actual receipt,received his representation,present
+16,ombudsman-rules-current.pdf,9,limitation tied to dispatch,one month from the date of sending,present
+17,cio-complaint.html,,checklist ties limitation to date of rejection,Date of rejection of the complaint,present
+17,ombudsman-rules-current.pdf,9,rule ties limitation to receipt of rejecting order,rejecting the representation is received,present
+18,cio-faq.html,,FAQ loss rather than award wording,quantum of loss payable under the insurance policy,present
+18,cio-complaint.html,,checklist asks for compensation sought,amount of Compensation sought,present
+18,ombudsman-rules-current.pdf,10,payments deducted from award,after deducting the amount already paid,present
+18,ombudsman-rules-current.pdf,11,regulatory cap includes expenses,fifty\] lakhs \(including relevant expenses,present
+19,master-circular-policyholders-2024.pdf,148,circular prescribes an appeal period,appeal against the award shall be filed,present
+19,master-circular-policyholders-2024.pdf,148,daily non-payment consequence,penalty of Rs\. 5000/- per day,present
+19,ombudsman-rules-current.pdf,11,operative award binding effect,award of Insurance Ombudsman shall be binding,present
+19,ombudsman-draft-2025.pdf,18,proposed appellate authority,Appellate Authority to be constituted,present

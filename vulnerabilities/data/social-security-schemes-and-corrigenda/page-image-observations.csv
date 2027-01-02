@@ -1,0 +1,7 @@
+document,pdf_page,notice_item,locator,observation
+epf-scheme-2026.pdf,76,703 item 8,line 3,The original reference ends in paragraph 9 without brackets around the 9. The correction quotes brackets in the old address and adds subparagraph (6).
+epf-scheme-2026.pdf,76,703 item 8,line 4,The original line prints employer in the singular. The old phrase quoted by the corrigendum uses employers.
+epf-scheme-2026.pdf,78,703 item 9,line 8,Counting the two lines in the table header puts the first band's Less than two months on line 8. The second occurrence of less than is on the continuation line of the next row.
+epf-scheme-2026.pdf,80,703 item 11,line 9,The original visibly spells Aadhaar seeded with two a characters after Aadh. The correction locates Aadhar seeded on the same line.
+eps-scheme-2026.pdf,55,704 item 8,line 23,The original visible reference is sub-paragraph (8) of paragraph 12. The extracted hyphen and space prevent a literal match.
+eps-scheme-2026.pdf,71,704 item 10,line 25,"The original table visibly prints 10,65b with a thousands separator. The correction's locator quotes the digits and letter without the comma."

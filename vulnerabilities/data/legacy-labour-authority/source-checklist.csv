@@ -1,0 +1,163 @@
+finding,document,pdf_page,label,pattern,expect
+POST,post-01.pdf,2,Original Gazette cites the recorded legacy section and Act,"section\s*2\b.{0,135}Industrial Disputes Act",present
+POST,post-02.pdf,2,Original Gazette cites the recorded legacy section and Act,"section\s*2\b.{0,135}Industrial Disputes Act",present
+POST,post-03.pdf,2,Original Gazette cites the recorded legacy section and Act,"section\s*2\b.{0,135}Industrial Disputes Act",present
+POST,post-04.pdf,4,Original Gazette cites the recorded legacy section and Act,"section\s*87\b.{0,135}Factories Act",present
+POST,post-05.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-05.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-06.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-06.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-07.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-07.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-08.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-08.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-09.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-09.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-10.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-10.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-11.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*20\b.{0,135}Minimum Wages Act",present
+POST,post-12.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*65\b.{0,135}Factories Act",present
+POST,post-13.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-13.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-14.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-14.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-15.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-15.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-16.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-16.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-17.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-17.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-18.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-18.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-19.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-19.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-20.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-20.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-21.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-21.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-22.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-22.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-23.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-23.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-24.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-24.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-25.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-25.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-26.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-26.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-27.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-27.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-28.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-28.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-29.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-29.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-30.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-30.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-31.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-31.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-32.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-32.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-33.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-33.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-34.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-34.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-35.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-35.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-36.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-36.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-37.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-37.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-38.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-38.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-39.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-39.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-40.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-40.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-41.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-41.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-42.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-42.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-43.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-43.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-44.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-44.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-45.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-45.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-46.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-46.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-47.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-47.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-48.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-48.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-49.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*66\b.{0,135}Factories Act",present
+LL01,post-49.pdf,1,One-year exemption references the June 2022 policy,11/\s*0?6/\s*2022-\s*4Lab dated 17\.6\.2022.*?for one year from the date of issuance,present
+POST,post-50.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*10\b.{0,135}Contract Labour",present
+POST,post-51.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*10\b.{0,135}Contract Labour",present
+POST,post-52.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*3\b.{0,135}Minimum Wages Act",present
+POST,post-53.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*3\b.{0,135}Minimum Wages Act",present
+POST,post-54.pdf,2,Original Gazette cites the recorded legacy section and Act,"section\s*17\b.{0,135}Working Journalists",present
+POST,post-55.pdf,2,Original Gazette cites the recorded legacy section and Act,"section\s*10\b.{0,135}Industrial Disputes Act",present
+POST,post-56.pdf,2,Original Gazette cites the recorded legacy section and Act,"section\s*10\b.{0,135}Industrial Disputes Act",present
+POST,post-57.pdf,2,Original Gazette cites the recorded legacy section and Act,"section\s*10\b.{0,135}Industrial Disputes Act",present
+POST,post-58.pdf,2,Original Gazette cites the recorded legacy section and Act,"section\s*10\b.{0,135}Industrial Disputes Act",present
+POST,post-59.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*8\b.{0,135}Industrial Disputes Act",present
+POST,post-60.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*8\b.{0,135}Industrial Disputes Act",present
+POST,post-61.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*18\b.{0,135}Building and Other Construction Workers",present
+POST,post-62.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*8\b.{0,135}Industrial Disputes Act",present
+POST,post-63.pdf,1,Original Gazette cites the recorded legacy section and Act,"section\s*18\b.{0,135}Building and Other Construction Workers",present
+POST,post-64.pdf,2,Original Gazette cites the recorded legacy section and Act,"section\s*30\b.{0,135}Minimum Wages Act",present
+LL01,osh-commencement.pdf,1,Code appointed to take effect on 21 November 2025,"21st day of November, 2025",present
+LL01,osh-code-enacted.pdf,74,Factories Act included in repeal list,"143\. Repeal and Savings.*?The Factories Act, 1948",present
+LL02,post-44.pdf,1,October issue and publication appear separately,"OCTOBER 13, 2026.*?The 6th October, 2026",present
+LL03,osh-code-enacted.pdf,41,Consent and conditions for before 6 or after 7,with their consent before 6 a\.m\. and beyond 7 p\.m\..*?conditions,present
+LL03,osh-code-enacted.pdf,75,Continuing acts conditioned on compatibility,shall remain in force to the extent they are not contrary,present
+LL03,haryana-factory-night-policy-2025.pdf,1,July 2025 policy expressly supersedes earlier notifications,"JULY 4, 2025.*?in su\s*per\s*sess\s*ion of all other\s*-?notifications",present
+LL03,haryana-factory-night-policy-2025.pdf,2,Existing notification establishes auto mode,notified in auto mode on basis of self certification,present
+LL04,post-04.pdf,4,Post-repeal amendment names both old statutory addresses,9th February 2026.*?Section 87 of the Factories Act.*?Section 115,present
+LL04,osh-code-enacted.pdf,41,Section 44 authorizes prior safeguards,44\. Adequate safety of employment of women in dangerous operation.*?provide adequate safeguards prior to the employment,present
+LL05,post-12.pdf,1,Poll on 9 April falls before the exemption stated for 12 to 19 April,09\.04\.2026.*?week commencing from 12\.04\.2026 and ending 19\.04\.2026,present
+LL05,post-12.pdf,1,Separate no-work requirement on polling day,shall be required or allowed to work on 09\.04\.2026,present
+LL06,post-01.pdf,2,Lead and zinc further six months from 17 December,"said Act for a period of six months with effect from the 17th December, 2025",present
+LL06,post-02.pdf,2,Industrial public utility renewal from 28 December,"further period of six months with effect from the 28th December, 2025",present
+LL06,post-03.pdf,2,Banking renewal from 15 December,"six months with effect from the 15th December, 2025",present
+LL06,ir-explicit-repeal-2026.pdf,2,Later Gazette specifies repeal as of original appointment,"stood repealed with effect from the date appointed in the notification dated 21st November, 2025",present
+LL06,ir-amendment-act-2026.pdf,1,Amending Act deemed to start on 21 November,"deemed to have come into force from the 21st day of November, 2025",present
+LL07,industrial-disputes-1947.pdf,35,Legacy notice provision names public utility service,No person employed in a public utility service shall go on strike,present
+LL07,ir-code-2020.pdf,30,New strike rule begins with industrial establishment,62\. \(1\) No person employed in an industrial establishment,present
+LL08,post-59.pdf,1,November 2025 order printed in December,"DECEMBER 5, 2025.*?The 11th November, 2025",present
+LL08,post-60.pdf,1,November 2023 order printed in March 2026,"MARCH 13, 2026.*?The 3rd November, 2023",present
+LL08,post-62.pdf,1,May 2026 order printed in June,"JUNE 26, 2026.*?The 11th May, 2026",present
+LL08,ir-amendment-act-2026.pdf,2,Tribunals continue until corresponding bodies functional,continue to function till such Tribunals and other statutory authorities becomes functional,present
+LL08,ir-difficulties-order.pdf,3,Order covers existing and new cases,continue to adjudicate the existing as well as new cases,present
+LL09,post-58.pdf,2,November referral expressly invokes the general saving,read with section 104\(3\) of the Industrial Relations Code,present
+LL09,post-58.pdf,2,Denial of employment dated before commencement,denial of employment w\.e\.f\. 1-8-2025,present
+LL09,ir-code-2020.pdf,51,General Clauses Act savings retained,provisions of section 6 of the General Clauses Act,present
+LL10,post-54.pdf,2,2024 representation and 2026 reference,5th June 2026.*?Representation dated 8-8-2024,present
+LL10,journalists-1955.pdf,20,Reference when question arises as to amount due,question arises as to the amount due,present
+LL11,post-50.pdf,2,Fresh prohibition concerns cleaning at the college,cleaning category.*?permanent nature.*?from the date of publication,present
+LL11,post-51.pdf,2,Fresh industry notification covers bottling and packing,"bottling, filling, sealing, labelling, packing and despatching",present
+LL11,osh-code-enacted.pdf,10,Sanitation excluded when establishment not set up for that activity,"establishment is not set up for such activity.*?sanitation works, including sweeping, cleaning",present
+LL11,osh-code-enacted.pdf,44,Contract labour core activity provision,employment of contract labour in core activities of any establishment is prohibited,present
+LL12,post-61.pdf,1,March publication of the named March Board order,"MARCH 30, 2026.*?17th March, 2026.*?40/2022-2L\(4L\)/94",present
+LL12,post-63.pdf,1,August publication of the same order number,"AUGUST 17, 2026.*?17th March, 2026.*?40/2022-2L\(4L\)/94",present
+LL12,post-61.pdf,1,March order specifies publication trigger,with effect from the date of publication of this notification,present
+LL12,post-63.pdf,1,August order keeps the same trigger language,with effect from the date of publication of this notification,present
+LL13,construction-workers-1996.pdf,9,Former State Board statute and section,18\. Constitution of State Welfare Boards,present
+LL13,social-security-code-ministry.pdf,18,New Board address,7\. \(1\) Every State Government.*?constitute a Board,present
+LL14,minimum-wages-1948.pdf,11,Old ordinary six-month window,presented within six months from the date,present
+LL14,code-on-wages-2019.pdf,20,Current ordinary three-year window,may be filed within a period of three years,present
+LL15,post-52.pdf,1,First January Gazette identity,G\.O\.\(P\) No\.5/2026/LBR.*?28th January 2026.*?102/2026,present
+LL15,post-53.pdf,1,Second January Gazette identity,G\.O\.\(P\) No\.5/2026/LBR.*?29th January 2026.*?108/2026,present
+LL15,post-52.pdf,2,Proposal date and effective publication wording,"7th March, 2025.*?date of publication of this notification in the Official Gazette as the date",present
+LL15,post-53.pdf,2,Same proposal date and trigger in second Gazette,"7th March, 2025.*?date of publication of this notification in the Official Gazette as the date",present
+LL16,odisha-wages-1362-2018.pdf,1,Both locator forms printed on the same page,sub-section \(1b\) of Section 5.*?clause \(b\) of sub-section \(1\) of Section 5,present
+LL16,odisha-wages-1363-2018.pdf,1,Second draft repeats the locator forms,sub-section \(1b\) of Section 5.*?clause \(b\) of sub-section \(1\) of Section 5,present
+LL17,osh-code-enacted.pdf,74,Independent Act number and year,"The Mines Act, 1952 \(35 of 1952\)",present
+LL18,post-64.pdf,2,Tamil Nadu amendment still invites comments,draft amendments.*?expiry of three months,present
+LL18,post-64.pdf,2,Draft proposes omitting rule 28-B and Form XII,Rule 28-B shall be omitted.*?Form XII shall be omitted,present
+LL19,ir-code-2020.pdf,11,New Code registrars register unions under section 9,9\. \(1\) The Registrar shall.*?register the Trade Union,present
+LL19,code-on-wages-2019.pdf,10,Wage deduction still names the former registration statute,"fees and contribution.*?registered under the Trade Unions Act, 1926",present
+LL19,code-on-wages-2019.pdf,20,Claims provision names the former registration statute,"any Trade Union registered under the Trade Unions Act, 1926",present
+LL19,code-on-wages-2019.pdf,24,Offence cognizance still names the former registration statute,"registered Trade Union registered under the Trade Unions Act, 1926",present
+LL20,code-on-wages-2019.pdf,3,Employer definition uses repealed occupier locator,"occupier of.*?clause \(n\) of section 2 of the Factories Act, 1948",present
+LL20,osh-code-enacted.pdf,16,New Code occupier definition,\(zs\) “occupier” of a factory means,present

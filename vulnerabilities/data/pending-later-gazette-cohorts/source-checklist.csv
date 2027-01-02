@@ -1,0 +1,44 @@
+finding,document,pdf_page,label,pattern,expect
+RC01,depositor-karnataka-amendment-2025.pdf,15,Summons explanation,electronic record within the meaning of sub clause \(r\),present
+RC01,it-act.pdf,6,Information Technology Act definitions,"(?:r|г)\) ""electronic form"".{0,1000}\(t\) ""electronic record""",present
+RC01,it-act.pdf,9,Legal recognition provision,4\. Legal recognition of electronic records,present
+RC02,depositor-karnataka-amendment-2025.pdf,14,Inspection explanation,electronic form or records within the meaning of sub-clause \(r\),present
+RC02,it-act.pdf,6,Information Technology Act definitions,"(?:r|г)\) ""electronic form"".{0,1000}\(t\) ""electronic record""",present
+RC02,it-act.pdf,9,Legal recognition provision,4\. Legal recognition of electronic records,present
+RC03,depositor-karnataka-amendment-2025.pdf,14,Authorization and publication provisions,"written proclamation requiring him to appear.{0,470}\(ii\) The proclamation shall be published",present
+RC03,depositor-karnataka-amendment-2025.pdf,14,Conclusive-evidence wording,manner specified in clause \(i\) shall be conclusive evidence,present
+RC04,depositor-karnataka-amendment-2025.pdf,15,Substitution in the Gazette,"the proviso, for the words “fifteen days” the words “thirty days”",present
+RC04,depositor-karnataka-act.pdf,13,Application deadline and proviso,"The Competent Authority shall within thirty days.{0,430}extend this period by another",present
+RC04,depositor-karnataka-act.pdf,31,Previous extension,extend this period by another fifteen days,present
+RC05,aiims-amendment-2012.pdf,1,2012 short-title substitution,"In section 1 of the principal Act, in sub-section \(1\), for the words ""All-India Institute of Medical Sciences"".{0,20}the words ""All-India Institutes of Medical Sciences""",present
+RC05,aiims-2026-president.pdf,2,July presidential nomination,"section 7 \(1\) of the All India Institute of Medical Sciences Act, 1956 \(25 of 1956\)",present
+RC05,aiims-2026-election.pdf,2,September election notice,"Section 4\(g\) of the All India Institute of Medical Sciences Act, 1956 \(25 of 1956\)",present
+RC06,tn-manual-workers-statute.pdf,8,Statute-book scheme provision,"4\. The Government may,.{0,90}Advisory Committee, by notification",present
+RC06,tn-manual-workers-statute.pdf,2,Statute-book section list,"4\. Making variation and revocation.{0,100}6\. Establishment of Board",present
+RC06,tn-manual-workers-statute.pdf,9,Statute-book disputes and board provisions,"5\. If any question arises.{0,110}6\. \(1\) The Government may",present
+RC06,tn-manual-workers-act.pdf,5,India Code scheme label,3\. Making variation and revocation of scheme,present
+RC06,tn-manual-workers-act.pdf,6,India Code dispute and board labels,"4\. Disputes regarding application of the scheme.{0,520}5\. Establishment of Board",present
+RC06,tn-manual-workers-act.pdf,1,Internal reference to section 6,"Board.{0,9}means a Board established under section 6",present
+RC06,tn-manual-welfare-2025.pdf,1,Welfare scheme amendment,by section 4 of the Tamil Nadu Manual Workers,present
+RC07,forest-tamil-nadu-current-act.pdf,14,Printed acquisition condition,"under section 10,.{0,35}elected to acquire under the Land Acquisition Act, 1870",present
+RC07,forest-tamil-nadu-current-act.pdf,11,Acquisition Act footnote,Now Act 1 of 1894,present
+RC07,tn-forest-reservation-2025.pdf,1,2025 reservation notice,"by section 16 of the Tamil Nadu Forest Act, 1882",present
+RC08,tn-gst-act.pdf,114,State repeal exception,"the Tamil Nadu Value Added Tax Act, 2006 except in respect of goods included in Entry 54",present
+RC08,constitution-2026.pdf,351,State List Entry 54,"natural gas, aviation turbine fuel and alcoholic liquor",present
+RC08,tn-vat-2026-atf.pdf,1,Fuel rate notice,"section 30 of the Tamil Nadu Value Added Tax Act, 2006.{0,620}on the sale of Aviation Turbine Fuel",present
+RC09,ap-metropolitan-act.pdf,33,Statutory stages,"period of fifteen days.{0,360}\(4\) After due consideration of the objections and suggestions received",present
+RC09,ap-plan-draft-2025.pdf,1,Gambheeram draft notice,draft will be taken into consideration after expiry of 15 days,present
+RC10,assam-panchayat-act.pdf,14,Gaon Panchayat provision,5\. Establishment of Gaon Panchayat,present
+RC10,assam-panchayat-act.pdf,36,Anchalik Panchayat provision,31\. Establishment & Area of Anchalik Panchayat,present
+RC10,assam-panchayat-act.pdf,58,Zilla Parishad provision,65\. Constitution of Zilla Parishad,present
+RC10,assam-delimitation-judgment.pdf,194,Amended section 5,assail made taking resort to amended Section 5\[1\],present
+RC10,assam-delimitation-judgment.pdf,195,Common judgment,these writ petitions are to be dismissed,present
+RC11,haryana-monuments-current-act.pdf,3,Three stages and the time period,"two months’ notice.{0,880}within two months after the issue.{0,400}On the expiry of the said period of two months",present
+RC12,waqf-property-notice-2018.pdf,1,Telangana notice,UNDER SECTION 40 OF THE WAQF ACT,present
+RC12,waqf-act-before-2025.pdf,24,Former section 40,40\. Decision if a property is,present
+RC12,waqf-current-act.pdf,26,Omission,"40\. \[Decision if a property is.{0,85}Omitted by the Waqf \(Amendment\) Act",present
+RC12,waqf-current-act.pdf,36,Current section 65,65\. Assumption of direct management of certain,present
+RC12,waqf-current-act.pdf,38,Current section 69,69\. Power of Board to frame scheme,present
+RC13,maharashtra-police-act.pdf,19,Deputy Commissioner proviso,"of making, altering or rescinding rules under section 33.{0,4}shall not be exercisable by a Deputy",present
+RC13,maharashtra-police-act.pdf,40,Commissioner rulemaking section,33\. Power to make rules for regulation of traffic,present
+RC13,maharashtra-police-act.pdf,46,Public-order section,37\. Power to prohibit certain acts for prevention of disorder,present

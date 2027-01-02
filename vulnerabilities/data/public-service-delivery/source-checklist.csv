@@ -1,0 +1,90 @@
+finding,document,pdf_page,label,pattern,expect
+1,punjab-public-service-act-2018.pdf,5,Act clock from complete submission,"start from the date when the required application, complete in all respects",present
+1,punjab-town-planning-2026.pdf,6,Planning clock from notice expiry where prescribed,"from the expiry of notice period, wherever prescribed",present
+2,punjab-town-planning-2026.pdf,6,Counter allowance and joint responsibility,"Sewa Kendras, an additional period of two days.{0,280}jointly and severally responsible",present
+2,punjab-town-planning-2026.pdf,3,Planning baseline examples use 21 days,21 days,present
+3,punjab-town-planning-2026.pdf,3,Two residual land-use rows with same ceiling,"projects \(except marriage palace\) not covered above, up to 2 acres.{0,710}projects \(except marriage palace\) not covered above, up to 2 acres",present
+3,punjab-town-planning-2026.pdf,4,Two residual building-plan categories,"upto 2 acres.{0,860}upto 2 acres",present
+3,punjab-town-planning-2026.pdf,5,Two residual completion certificate categories,"to 2 acres.{0,920}to 2 acres",present
+3,punjab-town-planning-2026.pdf,3,Different District and Senior officials,"District Town Planner.{0,365}Senior Town Planner",present
+4,punjab-town-planning-2026.pdf,2,Planning coverage expressly refers to Policy 2022,Development Policy 2022,present
+4,punjab-industry-policy-2026.pdf,1,Punjab notified new policy in March 2026,"March, 2026.{0,630}Industrial and Business Development Policy, 2026",present
+5,punjab-animal-services-2026.pdf,1,Superseded animal-service instrument numbers,5/3/2019-2GR2/162 dated 12\.03\.2020 and Notification No\. 5/3/2019-2GR2/356,present
+5,punjab-animal-services-2026.pdf,1,Separate period for post-mortem and report,"24 hrs & issued of.{0,110}within 3 days",present
+6,punjab-public-service-act-2018.pdf,4,Emergency extension depends on notification,"may be extended to such extent, as may be notified by the Government during the period of elections",present
+7,punjab-public-service-act-2018.pdf,4,Three-year delivery period,electronic mode within a period of three years,present
+7,punjab-public-service-act-2018.pdf,5,Two-year possible extension and initial 180 days,"not exceeding two years.{0,115}one hundred and eighty days",present
+8,punjab-public-service-act-2018.pdf,5,Annual list and separate omission approval,"1st day of January of every year.{0,665}any omission in the list shall be subject to the approval",present
+8,punjab-public-service-act-2018.pdf,4,General Act applicability listed by government,the public services to which this Act shall apply,present
+9,punjab-public-service-act-2018.pdf,6,Thirty-day appeal and ninety-day maximum,"within thirty days from the date of rejection.{0,240}maximum period of ninety days",present
+9,punjab-public-service-act-2018.pdf,11,Sixty-day revision window and reasonable cause,"sixty days from the date of such order.{0,290}reasonable cause",present
+10,punjab-public-service-act-2018.pdf,11,Named revision applicants,"Any eligible person or Designated Officer, aggrieved by any order",present
+10,punjab-public-service-act-2018.pdf,11,Wider Commission penalty target,Designated Officer or any other officer or official involved,present
+11,punjab-public-service-act-2018.pdf,7,Mandatory failure penalty and range,"it shall impose a penalty.{0,110}rupees five hundred.{0,55}rupees five thousand",present
+11,punjab-public-service-act-2018.pdf,7,Undue delay and notified rate,"caused undue delay.{0,185}at the rate as may be notified",present
+12,punjab-public-service-act-2018.pdf,12,Compensation cannot exceed imposed penalty,"compensation to the Appellant out of the amount of penalty.{0,160}not exceed the total amount",present
+12,haryana-public-service-act-2014.pdf,7,Haryana penalty and compensation amounts,"twenty thousand rupees.{0,185}five thousand rupees",present
+13,punjab-public-service-act-2018.pdf,10,Procedure recommendation clause,recommend changes in the procedure for delivery of public service,present
+13,punjab-public-service-act-2018.pdf,12,Government response names section 16,recommendations made by the Commission under section 16,present
+13,haryana-public-service-act-2014.pdf,8,Haryana response refers to procedural recommendations,"recommendations made.{0,100}sub-section.{0,35}section 17",present
+14,punjab-public-service-act-2018.pdf,9,Punjab five-year term and RTI pay address,"term of five years.{0,800}sub-section \(5\) of section 16 of the Right to Information Act",present
+14,rti-amendment-2019.pdf,2,Changed central reference to prescribed terms,"State Chief Information Commissioner.{0,150}as may be prescribed by the Central Government",present
+14,rti-service-conditions-2019.pdf,6,State RTI term is three years under the rules,"State Information Commissioners.{0,95}period of three years",present
+15,punjab-public-service-act-2018.pdf,8,Interim power depends on notification before constitution,"till the time the Commission is constituted.{0,105}notification in the Official Gazette, entrust",present
+16,punjab-notification-2026-05-22.pdf,1,May issue states April 1 effective date,"MAY 22, 2026.{0,780}w\.e\.f 01\.04\.2026",present
+16,punjab-notification-2026-05-22.pdf,1,Specific 2016 authorization removed,"Authorization under.{0,85}the construction &.{0,100}Demolition Rules",present
+16,central-construction-waste-rules-2025.pdf,19,Central supersession and April 1 commencement,"in supersession of the Construction and Demolition waste management Rules, 2016.{0,420}1st April, 2026",present
+17,haryana-public-service-act-2014.pdf,2,Complete application receipt rule,date when requisite complete application for notified service is received,present
+17,haryana-public-service-auto-appeal-amendment-2021.pdf,3,Start after deficiency cure,commence from the date when the applicant suppli[ce]s th[ce] documents mention[ce]d,present
+18,haryana-public-service-auto-appeal-amendment-2021.pdf,3,Online portal presumed consent and statutory breach,"consent of the applicant shall be presumed.{0,450}breach of statutory limit",present
+19,haryana-public-service-act-2014.pdf,2,Act requires service notification,"notify the services and time.{0,100}limit to which this Act shall apply",present
+19,haryana-public-service-auto-appeal-guidelines.pdf,3,Guide requires notification and onboarding,"notified under Haryana Right To Service Act, 2014 and also on-boarded on Saral Tracker",present
+20,haryana-public-service-act-2014.pdf,3,First authority has thirty days from receipt,within a period of thirty days of its receipt,present
+20,haryana-public-service-auto-appeal-guidelines.pdf,3,First authority guide uses working days,First Grievance Redressal Authority in 30 working days,present
+21,haryana-public-service-act-2014.pdf,3,Second authority ordinary sixty-day disposal period,"sixty days from the date of receipt of appeal, as far as possible",present
+21,haryana-public-service-auto-appeal-guidelines.pdf,3,Second authority guide uses thirty working days,Second Grievance Redressal Authority in 30 working days,present
+22,haryana-public-service-act-2014.pdf,3,Second appeal enumerated statutory triggers,whose appeal for obtaining service is rejected or who is not provided the service within the time specified in the order accepting,present
+22,haryana-public-service-auto-appeal-guidelines.pdf,3,Guide escalates after first-stage inaction,auto escalated to Second Grievance Redressal Authority if no action or final decision,present
+23,haryana-public-service-act-2014.pdf,4,Ordinary revision requires second authority order,aggrieved by any order of the Second Grievance (?:Revision\. )?Redressal Authority,present
+23,haryana-public-service-auto-appeal-guidelines.pdf,3,Guide escalates second silence to Commission,then this appeal would be auto escalated to RTS Commission,present
+24,haryana-public-service-rule9-2025.pdf,2,Proceeding pending before service application,"litigation is pending in any Court of Law or with the Revisional Authority.{0,90}before submission of application",present
+24,haryana-public-service-rule9-2025.pdf,2,Restriction end at final outcome,till the final outcome of the matter,present
+25,haryana-public-service-rule9-2025.pdf,2,Proviso cites section 17,powers given under section 17 of the Act,present
+25,haryana-public-service-act-2014.pdf,7,Revisions under section 10 included in section 17,\(a\) entertain and dispose of revisions under section 10,present
+25,haryana-public-service-act-2014.pdf,7,Penalty power in separate clause,\(h\) impose penalty on Designated Officer,present
+26,haryana-public-service-rule9-2025.pdf,2,Own-motion delay wording requires unreasonableness,within the stipulated period and there is unreasonable delay,present
+27,haryana-public-service-act-2014.pdf,3,Second authority case maximum,two hundred and fifty rupees and not more than five thousand,present
+27,haryana-public-service-act-2014.pdf,7,Commission penalty maximum,sum of twenty thousand rupees,present
+28,haryana-public-service-act-2014.pdf,4,Daily fine is limited by rate and case cap,"two hundred and fifty rupees per day.{0,160}five thousand rupees",present
+29,haryana-public-service-regulations-2015.pdf,6,Management Regulation 10 governs recommendations,Before making any recommendations to the State Government under Section 17 \(1\) \(d\),present
+29,haryana-public-service-case-order-2026.pdf,6,Case penalty cites clause (h),"under Section 17\(1\)\(h\) of the Act, a token penalty",present
+30,haryana-public-service-case-order-2026.pdf,6,December repair and January portal closure,"rectified on 08\.12\.2025.{0,125}resolved only on 20\.01\.2026",present
+31,haryana-public-service-case-order-2026.pdf,6,Appeal dismissal delegated to subordinate,"powers of the FGRA have, in fact, been delegated to the Superintendent",present
+31,haryana-public-service-case-order-2026.pdf,7,Commission distinguished assistance from decision,statutory powers under the Act cannot be delegated,present
+32,haryana-ulb-base-2022.pdf,8,Water row identifies engineering officers,"Water leakages/ sewerage.{0,190}Assistant Engineer.{0,115}Executive Engineer",present
+32,haryana-public-service-case-order-2026.pdf,2,Interim recital identifies sanitary inspector and Joint Commissioner,Designated Officer in this case for delivery of service is the SSI and the FGRA is the Joint Commissioner,present
+33,haryana-public-service-act-2014.pdf,5,Earlier Haryana pay cross-reference,sub-section \(5\) of section 16 of the Right to Information Act,present
+33,haryana-public-service-act-amendment-2019.pdf,2,2019 substituted pay and pension text,"Principal Secretary to Government, Haryana respectively minus pension already drawn",present
+34,haryana-public-service-de-notification-2026.pdf,2,Latest removal lists the first two and final two groups,"serial numbers 4 and 5.{0,350}serial numbers 33 and 34",present
+34,haryana-ulb-de-notification-2025-october.pdf,2,October 2025 removal starts with three other entries,"serial numbers 19, 20 and 21",present
+35,haryana-ulb-solid-waste-update-2024.pdf,2,July 2024 substitute is under row 6,against serial number 6,present
+35,haryana-ulb-dog-service-2026.pdf,2,New local service follows 46,after serial number 46,present
+36,haryana-public-service-auto-appeal-amendment-2021.pdf,4,Second-appeal compensation payment limited to lesser of half or one thousand,payment of fifry percent or one thousand rupees whichever is less,present
+36,haryana-public-service-act-2014.pdf,4,Second authority statutory compensation ceiling,give as compensation an amount up to one thousand rupces,present
+37,chandigarh-public-service-extension.pdf,11,Extension uses Punjab Act as in force at notification,as in force in the State of Punjab on the date of this notification,present
+37,punjab-public-service-act-2018.pdf,13,Punjab Act repeals predecessor with savings,"Punjab Right to Service Act, 2011.{0,100}is hereby repealed",present
+37,chandigarh-public-service-rules-2025.pdf,1,2025 amendment names the 2011 and 2014 Acts,"Punjab Right to Service Act, 2011.{0,170}Right to Service \(Amendment\) Act, 2014",present
+38,chandigarh-public-service-rules-2025.pdf,1,Multiple filing channels listed,personally or through email or registered post or through e-Sampark/Help-desks,present
+38,chandigarh-public-service-rules-2025.pdf,1,Presumed consent and mandatory mobile online,"consent of the applicant shall be presumed.{0,530}mandatory for applicant to give his mobile number",present
+39,chandigarh-public-service-rules-2019.pdf,4,Original no piecemeal objection and cure wording,"piecemeal manner.{0,175}supplies all the deficient documents",present
+39,chandigarh-public-service-rules-2025.pdf,1,Replaced rule retains both conditions,"piecemeal manner.{0,175}supplies all the deficient documents",present
+40,chandigarh-public-service-rules-2025.pdf,1,Separate appointed day,"come into force on such date as the Chandigarh Administration may, by notification, appoint",present
+40,chandigarh-public-service-rules-2019.pdf,1,Earlier rules used publication commencement,from the date of their publication in the Official Gazette,present
+41,chandigarh-public-service-extension.pdf,15,Chandigarh second filing thirty days,to the Second Appellate Authority within thirty days,present
+41,chandigarh-public-service-extension.pdf,16,Chandigarh revision filing sixty days,within a period of sixty days from the date of such order,present
+41,haryana-public-service-act-2014.pdf,3,Haryana second filing sixty days,Second Grievance Redressal Authority within sixty days,present
+41,haryana-public-service-act-2014.pdf,4,Haryana revision filing ninety days,ninety days from the date of such order,present
+42,chandigarh-public-service-rules-2019.pdf,4,Public holidays excluded and counter days added,"Public holidays shall not be included.{0,315}additional period of two days",present
+43,chandigarh-public-service-extension.pdf,12,Both laying destinations changed to Parliament,"Punjab Legislative Assembly.{0,180}each House of Parliament",present
+43,punjab-public-service-act-2018.pdf,12,Current Punjab rule laid before State legislature,before the House of the State Legislature,present
+44,chandigarh-public-service-extension.pdf,11,Selection member substituted in adapted section 13,"Leader of Opposition in the Punjab Vidhan Sabha.{0,100}the Central Government",present

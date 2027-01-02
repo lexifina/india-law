@@ -1,0 +1,68 @@
+finding,document,pdf_page,label,pattern,expect
+0,central-act-2026.pdf,1,India Code consolidation stated date,"As on the 1st July, 2026",present
+0,central-compensation-rules-2015.pdf,16,2015 rules limited to central appropriate government,where the Central Government is the appropriate Government,present
+0,court-july-2022.pdf,20,Court quotes the Removal of Difficulties Order start,"come into force with effect from the 1st day of September, 2015",present
+0,court-july-2022.pdf,21,Order applies compensation and rehabilitation schedules,"compensation in accordance with the First Schedule.{0,120}Second Schedule.{0,100}Third Schedule",present
+0,gazette-candidate-270936.pdf,1,Gazette collection consists of introduced bills,Bills have been introduced in the Rajya Sabha,present
+0,gazette-candidate-270936.pdf,10,Land acquisition proposal is expressly a bill,A Bill to amend the Right to Fair Compensation,present
+1,central-act-2026.pdf,22,Section 21 notice invites compensation claims,claims to compensations and rehabilitation and resettlement,present
+1,central-act-2026.pdf,29,Section 37(2) requires absent party's award notice,Collector shall give immediate notice of his awards to such of the persons interested who are not present,present
+1,central-act-2026.pdf,37,Reference clock points to section 21,six weeks of the receipt of the notice from the Collector under section 21,present
+1,mp-signed-order-copy.pdf,15,High Court reads section 21 as section 37(2),"the word used .Section 21. in .Section 64\(2\)\(b\) of the Act, 2013. should be read down as .Section 37\(2\)",present
+1,mp-signed-order-copy.pdf,16,High Court decides missing service by knowledge of award,six months from the date of knowledge of the award,present
+2,central-act-2026.pdf,27,Collector additional amount runs from assessment study notification,publication of the notification of the Social Impact Assessment study,present
+2,central-act-2026.pdf,37,Authority additional amount runs from section 11,publication of the preliminary notification under section 11,present
+2,central-act-2026.pdf,37,Authority and Collector stopping events,"date of the award of the Collector or the date of taking possession of the land, whichever is earlier",present
+3,central-act-2026.pdf,16,Assessment exemption can be granted under urgency,may exempt undertaking of the Social Impact Assessment study,present
+3,central-act-2026.pdf,27,Collector formula states every case,"Collector shall, in every case, award",present
+3,central-act-2026.pdf,30,Urgency route can retain a preliminary notification,after the date of the publication of the preliminary notification under sub-section \(1\) of section 11,present
+4,central-act-2026.pdf,33,Purchase trigger operates outside specified persons,Where any person other than a specified person is purchasing land through private negotiations,present
+4,central-act-2026.pdf,33,Central specified-person definition begins with other than,.specified persons. includes any person other than,present
+4,haryana-amendment-2017.pdf,3,Haryana removes the negative expression,words .any person other than. shall be omitted,present
+5,central-act-2026.pdf,15,Expert Group negative branch uses strict outweigh wording,social costs and adverse social impacts of the project outweigh the potential benefits,present
+5,central-act-2026.pdf,16,Expert Group positive branch uses opposite strict wording,potential benefits outweigh the social costs and adverse social impacts,present
+6,central-sia-rules-2014.pdf,27,Resolution may give or withhold consent,giving or withholding consent for the proposed acquisition,present
+6,central-sia-rules-2014.pdf,27,Invalidity clause requires a statement of consent to the project,does not explicitly contain a statement of consent to the project,present
+6,central-sia-rules-2014.pdf,35,Prescribed resolution expressly permits refusal,CONSENTS / REFUSES TO CONSENT,present
+7,central-sia-rules-2014.pdf,34,Individual form gives independent yes/no answers,"I do not agree to this acquisition Yes No.{0,14}I agree to this acquisition Yes No",present
+7,central-sia-rules-2014.pdf,28,Rule describes one signed grant or withholding of consent,indicate in the signed declaration whether he or she gives or withholds consent,present
+8,central-sia-rules-2014.pdf,28,Prior draft disclosure depends on ready availability,a copy of the draft Social Impact Assessment report \(if readily available\),present
+8,central-sia-rules-2014.pdf,28,Consent information uses three weeks' advance disclosure,provided at least three weeks in advance to every member from whom consent is sought,present
+8,central-sia-rules-2014.pdf,25,Assessment hearing has express draft publication period,published in the local language three weeks prior to the public hearing,present
+9,central-compensation-rules-2015.pdf,17,Preliminary report says no unused land,that there is no unutilised land which has been previously acquired,present
+9,central-compensation-rules-2015.pdf,17,Adjacent preliminary report topic plans reuse,"land, if any, acquired earlier and remained unutilised, may be used",present
+9,central-compensation-rules-2015.pdf,18,Objections report repeats both unused land clauses,"there is no unutilised land which has been previously acquired.{0,210}land, if any, acquired earlier and remained unutilised",present
+10,central-compensation-rules-2015.pdf,29,Central development-plan form says up to 0.4 hectare,Land up to 0\.4 Hectare,present
+10,central-act-2026.pdf,49,Statutory special entitlement equates lost area or 2.5 acres,"land equivalent to land acquired or two and a one-half acres, whichever is lower",present
+11,central-act-2026.pdf,44,Original owners or land bank as possible destinations,"original owner or owners or their legal heirs.{0,85}Land Bank",present
+11,central-compensation-rules-2015.pdf,21,Rule requires notice to the requiring body,issuing a notice to the Requiring Body for whom the land was acquired,present
+11,central-compensation-rules-2015.pdf,21,Same paragraph provides a hearing and written order,giving an opportunity of being heard and by passing necessary order in writing,present
+12,central-act-2026.pdf,22,Ordinary claims appearance may be between 30 days and six months,not being less than thirty days and not more than six months,present
+12,central-act-2026.pdf,30,Urgency possession thirty days after section 21 notice,expiration of thirty days from the publication of the notice mentioned in (?:IndiaCode )?section 21,present
+12,central-act-2026.pdf,30,Urgency possession requires advance tender,tender payment of eighty per cent,present
+13,central-act-2026.pdf,23,Central text joins nonpossession and nonpayment with or,possession of the land has not been taken or the compensation has not been paid,present
+13,court-indore-2020.pdf,316,Constitution Bench holds conjunctive reading,between possession and compensation has to be read as .nor. or as .and,present
+14,maharashtra-amendment-2018.pdf,3,Maharashtra deems possession from registration of mutation within three years,"land is mutated within three years.{0,120}deemed that the possession of the land has been taken",present
+15,maharashtra-amendment-2018.pdf,3,Maharashtra allows 50 per cent of section 27 valuation as lump sum,lump sum amount equal to fifty per cent. of the amount of compensation as determined under section 27,present
+15,central-act-2026.pdf,50,Second Schedule subsistence grant is monthly for one year,allowance equivalent to three thousand rupees per month for a period of one year,present
+15,central-act-2026.pdf,50,Second Schedule transportation grant of fifty thousand,financial assistance of fifty thousand rupees as transportation cost,present
+15,central-act-2026.pdf,51,Second Schedule resettlement grant of fifty thousand,fifty thousand rupees only,present
+16,maharashtra-amendment-2018.pdf,1,Maharashtra original amendment publication date,26th April 2018,present
+16,maharashtra-amendment-2018.pdf,4,Original Fifth Schedule one-year window,"within one year from.{0,50}the date of commencement",present
+16,maharashtra-amendment-2022.pdf,1,Reset act publication in January 2022,20th January 2022,present
+16,maharashtra-amendment-2022.pdf,2,Reset uses the 2020-titled Act commencement,"date of commencement.{0,160}Maharashtra Amendment\) Act, 2020",present
+17,maharashtra-amendment-2018.pdf,2,Negotiated award limits agreement condition to those appearing,all the persons interested in the land who appeared before him have agreed in writing,present
+17,maharashtra-amendment-2018.pdf,2,Collector may make award without further inquiry,"without making further enquiry, make an award",present
+19,bnss-notification-2024.pdf,2,New criminal-procedure commencement on 1 July 2024,"appoints the 1st day of July, 2024",present
+19,bnss-act.pdf,70,New sanction section 218,218\. \(1\) When any person who is or was a Judge or Magistrate,present
+19,bnss-act.pdf,70,New sanction timeline and deeming condition,"one hundred and twenty days.{0,115}sanction shall be deemed",present
+20,haryana-amendment-2017.pdf,2,Haryana deems sections 2 and 5 effective on 1 January 2014,"sections 2 and 5 of this Act shall be deemed to have come into force on the 1st day of January, 2014",present
+20,central-act-2026.pdf,25,India Code section 24 footnote cites 9 May 2018,"Act 21 of 2018, sec\. 2 \(9-5-2018\)",present
+20,central-act-2026.pdf,44,India Code section 101A footnote cites 9 May 2018,"Act 21 of 2018, sec\. 5 \(w\.e\.f\. 9-5-2018\)",present
+21,central-act-2026.pdf,38,Ordinary appeal period sixty days,appeal to the High Court within sixty days,present
+21,central-act-2026.pdf,39,Proviso names a further sixty days,further period not exceeding sixty days,present
+21,court-february-2026-transition.pdf,135,Supreme Court holds section 5 of Limitation Act applicable,Section 74 of the 2013 Act does not bar the application of Section 5,present
+22,central-act-2026.pdf,18,Preliminary notification has Gazette and local newspaper publication,(?=.*in the Official Gazette)(?=.*in two daily newspapers),present
+22,central-act-2026.pdf,19,Statutory objection clock uses preliminary publication,within sixty days from the date of the publication of the preliminary notification,present
+22,central-compensation-rules-2015.pdf,28,Notice form gives the Gazette as the concrete date field,"State/UT Gazette, dated",present
+22,central-compensation-rules-2015.pdf,28,Notice form ties the objection clock to that identified notice,days from the date of publication of the above preliminary notification,present

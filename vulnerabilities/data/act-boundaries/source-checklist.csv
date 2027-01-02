@@ -1,0 +1,26 @@
+finding,document,pdf_page,label,pattern,expect
+1,in.gazette.e.1959.626.pdf,1,"Indian Railways amendment, Act 13","INDIAN RAILWAYS \(AMENDMENT\) ACT,\s*1959\s*No\. 13 OF 1959",present
+1,in.gazette.e.1959.626.pdf,4,"Reserve Bank amendment, Act 14","RESERVE BANK OF INDIA \(AMENDMENT\) ACT,\s*1959\s*No\. 14 OF 1959",present
+2,in.gazette.e.1959.628.pdf,1,"Displaced Persons amendment, Act 21","REHABILITATION\) AMENDMENT ACT,\s*1959\s*No\. 21 OF 1959",present
+2,in.gazette.e.1959.628.pdf,2,"Census amendment, Act 22","CENSUS \(AMENDMENT\) ACT,\s*1959\s*No\. 22 O[FP]\s+1959",present
+2,in.gazette.e.1959.628.pdf,2,Census territorial omission and separate continuation,"Census Act,\s*1948.{0,180}Kashmir.{0,155}following section shall",present
+3,in.gazette.e.1959.641.pdf,1,Haj Committee Act 51,"HAJ COMMITTEE ACT,\s*1959\s*No\. 51 OF 1959",present
+3,in.gazette.e.1959.641.pdf,8,Repeal and savings followed by Act 52,"Port Haj Committee of Bombay shall stand dissolved.{0,150}INDIAN PENAL CODE \(AMENDMENT\) ACT,\s*1959\s*No\. 52 OF 1959",present
+4,in.gazette.e.1959.641.pdf,3,Original section 7 term of office,7\. The term of office of the members of the Committee,present
+4,in.gazette.e.1959.641.pdf,3,Original section 8 next committee,"8\. \(\s*1\s*\) At such time as the Central Government.{0,540}members of the new Committee",present
+4,in.gazette.e.1959.641.pdf,4,Original section 9 duties,9\. \([I1]\) The duties of the Committee,present
+5,in.gazette.e.1959.641.pdf,1,Gazette introduction dates the President’s assent,"assent of the President on the 17th December,\s*1959",present
+5,in.gazette.e.1959.641.pdf,8,Date printed above Act 52,"No\. 52 OF 1959\s*\[17th December,\s*1959\]",present
+6,in.gazette.e.1959.645.pdf,1,Sugar Act 58,"SUGAR \(SPECIAL EXCISE DUTY\) ACT,\s*1959\s*No\. 58 OF 1959",present
+6,in.gazette.e.1959.645.pdf,2,Final provision of the Sugar Act,"5\s*\. The Sugar \(Special Excise Duty\) Ordinance,\s*1959.{0,70}repealed",present
+6,in.gazette.e.1959.645.pdf,3,"Mineral Oils amendment, Act 59","MINERAL OILS.{0,100}AMENDMENT ACT,\s*1959\s*No\. 59 OF 1959",present
+7,in.gazette.e.1959.645.pdf,4,"Indian Tariff amendment, Act 60","INDIAN TARIFF \(AMENDMENT\) ACT,\s*1959\s*No\. 60 OF 1959",present
+8,in.gazette.e.1959.645.pdf,7,"Married Women’s Property extension, Act 61","MARRIED WOMEN[’']S PROPERTY \(EXTENSION\) ACT,\s*1959\s*No\. 61 OF 1\.?959",present
+9,commercial-courts-2018.pdf,1,Commercial Courts amending Act 28,NO\.\s*28 OF 2018,present
+9,commercial-courts-2018.pdf,2,Replacement section quoted inside the amendment,"following sub-section.{0,40}shall be substituted.{0,110}This Act may be called the Commercial Courts Act,\s*2015",present
+10,maharashtra-change-short-titles-1980.pdf,3,Schedule amendments authorised by section 2,"enactments specified in the Schedule are hereby amended.{0,140}fourth column",present
+10,maharashtra-change-short-titles-1980.pdf,5,Quoted title for Ministers’ Salaries and Allowances,may be called the Maharashtra Ministers[’'] Salaries and Allowances Act,present
+10,maharashtra-change-short-titles-1980.pdf,5,Quoted title for Legislature Members’ Salaries and Allowances,may be called the Maharashtra Legislature Members[’'] Salaries and Allowances Act,present
+10,maharashtra-change-short-titles-1980.pdf,5,Quoted title for Members’ Removal of Disqualification,may be called the Maharashtra Legislature Members \(Removal of Disqualification\) Act,present
+prior,gazette-e.1959.663.pdf,1,Previously verified Road Transport Act,No\.\s*28 OF 1959,present
+prior,gazette-e.1959.663.pdf,4,Previously verified Wakf Act,No\.\s*29 OF 1959,present

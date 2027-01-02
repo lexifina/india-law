@@ -1,0 +1,116 @@
+finding,document,pdf_page,label,pattern,expect
+1,delhi-act-egazette.pdf,18,English title and commencement labels,"\(2\) This Act may be called.{0,100}\(3\) It shall come into force",present
+1,delhi-act-egazette.pdf,2,Hindi commencement numbered one,2026 कहा जाएगा। \(1\) यह अजधजनयम,present
+1,delhi-bill-egazette.pdf,32,Bill title and commencement labels,"\(1\) This Act may be called.{0,100}\(2\) It shall come into force",present
+1,delhi-act-egazette.pdf,1,Gazette heading and electronic identifier,"APRIL 16, 2026.{0,155}SG-DL-E-18042026-271875",present
+1,delhi-presidential-assent.pdf,1,Assent and scope of eight Acts,"02\.04\.2026.{0,175}following eight Acts",present
+2,delhi-act-egazette.pdf,19,English laying label and order reference,\(4\) Every order made under sub-section \(1\),present
+2,delhi-act-egazette.pdf,19,Order publication and two-year limit,"Official Gazette, make such provisions.{0,260}expiry of a period of two years",present
+2,delhi-act-egazette.pdf,2,Hindi laying label and order reference,\(2\) उपधारा \(1\) के अधीन जनर्मात प्रत्येक आिेि,present
+2,delhi-bill-egazette.pdf,33,Bill laying label,\(2\) Every order made under sub-section \(1\),present
+3,delhi-act-egazette.pdf,19,Adjustment base and interval,"ten per cent of the minimum amount.{0,120}every three years",present
+3,delhi-act-egazette.pdf,19,Industry construction ceiling,civil penalty which may extend to twenty-five thousand rupees,present
+3,delhi-act-egazette.pdf,21,Shops express minimum,not be less than ten thousand rupees,present
+4,delhi-act-egazette.pdf,19,Industry printed Act identifier,1\. 2010 1 The Delhi Industrial Development,present
+4,delhi-industrial-principal-department.pdf,2,Industry principal Act identifier,DELHI ACT 08 OF 2010,present
+4,delhi-industrial-commencement.pdf,1,Industry commencement instrument repeats identifier,Delhi Act 08 of 20\s*[1I][0O],present
+5,delhi-act-egazette.pdf,20,Omission and insertion name the same section,"Sections 28 to 29 shall be omitted.{0,3400}After existing section 28",present
+5,delhi-industrial-principal-department.pdf,32,Section 28 formerly dealt with prosecution,28\. Authority for prosecution,present
+5,delhi-act-egazette.pdf,21,New industry appeal,28B\. Appeal,present
+6,delhi-industrial-principal-department.pdf,33,Prior conjunctive defence,without his knowledge and that he exercised all due diligence,present
+6,delhi-act-egazette.pdf,20,Substituted alternative defence,without his knowledge or that he had exercised due diligence,present
+6,delhi-act-egazette.pdf,20,"Other branch names consent, connivance and neglect","consent or connivance of, or is attributable to any neglect",present
+7,delhi-shops-principal-indiacode-content.pdf,23,General shop penalty excludes section 41,"except sections 33, 41 and 42",present
+7,delhi-shops-principal-indiacode-content.pdf,25,Principal false entries section,41\. Wilfully making false entries,present
+7,delhi-act-egazette.pdf,21,False-entry amendment sets a civil penalty,"In section 41.{0,310}to a civil penalty which shall not be less than five hundred rupees",present
+7,delhi-act-egazette.pdf,22,English order clause expressly names section 40,"liable under section 40, he may pass an order",present
+7,delhi-act-egazette.pdf,5,Hindi appointment also explicitly refers to section 40,सरकार धारा 40 के अंतगात िांच करने,present
+8,delhi-act-egazette.pdf,5,Hindi ordinary and late thresholds differ,"साि दिनों के भीतर अपील.{0,100}तीस दिनों की अवजध",present
+8,delhi-act-egazette.pdf,22,English filing runs sixty days from receipt,within sixty days from the date of receipt,present
+8,delhi-act-egazette.pdf,22,English late admission uses sixty days,said period of sixty days,present
+9,delhi-shops-principal-indiacode-content.pdf,23,Old shop amount accrues per day,Rs\. 5 for every day on which the contravention occurs or continues,present
+9,delhi-act-egazette.pdf,21,Section 40(2) edits the amount phrase,"fine of Rs\. 5[’\'].{0,150}two hundred and fifty rupees",present
+10,delhi-act-egazette.pdf,23,Electricity printed Act identifier,"3\. 2000 2 The Delhi Electricity Reform Act, 2000",present
+10,delhi-electricity-principal-department.pdf,1,Electricity principal Act identifier,DELHI ACT NO\. 2 of 2001,present
+10,union-electricity-principal-department.pdf,84,Central schedule confirms number and title year,"Delhi Electricity Reforms Act, 2000 \(Delhi Act No\.\s*2 of 2001\)",present
+10,delhi-act-egazette.pdf,25,Markets schedule uses enactment year,"5\. 1999 7 The Delhi Agricultural Produce Marketing \(Regulation\) Act, 1998",present
+10,delhi-agricultural-markets-principal-apmc.pdf,7,Markets principal Act identifier,Delhi Act No\. 7 of 1999,present
+11,delhi-act-egazette.pdf,23,English civil court limb combines Nyaya title and Act 46,"Chapter XXVIII of the Bharatiya Nyaya Sanhita, 2023 \(46 of 2023\)",present
+11,delhi-act-egazette.pdf,6,Hindi civil court limb names the procedure code,"नागररक सुरक्षा संजहता, 2023.{0,40}215 और अध्याय XXVIII",present
+11,bharatiya-nyaya-sanhita-2023-egazette.pdf,1,The Nyaya title carries Act number 45,"THE BHARATIYA NYAYA SANHITA, 2023.{0,100}NO\. 45 OF 2023",present
+11,bharatiya-nagarik-suraksha-sanhita-2023-egazette.pdf,1,The procedure title carries Act number 46,"THE BHARATIYA NAGARIK SURAKSHA SANHITA, 2023.{0,85}NO\. 46 OF 2023",present
+11,bharatiya-nagarik-suraksha-sanhita-2023-egazette.pdf,68,Central procedure section 215,215\. \(1\) No Court shall take cognizance,present
+11,bharatiya-nagarik-suraksha-sanhita-2023-egazette.pdf,118,Procedure chapter XXVIII,CHAPTER XXVIII PROVISIONS AS TO OFFENCES AFFECTING THE ADMINISTRATION OF JUSTICE,present
+12,delhi-act-egazette.pdf,23,English public servant limb names Nagrik and Act 45,"sub-section 28 of section 2 of the Bharatiya Nagrik Sanhita, 2023 \(45 of 2023\)",present
+12,delhi-act-egazette.pdf,6,Hindi replacement names Nyaya and clause 28,"भारतीय न्याय संजहता, 2023.{0,45}28",present
+12,bharatiya-nyaya-sanhita-2023-egazette.pdf,4,Nyaya public servant definition,\(28\) “public servant”,present
+12,delhi-electricity-principal-department.pdf,37,Earlier public servant clause,"59\. The Chairperson.{0,295}section 21 of the Indian Penal Code",present
+13,delhi-act-egazette.pdf,23,Delhi ceiling and separate penalty condition,"where a civil penalty is not separately provided.{0,150}one lakh rupees.{0,100}six thousand rupees",present
+13,union-jan-vishwas-2026-egazette.pdf,124,Central general and continuing ranges,"ten thousand rupees but may extend to five lakh rupees.{0,240}one thousand rupees but may extend to ten thousand rupees",present
+13,union-electricity-jv-commencement.pdf,2,Central item 58 appointed for June,"1st June, 2026.{0,270}serial number 58",present
+13,union-electricity-principal-department.pdf,83,Central consistent-application condition,"not inconsistent with the provisions of this Act, shall apply",present
+14,delhi-electricity-principal-department.pdf,34,Delhi section 43 conduct refers to two older Acts,"43\. Whoever.{0,260}Indian Electricity Act,\s*1910 or the Electricity \(Supply\) Act,\s*1948",present
+14,delhi-electricity-principal-department.pdf,35,Delhi section 48 refers to the same Acts,"48\. The proceedings.{0,420}Indian Electricity Act,\s*1910 and the Electricity \(Supply\) Act,\s*1948",present
+14,union-electricity-principal-department.pdf,82,Central repeal list,"Indian Electricity Act, 1910.{0,80}Electricity \(Supply\) Act, 1948.{0,115}are hereby repealed",present
+15,delhi-act-egazette.pdf,25,Ordinary appeal is in subsection 1,"26\. Appeal.{0,15}\(1\) Any person aggrieved",present
+15,delhi-act-egazette.pdf,25,Late admission in 2 and disposal cites 2,"\(2\) The appellate authority may admit an appeal.{0,600}An appeal under sub-section \(2\) shall be disposed",present
+15,delhi-act-egazette.pdf,7,Hindi disposal also cites 2,\(4\) उपधारा \(2\) के अधीन अपील का जनपटान,present
+16,delhi-bed-and-breakfast-repeal.pdf,3,Separate appointed date required,"come into force on such date as the Government may, by notification in the Official Gazette, appoint",present
+16,delhi-bed-and-breakfast-repeal-bill.pdf,6,Bill describes coordination with future policy,brought into force in alignment with the notification of the said policy,present
+17,delhi-bed-and-breakfast-repeal.pdf,3,Corresponding-provisions saving,deemed to have been done or taken under the corresponding provisions of this Act,present
+17,delhi-bed-and-breakfast-repeal.pdf,3,Separate saving and General Clauses Act,"The provisions of section 6 of the General Clauses Act, 1897 shall apply",present
+17,delhi-bed-and-breakfast-tourism-principal.pdf,3,Earlier Act provides registration machinery,3\. Registration,present
+18,delhi-act-egazette.pdf,25,English direction targets subsection 2,"In section 97, in sub-section \(2\), for the words and figures",present
+18,delhi-act-egazette.pdf,8,Hindi direction targets subsection 2,"धारा 97 की उपधारा \(2\).{0,30}धारा 195",present
+18,delhi-agricultural-markets-principal-apmc.pdf,47,Principal subsection 2 grants civil powers,"\(2\) The Director.{0,450}Code of Civil Procedure, 1908",present
+18,delhi-agricultural-markets-principal-apmc.pdf,47,Criminal procedure reference belongs to subsection 3,"\(3\) The Director.{0,240}section 195 and chapter XXVI",present
+19,delhi-act-egazette.pdf,8,Hindi Chapter XIV heading instruction,\(ई\) अध्याय XIV,present
+19,delhi-act-egazette.pdf,25,English next direction is section 103,\(E\) In section 103,present
+20,delhi-act-egazette.pdf,27,English by-law penalty amounts,"extend to five thousand rupees in each case.{0,160}one hundred rupees for every day",present
+20,delhi-act-egazette.pdf,10,Hindi by-law amounts,"पच्चीस हिार रुपये तक हो सकता.{0,280}पांच सौ रुपये.{0,45}पच्चीस हिार रुपये",present
+21,delhi-act-egazette.pdf,27,Rule-breach penalty ceiling in section 116(4),"In section 116, in sub-section \(4\).{0,160}twenty five thousand rupees",present
+21,delhi-act-egazette.pdf,26,Adjudication list,"under sections 103, 104, 105\(1\), 106\(a\), and 108",present
+21,delhi-agricultural-markets-principal-apmc.pdf,50,Residual section depends on no other penalty,if no other penalty is provided for such contravention,present
+21,delhi-agricultural-markets-principal-apmc.pdf,54,Rule-making subsection formerly named a criminal fine,"contravention thereof, shall on conviction, be punishable with fine",present
+21,delhi-agricultural-markets-principal-apmc.pdf,57,Existing separate by-law appeal,An appeal against an order under sub-section \(1\) shall lie to the Vice-,present
+22,delhi-act-egazette.pdf,26,Ten-day minimum and missed notice,"not being less than ten days.{0,130}fails to comply with the notice",present
+22,delhi-act-egazette.pdf,26,Intentional false information remains criminal,"furnishes information that is false or incorrect.{0,120}simple imprisonment",present
+22,delhi-act-egazette.pdf,8,Hindi names materially incomplete information,महत्वपूणा बातों में अधूरी,present
+23,delhi-agricultural-markets-principal-apmc.pdf,50,Former standalone seizure obstruction,"107\. Penalty for contravention of section 98.{0,110}obstr.cts any person in seizing",present
+23,delhi-act-egazette.pdf,25,Specific new obstruction clause concerns accounts or inquiry,"obstructs the prescribed authority.{0,100}inspection of accounts, or in holding an inquiry",present
+23,delhi-act-egazette.pdf,26,Refusal to deliver and section 107 omission,"fails to deliver the books.{0,2180}Section 107 shall be omitted",present
+24,delhi-act-egazette.pdf,27,English amount considered by the Board,as the Board may consider reasonable,present
+24,delhi-act-egazette.pdf,28,English notified appeal authority,an appeal may be filed before such authority as the Government [mn]ay notify,present
+24,delhi-act-egazette.pdf,10,Hindi member with prior chief executive approval,"संबंजधत सिस्ट्य.{0,130}मुख्य कायाकारी अजधकारी की पूवा स्ट्वीकृ जत",present
+24,delhi-act-egazette.pdf,10,Hindi determination on Board application,जनधाारण बोडा द्वारा आवेिन दकए िाने पर,present
+25,delhi-act-egazette.pdf,32,English appointment names 91 and 107,civil penalties under sections 91 and 107,present
+25,delhi-act-egazette.pdf,32,English order names 91 and 10,"liable under sections 91\s*and 10,",present
+25,delhi-act-egazette.pdf,14,Hindi appointment and order both name 91 and 97,"91,\s*97.{0,640}91,\s*97",present
+25,delhi-water-principal-gazette.pdf,18,Old section 97 concerns appeals,Appeals\. \([1I]\) Ev.ry decision made,present
+25,delhi-water-principal-gazette.pdf,19,Old section 107 concerns works obstruction,"107[:.,]\s*Prohibition of ob.{2,4}uction.{0,100}execution of works",present
+26,delhi-act-egazette.pdf,29,Both sets of overlapping English tiers,"25000 \(upto 500 Sq\. Mtr\) 50000 \(upto 1000 Sq\. Mtr\).{0,75}50000 \(upto 500 Sq\. Mtr\) 100000 \(upto 1000 Sq\. Mtr\)",present
+26,delhi-act-egazette.pdf,11,Hindi table lists both upper areas,"25000 \(500.{0,42}50000 \(1000",present
+27,delhi-act-egazette.pdf,29,Two English section 19(1) rows and amounts,"Section 19 sub-section \(1\) Wastage.{0,42}10000 Section 19 sub-section \(1\) Laying.{0,110}10000",present
+27,delhi-act-egazette.pdf,28,Subject column is for reference,merely as reference to the subject thereof,present
+28,delhi-act-egazette.pdf,12,First Hindi plumber subsection 4 and repeated section 35 row,"धारा 35 उपधारा \(4\).{0,320}धारा 35 उपधारा",present
+28,delhi-act-egazette.pdf,13,Page-top second subsection 4 label,EXTRAORDINARY 13 \(4\) धारा 35,present
+28,delhi-act-egazette.pdf,31,English combines the broad and negligent-work subject,"Section 35 sub-section \(4\) Licensed plumbers.{0,150}negligently",present
+29,delhi-act-egazette.pdf,28,Repeat clause invokes column 4,an additional civil penalty as specified in column 4,present
+29,delhi-act-egazette.pdf,32,One sentence gives basic amount and repeat ceiling,"Twenty five thousand rupees and in case of repeated act, may extend to fifty thousand rupees",present
+30,delhi-act-egazette.pdf,33,Board by rules may prescribe inquiry procedure,The Board may by rules prescribe the manner and procedure for holding an inquiry,present
+30,delhi-water-principal-gazette.pdf,19,Principal Act general rules provision,"108\. Power to make rules.{0,95}consultation with the Board",present
+30,delhi-water-principal-gazette.pdf,19,Principal Act Board regulation power,"109\. Power [tl]o make regulations.{0,160}Board may make regulations",present
+31,delhi-act-egazette.pdf,33,Degree edit quotes the number 43 twice,"\(43 of 1860\).{0,530}\(43 of 1860\)",present
+31,delhi-act-egazette.pdf,35,Diploma edit quotes the number 43 twice,"\(43 of 1860\).{0,530}\(43 of 1860\)",present
+31,delhi-professional-colleges-principal.pdf,7,Degree admissions clause prints number 45,"Indian Penal Code, 1860 \(45 of 1860\)",present
+31,delhi-professional-colleges-principal.pdf,10,Degree fees clause continues an IPC citation,purpose of section 196 of the Indian Penal Code,present
+31,delhi-professional-colleges-principal.pdf,11,Degree fees clause printed IPC number,1860 \(45 of 1860\),present
+31,delhi-diploma-level-principal.pdf,7,Diploma admissions clause prints number 45,"Penal Code, 1860 \(45 of 1860\)",present
+31,delhi-diploma-level-principal.pdf,11,Diploma fees clause prints number 45,"Penal Code, 1860 \(45 of 1860\)",present
+32,delhi-act-egazette.pdf,34,Degree changes Government to State Government across clauses,"The Government may by rules prescribe.{0,610}prescribed by the State Government",present
+32,delhi-act-egazette.pdf,36,Diploma appeal forms refer to State Government,prescribed by the State Government,present
+32,delhi-professional-colleges-principal.pdf,2,Degree defines Government,"""Government"" means the Lieutenant Governor",present
+32,delhi-diploma-level-principal.pdf,3,Diploma defines Government,"""Government"" means the Lieutenant Governor",present
+33,delhi-act-egazette.pdf,34,Degree minimum rank names Higher Education,not below the rank of Director \(Higher Education\),present
+33,delhi-act-egazette.pdf,35,Diploma minimum rank also names Higher Education,not below the rank of Director \(Higher Education\),present
+33,delhi-act-dtte.pdf,35,Technical Education Directorate copy carries this wording,not below the rank of Director \(Higher Education\),present

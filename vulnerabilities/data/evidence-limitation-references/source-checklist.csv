@@ -1,0 +1,99 @@
+finding,document,pdf_page,label,pattern,expect
+1,bnss-act.pdf,27,BNSS margin and title,13 of 1891\.,present
+1,bnss-act.pdf,27,The title in section 94,"Bankers['’] Books Evidence Act,\s*1891",present
+1,acts-1891-archive.pdf,158,Enacted Act XVIII of 1891,ACT No\. XVIII OF 1891,present
+1,bankers-books-act-2026-official-gazette.pdf,6,The 2026 repeal identifies Act 18,"Evidence Act,\s*1891.{0,55}18 of 1891",present
+2,bnss-act.pdf,27,Sole production without personal attendance,"merely to produce.{0,250}instead of attending personally",present
+3,bnss-act.pdf,27,Savings and separate postal custody clause,"sections 129 and 130.{0,280}custody of the postal authority",present
+3,bankers-books-act-2026-official-gazette.pdf,7,Compatible carry-forward of external references,"any reference to the repealed enactment.{0,400}corresponding provisions",present
+3,banking-regulation-act-1949.pdf,91,Previously reviewed co-operative banking reference,"Bankers[’'] Books Evidence Act,\s*1891.{0,145}co-operative bank",present
+4,debt-recovery-act-1993.pdf,12,Certification in the filing explanation,"entry in banker.s book duly certified.{0,80}1891",present
+4,debt-recovery-act-1993.pdf,18,Proof before both tribunals,"purpose.{0,40}proof of any entry.{0,335}Tribunal or Appellate Tribunal",present
+5,debt-recovery-act-1993.pdf,18,Old penal sections and procedure locator,"sections 193 and 228.{0,140}section 196.{0,285}section 195.{0,85}XXVI",present
+6,prevention-of-corruption-act-1988.pdf,14,Inspection need and suspect accounts,"18\. Power to inspect.{0,770}accounts of the persons suspected",present
+6,prevention-of-corruption-act-1988.pdf,14,Rank requirement and older definition,"below the rank of a Superintendent of Police.{0,515}Bankers[’'] Books Evidence Act,\s*1891",present
+7,bankers-books-act-2026-official-gazette.pdf,6,Investigative orders and officer alternatives,"provisions of section 8,\s*9 or 10.{0,810}Superintendent of Police or such other officer",present
+8,nabard-act-1981.pdf,28,NABARD banking evidence application,shall apply in relation to the National Bank,present
+8,small-industries-development-bank-of-india-act-1989.pdf,28,SIDBI banking evidence application,shall apply in relation to Small Industries Bank,present
+8,export-import-bank-of-india-act-1981.pdf,15,Exim Bank evidence application,shall apply in relation to the Exim Bank,present
+8,housing-bank-act-1987.pdf,36,National Housing Bank evidence application,shall apply in relation to the National Housing Bank,present
+8,nabfid-act-2021.pdf,21,NaBFID evidence application,shall apply in relation to the Institution,present
+8,depositories-act-1996.pdf,7,Depository evidence application,shall apply in relation to a depository,present
+9,state-financial-corporations-act-1951.pdf,32,State financial corporation deeming,deemed to be a bank for the purposes of the Bankers,present
+9,industrial-finance-corporation-transfer-of-undertaking-and-repeal-act-1993.pdf,6,IFCI transfer deeming,deemed to be a bank for the purposes of the Bankers,present
+9,industrial-reconstruction-bank-transfer-of-undertakings-and-repeal-act-1997.pdf,6,IRBI transfer deeming,deemed to be a bank for the purposes of the Bankers,present
+10,bankers-books-act-1891.pdf,2,DFS copy year below the title,"1st October,\s*1890",present
+10,acts-1891-archive.pdf,158,Original assent year,"assent.{0,100}1891",present
+11,bankers-books-act-2026-official-gazette.pdf,5,Written order and three grounds,"recorded in writing.{0,1150}does not comply with any order made under.{0,60}section 9",present
+12,bankers-books-act-2026-official-gazette.pdf,5,Three clear days and court alternative,"three clear days.{0,100}exclusive of.{0,50}bank holidays.{0,170}Court otherwise",present
+13,bankers-books-act-2026-official-gazette.pdf,5,Offer or notice before expiry,"before the expiry.{0,610}offer to produce",present
+13,bankers-books-act-2026-official-gazette.pdf,5,Hearing before a further order,"not be enforced.{0,100}without being heard",present
+14,bankers-books-act-2026-official-gazette.pdf,5,Expense caused by fault or delay,expenditure in consequence of any fault or improper delay,present
+14,bankers-books-act-2026-official-gazette.pdf,6,Costs executable like a money decree,as if the order were a decree for money,present
+15,bankers-books-act-2026-official-gazette.pdf,6,Previous operation of certificates,"previous operation of any certificate.{0,360}banker.s book",present
+15,bankers-books-act-2026-official-gazette.pdf,7,Separate carry-forward for references,any reference to the repealed enactment,present
+16,bankers-books-act-2026-official-gazette.pdf,3,Prima facie evidentiary role,"certified.{0,250}prima facie.{0,100}existence of such entry",present
+17,limitation-1908-archive.pdf,408,Enacted Act IX of 1908,ACT No\. IX OF 1908,present
+17,civil-limitation-official.pdf,5,Start date in the replacement text,"1st January,\s*1964",present
+17,civil-limitation-official.pdf,13,Later repeal of the spent repeal section,"32\.\s*\[Repeal\.\].{0,145}56 of 1974",present
+17,ganesan-limitation-sci-2019.pdf,50,Supreme Court identifies repeal and replacement,"repealing of Indian Limitation Act,\s*1908.{0,140}Limitation Act of 1963",present
+18,civil-limitation-official.pdf,12,Special period and limitation adjustment range,"where any special or local law prescribes.{0,450}sections 4 to 24",present
+18,ganesan-limitation-sci-2019.pdf,39,Court and non-court distinction,"proceedings in courts.{0,185}tribunal or quasi.{0,15}judicial authority",present
+19,special-limitation-sci-2012.pdf,13,FEMA initial sixty-day appeal period,within sixty days,present
+19,special-limitation-sci-2012.pdf,13,Additional period capped at sixty days,further period not exceeding sixty days,present
+20,civil-limitation-official.pdf,13,Expired period and pending proceeding,"31\. Provisions as to barred.{0,800}pending at.{0,10}such commencement",present
+21,civil-limitation-official.pdf,6,Sufficient cause and Order XXI,"under any of the provisions of Order XXI.{0,390}sufficient cause",present
+22,civil-limitation-official.pdf,12,Earlier-of rule and proviso,"seven years.{0,490}whichever period expires earlier.{0,950}shorter than the period prescribed",present
+23,civil-limitation-official.pdf,13,Ninety days or earlier legacy expiry,"ninety days next after.{0,305}whichever period expires earlier",present
+24,ganesan-limitation-sci-2019.pdf,50,Historical change to the special-law default,"fundamental change was made in Section 29\(2\).{0,1300}Section 5",present
+24,civil-limitation-official.pdf,12,Current special-law default range,provisions contained in sections 4 to 24,present
+25,limitation-1908-archive.pdf,410,Original review and leave wording,"review of judg.{0,120}for leave to appeal.{0,210}any enactment or rule",present
+26,maharashtra-tenancy-and-agricultural-lands-act.pdf,64,Four-section Mumbai-region tenancy formula,"sections 4,\s*5,\s*12 and 14.{0,175}application for revision",present
+26,maharashtra-tenancy-and-agricultural-lands-vidarbha-region-act.pdf,62,Four-section Vidarbha formula,"sections 4,\s*5,\s*12 and 14.{0,175}application for revision",present
+26,rajasthan-general-clauses-act-1955.pdf,4,Last-day closure rule and its exception,"nothing in this section shall apply.{0,170}Indian Limitation Act",present
+27,civil-limitation-official.pdf,8,Requisite copy time,time requisite for obtaining a copy,present
+27,civil-limitation-official.pdf,8,Same relief and defective-forum conditions,"against the same party for the same relief.{0,540}defect of jurisdiction",present
+28,ajmer-tenancy-and-land-records-act-1950.pdf,49,Ajmer subsections 17(1) and (2),sub-sections \(1\) and \(2\) of section 17,present
+28,limitation-1908-archive.pdf,415,Old death before accrual,"17\.\s*\(1\).{0,250}dies before the right accrues",present
+28,civil-limitation-official.pdf,9,Current sections 16 and 17,"16\. Effect of death.{0,1650}17\. Effect of fraud or mistake",present
+28,rajasthan-revenue-laws-extension-1957.html,,Text reproduction of commencement and repeal schedule,"Ajmer Tenancy and Land Records Act,\s*1950.{0,700}Ajmer area.{0,980}15\s*[-./]\s*6\s*[-./]\s*58",present
+29,ajmer-tenancy-and-land-records-act-1950.pdf,49,Limited subsection list,sub-section \(2\) of section 14 and sub-sections \(1\) and \(2\) of section 17,present
+30,limitation-1908-archive.pdf,419,Original Government period,"belongs to Govern.{0,150}twenty.{0,90}sixty years",present
+30,civil-limitation-official.pdf,12,Current Government period,"belongs to the Government.{0,175}thirty years",present
+31,rajasthan-irrigation-and-drainage-english.pdf,3,Existing acquired water right condition,"right to a water course.{0,180}Part IV of the Indian Limitation Act,\s*1908",present
+31,rajasthan-irrigation-and-drainage-english.pdf,10,Irrigation-work prescription bar,"No right to the use of the water of an irrigation work.{0,230}Indian Limitation Act,\s*1908",present
+32,maharashtra-tenancy-and-agricultural-lands-act.pdf,64,Sixty-day clock and six months for earlier orders,"79\. Limitation.{0,280}sixty days.{0,1070}six months",present
+32,maharashtra-tenancy-and-agricultural-lands-vidarbha-region-act.pdf,62,Parallel Vidarbha import,"sections 4,\s*5,\s*12 and 14",present
+33,maharashtra-personal-inams-abolition-act.pdf,8,Printed IV in the appeal rule,"Limitation Act,\s*1908\s*\(IV of 1908\)",present
+33,limitation-1908-archive.pdf,408,Enacted Act IX,ACT No\. IX OF 1908,present
+33,maharashtra-bhil-naik-inams-abolition-act.pdf,8,Parallel correct number,"Limitation Act,\s*1908\s*\(IX of 1908\)",present
+34,manipur-courts-act-1955.pdf,10,Correct number in the official revision explanation,"Indian Limitation Act,\s*1908\s*\(9 of 1908\)",present
+34,manipur-courts-act-1955.pdf,10,Revision clock,expiration of ninety days,present
+34,manipur-courts-act-1955.pdf,6,Act 5 of 1908 identifies the Civil Procedure Code,"Code of Civil Procedure,\s*1908\s*\(5 of 1908\)",present
+35,maharashtra-merged-states-laws-act.pdf,6,Two-year extension-order clock and earlier expiry,"within two years next after.{0,220}whichever period first expires",present
+36,maharashtra-highways-act.pdf,28,Six weeks from communication,"within six weeks.{0,135}communicated to such person",present
+36,maharashtra-highways-act.pdf,28,Three named adjustments,"sections 5,\s*12 and 14 of the Indian Limitation Act",present
+37,maharashtra-agricultural-debtors-relief-act.pdf,21,Later start and sixty-day computation,"date of the order or award.{0,140}whichever is later.{0,140}sixty days",present
+38,maharashtra-public-trusts-act.pdf,41,"Assignee, immovable trust property and the time rule","assignee for valuable consideration.{0,570}barred by any length of time",present
+38,maharashtra-public-trusts-act.pdf,55,Separate computation for appeals,"sections 4,\s*5,\s*12 and 14 of the Indian Limitation Act",present
+39,maharashtra-land-requisition-act.pdf,13,"Sections 4, 5 and 12(1) expressly selected","sections 4 and 5,\s*and of sub-section \(1\) of section 12",present
+40,meghalaya-co-operative-societies-act-2015-act-no-11-of-2015.pdf,58,Death or cessation for the specified member claim,"124\..{0,60}Notwithstanding.{0,480}dies or ceases to be a member",present
+41,rajasthan-public-demands-recovery-act-1952.pdf,8,Disability sections excluded,"Sections 6 to 9 of the Indian Limitation Act,\s*1908.{0,95}shall not apply",present
+42,rajasthan-court-of-wards-act-1951.pdf,6,Six months and the separate return rule,"six months.{0,515}absent from India.{0,165}return to India",present
+43,rajasthan-court-of-wards-act-1951.pdf,8,Notice or later decree,"time from the date of notice or of the decree.{0,95}subsequently",present
+43,rajasthan-court-of-wards-act-1951.pdf,9,Confirmation ends the interval,"decision under section 19 is confirmed.{0,105}shall be excluded",present
+44,rajasthan-relief-undertakings-special-provisions-act-1961.pdf,3,Statutory bar interval,"cannot be instituted or commenced.{0,180}shall be excluded",present
+45,rajasthan-government-electrical-undertaking-dues-recovery-act-1960.pdf,3,Rajasthan base and prior Board dues,"six years.{0,880}article 149",present
+45,u-p-govt-electrical-undertakings-dues-recovery-act-1958.pdf,3,U.P. base and prior Board dues,"six years.{0,980}article.{0,31}149 of the First Schedule",present
+46,uttar-pradesh-slum-areas-improvement-and-clearance-act-1962.pdf,18,Slum Areas Act list,34\. The provisions of sections 5 and 12,present
+46,uttar-pradesh-accommodation-requistion-act-1947.pdf,3,Accommodation requisition list,"sections 4,\s*5 and 12 of the Indian Limitation Act",present
+46,uttar-pradesh-municipal-corporation-act-1959.pdf,252,Municipal chapter list,"sections 5,\s*12 and 14 of the Indian Limitation Act",present
+47,uttar-pradesh-municipal-corporation-act-1959.pdf,252,Fallback trigger,When no time is prescribed by this Act,present
+47,uttar-pradesh-municipal-corporation-act-1959.pdf,253,Thirty days from the order,within thirty days from the date of the order,present
+48,united-provinces-encumbered-estates-act-1934.pdf,9,Collector order to Special Judge determination,"period from the date of the order of the Collector.{0,210}Special Judge.{0,90}shall be excluded",present
+48,united-provinces-encumbered-estates-act-1934.pdf,23,Separate appeal adjustments,sections 5 and 12 of the Indian Limitation Act,present
+49,indian-soldiers-litigation-act-1925.pdf,4,Ninety days and knowledge where service was deficient,"ninety days from the date of the decree.{0,550}knowledge",present
+49,indian-soldiers-litigation-act-1925.pdf,4,Special service and death-intimation exclusions,"has been serving under any special conditions.{0,480}official intimation",present
+50,arms-act-1959.pdf,12,Government-order exception and sufficient cause,"no appeal shall lie against any order made by.{0,740}sufficient cause",present
+50,arms-act-1959.pdf,12,Legacy computation rule,"computed in accordance with the provisions of the Indian Limitation Act,\s*1908",present
+51,provincial-small-cause-courts-act-1887.pdf,10,Repeal annotation for section 36,"36\..{0,125}Rep\.\s*by the Indian Limitation Act,\s*1908",present
